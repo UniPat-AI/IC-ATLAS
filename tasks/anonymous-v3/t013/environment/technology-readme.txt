@@ -1,0 +1,1 @@
+This modified OpenSTA build adds activity annotation propagation and audit commands. Run bin/sta -no_init -exit script.tcl. The corresponding source, changes and build instructions are in sources/. Copyright and license notices are in licenses/.

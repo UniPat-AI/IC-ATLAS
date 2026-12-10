@@ -23,12 +23,6 @@ services:
     volumes:
     - probe-socket:/run/oracle
     - reference-spool:/var/lib/chip-reference
-    - type: volume
-      source: cbx08-t004-ref-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
     security_opt:
     - no-new-privileges:true
     healthcheck:
@@ -40,10 +34,8 @@ services:
       interval: 2s
       timeout: 30s
       retries: 30
-    image: 127.0.0.1:5000/neutral/circuit@sha256:596e96f021038c19f6ef7138953250786701b01a93a2e365383abdf30866a285
+    image: ic-atlas-local/t004-reference:20261211
     pull_policy: never
 volumes:
   probe-socket: null
   reference-spool: null
-  cbx08-t004-ref-opt:
-    external: true

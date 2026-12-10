@@ -1,0 +1,10 @@
+# build output (relative to /work/build)  unstripped-sha256  image path  stripped-sha256  mode
+out-3.0.13/libcrypto.so.3 1de99feab79e91ccb861ae6b23b7789b3547840c09dcbad37244ff24cb21a96f usr/lib/x86_64-linux-gnu/libcrypto.so.3 d7ef8af04476be0601d1d1adf0da8ab141be253a587694f1484497355282d6b6 644
+out-3.0.13/libssl.so.3 b83ac919b5bb30680b15eeb00fc54751b0442b87c9ef6823553c16c067a70af9 usr/lib/x86_64-linux-gnu/libssl.so.3 0105d561c13b545e787f019bead90d7d3bc854749e8ac37ab82f1b35d4f80e50 644
+out-3.0.13/apps/openssl 5600d878877ddc416592728769f37219011dbd2c841e6964519216bc2b33e20b usr/bin/openssl 070274dd3cc6225d31b7d48e4ecf00b770dc70f6d62b7ec7d565fcb6c5d3185b 755
+ubuntu-3.5.5/out/libcrypto.so.3 6d8ea354f35a7d83fcfd81c2dfe7b99da103d11be6764b98ea6dc181587d11fc opt/ppa-cad/lib/libcrypto.so.3 8118e8c43083906f59b4bdb9964b2631c538afa51fe6fd29ecd28a17f43cfe85 644
+ubuntu-3.5.5/out/libssl.so.3 0720f524c88c8a8ec0da42e125d37d6488b03e1ed42919118c2258981f838f36 opt/ppa-cad/lib/libssl.so.3 2e76f49e7e69260d9f5872b757e99772876f9565f32f60d3cf30acc0ed295fb2 644
+out-nettle/libnettle.so aa9afe3426686b1fb603f17ca5d15eb3ea07944c9a7f2a772175b0e24fd6ca2c usr/lib/x86_64-linux-gnu/libnettle.so.8.8 61add092f36e7d26553b74a808212f357833bfee907bc8d478e40087dcd9ad7c 644
+out-gcrypt/src/.libs/libgcrypt.so.20.4.3 b93103988138c689dafa1b95cd2f0a19e4a1c23c1f2c92931483255e9409f538 usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3 aa591a1a317d5978b2ceb17125a2413202ae678fb4939e9ed93981df6aa5ab02 644
+out-krb5/lib/crypto/libk5crypto.so.3.1 2540829360fcfa99397e68e69bb082b081783504264c1e1d6d35e172cae26d7d usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1 a11a5ffd671d40ee752988f8d635ee774663ac81dd3409534d26239c1787c87c 644
+out-gnutls/lib/.libs/libgnutls.so.30.37.1 c9c7068c471d8cfaab19aa4b5c19eba2cf08d6a416a8c3c50dfd5b8587b1b005 usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1 e7e117e321e9a2fe40e2ee09041749dd3755a6bbe9ce16b32980fc838fbf8777 644

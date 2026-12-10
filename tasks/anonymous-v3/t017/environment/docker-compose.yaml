@@ -18,12 +18,6 @@ services:
     volumes:
     - probe-socket:/run/oracle
     - reference-data:/var/lib/reference-sessions
-    - type: volume
-      source: cbx08-t017-ref-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
     security_opt:
     - no-new-privileges:true
     healthcheck:
@@ -36,10 +30,8 @@ services:
       timeout: 180s
       retries: 10
       start_period: 180s
-    image: 127.0.0.1:5000/neutral/circuit@sha256:37e1b67b0f34b93e43a5490f95ca3e0bf081500a3094010426903aa052064f62
+    image: ic-atlas-local/t017-reference:20261211
     pull_policy: never
 volumes:
   probe-socket: null
   reference-data: null
-  cbx08-t017-ref-opt:
-    external: true

@@ -1,0 +1,376 @@
+--- nettle-3.9.1/Makefile.in.original
++++ nettle-3.9.1/Makefile.in
+@@ -89,15 +89,15 @@
+ 		 base64-encode.c base64-decode.c base64-meta.c \
+ 		 base64url-encode.c base64url-decode.c base64url-meta.c \
+ 		 buffer.c buffer-init.c \
+-		 camellia-crypt-internal.c camellia-table.c \
+-		 camellia-absorb.c camellia-invert-key.c \
+-		 camellia128-set-encrypt-key.c camellia128-crypt.c \
+-		 camellia128-set-decrypt-key.c \
+-		 camellia128-meta.c \
+-		 camellia192-meta.c \
+-		 camellia256-set-encrypt-key.c camellia256-crypt.c \
+-		 camellia256-set-decrypt-key.c \
+-		 camellia256-meta.c \
++		   \
++		   \
++		   \
++		  \
++		  \
++		  \
++		   \
++		  \
++		  \
+ 		 cast128.c cast128-meta.c \
+ 		 cbc.c cbc-aes128-encrypt.c cbc-aes192-encrypt.c cbc-aes256-encrypt.c \
+ 		 ccm.c ccm-aes128.c ccm-aes192.c ccm-aes256.c cfb.c \
+@@ -115,8 +115,8 @@
+ 		 gcm-aes128.c gcm-aes128-meta.c \
+ 		 gcm-aes192.c gcm-aes192-meta.c \
+ 		 gcm-aes256.c gcm-aes256-meta.c \
+-		 gcm-camellia128.c gcm-camellia128-meta.c \
+-		 gcm-camellia256.c gcm-camellia256-meta.c \
++		   \
++		   \
+ 		 gcm-sm4.c gcm-sm4-meta.c \
+ 		 cmac.c cmac64.c cmac-aes128.c cmac-aes256.c cmac-des3.c \
+ 		 cmac-aes128-meta.c cmac-aes256-meta.c cmac-des3-meta.c \
+--- nettle-3.9.1/nettle-meta-ciphers.c.original
++++ nettle-3.9.1/nettle-meta-ciphers.c
+@@ -40,9 +40,6 @@
+   &nettle_aes128,
+   &nettle_aes192,
+   &nettle_aes256,
+-  &nettle_camellia128,
+-  &nettle_camellia192,
+-  &nettle_camellia256,
+   &nettle_cast128,
+   &nettle_serpent128,
+   &nettle_serpent192,
+--- nettle-3.9.1/nettle-meta-aeads.c.original
++++ nettle-3.9.1/nettle-meta-aeads.c
+@@ -41,8 +41,6 @@
+   &nettle_gcm_aes128,
+   &nettle_gcm_aes192,
+   &nettle_gcm_aes256,
+-  &nettle_gcm_camellia128,
+-  &nettle_gcm_camellia256,
+   &nettle_gcm_sm4,
+   &nettle_eax_aes128,
+   &nettle_chacha_poly1305,
+--- nettle-3.9.1/configure.ac.original
++++ nettle-3.9.1/configure.ac
+@@ -593,7 +593,6 @@
+ 		aes256-encrypt.asm aes256-decrypt.asm \
+ 		cbc-aes128-encrypt.asm cbc-aes192-encrypt.asm \
+ 		cbc-aes256-encrypt.asm \
+-		camellia-crypt-internal.asm \
+ 		md5-compress.asm memxor.asm memxor3.asm \
+ 		ghash-set-key.asm ghash-update.asm \
+ 		poly1305-internal.asm \
+--- nettle-3.9.1/configure.original
++++ nettle-3.9.1/configure
+@@ -6888,7 +6888,6 @@
+ 		aes256-encrypt.asm aes256-decrypt.asm \
+ 		cbc-aes128-encrypt.asm cbc-aes192-encrypt.asm \
+ 		cbc-aes256-encrypt.asm \
+-		camellia-crypt-internal.asm \
+ 		md5-compress.asm memxor.asm memxor3.asm \
+ 		ghash-set-key.asm ghash-update.asm \
+ 		poly1305-internal.asm \
+--- gnutls28-3.8.3/lib/nettle/cipher.c.original
++++ gnutls28-3.8.3/lib/nettle/cipher.c
+@@ -620,36 +620,8 @@
+ 			(nettle_set_key_func *)aes256_set_encrypt_key,
+ 		.max_iv_size = CCM_MAX_NONCE_SIZE,
+ 	},
+-	{ .algo = GNUTLS_CIPHER_CAMELLIA_128_GCM,
+-	  .block_size = CAMELLIA_BLOCK_SIZE,
+-	  .key_size = CAMELLIA128_KEY_SIZE,
+-	  .encrypt_block = (nettle_cipher_func *)camellia128_crypt,
+-	  .decrypt_block = (nettle_cipher_func *)camellia128_crypt,
+-
+-	  .ctx_size = sizeof(struct gcm_camellia128_ctx),
+-	  .encrypt = _gcm_encrypt,
+-	  .decrypt = _gcm_decrypt,
+-	  .set_encrypt_key = (nettle_set_key_func *)gcm_camellia128_set_key,
+-	  .set_decrypt_key = (nettle_set_key_func *)gcm_camellia128_set_key,
+-	  .tag = (nettle_hash_digest_func *)gcm_camellia128_digest,
+-	  .auth = (nettle_hash_update_func *)gcm_camellia128_update,
+-	  .max_iv_size = GCM_IV_SIZE,
+-	  .set_iv = (setiv_func)gcm_camellia128_set_iv },
+-	{ .algo = GNUTLS_CIPHER_CAMELLIA_256_GCM,
+-	  .block_size = CAMELLIA_BLOCK_SIZE,
+-	  .key_size = CAMELLIA256_KEY_SIZE,
+-	  .encrypt_block = (nettle_cipher_func *)camellia256_crypt,
+-	  .decrypt_block = (nettle_cipher_func *)camellia256_crypt,
+-
+-	  .ctx_size = sizeof(struct gcm_camellia256_ctx),
+-	  .encrypt = _gcm_encrypt,
+-	  .decrypt = _gcm_decrypt,
+-	  .set_encrypt_key = (nettle_set_key_func *)gcm_camellia256_set_key,
+-	  .set_decrypt_key = (nettle_set_key_func *)gcm_camellia256_set_key,
+-	  .tag = (nettle_hash_digest_func *)gcm_camellia256_digest,
+-	  .auth = (nettle_hash_update_func *)gcm_camellia256_update,
+-	  .max_iv_size = GCM_IV_SIZE,
+-	  .set_iv = (setiv_func)gcm_camellia256_set_iv },
++	
++	
+ 	{
+ 		.algo = GNUTLS_CIPHER_AES_128_CBC,
+ 		.block_size = AES_BLOCK_SIZE,
+@@ -701,57 +673,9 @@
+ 			(nettle_set_key_func *)aes256_set_decrypt_key,
+ 		.max_iv_size = AES_BLOCK_SIZE,
+ 	},
+-	{
+-		.algo = GNUTLS_CIPHER_CAMELLIA_128_CBC,
+-		.block_size = CAMELLIA_BLOCK_SIZE,
+-		.key_size = CAMELLIA128_KEY_SIZE,
+-		.encrypt_block = (nettle_cipher_func *)camellia128_crypt,
+-		.decrypt_block = (nettle_cipher_func *)camellia128_crypt,
+-
+-		.ctx_size = sizeof(struct CBC_CTX(struct camellia128_ctx,
+-						  CAMELLIA_BLOCK_SIZE)),
+-		.encrypt = _cbc_encrypt,
+-		.decrypt = _cbc_decrypt,
+-		.set_encrypt_key =
+-			(nettle_set_key_func *)camellia128_set_encrypt_key,
+-		.set_decrypt_key =
+-			(nettle_set_key_func *)camellia128_set_decrypt_key,
+-		.max_iv_size = CAMELLIA_BLOCK_SIZE,
+-	},
+-	{
+-		.algo = GNUTLS_CIPHER_CAMELLIA_192_CBC,
+-		.block_size = CAMELLIA_BLOCK_SIZE,
+-		.key_size = CAMELLIA192_KEY_SIZE,
+-		.encrypt_block = (nettle_cipher_func *)camellia192_crypt,
+-		.decrypt_block = (nettle_cipher_func *)camellia192_crypt,
+-
+-		.ctx_size = sizeof(struct CBC_CTX(struct camellia192_ctx,
+-						  CAMELLIA_BLOCK_SIZE)),
+-		.encrypt = _cbc_encrypt,
+-		.decrypt = _cbc_decrypt,
+-		.set_encrypt_key =
+-			(nettle_set_key_func *)camellia192_set_encrypt_key,
+-		.set_decrypt_key =
+-			(nettle_set_key_func *)camellia192_set_decrypt_key,
+-		.max_iv_size = CAMELLIA_BLOCK_SIZE,
+-	},
+-	{
+-		.algo = GNUTLS_CIPHER_CAMELLIA_256_CBC,
+-		.block_size = CAMELLIA_BLOCK_SIZE,
+-		.key_size = CAMELLIA256_KEY_SIZE,
+-		.encrypt_block = (nettle_cipher_func *)camellia256_crypt,
+-		.decrypt_block = (nettle_cipher_func *)camellia256_crypt,
+-
+-		.ctx_size = sizeof(struct CBC_CTX(struct camellia256_ctx,
+-						  CAMELLIA_BLOCK_SIZE)),
+-		.encrypt = _cbc_encrypt,
+-		.decrypt = _cbc_decrypt,
+-		.set_encrypt_key =
+-			(nettle_set_key_func *)camellia256_set_encrypt_key,
+-		.set_decrypt_key =
+-			(nettle_set_key_func *)camellia256_set_decrypt_key,
+-		.max_iv_size = CAMELLIA_BLOCK_SIZE,
+-	},
++	
++	
++	
+ 	{
+ 		.algo = GNUTLS_CIPHER_RC2_40_CBC,
+ 		.block_size = ARCTWO_BLOCK_SIZE,
+--- gnutls28-3.8.3/lib/algorithms/ciphers.c.original
++++ gnutls28-3.8.3/lib/algorithms/ciphers.c
+@@ -167,27 +167,9 @@
+ 	  .explicit_iv = 0,
+ 	  /* IV includes counter */
+ 	  .cipher_iv = 16 },
+-	{ .name = "CAMELLIA-256-CBC",
+-	  .id = GNUTLS_CIPHER_CAMELLIA_256_CBC,
+-	  .blocksize = 16,
+-	  .keysize = 32,
+-	  .type = CIPHER_BLOCK,
+-	  .explicit_iv = 16,
+-	  .cipher_iv = 16 },
+-	{ .name = "CAMELLIA-192-CBC",
+-	  .id = GNUTLS_CIPHER_CAMELLIA_192_CBC,
+-	  .blocksize = 16,
+-	  .keysize = 24,
+-	  .type = CIPHER_BLOCK,
+-	  .explicit_iv = 16,
+-	  .cipher_iv = 16 },
+-	{ .name = "CAMELLIA-128-CBC",
+-	  .id = GNUTLS_CIPHER_CAMELLIA_128_CBC,
+-	  .blocksize = 16,
+-	  .keysize = 16,
+-	  .type = CIPHER_BLOCK,
+-	  .explicit_iv = 16,
+-	  .cipher_iv = 16 },
++	
++	
++	
+ 	{ .name = "CHACHA20-POLY1305",
+ 	  .id = GNUTLS_CIPHER_CHACHA20_POLY1305,
+ 	  .blocksize = 64,
+@@ -199,24 +181,8 @@
+ 	  .flags = GNUTLS_CIPHER_FLAG_XOR_NONCE | GNUTLS_CIPHER_FLAG_NO_REKEY,
+ 	  .cipher_iv = 12,
+ 	  .tagsize = 16 },
+-	{ .name = "CAMELLIA-128-GCM",
+-	  .id = GNUTLS_CIPHER_CAMELLIA_128_GCM,
+-	  .blocksize = 16,
+-	  .keysize = 16,
+-	  .type = CIPHER_AEAD,
+-	  4,
+-	  8,
+-	  12,
+-	  16 },
+-	{ .name = "CAMELLIA-256-GCM",
+-	  .id = GNUTLS_CIPHER_CAMELLIA_256_GCM,
+-	  .blocksize = 16,
+-	  .keysize = 32,
+-	  .type = CIPHER_AEAD,
+-	  .implicit_iv = 4,
+-	  .explicit_iv = 8,
+-	  .cipher_iv = 12,
+-	  .tagsize = 16 },
++	
++	
+ 	{ .name = "GOST28147-TC26Z-CFB",
+ 	  .id = GNUTLS_CIPHER_GOST28147_TC26Z_CFB,
+ 	  .blocksize = 8,
+--- krb5-1.20.1/src/lib/crypto/krb/etypes.c.original
++++ krb5-1.20.1/src/lib/crypto/krb/etypes.c
+@@ -103,28 +103,8 @@
+       CKSUMTYPE_HMAC_SHA1_96_AES256,
+       0 /*flags*/, 256 },
+ 
+-    { ENCTYPE_CAMELLIA128_CTS_CMAC,
+-      "camellia128-cts-cmac", { "camellia128-cts" },
+-      "Camellia-128 CTS mode with CMAC",
+-      &krb5int_enc_camellia128, NULL,
+-      16,
+-      krb5int_camellia_crypto_length,
+-      krb5int_dk_cmac_encrypt, krb5int_dk_cmac_decrypt,
+-      krb5int_camellia_string_to_key, k5_rand2key_direct,
+-      krb5int_dk_cmac_prf,
+-      CKSUMTYPE_CMAC_CAMELLIA128,
+-      0 /*flags*/, 128 },
+-    { ENCTYPE_CAMELLIA256_CTS_CMAC,
+-      "camellia256-cts-cmac", { "camellia256-cts" },
+-      "Camellia-256 CTS mode with CMAC",
+-      &krb5int_enc_camellia256, NULL,
+-      16,
+-      krb5int_camellia_crypto_length,
+-      krb5int_dk_cmac_encrypt, krb5int_dk_cmac_decrypt,
+-      krb5int_camellia_string_to_key, k5_rand2key_direct,
+-      krb5int_dk_cmac_prf,
+-      CKSUMTYPE_CMAC_CAMELLIA256,
+-      0 /*flags */, 256 },
++    
++    
+ 
+     { ENCTYPE_AES128_CTS_HMAC_SHA256_128,
+       "aes128-cts-hmac-sha256-128", { "aes128-sha2" },
+--- krb5-1.20.1/src/lib/crypto/krb/cksumtypes.c.original
++++ krb5-1.20.1/src/lib/crypto/krb/cksumtypes.c
+@@ -83,17 +83,9 @@
+       krb5int_hmacmd5_checksum, NULL,
+       16, 16, 0 },
+ 
+-    { CKSUMTYPE_CMAC_CAMELLIA128,
+-      "cmac-camellia128", { 0 }, "CMAC Camellia128 key",
+-      &krb5int_enc_camellia128, NULL,
+-      krb5int_dk_cmac_checksum, NULL,
+-      16, 16, 0 },
++    
+ 
+-    { CKSUMTYPE_CMAC_CAMELLIA256,
+-      "cmac-camellia256", { 0 }, "CMAC Camellia256 key",
+-      &krb5int_enc_camellia256, NULL,
+-      krb5int_dk_cmac_checksum, NULL,
+-      16, 16, 0 },
++    
+ 
+     { CKSUMTYPE_HMAC_SHA256_128_AES128,
+       "hmac-sha256-128-aes128", { 0 }, "HMAC-SHA256 AES128 key",
+--- krb5-1.20.1/src/lib/crypto/libk5crypto.exports.original
++++ krb5-1.20.1/src/lib/crypto/libk5crypto.exports
+@@ -88,12 +88,9 @@
+ krb5int_aes_decrypt
+ krb5int_enc_des3
+ krb5int_arcfour_gsscrypt
+-krb5int_camellia_encrypt
+ krb5int_cmac_checksum
+ krb5int_enc_aes128
+ krb5int_enc_aes256
+-krb5int_enc_camellia128
+-krb5int_enc_camellia256
+ krb5int_derive_key
+ krb5int_derive_random
+ k5_sha256
+--- krb5-1.20.1/src/lib/crypto/Makefile.in.original
++++ krb5-1.20.1/src/lib/crypto/Makefile.in
+@@ -11,7 +11,7 @@
+ 
+ STOBJLISTS=krb/OBJS.ST						\
+ 	builtin/OBJS.ST builtin/des/OBJS.ST			\
+-	builtin/aes/OBJS.ST builtin/camellia/OBJS.ST		\
++	builtin/aes/OBJS.ST		\
+ 	builtin/md4/OBJS.ST builtin/md5/OBJS.ST			\
+ 	builtin/sha1/OBJS.ST builtin/sha2/OBJS.ST		\
+ 	builtin/enc_provider/OBJS.ST builtin/hash_provider/OBJS.ST \
+--- krb5-1.20.1/src/lib/crypto/builtin/Makefile.in.original
++++ krb5-1.20.1/src/lib/crypto/builtin/Makefile.in
+@@ -1,6 +1,6 @@
+ mydir=lib$(S)crypto$(S)builtin
+ BUILDTOP=$(REL)..$(S)..$(S)..
+-SUBDIRS=camellia des aes md4 md5 sha1 sha2 enc_provider hash_provider
++SUBDIRS=des aes md4 md5 sha1 sha2 enc_provider hash_provider
+ LOCALINCLUDES=-I$(srcdir)/../krb $(CRYPTO_IMPL_CFLAGS)
+ 
+ ##DOS##BUILDTOP = ..\..\..
+@@ -30,7 +30,7 @@
+ 	enc_provider/OBJS.ST 		\
+ 	hash_provider/OBJS.ST 		\
+ 	aes/OBJS.ST 			\
+-	camellia/OBJS.ST 		\
++	 		\
+ 	OBJS.ST
+ 
+ SUBDIROBJLISTS= des/OBJS.ST md4/OBJS.ST 	\
+@@ -38,7 +38,7 @@
+ 		enc_provider/OBJS.ST 		\
+ 		hash_provider/OBJS.ST 		\
+ 		aes/OBJS.ST			\
+-		camellia/OBJS.ST 
++		 
+ 
+ ##DOS##LIBOBJS = $(OBJS)
+ 
+--- krb5-1.20.1/src/lib/crypto/builtin/enc_provider/Makefile.in.original
++++ krb5-1.20.1/src/lib/crypto/builtin/enc_provider/Makefile.in
+@@ -11,18 +11,18 @@
+ 	des3.o 	\
+ 	rc4.o 	\
+ 	aes.o   \
+-	camellia.o
++	
+ 
+ OBJS= \
+ 	$(OUTPRE)des3.$(OBJEXT) 	\
+ 	$(OUTPRE)aes.$(OBJEXT) 	\
+-	$(OUTPRE)camellia.$(OBJEXT)	\
++		\
+ 	$(OUTPRE)rc4.$(OBJEXT)
+ 
+ SRCS= \
+ 	$(srcdir)/des3.c 	\
+ 	$(srcdir)/aes.c 	\
+-	$(srcdir)/camellia.c	\
++		\
+ 	$(srcdir)/rc4.c
+ 
+ ##DOS##LIBOBJS = $(OBJS)

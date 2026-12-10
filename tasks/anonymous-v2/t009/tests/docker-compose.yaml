@@ -1,20 +1,2 @@
 services:
-  main:
-    volumes:
-    - type: volume
-      source: cbx08-t009-ver-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
-    - type: volume
-      source: cbx08-t009-ver-tests-19af65a1f56ac5eb
-      target: /run/material
-      read_only: true
-      volume:
-        nocopy: true
-volumes:
-  cbx08-t009-ver-opt:
-    external: true
-  cbx08-t009-ver-tests-19af65a1f56ac5eb:
-    external: true
+  main: {}

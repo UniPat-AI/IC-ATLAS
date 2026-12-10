@@ -12,7 +12,7 @@ timeout_sec = 16384.0
 collect = []
 
 [environment]
-docker_image = "127.0.0.1:5000/neutral/circuit@sha256:05381933ac4014b123e5f7d88e86db32d6c4fa0b78549f04c3bb7fb83f1194b8"
+docker_image = "ic-atlas-local/t003-agent-v2:20261211"
 cpus = 8
 memory_mb = 8192
 network_mode = "no-network"
@@ -26,7 +26,7 @@ interval_sec = 10.0
 timeout_sec = 60.0
 
 [verifier.environment]
-docker_image = "127.0.0.1:5000/neutral/circuit@sha256:d990c85416c26eb9490a1a0aa2051f67bb73b079b5bf1f99dcf3217c9dafdd73"
+docker_image = "ic-atlas-local/t003-verifier:20261211"
 cpus = 8
 memory_mb = 102400
 network_mode = "no-network"

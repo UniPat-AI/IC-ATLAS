@@ -24,12 +24,6 @@ services:
     volumes:
     - probe-socket:/run/oracle
     - probe-spool:/scratch
-    - type: volume
-      source: cbx08-t001-ref-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
     security_opt:
     - no-new-privileges:true
     healthcheck:
@@ -40,10 +34,8 @@ services:
       interval: 2s
       timeout: 180s
       retries: 5
-    image: 127.0.0.1:5000/neutral/circuit@sha256:b2c5b9913bb4b092280f82e3ccab354f5534faea785a9e2cb0e66dac5ea7de31
+    image: ic-atlas-local/t001-reference:20261211
     pull_policy: never
 volumes:
   probe-socket: null
   probe-spool: null
-  cbx08-t001-ref-opt:
-    external: true

@@ -17,12 +17,6 @@ services:
     mem_limit: 1024m
     volumes:
     - probe-socket:/run/oracle
-    - type: volume
-      source: cbx08-t011-ref-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
     security_opt:
     - no-new-privileges:true
     healthcheck:
@@ -35,9 +29,7 @@ services:
       timeout: 180s
       retries: 10
       start_period: 180s
-    image: 127.0.0.1:5000/neutral/circuit@sha256:8abc47f871bb64e3002fb65598486437f401bea946b9e7f894fce9bac1460030
+    image: ic-atlas-local/t011-reference:20261211
     pull_policy: never
 volumes:
   probe-socket: null
-  cbx08-t011-ref-opt:
-    external: true

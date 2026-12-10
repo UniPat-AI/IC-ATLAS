@@ -11,7 +11,7 @@ collect = []
 [verifier.env]
 TRAJECTORY = "/logs/agent"
 [environment]
-docker_image = "127.0.0.1:5000/neutral/circuit@sha256:b1ec2d24f7ad883f506fae45256e1685d3868f67df1c11f6cfc9574f1c1e6977"
+docker_image = "ic-atlas-local/t014-agent-v3:20261211"
 cpus = 4
 memory_mb = 8192
 network_mode = "no-network"
@@ -24,7 +24,7 @@ interval_sec = 2.0
 timeout_sec = 180.0
 
 [verifier.environment]
-docker_image = "127.0.0.1:5000/neutral/circuit@sha256:7c1152f3c289a021577d57119b68a3ed5fd83c435d85388678d3e8817b2e0bfe"
+docker_image = "ic-atlas-local/t014-verifier:20261211"
 cpus = 8
 memory_mb = 102400
 network_mode = "no-network"

@@ -16,12 +16,6 @@ services:
     mem_limit: 4096m
     volumes:
     - probe-socket:/run/oracle
-    - type: volume
-      source: cbx08-t007-ref-opt
-      target: /opt
-      read_only: true
-      volume:
-        nocopy: true
     security_opt:
     - no-new-privileges:true
     healthcheck:
@@ -38,9 +32,7 @@ services:
     entrypoint:
     - python3
     - /opt/chip_reference/oracle.py
-    image: 127.0.0.1:5000/neutral/circuit@sha256:1d42f1d35541237728613beb70c06218f5f1fbc454434bf3dc579b4b74e5b2d2
+    image: ic-atlas-local/t007-reference:20261211
     pull_policy: never
 volumes:
   probe-socket: null
-  cbx08-t007-ref-opt:
-    external: true

@@ -1,24 +1,29 @@
 # IC-ATLAS
 
-This distribution contains 18 digital circuit reconstruction tasks in two settings. Each pair uses the same reference circuit and grading backend. In [anonymous-v2](tasks/anonymous-v2/), agents receive an external interface and a probe. In [anonymous-v3](tasks/anonymous-v3/), they also receive the circuit's purpose and port descriptions.
+IC-ATLAS contains 18 digital circuit reconstruction tasks in two settings. In [anonymous-v2](tasks/anonymous-v2/), the agent receives an external interface and a probe. In [anonymous-v3](tasks/anonymous-v3/), it also receives the circuit's purpose and port descriptions. Each pair shares the reference circuit, oracle solution and grading backend. The [size audit](SIZE-AUDIT.md) lists every pair.
 
-Each task directory contains its Harbor configuration, instructions, observation guide, verifier entry point and operator solution. On a provisioned host, run `harbor trials start -p tasks/anonymous-v2/t001 -a nop` from the repository root. Give agents access only to their Harbor environment. Keep the complete checkout, solutions, operator data and Docker socket under operator control. Third-party notices are included with the respective solutions.
+## Build and run
 
-## Downloads
+The operator builds the Docker images on the execution host. The repository contains the task trees, agent Dockerfiles and shared toolchain recipe. The [release](https://github.com/UniPat-AI/IC-ATLAS/releases/tag/tasks-2026-12-11) supplies the encrypted source and grading inputs for the reference services and verifiers. An authorized operator needs the decryption key separately.
 
-The [task release](https://github.com/UniPat-AI/IC-ATLAS/releases/tag/tasks-2026-12-09) includes all 36 tasks in `tasks.tar.zst`. On a new host, also download the shared images and encrypted grading data. An authorized operator needs the decryption key separately.
+Use a trusted Linux amd64 host with Docker Engine, the default Buildx builder, Docker Compose, Python 3.11+, Harbor, GitHub CLI, GNU tar, zstd and GnuPG. Builds fetch pinned Ubuntu packages and upstream EDA dependencies and require internet access. Repeated builds on the same host reuse Docker's build cache.
 
-From the repository root, use an authenticated GitHub CLI and a fresh download directory. The complete download is about 11 GiB. Allow another 11 GiB for the assembled files.
+From the repository root, fetch and authenticate the operator build inputs in a fresh private directory. The SHA-256 file in the checkout covers the release downloads.
 
 ```sh
-mkdir kit
-cp runtime/README.md runtime/install.py runtime/volumes.py runtime/SHA256SUMS runtime/validation.json kit/
-cd kit
-gh release download tasks-2026-12-09 --repo UniPat-AI/IC-ATLAS \
-  --pattern 'tasks.tar.zst' --pattern 'images.tar.part*' --pattern 'operator.tar.zst.gpg.part*'
-cat images.tar.part* > images.tar
-cat operator.tar.zst.gpg.part* > operator.tar.zst.gpg
-sha256sum -c SHA256SUMS
+umask 077
+mkdir -p private
+gh release download tasks-2026-12-11 -R UniPat-AI/IC-ATLAS \
+  -p operator-build.tar.zst.gpg -D private
+(cd private && sha256sum -c ../runtime/SHA256SUMS --ignore-missing)
+gpg --batch --pinentry-mode loopback --passphrase-file /secure/operator.key \
+  --output private/operator-build.tar.zst --decrypt private/operator-build.tar.zst.gpg
+tar --zstd -xf private/operator-build.tar.zst -C private
+python3 runtime/build.py private/operator-build --task t005
+harbor trials start -p tasks/anonymous-v2/t005 -a nop --trial-name t005-empty
+harbor trials start -p tasks/anonymous-v2/t005 -a oracle --trial-name t005-solution
 ```
 
-Follow the [runtime installation guide](runtime/README.md) to provision Docker and run Harbor. The [validation record](runtime/validation.json) comes from the December 9 distribution.
+Omit `--task t005` to build all 18 pairs. The build makes one shared agent base, two agent images per circuit, one reference service and one verifier per circuit. Private sources, solutions, Docker access and operator keys belong on the operator host. Agents receive their Harbor environment and the probe socket.
+
+The standalone `tasks.tar.zst` download contains the task directories and shared build recipe for operators working without a Git checkout. The [December 9 validation record](runtime/validation.json) covers the circuit and scoring revision used as the source for this distribution. Third-party designs and build dependencies retain their individual licenses.

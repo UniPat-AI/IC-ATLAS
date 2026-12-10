@@ -1,1 +1,1 @@
-FROM 127.0.0.1:5000/neutral/circuit@sha256:563f8c339a2df5a618883a152e09afd427d8b8ace7cfde8d9928d2db88617b52
+FROM ic-atlas-local/t004-verifier:20261211
