@@ -1,0 +1,41 @@
+schema_version = "2.0"
+artifacts = [ "/app/submission", "/logs/agent",]
+
+[agent]
+user = "agent"
+timeout_sec = 21600.0
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 6000.0
+collect = []
+
+[environment]
+docker_image = "ic-atlas-local/rs-decoder-agent-anotated:20261211"
+cpus = 4
+memory_mb = 8192
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[verifier.env]
+TRAJECTORY = "/logs/agent"
+
+[verifier.environment]
+docker_image = "ic-atlas-local/rs-decoder-verifier:20261211"
+cpus = 32
+memory_mb = 102400
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[metadata]
+package_revision = "1"
+tags = ["circuit-recovery"]
+
+[metadata.reference_resources]
+cpus = 2
+memory_mb = 2048

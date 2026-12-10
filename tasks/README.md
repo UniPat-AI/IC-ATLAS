@@ -1,3 +1,3 @@
 # Circuit reconstruction tasks
 
-Each setting contains the same 18 circuit IDs. Open a task's `instruction.md` for submission and scoring rules and `environment/public/OBSERVE.md` for its interface and probe protocol. The operator builds the shared toolchain, per-setting clients, reference services and verifiers before running Harbor. Follow the [build instructions](../README.md).
+Each of the 18 circuits has an anonymous task and an anotated task. Matching circuit names identify the two settings. The [index](INDEX.json) also records the original validation IDs. Open a task's `instruction.md` for submission and scoring rules and `environment/public/OBSERVE.md` for the probe protocol. Follow the [build instructions](../README.md) before running Harbor.

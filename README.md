@@ -1,6 +1,6 @@
 # IC-ATLAS
 
-IC-ATLAS contains 18 digital circuit reconstruction tasks in two settings. In [anonymous-v2](tasks/anonymous-v2/), the agent receives an external interface and a probe. In [anonymous-v3](tasks/anonymous-v3/), it also receives the circuit's purpose and port descriptions. Each pair shares the reference circuit, oracle solution and grading backend. The [size audit](SIZE-AUDIT.md) lists every pair.
+IC-ATLAS contains 18 digital circuit reconstruction tasks in two settings. In the `anonymous` setting, the agent receives an external interface and a probe. In the `anotated` setting, it also receives the circuit's purpose and port descriptions. Each pair shares the reference circuit, oracle solution and grading backend. The [task directory](tasks/) lists all 36 names. The [size audit](SIZE-AUDIT.md) lists every pair.
 
 ## Build and run
 
@@ -19,11 +19,11 @@ gh release download tasks-2026-12-11 -R UniPat-AI/IC-ATLAS \
 gpg --batch --pinentry-mode loopback --passphrase-file /secure/operator.key \
   --output private/operator-build.tar.zst --decrypt private/operator-build.tar.zst.gpg
 tar --zstd -xf private/operator-build.tar.zst -C private
-python3 runtime/build.py private/operator-build --task t005
-harbor trials start -p tasks/anonymous-v2/t005 -a nop --trial-name t005-empty
-harbor trials start -p tasks/anonymous-v2/t005 -a oracle --trial-name t005-solution
+python3 runtime/build.py private/operator-build --task nvdla
+harbor trials start -p tasks/black-box-nvdla-anonymous -a nop --trial-name nvdla-empty
+harbor trials start -p tasks/black-box-nvdla-anonymous -a oracle --trial-name nvdla-solution
 ```
 
-Omit `--task t005` to build all 18 pairs. The build makes one shared agent base, two agent images per circuit, one reference service and one verifier per circuit. Private sources, solutions, Docker access and operator keys belong on the operator host. Agents receive their Harbor environment and the probe socket.
+Omit `--task nvdla` to build all 18 pairs. The build makes one shared agent base, two agent images per circuit, one reference service and one verifier per circuit. Private sources, solutions, Docker access and operator keys belong on the operator host. Agents receive their Harbor environment and the probe socket.
 
 The standalone `tasks.tar.zst` download contains the task directories and shared build recipe for operators working without a Git checkout. The [December 9 validation record](runtime/validation.json) covers the circuit and scoring revision used as the source for this distribution. Third-party designs and build dependencies retain their individual licenses.

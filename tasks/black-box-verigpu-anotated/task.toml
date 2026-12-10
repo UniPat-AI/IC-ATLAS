@@ -1,0 +1,43 @@
+schema_version = "2.0"
+artifacts = ["/app/submission", "/logs/agent"]
+
+[agent]
+user = "agent"
+timeout_sec = 21600.0
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 32768.0
+collect = []
+
+[environment]
+docker_image = "ic-atlas-local/verigpu-agent-anotated:20261211"
+cpus = 8
+memory_mb = 16384
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[environment.healthcheck]
+command = "/opt/circuit/start_oracle.sh"
+interval_sec = 10.0
+timeout_sec = 60.0
+
+[verifier.environment]
+docker_image = "ic-atlas-local/verigpu-verifier:20261211"
+cpus = 32
+memory_mb = 102400
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[metadata]
+package_revision = "1"
+tags = ["circuit-recovery"]
+
+[metadata.reference_resources]
+cpus = 2
+memory_mb = 4096

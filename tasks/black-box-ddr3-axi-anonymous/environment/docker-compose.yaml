@@ -1,0 +1,36 @@
+services:
+  main:
+    depends_on:
+      reference:
+        condition: service_healthy
+    volumes:
+    - probe-socket:/run/oracle:ro
+    security_opt:
+    - no-new-privileges:true
+    cpus: 4
+    mem_limit: 8192m
+  reference:
+    user: 1001:1001
+    entrypoint:
+    - python3
+    - /opt/ref_runtime/oracle.py
+    network_mode: none
+    cpus: 2
+    mem_limit: 1024m
+    volumes:
+    - probe-socket:/run/oracle
+    security_opt:
+    - no-new-privileges:true
+    healthcheck:
+      test:
+      - CMD
+      - python3
+      - /opt/ref_runtime/probe.py
+      - info
+      interval: 2s
+      timeout: 180s
+      retries: 5
+    image: ic-atlas-local/ddr3-axi-reference:20261211
+    pull_policy: never
+volumes:
+  probe-socket: null

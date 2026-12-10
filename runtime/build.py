@@ -20,12 +20,13 @@ def build(context, image, *options):
 
 def main():
     repo = Path(__file__).resolve().parents[1]
-    codes = sorted(p.parent.name for p in (repo / "tasks/anonymous-v2").glob("t*/task.toml"))
+    circuits = sorted(p.parent.name.removeprefix("black-box-").removesuffix("-anonymous")
+                      for p in (repo / "tasks").glob("black-box-*-anonymous/task.toml"))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operator_build", type=Path, help="Unpacked operator-build directory")
-    parser.add_argument("--task", choices=codes, action="append", help="Build one circuit pair")
+    parser.add_argument("--task", choices=circuits, action="append", help="Build one circuit pair")
     args = parser.parse_args()
-    selected = list(dict.fromkeys(args.task or codes))
+    selected = list(dict.fromkeys(args.task or circuits))
     for code in selected:
         for role in ("reference", "verifier"):
             for stage in ("base", "update"):
@@ -39,8 +40,8 @@ def main():
             build(path / "base", base)
             build(path / "update", f"ic-atlas-local/{code}-{role}:20261211",
                   "--build-arg", f"BASE_IMAGE={base}")
-        for setting in ("v2", "v3"):
-            path = repo / "tasks" / f"anonymous-{setting}" / code / "environment"
+        for setting in ("anonymous", "anotated"):
+            path = repo / "tasks" / f"black-box-{code}-{setting}" / "environment"
             build(path, f"ic-atlas-local/{code}-agent-{setting}:20261211")
 
 
