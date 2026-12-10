@@ -1,0 +1,46 @@
+schema_version = "2.0"
+artifacts = [ "/app/submission", "/logs/agent",]
+
+[agent]
+user = "agent"
+timeout_sec = 21600.0
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 32768.0
+collect = []
+
+[environment]
+docker_image = "127.0.0.1:5000/neutral/circuit@sha256:4ea2b08cfd005cfc0ca6d3e9fc5c0c543b765c7132c3088e93fee95df8d5fdb9"
+cpus = 4
+memory_mb = 8192
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[verifier.env]
+TRAJECTORY = "/logs/agent"
+
+[verifier.environment]
+docker_image = "127.0.0.1:5000/neutral/circuit@sha256:4a6a5452afee5f2e30c8b4ee1c75df1274b7673f3529453c57c1e0e1c3eb55a7"
+cpus = 8
+memory_mb = 102400
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[environment.healthcheck]
+command = "/opt/chip/start_oracle.sh"
+interval_sec = 2.0
+timeout_sec = 180.0
+
+[metadata]
+package_revision = "1"
+tags = ["circuit-recovery"]
+
+[metadata.reference_resources]
+cpus = 2
+memory_mb = 2048

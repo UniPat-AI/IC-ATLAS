@@ -1,0 +1,520 @@
+{
+  "connectivity": "Reverse identifier substitution and independent parsed cell, port, width, constant and connectivity checks passed.",
+  "controls": {
+    "all_oracles_functionally_complete": true,
+    "all_oracles_reproduce_reference_metrics": true,
+    "any_oracle_hold_violations": false,
+    "distinct_oracles": 18,
+    "empty_submissions": 36,
+    "paired_probe_samples": 36
+  },
+  "distribution_scan": {
+    "entries": 258172,
+    "matches": 0,
+    "scope": "Known private project markers, host paths, build artifacts and role-specific payloads. Standard tool versions and required notices remain.",
+    "unique_layers": 84
+  },
+  "graph_counts": {
+    "bit_ids": 2035815,
+    "cells": 1658022,
+    "connections": 5988884,
+    "designs_with_generator_headers": 13,
+    "netnames": 1845498,
+    "ports": 1137
+  },
+  "instruction_layout": "Both settings give the same submission, scoring, timing and resource rules in instruction.md. The described setting adds one sentence about the circuit there and explains port functions in OBSERVE.md.",
+  "probes": "For both settings, the interface report and a short sample trace matched the source package. These checks were repeated for all 18 revised clients.",
+  "recalibration": [
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t001",
+      "relative_change": {
+        "power": 2.852860173652161e-06
+      }
+    },
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t008",
+      "relative_change": {
+        "power": -6.532233934875009e-07
+      }
+    },
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t009",
+      "relative_change": {
+        "power": 8.045705294668082e-06
+      }
+    },
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t010",
+      "relative_change": {
+        "power": 2.662369867101333e-05
+      }
+    },
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t014",
+      "relative_change": {
+        "power": 5.400444751613165e-06
+      }
+    },
+    {
+      "changed_metrics": [
+        "power"
+      ],
+      "id": "t015",
+      "relative_change": {
+        "power": -6.757568349891052e-06
+      }
+    }
+  ],
+  "results": [
+    {
+      "graph_verified": true,
+      "id": "t001",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t002",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t003",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t004",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t005",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t006",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t007",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t008",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t009",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t010",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t011",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t012",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t013",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t014",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t015",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t016",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t017",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    },
+    {
+      "graph_verified": true,
+      "id": "t018",
+      "oracle_passed": true,
+      "oracle_reward": 1.0,
+      "settings": [
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 2,
+          "solution_copy_verified": true
+        },
+        {
+          "final_nop_passed": true,
+          "nop_reward": 0.0,
+          "probe_info_identical": true,
+          "probe_sample_identical": true,
+          "setting": 3,
+          "solution_copy_verified": true
+        }
+      ]
+    }
+  ],
+  "scope": "Two interface settings share one scoring backend and answer per circuit.",
+  "scoring": "The original full Harbor oracle checks cover all 18 distinct grading backends. Those backends, traces and solution files are unchanged. Each revised client reproduced the same submission bytes and passed a fresh empty control. The anonymous clients retain their previous checks.",
+  "transfer": "The initial kit was installed with an empty local registry and separate Docker volumes. For this update, all 72 image pins and 70 volume fingerprints were checked again. Both settings of t005 were also installed separately and rerun with the reference and empty submissions, scoring 1 and 0 respectively."
+}

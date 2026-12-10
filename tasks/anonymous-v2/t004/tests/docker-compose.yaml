@@ -1,0 +1,76 @@
+services:
+  main:
+    volumes:
+    - type: volume
+      source: cbx08-t004-ver-f-inputs
+      target: /F-inputs
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-p-inputs
+      target: /P-inputs
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-corpus
+      target: /corpus
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-direct-engine
+      target: /direct-engine
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-fixed-model
+      target: /fixed-model
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-map-config
+      target: /map-config
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-metadata
+      target: /metadata
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-opt
+      target: /opt
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t004-ver-tests
+      target: /run/material
+      read_only: true
+      volume:
+        nocopy: true
+volumes:
+  cbx08-t004-ver-f-inputs:
+    external: true
+  cbx08-t004-ver-p-inputs:
+    external: true
+  cbx08-t004-ver-corpus:
+    external: true
+  cbx08-t004-ver-direct-engine:
+    external: true
+  cbx08-t004-ver-fixed-model:
+    external: true
+  cbx08-t004-ver-map-config:
+    external: true
+  cbx08-t004-ver-metadata:
+    external: true
+  cbx08-t004-ver-opt:
+    external: true
+  cbx08-t004-ver-tests:
+    external: true

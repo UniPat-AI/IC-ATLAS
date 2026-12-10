@@ -1,0 +1,84 @@
+services:
+  main:
+    volumes:
+    - type: volume
+      source: cbx08-t008-ver-baseline
+      target: /baseline
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-canonical
+      target: /canonical
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-case-support
+      target: /case-support
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-observer
+      target: /observer
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-opt
+      target: /opt
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-p3
+      target: /p3
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-private
+      target: /private
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-reader
+      target: /reader
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-runtime
+      target: /runtime
+      read_only: true
+      volume:
+        nocopy: true
+    - type: volume
+      source: cbx08-t008-ver-tests-a9b6210d520688e7
+      target: /run/material
+      read_only: true
+      volume:
+        nocopy: true
+volumes:
+  cbx08-t008-ver-baseline:
+    external: true
+  cbx08-t008-ver-canonical:
+    external: true
+  cbx08-t008-ver-case-support:
+    external: true
+  cbx08-t008-ver-observer:
+    external: true
+  cbx08-t008-ver-opt:
+    external: true
+  cbx08-t008-ver-p3:
+    external: true
+  cbx08-t008-ver-private:
+    external: true
+  cbx08-t008-ver-reader:
+    external: true
+  cbx08-t008-ver-runtime:
+    external: true
+  cbx08-t008-ver-tests-a9b6210d520688e7:
+    external: true

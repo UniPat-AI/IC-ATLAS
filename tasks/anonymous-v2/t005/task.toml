@@ -1,0 +1,43 @@
+schema_version = "2.0"
+artifacts = ["/app/submission", "/logs/agent"]
+
+[agent]
+user = "agent"
+timeout_sec = 21600.0
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 16384.0
+collect = []
+
+[environment]
+docker_image = "127.0.0.1:5000/neutral/circuit@sha256:1f8e9d4aa22795940be2338cc765a56f789766fd3929bbbdbb05fac4f4dd6a44"
+cpus = 4
+memory_mb = 8192
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[environment.healthcheck]
+command = "/usr/local/bin/probe info"
+interval_sec = 10.0
+timeout_sec = 600.0
+
+[verifier.environment]
+docker_image = "127.0.0.1:5000/neutral/circuit@sha256:20035ac4d9bc24c13d8a9f1a42fc16e03641fbbd4a64c7e2bab21783a2da14e5"
+cpus = 32
+memory_mb = 102400
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[metadata]
+package_revision = "1"
+tags = ["circuit-recovery"]
+
+[metadata.reference_resources]
+cpus = 2
+memory_mb = 4096

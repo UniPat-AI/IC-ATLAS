@@ -1,0 +1,45 @@
+services:
+  main:
+    depends_on:
+      reference:
+        condition: service_healthy
+    volumes:
+    - probe-socket:/run/oracle:ro
+    security_opt:
+    - no-new-privileges:true
+    cpus: 4
+    mem_limit: 16384m
+    user: 1000:1000
+  reference:
+    user: 1001:1001
+    network_mode: none
+    cpus: 2
+    mem_limit: 4096m
+    volumes:
+    - probe-socket:/run/oracle
+    - reference-data:/var/lib/reference-sessions
+    - type: volume
+      source: cbx08-t017-ref-opt
+      target: /opt
+      read_only: true
+      volume:
+        nocopy: true
+    security_opt:
+    - no-new-privileges:true
+    healthcheck:
+      test:
+      - CMD
+      - python3
+      - /opt/chip/private/probe/probe.py
+      - info
+      interval: 30s
+      timeout: 180s
+      retries: 10
+      start_period: 180s
+    image: 127.0.0.1:5000/neutral/circuit@sha256:37e1b67b0f34b93e43a5490f95ca3e0bf081500a3094010426903aa052064f62
+    pull_policy: never
+volumes:
+  probe-socket: null
+  reference-data: null
+  cbx08-t017-ref-opt:
+    external: true

@@ -1,0 +1,46 @@
+services:
+  main:
+    depends_on:
+      reference:
+        condition: service_healthy
+    volumes:
+    - probe-socket:/run/oracle:ro
+    security_opt:
+    - no-new-privileges:true
+    cpus: 4
+    mem_limit: 8192m
+  reference:
+    user: 1001:1001
+    entrypoint:
+    - python3
+    - /opt/oracle/runtime/server.py
+    environment:
+      PROBE_MAX_RUNS: '1'
+    network_mode: none
+    cpus: 2
+    mem_limit: 2048m
+    volumes:
+    - probe-socket:/run/oracle
+    - type: volume
+      source: cbx08-t008-ref-opt
+      target: /opt
+      read_only: true
+      volume:
+        nocopy: true
+    security_opt:
+    - no-new-privileges:true
+    healthcheck:
+      test:
+      - CMD
+      - python3
+      - /opt/oracle/runtime/server.py
+      - --health
+      interval: 2s
+      timeout: 30s
+      retries: 30
+    image: 127.0.0.1:5000/neutral/circuit@sha256:3512a59bdfc766dd7fc5464f9cf1454660129ebdd430d454004e2a52ef80141a
+    pull_policy: never
+volumes:
+  probe-socket: null
+  cbx08-t008-ref-opt:
+    external: true

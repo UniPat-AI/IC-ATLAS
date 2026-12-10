@@ -1,0 +1,42 @@
+services:
+  main:
+    depends_on:
+      reference:
+        condition: service_healthy
+    volumes:
+    - probe-socket:/run/oracle:ro
+    security_opt:
+    - no-new-privileges:true
+    cpus: 4
+    mem_limit: 8192m
+  reference:
+    user: 1001:1001
+    network_mode: none
+    cpus: 2
+    mem_limit: 2048m
+    volumes:
+    - probe-socket:/run/oracle
+    - type: volume
+      source: cbx08-t006-ref-opt
+      target: /opt
+      read_only: true
+      volume:
+        nocopy: true
+    security_opt:
+    - no-new-privileges:true
+    healthcheck:
+      test:
+      - CMD
+      - python3
+      - -c
+      - import sys;sys.path.insert(0,'/opt/circuit_reference');from chipprobe import request;request(op='info')
+      interval: 10s
+      timeout: 30s
+      retries: 10
+      start_period: 10s
+    image: 127.0.0.1:5000/neutral/circuit@sha256:c3b9d8f600681babd284a971519f8a586ebffa17a71569ac712a6db18685b96f
+    pull_policy: never
+volumes:
+  probe-socket: null
+  cbx08-t006-ref-opt:
+    external: true
