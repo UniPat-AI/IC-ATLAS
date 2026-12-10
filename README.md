@@ -4,18 +4,19 @@ IC-ATLAS contains 18 digital circuit reconstruction tasks in two settings. In th
 
 ## Build and run
 
-The operator builds the Docker images on the execution host. The repository contains the task trees, agent Dockerfiles and shared toolchain recipe. The [release](https://github.com/UniPat-AI/IC-ATLAS/releases/tag/tasks-2026-12-11) supplies the encrypted source and grading inputs for the reference services and verifiers. An authorized operator needs the decryption key separately.
+The operator builds the Docker images on the execution host. The repository contains the task trees, agent Dockerfiles and shared toolchain recipe. The [downloads branch](https://github.com/UniPat-AI/IC-ATLAS/tree/downloads-2026-12-11) supplies the encrypted source and grading inputs for the reference services and verifiers. An authorized operator needs the decryption key separately.
 
 Use a trusted Linux amd64 host with Docker Engine, the default Buildx builder, Docker Compose, Python 3.11+, Harbor, GitHub CLI, GNU tar, zstd and GnuPG. Builds fetch pinned Ubuntu packages and upstream EDA dependencies and require internet access. Repeated builds on the same host reuse Docker's build cache.
 
-From the repository root, fetch and authenticate the operator build inputs in a fresh private directory. The SHA-256 file in the checkout covers the release downloads.
+From the repository root, fetch the downloads into a fresh private directory and verify their checksums. The operator archive is split into numbered parts.
 
 ```sh
 umask 077
 mkdir -p private
-gh release download tasks-2026-12-11 -R UniPat-AI/IC-ATLAS \
-  -p operator-build.tar.zst.gpg -D private
-(cd private && sha256sum -c ../runtime/SHA256SUMS --ignore-missing)
+gh repo clone UniPat-AI/IC-ATLAS private/downloads -- \
+  --depth 1 --single-branch --branch downloads-2026-12-11
+cat private/downloads/operator-build.tar.zst.gpg.part* > private/operator-build.tar.zst.gpg
+(cd private && sha256sum -c ../runtime/SHA256SUMS)
 gpg --batch --pinentry-mode loopback --passphrase-file /secure/operator.key \
   --output private/operator-build.tar.zst --decrypt private/operator-build.tar.zst.gpg
 tar --zstd -xf private/operator-build.tar.zst -C private
