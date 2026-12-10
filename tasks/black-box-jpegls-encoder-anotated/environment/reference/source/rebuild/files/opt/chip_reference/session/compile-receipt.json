@@ -1,0 +1,42 @@
+{
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "public_pin_model",
+    "-o",
+    "/opt/chip_reference/session/pins.vvp",
+    "/opt/chip_reference/model/functional.v",
+    "/opt/chip_reference/model/cells.v",
+    "/opt/chip_reference/session/pins.sv"
+  ],
+  "compiler": {
+    "path": "/opt/ppa-cad/bin/iverilog",
+    "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+  },
+  "cwd": "/opt/chip_reference/session",
+  "exit_code": 0,
+  "format": "chip-private-pin-shell-compile-v1",
+  "hidden_data_used": false,
+  "input_sha256": {
+    "/opt/chip_reference/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip_reference/model/functional.v": "56a375f8ba75b77f62228f4e4f2b957fcca1cb823b9a99a64c006bf98cda0fab",
+    "/opt/chip_reference/session/pins.sv": "71fabb43120bbeea1734fcb2af9d100f18b2e07d8f133e7be36edb1dea04830e"
+  },
+  "inputs_unchanged": true,
+  "mapping_executed": false,
+  "model": {
+    "path": "/opt/chip_reference/session/pins.vvp",
+    "sha256": "38feec92f22e04d15f08c3e74d32ede6ee13f65c2e1252c78ad7366c860e3315"
+  },
+  "stderr": {
+    "path": "/opt/chip_reference/session/compile.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "path": "/opt/chip_reference/session/compile.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

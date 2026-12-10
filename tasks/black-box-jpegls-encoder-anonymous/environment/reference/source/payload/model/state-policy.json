@@ -1,0 +1,11 @@
+{
+  "INIT_Q": "x for every official sequential cell; no INIT parameter or state assignment",
+  "clock_gates_CLKGATE_X1": 449,
+  "flops_DFF_X1": 1078,
+  "format": "chip-v2-probe-state-policy-v1",
+  "latches_DLH_X1": 7280,
+  "srams": {
+    "ram0": "16384 x 8, contents and rdata start unknown (INIT_ZERO=0)",
+    "ram1": "366 x 13, contents and rdata start unknown (INIT_ZERO=0)"
+  }
+}

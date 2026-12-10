@@ -1,0 +1,187 @@
+{
+  "format": "chip-whole-pin-delay25-native-cost-v1",
+  "functional_settings": {
+    "path": "/opt/grader/functional-settings.json",
+    "sha256": "f3c50a05831b26695e0e211ad2e32b04fe04b7218ac8e2b36a0c91372279e6ec"
+  },
+  "power_plan": {
+    "path": "/opt/chip/ppa_private/workload-plan-native.json",
+    "sha256": "3a55cec003911af8fd987c8ff3740e7dc49c5b1f7ebbaf0ee6d0348b9a124e68"
+  },
+  "production": {
+    "path": "/opt/chip/whole_pin_delay25/official_whole_pin.py",
+    "sha256": "d337432003cd74a7d0155f894f34fa5525e5edf500f1757fdf6f706c1c40bc73"
+  },
+  "production_inputs": {
+    "ad_config": {
+      "path": "/opt/chip/netlist-config.json",
+      "sha256": "c2ff8ed114c2c06ddc93acebd23c1832a11b0a2673a79e8170fc1ee98d9390ec"
+    },
+    "ad_engine": {
+      "path": "/opt/chip/netlist_engine/direct_ad.py",
+      "sha256": "219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865"
+    },
+    "baseline_helpers": {
+      "path": "/opt/chip/whole_pin_delay25/baseline_helpers.py",
+      "sha256": "349fefc649c2b57f3549991a4f6809d0d58c9def0acca63609ec4832b7f70b80"
+    },
+    "binding_validator": {
+      "path": "/opt/chip/netlist_binding/functional_binding.py",
+      "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+    },
+    "composer": {
+      "path": "/opt/chip/whole_pin_delay25/whole_pin_scoring.py",
+      "sha256": "3e858847ba1f15a119de6011ed2e92af46d389a8081acd44ffec46f98f039a50"
+    },
+    "expected_functional_case_ids": [
+      "align_0",
+      "align_1",
+      "align_2",
+      "align_3",
+      "alphabet3_2k",
+      "block_16383",
+      "block_16384",
+      "block_16384_plus_40",
+      "block_16385",
+      "block_boundary_match",
+      "block_then_short_packet",
+      "block_two_dynamic",
+      "both_sides_random",
+      "const_ff_1k",
+      "dyn_all_codes_16k",
+      "dyn_alphabet2_8k",
+      "dyn_alphabet4_8k",
+      "dyn_deep_literal_tree",
+      "dyn_dist_skew",
+      "dyn_highlit_range",
+      "dyn_lowlit_range",
+      "dyn_maxlen_runs",
+      "dyn_mixed_12k",
+      "dyn_no_match",
+      "dyn_one_distance",
+      "dyn_rand_6k",
+      "dyn_skew_lit_wide",
+      "dyn_text_14k",
+      "far_distance_16000_len258",
+      "far_distance_16380",
+      "far_distance_8193",
+      "hash_collisions",
+      "idle_data_noise",
+      "len32_min",
+      "len32_zeros",
+      "len33",
+      "match_at_stream_end",
+      "match_len3",
+      "match_len4",
+      "match_then_literal_end",
+      "mixed_3k",
+      "otready_burst_short",
+      "otready_bursts_dyn",
+      "otready_half",
+      "otready_late_last",
+      "otready_off_fifo_full",
+      "otready_off_first_word",
+      "otready_off_long_buffer",
+      "otready_off_release_early",
+      "otready_sparse",
+      "otready_toggle",
+      "period1000_3k",
+      "period255_1500",
+      "period256_1500",
+      "period2_600",
+      "period3_600",
+      "period7_900",
+      "pk_back_to_back3",
+      "pk_dyn_then_static",
+      "pk_idle_gap",
+      "pk_len1_runs",
+      "pk_many_small",
+      "pk_short_between_dynamic",
+      "pk_static_then_dyn",
+      "pk_two_dynamic",
+      "ramp_bytes",
+      "rand_1k",
+      "reset_after_complete",
+      "reset_between_packets",
+      "reset_during_output",
+      "reset_during_second_block",
+      "reset_during_tree",
+      "reset_long",
+      "reset_mid_dyn_input",
+      "reset_mid_input",
+      "reset_one_cycle",
+      "reset_same_data_again",
+      "reset_short_initial",
+      "reset_stalled_output",
+      "short_len1",
+      "short_len16",
+      "short_len2",
+      "short_len24",
+      "short_len3",
+      "short_len30",
+      "short_len31",
+      "short_len4",
+      "short_len5",
+      "short_len6",
+      "short_len7",
+      "short_len8",
+      "short_len9",
+      "short_mix_train",
+      "stale_hash_later_pos",
+      "stale_hash_two_streams",
+      "text_2k",
+      "threshold_dynamic_4097",
+      "threshold_fixed_4096",
+      "tvalid_bursts",
+      "tvalid_gap_before_last",
+      "tvalid_gaps_dyn",
+      "tvalid_half",
+      "tvalid_long_gap_mid_match",
+      "tvalid_sparse",
+      "zeros_259",
+      "zeros_262",
+      "zeros_300",
+      "zeros_520"
+    ],
+    "functional_workload_evidence": {
+      "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
+      "sha256": "d1ca4b130da9cc1dcec303b8eeb414ce41d9a8364f80fe9b131119f12e4459f4"
+    },
+    "input_validator": {
+      "path": "/opt/chip/whole_pin_delay25/native_case.py",
+      "sha256": "91dfd183ef4af31524e74af31f3884ea1bc9256b8df3eaffe2360bb106184bfe"
+    },
+    "policy": {
+      "cost_metrics": [
+        "power",
+        "area",
+        "delay"
+      ],
+      "cost_normalization": "product",
+      "format": "chip-ppa-policy-v4",
+      "functional_weight": 0.5,
+      "optimization_mapping": "unbounded_reciprocal_cost",
+      "optimization_weight": 0.5
+    },
+    "power_adapter": {
+      "path": "/opt/chip/whole_pin_delay25/direct_power.py",
+      "sha256": "1fba33954e4e6d3fd12eceb80fd5d88d0b3901a080034abde9841a1825c63823"
+    },
+    "power_config": {
+      "path": "/opt/chip/power-config.json",
+      "sha256": "3211cbf4970213472ba9ddd4625a3b62265080e64edc1f85af3b3ef7ba6ba8be"
+    },
+    "power_core": {
+      "path": "/opt/chip/power_core/power_core.py",
+      "sha256": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54"
+    },
+    "scorer": {
+      "path": "/opt/chip/scoring/ppa_scoring.py",
+      "sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+    }
+  },
+  "source_power_plan": {
+    "path": "/opt/chip/source-plan.json",
+    "sha256": "a314055a2424533636dd3a1c10da5acc30e27154c0898c452491406a980b5f79"
+  }
+}

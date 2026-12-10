@@ -1,0 +1,34 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/usr/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "tb",
+    "-o",
+    "/opt/chip-reference/model/stream.vvp",
+    "/opt/chip-reference/hardware/oracle.v",
+    "/opt/chip-reference/hardware/sram_dp.v",
+    "/opt/chip-reference/hardware/chip.v",
+    "/opt/chip-reference/hardware/cells.v",
+    "/opt/chip-reference/driver/replay_tb.v"
+   ],
+   "cwd": "/",
+   "output": "/opt/chip-reference/model/stream.vvp",
+   "inputs": {
+    "/opt/chip-reference/hardware/oracle.v": "b780116ce4f61645158b61a246419a52c6a02f33b9be273af10cb9cb73105d2c",
+    "/opt/chip-reference/hardware/sram_dp.v": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62",
+    "/opt/chip-reference/hardware/chip.v": "852142a565cf80f5895fdd9552297d63ea9fb569827a3d6d3da0a92391c887dd",
+    "/opt/chip-reference/hardware/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip-reference/driver/replay_tb.v": "34e6d9c55a489d102589ae9fc8775fc9293dc76a6d7ddff197accef6f57555ec"
+   },
+   "label_base": {
+    "heap": "56036e3d8490"
+   },
+   "sha256": "57c55cae4bcb2ca5d734047521e935e6a3ac7c30754261ac59d2939588b1b187"
+  }
+ ]
+}

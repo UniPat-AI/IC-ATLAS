@@ -1,0 +1,71 @@
+{
+  "canonical_stimulus_sha256": "113bd23dc4ae024733c3ce9e27b4fe021d68cd2527f7fe77d5adc48c0edbc5e1",
+  "cycles": 6714,
+  "event_context": {
+    "cycle_fs": 10000000,
+    "driver_sha256": "2d4ba898f0394e6ed5793c61108f6bc66ac6e31b2488db4722e1b8ecb61b8482",
+    "initial_events": [
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rst",
+            "1"
+          ],
+          [
+            "input1",
+            "0"
+          ],
+          [
+            "input0",
+            "00000000"
+          ]
+        ],
+        "op": "drive",
+        "time_fs": 0
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "1"
+          ]
+        ],
+        "op": "drive",
+        "time_fs": 5000000
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ]
+        ],
+        "op": "drive",
+        "time_fs": 10000000
+      }
+    ],
+    "official_cells_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "reference_files": {
+      "chip.v": "852142a565cf80f5895fdd9552297d63ea9fb569827a3d6d3da0a92391c887dd",
+      "sram_dp.v": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+    },
+    "source_state": "default unspecified core cells, real reset pulse and clock; unchanged zero-filled private SRAM arrays"
+  },
+  "files": {
+    "async_tb.v": "2d4ba898f0394e6ed5793c61108f6bc66ac6e31b2488db4722e1b8ecb61b8482",
+    "chip.v": "852142a565cf80f5895fdd9552297d63ea9fb569827a3d6d3da0a92391c887dd",
+    "gold.expected": "10ade32cc2c8e4b3e629df603c7922255b871ed83a7e8c1954701438fa93180f",
+    "input.rchh": "a9ff05c8b649d63df7fef475222b3cfd455b7aa09f899ba4db2cb8685d0f4701",
+    "sram_dp.v": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+  },
+  "id": "reset_while_valid_before_next_edge",
+  "official_cells_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "oracle_defined_bits": 455466,
+  "production_evidence": "/data/chiprogrambench/work/v3-rgt1-oracle-20261117/rs_decoder/async-author/RESULT.json",
+  "rows": 6713,
+  "scope": "Check main outputs before next rising edge during reset after live decoded output; includes one real reset clock before sampling. No state injection."
+}

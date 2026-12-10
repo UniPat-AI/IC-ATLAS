@@ -1,0 +1,36 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-B",
+    "t/opt/chip/private/probe/icarus_target",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/opt/chip/private/probe/model.vvp",
+    "/opt/oracle/oracle.v",
+    "/opt/oracle/sram_sp.v",
+    "/opt/oracle/chip.v",
+    "/opt/library/NangateOpenCellLibrary.v",
+    "/opt/chip/private/probe/chip_replay.v"
+   ],
+   "cwd": "/opt/chip/private/probe",
+   "output": "/opt/chip/private/probe/model.vvp",
+   "inputs": {
+    "/opt/oracle/oracle.v": "47c57dc83b891864e9dfa0033d2a47a93e20a80cc127a1cc34c0b5d936c25f9b",
+    "/opt/oracle/sram_sp.v": "340baf331d4be0c4a2b0b7e1e02bb3f740d47dd5d16df3a16dafcb7424c508b5",
+    "/opt/oracle/chip.v": "7f7a471e01151903a205c79c460c3bed7a4c7c92b00b04359d7c5de9cf6988c3",
+    "/opt/library/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip/private/probe/chip_replay.v": "34e37413b2d838ee17a5f3ceb49abf8de512bb33e384e101cd232eb630f90a81"
+   },
+   "label_base": {
+    "heap": "55555f544c20"
+   },
+   "sha256": "2b242eb21973378953c85c8fb548d1f5ffa0d4d1bff91b8b3ef49c58f58f927f"
+  }
+ ]
+}

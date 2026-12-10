@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "replay.vvp",
+    "functional.v",
+    "cells.v",
+    "batch-driver.sv"
+  ],
+  "compiler_sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+  "exit_code": 0,
+  "format": "chip-v2-probe-batch-compile-v1",
+  "image": "127.0.0.1:5000/chiprogrambench/jpegls-encoder-v2-reference-base@sha256:f88e204163ee30b0bb8d40f4827602271eff7d677a0d6aa9ed05d7acacfd01f4",
+  "inputs": {
+    "batch-driver.sv": "22f6e74a1e861c72325e71119aaeed177cd6e14ce4ab7a60772e1f849b2427f0",
+    "cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "functional.v": "56a375f8ba75b77f62228f4e4f2b957fcca1cb823b9a99a64c006bf98cda0fab"
+  },
+  "model": {
+    "path": "replay.vvp",
+    "sha256": "37bf48e2c8edc3fbfc98c77398d82324979cd0a10233ebc4b19fd993b65e7bfc"
+  },
+  "official_cell_profile": {
+    "NTC": false,
+    "RECREM": false,
+    "SDF": false,
+    "flags": [
+      "-g2012",
+      "-gno-specify",
+      "-DTETRAMAX"
+    ],
+    "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "stderr_bytes": 0,
+  "vvp_sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+}

@@ -1,0 +1,206 @@
+{
+  "format": "chip-output-qualification-v2",
+  "fields": {
+    "output63": 1,
+    "output1": 1,
+    "output40": 1,
+    "output69": 48,
+    "output31": 48,
+    "output49": 16,
+    "output26": 8,
+    "output50": 1,
+    "output45": 1,
+    "output8": 1,
+    "output10": 1,
+    "output54": 1,
+    "output35": 1,
+    "output21": 48,
+    "output14": 48,
+    "output0": 16,
+    "output36": 4,
+    "output71": 4,
+    "output41": 6,
+    "output24": 2,
+    "output13": 16,
+    "output52": 16,
+    "output33": 3,
+    "output44": 13,
+    "output3": 8,
+    "output22": 8,
+    "output32": 16,
+    "output72": 32,
+    "output39": 32,
+    "output2": 8,
+    "output47": 1,
+    "output19": 1,
+    "output42": 1,
+    "output17": 1,
+    "output65": 1,
+    "output29": 1,
+    "output15": 48,
+    "output11": 48,
+    "output61": 16,
+    "output18": 4,
+    "output60": 4,
+    "output7": 6,
+    "output55": 2,
+    "output38": 16,
+    "output23": 16,
+    "output27": 3,
+    "output4": 13,
+    "output28": 8,
+    "output20": 8,
+    "output58": 16,
+    "output66": 32,
+    "output43": 32,
+    "output12": 16,
+    "output51": 16,
+    "output67": 16,
+    "output70": 16,
+    "output6": 8,
+    "output57": 1,
+    "output59": 1,
+    "output68": 1,
+    "output34": 1,
+    "output30": 1,
+    "output37": 1,
+    "output16": 1,
+    "output56": 1,
+    "output25": 1,
+    "output64": 1,
+    "output46": 1,
+    "output48": 1,
+    "output5": 1,
+    "output53": 1,
+    "output62": 1,
+    "output9": 1,
+    "sram0_we": 1,
+    "sram0_re": 1,
+    "sram0_waddr": 11,
+    "sram0_raddr": 11,
+    "sram0_wdata": 10,
+    "sram0_we@post": 1,
+    "sram0_re@post": 1,
+    "sram0_waddr@post": 11,
+    "sram0_raddr@post": 11,
+    "sram0_wdata@post": 10
+  },
+  "rules": [
+    {
+      "enable": "output40",
+      "data": [
+        "output69",
+        "output31",
+        "output49"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "output50",
+      "data": [
+        "output26",
+        "output45",
+        "output8"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "output35",
+      "data": [
+        "output21",
+        "output14",
+        "output0",
+        "output36",
+        "output71",
+        "output41",
+        "output24",
+        "output13",
+        "output52",
+        "output33",
+        "output44",
+        "output3",
+        "output22",
+        "output32",
+        "output72",
+        "output39"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "output47",
+      "data": [
+        "output2",
+        "output19",
+        "output42"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "output29",
+      "data": [
+        "output15",
+        "output11",
+        "output61",
+        "output18",
+        "output60",
+        "output7",
+        "output55",
+        "output38",
+        "output23",
+        "output27",
+        "output4",
+        "output28",
+        "output20",
+        "output58",
+        "output66",
+        "output43",
+        "output12",
+        "output51",
+        "output67",
+        "output70"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "output57",
+      "data": [
+        "output6",
+        "output59",
+        "output68"
+      ],
+      "mask_when": "enable_is_exact_binary_zero"
+    },
+    {
+      "enable": "sram0_we",
+      "data": [
+        "sram0_waddr",
+        "sram0_wdata"
+      ],
+      "mask_when": "enable_is_not_exact_one"
+    },
+    {
+      "enable": "sram0_re",
+      "data": [
+        "sram0_raddr"
+      ],
+      "mask_when": "enable_is_not_exact_one"
+    },
+    {
+      "enable": "sram0_we@post",
+      "data": [
+        "sram0_waddr@post",
+        "sram0_wdata@post"
+      ],
+      "mask_when": "enable_is_not_exact_one"
+    },
+    {
+      "enable": "sram0_re@post",
+      "data": [
+        "sram0_raddr@post"
+      ],
+      "mask_when": "enable_is_not_exact_one"
+    }
+  ],
+  "unknown_enable": "functional rules keep the data when the enable is unknown; SRAM rules mask it",
+  "v1_unknown_copy": "the 73 functional outputs and the 4 ns sram0_we/waddr/wdata/raddr are also x wherever the v1 gold of the same signal was x (recorded in the released gold; it cannot be recomputed from one row)"
+}

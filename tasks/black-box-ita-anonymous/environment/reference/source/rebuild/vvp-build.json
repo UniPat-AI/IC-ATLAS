@@ -1,0 +1,64 @@
+{
+ "models": [
+  {
+   "argv": [
+    "iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/work/runtime/model.vvp",
+    "/work/hardware/oracle.v",
+    "/work/hardware/chip.v",
+    "/work/hardware/sram_1r1w.v",
+    "/work/hardware/NangateOpenCellLibrary.v",
+    "/work/runtime/pin_replay.v"
+   ],
+   "cwd": "/",
+   "output": "/work/runtime/model.vvp",
+   "inputs": {
+    "/work/hardware/oracle.v": "de29c07135b9c88f0f0f9ba7e2085bf4aa8b7fa3691a0dda41b88b0f8d11588f",
+    "/work/hardware/chip.v": "2b99b0988dd77c2c1f34d8bedf27488b7189fabbe5333031135f9dc14bfb6605",
+    "/work/hardware/sram_1r1w.v": "2dfe4e1747a7c3470a8cd1886cdaf86c1c47417386d7b3302ec46fbd788789b3",
+    "/work/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/work/runtime/pin_replay.v": "c3c59b134a3d1add9c8ae6ab2085c79e99775f555e3edf122b5418bb437e3379"
+   },
+   "label_base": {
+    "heap": "55558c062300"
+   },
+   "sha256": "f802cec7feb208d2f955551a36ea179b372c2eccb038c0eb8d961c8d5c69c267"
+  },
+  {
+   "argv": [
+    "iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_session",
+    "-o",
+    "/work/runtime/session.vvp",
+    "/work/hardware/oracle.v",
+    "/work/hardware/chip.v",
+    "/work/hardware/sram_1r1w.v",
+    "/work/hardware/NangateOpenCellLibrary.v",
+    "/work/runtime/pin_session.v"
+   ],
+   "cwd": "/",
+   "output": "/work/runtime/session.vvp",
+   "inputs": {
+    "/work/hardware/oracle.v": "de29c07135b9c88f0f0f9ba7e2085bf4aa8b7fa3691a0dda41b88b0f8d11588f",
+    "/work/hardware/chip.v": "2b99b0988dd77c2c1f34d8bedf27488b7189fabbe5333031135f9dc14bfb6605",
+    "/work/hardware/sram_1r1w.v": "2dfe4e1747a7c3470a8cd1886cdaf86c1c47417386d7b3302ec46fbd788789b3",
+    "/work/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/work/runtime/pin_session.v": "848558b724fabd2ded1bcaf11524732ebc750e585e8707920725c585140460cc"
+   },
+   "label_base": {
+    "heap": "55557c85e300"
+   },
+   "sha256": "fc8bfc7e7f5eb71e84c3f24d22f65ec52de5f24bdf08dac3051c177fd6497165"
+  }
+ ]
+}

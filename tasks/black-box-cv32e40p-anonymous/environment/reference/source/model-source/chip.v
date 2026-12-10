@@ -1,0 +1,35 @@
+// v2 black box: the core with all of its storage inside (this task has no SRAM, so the black box is the core itself).
+module chip(clk, rst, input4, input9, input14, input5, input2, input8, input0, input6, input12, input13, input11, input3, input7, input1, input10, input15, output1, output4, output12, output2, output11, output5, output10, output3, output7, output6, output8, output0, output9);
+  input clk;
+  input rst;
+  input input4;
+  input input9;
+  input [31:0] input14;
+  input [31:0] input5;
+  input [31:0] input2;
+  input [31:0] input8;
+  input [31:0] input0;
+  input input6;
+  input input12;
+  input [31:0] input13;
+  input input11;
+  input input3;
+  input [31:0] input7;
+  input [31:0] input1;
+  input input10;
+  input input15;
+  output output1;
+  output [31:0] output4;
+  output output12;
+  output output2;
+  output [3:0] output11;
+  output [31:0] output5;
+  output [31:0] output10;
+  output output3;
+  output [4:0] output7;
+  output output6;
+  output output8;
+  output output0;
+  output output9;
+  dut core(.clk(clk), .rst(rst), .input4(input4), .input9(input9), .input14(input14), .input5(input5), .input2(input2), .input8(input8), .input0(input0), .input6(input6), .input12(input12), .input13(input13), .input11(input11), .input3(input3), .input7(input7), .input1(input1), .input10(input10), .input15(input15), .output1(output1), .output4(output4), .output12(output12), .output2(output2), .output11(output11), .output5(output5), .output10(output10), .output3(output3), .output7(output7), .output6(output6), .output8(output8), .output0(output0), .output9(output9));
+endmodule

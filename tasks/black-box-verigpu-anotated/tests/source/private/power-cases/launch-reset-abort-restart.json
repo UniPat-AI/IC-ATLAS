@@ -1,0 +1,16 @@
+{
+  "cycles": 2826,
+  "expected": "traces/launch-reset-abort-restart.samples",
+  "expected_sha256": "45025b68e71441e9700fa9e4e01363d43a4582bb5998ecdb7bfc9c4d8e9bf01a",
+  "input": "traces/launch-reset-abort-restart.cycles",
+  "input_sha256": "fd275d9737feb7044ebcafa489da32f445490399ddf7a8165a38f31af805fcab",
+  "kind": "host-launch",
+  "name": "launch-reset-abort-restart",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 5652,
+  "semantic_result_count": 8,
+  "source_case_gold_sha256": "df6e1516bcb587f62693e64345371cb22c51438bd6cf9c97f991579c5fac5c8b",
+  "source_case_input_sha256": "b2c7302d7712127bc151e085f88c6e3c668e3f6c619b4e542e6dc8a224775f64"
+}

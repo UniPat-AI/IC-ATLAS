@@ -1,0 +1,1877 @@
+{
+  "format": "chip-cycle-weighted-functional-v1",
+  "task": "redmule",
+  "source_entry_sha256": "a6d775976df87cbec6e7cb84795bcbe9869b1122663dee457636d619d94a522d",
+  "source_registry": {
+    "path": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/netlist_runtime/registry.json",
+    "sha256": "0da68e0c907e2590ee5e1cbd0d0ec6917da85acc6e843d47791f511b5bd93e50"
+  },
+  "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
+  "functional_weight": 0.5,
+  "optimization_weight": 0.5,
+  "optimization_requires": "every_case_passed",
+  "zero_edge_rule": "A nonempty subcycle/reset-only case occupies one minimum test cycle.",
+  "cases": [
+    {
+      "id": "gemm_3x3x4",
+      "cycles": 149,
+      "canonical_stimulus_sha256": "dffb78234079ed49f4c5e7565c7889f1f3c93300d178937d6def491eef892d1c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/gemm_3x3x4.events.gz",
+        "complete_input_sha256": "e0b5c90a83a8280c5b16fccfc9c575f4829a230eb17803fe1c4713e9b700c152",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "gemm_8x17x19",
+      "cycles": 248,
+      "canonical_stimulus_sha256": "4f9783bfdf6ceae81643051999147151105376a49ebb0accf5046db87e4df142",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/gemm_8x17x19.events.gz",
+        "complete_input_sha256": "d3dc07a030ce645187c2f73f389ecf6b73c9caab5eb0726df2fcd28e818f7d27",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_1x1x1",
+      "cycles": 129,
+      "canonical_stimulus_sha256": "9594c47c5e09c9092397236993ec7ecb69bef9cba839b502686155375d148d5b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_1x1x1.events.gz",
+        "complete_input_sha256": "5da7e7b178dca1f22cd192ca4987f18d3d4790d21a629543c49c3fb1baf16065",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_2x3x17",
+      "cycles": 182,
+      "canonical_stimulus_sha256": "e6645ee5a1c079273afb0caf20932a186efecba82e1990867182d2d482b878ad",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_2x3x17.events.gz",
+        "complete_input_sha256": "6261a9ac30dd48cb4286eaa07032eaa93a82d178828afc3be770ca157df2bd75",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_3x3x3",
+      "cycles": 134,
+      "canonical_stimulus_sha256": "0b5a4ce955ea15ad7d9a17d6da130223ab6fab580f6d2c237542d113c6165c04",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_3x3x3.events.gz",
+        "complete_input_sha256": "bd151d473f67e0b5b209b0f3af79fd531f2b9c6aef53fc14a9ff9b5c72f8eb9f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_8x16x16",
+      "cycles": 154,
+      "canonical_stimulus_sha256": "396a4f435c8fecbe7c023590c7c8f1811cccf394dc735210dddf7b7b2d4b1c38",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_8x16x16.events.gz",
+        "complete_input_sha256": "c773e6957e61d1e0660fab449c72b51b2508f707ee4f8a9d04f70f53d0f631f1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_8x8x8",
+      "cycles": 146,
+      "canonical_stimulus_sha256": "5ffda06c78401dbba7768ee4dffb110f5a276e13c7016b901562c7bedfe83a1e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_8x8x8.events.gz",
+        "complete_input_sha256": "010d6978dbdd64fe0eb137d73a5c767a8ae58d5556738ad20c6b8777baf65a27",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_9x17x17",
+      "cycles": 339,
+      "canonical_stimulus_sha256": "5aa6233e772f244cae750398f7e75cc85acec6cfa0b104ee2b3ef9b4c0c7958c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_9x17x17.events.gz",
+        "complete_input_sha256": "6bc7b1abccf99c090eae28b6720ae4ab8a3ab4dc5d064a3140ff530c6243cf30",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_9x17x7_stalls",
+      "cycles": 216,
+      "canonical_stimulus_sha256": "fa6237f3b19939cd6eb9e9458c4eead7333cbd9015b4dfce9f74defaeeb9e35d",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_9x17x7_stalls.events.gz",
+        "complete_input_sha256": "fafbcc3487703dde1051a8484d3a7523fc1ea54790d03ac820efb6c14f20e20c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "matmul_fraction_3x3x4",
+      "cycles": 139,
+      "canonical_stimulus_sha256": "f22e711814a40a6e2b15ed878f74059ef0a8b04655db2d6194720e317abe0ec0",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/matmul_fraction_3x3x4.events.gz",
+        "complete_input_sha256": "024da2e36ed1c978a3dde532967ea84c4453d524dfa05b863b2d5fde5b48806a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_2",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "279217327090b1764d3f0684d2cacfc0c14632c451cf79e4bb0b3d24e14b0eb8",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_2.events.gz",
+        "complete_input_sha256": "33f99eb7858e738aa795d3c4f3f66c49a70970e4e148dd96f9e61ef0b45fe35c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_3",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "ca082a54e47d55c40ece812471ccdf7d9eb842ddcffc1a1ef30279359886f344",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_3.events.gz",
+        "complete_input_sha256": "2f38fda930acdfed3424fc93135504f5181becf28adec41dd72efa87b9823c04",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_4",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "9b79aa37b9500c67070e131570e5182e2aded3cb854e77a6657a5d09cea71e1e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_4.events.gz",
+        "complete_input_sha256": "e46ce7307755c30931c32f8c5fbad9bf88fb9c35480b4c8a8a8fa15a532818e1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_5",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "359e5329b6a4038b17ebd55ad7a76719a3b2a1b125236da379fdcfe6c8b23f2c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_5.events.gz",
+        "complete_input_sha256": "d02fb0b15d25d11bab92f46039ed33d28024ea8893f95c21cb649fa3df590f96",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_6",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "a97227ac3e5b56d8c04259e6c446b04986338a0d4b20db73fe08b223f55f5815",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_6.events.gz",
+        "complete_input_sha256": "77f767bb102bea873b29aba34f8ef08d64632262be3a61c50e465f278dcc98fb",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "operator_7",
+      "cycles": 159,
+      "canonical_stimulus_sha256": "1468e641a45af0deb522a6c0a284d34013b16ab2e5a5d76b34af7bf9dcbc1027",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/operator_7.events.gz",
+        "complete_input_sha256": "603d5a39e55583cb8d287660f345d679b02d706b385c519a3bf19cc31f2e9aa1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_1x1x1",
+      "cycles": 152,
+      "canonical_stimulus_sha256": "31abcb26fb5e322309397a1766c845aa29f169c3544fe1f5f9f7191083fec446",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_1x1x1.events.gz",
+        "complete_input_sha256": "0c9fcb1ac6214946b59642fe5c591bdaf75199cef09f1ff3c7f69023d8bf30d5",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_1x1x1",
+      "cycles": 144,
+      "canonical_stimulus_sha256": "3372b53c82489507d32a74abb32bc2802389208465f2663347a8d69ceee449a3",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_1x1x1.events.gz",
+        "complete_input_sha256": "4dd4d4e7ebee6cb7dad4821f5f9f507f51f5fa9d0475a2558c923df7a2429ec0",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_1x1x1",
+      "cycles": 152,
+      "canonical_stimulus_sha256": "c72cc9df14d58d03915b831bdc6122c48aeb55ecf57f99e43d912bc490a4fa1c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_1x1x1.events.gz",
+        "complete_input_sha256": "b3d9acff4d181aa034a4b27d7086793a106cbfb4d9f3770272342470e3b60560",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_1x1x1",
+      "cycles": 144,
+      "canonical_stimulus_sha256": "a144b980df65df5a84d61854ece1009af0428cfc747a5acf6c2ac6ec230ad605",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_1x1x1.events.gz",
+        "complete_input_sha256": "f80e5d27ef0c16c511be6b075a7b245b88a5e66e6bfe996f55601e43226d4e76",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_1x1x1",
+      "cycles": 152,
+      "canonical_stimulus_sha256": "992d71606e94e0f9d0c002f6966be426c421740ccfb093b39628600f6914233a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_1x1x1.events.gz",
+        "complete_input_sha256": "11410da8d8e5c1b32e66009af7f4e4dc2ce417eaf64a73a1f56cbb198c4796fe",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_1x1x1",
+      "cycles": 144,
+      "canonical_stimulus_sha256": "c71363ed7ff957198de27839eb8434a62294f937636d9f0a836deed79190e069",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_1x1x1.events.gz",
+        "complete_input_sha256": "b5f37aa0cd8e23525e3e40b841120e097ecbc0a1e69c358f8222b010d3d35020",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_1x1x1",
+      "cycles": 152,
+      "canonical_stimulus_sha256": "008aaad02a395f4588a0302b4611d953194e9b66fdafefdc9031ec9d8094a679",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_1x1x1.events.gz",
+        "complete_input_sha256": "aa4d66407cfeb5a500b97912023c84829505756a276427d5a49230299b39377f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_2x3x4",
+      "cycles": 138,
+      "canonical_stimulus_sha256": "9b9a50d6c0d51a643f5e44e758678dd1a77c0a748e4a4499d67307f0b88afa84",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_2x3x4.events.gz",
+        "complete_input_sha256": "bbe6cbe9d5ec0e27da5cd89cc2de63a4ef4cd16f885010b316740ea9d5582c87",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_2x3x4",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "a23ba0e47bebd73fe14ab64d03e3b0ec6579284f99e001b84295e3f38352ad26",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_2x3x4.events.gz",
+        "complete_input_sha256": "19c3d1048b9d75299cb6d672f31d57a9a6e157920501036c109ec42086aaa18c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_2x3x4",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "11a2bf12613ba5ec5ddf3d676d55b8171651a4469b1416a0cc9d4dbd3f7cba4f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_2x3x4.events.gz",
+        "complete_input_sha256": "5e811f3ffc39e124a0a9d113ebf76ef422ab888ebcef9ccf4260616ecaf83ef1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_2x3x4",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "3ea413b81fcec802c4ec9704822ec91330ba9acfdf1fa058954160f01e1850f3",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_2x3x4.events.gz",
+        "complete_input_sha256": "af45871f0d1ce3c4396c7653d70c639786483d6d38333aef46ca23bb00a2a6d4",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_2x3x4",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "3ef9ae5fd401f994e864cc025a25fa2ae947b4de8841dddc924384a57fa7d16c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_2x3x4.events.gz",
+        "complete_input_sha256": "31cce01f30ecf87f58d08fe9ec09e022ee92122b12251d61f325b6c736084629",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_2x3x4",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "e7e24ba329f432258946bb60fd858c356bb284837aa6f423483571dc712bc4c5",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_2x3x4.events.gz",
+        "complete_input_sha256": "4fbf1683e66a59c943abb28f3f39dca0bc96e947de68cb0843f8c9ac0dd43eaf",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_2x3x4",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "535fed876be0e1944ad0be9edbf0a4350845a76091dc9b54e2b1399c6ba3c903",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_2x3x4.events.gz",
+        "complete_input_sha256": "0be04237a0056eaf46e86d7c22004adff1644708e700473591ff341148c7248c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_2x3x4",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "6e474b841346d0f79208ad6c47d0feecba3fc1391ea588c9380ab001203e019e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_2x3x4.events.gz",
+        "complete_input_sha256": "157a8e2f84fe21f5c3e88543922eb137bc83e80f1836364dd39aa125b13ed905",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_3x3x3",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "fe052543f70c2edf7b223eaa3ae83fede03edf51bf8aff391dea76129aa2a616",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_3x3x3.events.gz",
+        "complete_input_sha256": "33932322375e03d73af2718eeed09c6acd30c361006d235818d2e102293ca0dd",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_3x3x3",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "dac167743d3ab4a19288d177d736c6dd0f5a920c17f97913fd78a7e695847b12",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_3x3x3.events.gz",
+        "complete_input_sha256": "1c3535d133d4afa9425159fd502a4e42d6f46b1cd16de26cfa2a9069ac66c232",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_3x3x3",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "f8116624ce453911195025add344cb68cd992ffd838b1b2c1c8c9f585b77d29d",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_3x3x3.events.gz",
+        "complete_input_sha256": "e5c6226654329ce69733c5714e569bd6c2b3912f65eeb47f5227563c6edc40ec",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_3x3x3",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "3adfaab7e35fda7e303c42f8d1650e91f7623da701b2f87e7c4e4ec6dc212a30",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_3x3x3.events.gz",
+        "complete_input_sha256": "2696bb4b82e45fa3995f3fe893f28e7abcccb25167fff4c9b58f5a671949c184",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_3x3x3",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "5c9cc63da1f225f68e732745e96cf72fd5eb412c2dabc442202e29c50fe1c45f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_3x3x3.events.gz",
+        "complete_input_sha256": "fee7acf0966779f8b386c1673338a31fea94e901e2fde542cd7be68c94fdec5f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_3x3x3",
+      "cycles": 148,
+      "canonical_stimulus_sha256": "db1b5ae30258020b963b22381cf19272909047fe6dd5f318b378cf656ebc4580",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_3x3x3.events.gz",
+        "complete_input_sha256": "b191e27c7841c25e48570c315cad4ada0e7b77921d7c5a3b41830031233779ae",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_3x3x3",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "7fcf3dcdc6997dd9495c08dfbebba87d0ebb172a72ed7133c8dcbaee514ca950",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_3x3x3.events.gz",
+        "complete_input_sha256": "612263d5426282056a80d0905927f3a24b63272ac111d2c3cb365c1ef9656ec7",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_3x3x4",
+      "cycles": 139,
+      "canonical_stimulus_sha256": "278f7fdba659b7ffecf56e61bc430e8d45697d8293f30d1d98c14476d4fc8721",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_3x3x4.events.gz",
+        "complete_input_sha256": "b7c726dd2116bb2e1518fba47d0653fd96c33b29b82a8a95c9583cad23ec54c9",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_8x8x8",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "08e5f90d6c0cc568c628397d5ac575e9c29779b6583fe63ff50f57e89899fe3f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_8x8x8.events.gz",
+        "complete_input_sha256": "480f7e5c47fa4388acd3f889316a16b77bddbeebcab1446e2f2f9253294da225",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_8x8x8",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "4b455fb6f3e0582ecde65ade05cb257218266aa0bbb53ab8afacd03e30a51d65",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_8x8x8.events.gz",
+        "complete_input_sha256": "a95e43530bde1166cbbab6524476c4666fe833243ba9e6ce7d347e52e60adf8a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_8x8x8",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "a1fb811ff78acd127341343eb127d726c5da361b2430ea300051ac509f281d10",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_8x8x8.events.gz",
+        "complete_input_sha256": "6e5cc22e13614e086db07159c1dfc88def59df2ae7adc293d445d91a11f07569",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_8x8x8",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "6a887ca2b197e9cc0cae70edb14e8d41d721d743d32c1f8f0f797c8c932f943f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_8x8x8.events.gz",
+        "complete_input_sha256": "379a1fa28ef5bed81d62214e26b403312fe3a7899f10cdef093ef0e800e8d6e1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_8x8x8",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "5f3e8ea4c8a7d235d2766f2cd132851dc6f9f0531698a059e315ba3f7078b73b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_8x8x8.events.gz",
+        "complete_input_sha256": "316bafb843dfb99ee66c6e0e941c880ad1708f368a0108c9aae65414fea85339",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_8x8x8",
+      "cycles": 158,
+      "canonical_stimulus_sha256": "6cb070a7267ea6cc2e1654f2df68f8ce8f1275dada26e31e000ced88fe2ec27f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_8x8x8.events.gz",
+        "complete_input_sha256": "9ec8486d4abeaca7ee7beaf3e72fa4c73226d9ba508b2d28a830016d69116c3b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_8x8x8",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "52ccc3aede00a6e42841410f7a601886fb106b9ad40b754829ea02d495e87323",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_8x8x8.events.gz",
+        "complete_input_sha256": "db90f01c2763a8e9c066cbc3873e0e7aaee7a9f280521842ec8d5c39a1794744",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_9x17x7",
+      "cycles": 223,
+      "canonical_stimulus_sha256": "85fc704fc29a3364353d3026debd3659c8f2a14330543f893bcb7acc0268455c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_9x17x7.events.gz",
+        "complete_input_sha256": "c4d9c17bd85d038805759160baf87d638c1a20d2cdaa7c6d2e493e45b0080851",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_9x17x7",
+      "cycles": 236,
+      "canonical_stimulus_sha256": "ee57b0d2e42cde0025a00a668d2f69576a5c77c91108d7fe85f5080ab3dd4cf1",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_9x17x7.events.gz",
+        "complete_input_sha256": "8893ba897effc8cd76bd0f71a6f812c7b07a9af936867b7dcb8126b0c9250ec3",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_9x17x7",
+      "cycles": 223,
+      "canonical_stimulus_sha256": "1ce8e25b9b95a6b402f36812be68c17a49be43cdb97b3fabb5bb2f6263125671",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_9x17x7.events.gz",
+        "complete_input_sha256": "8dbebfde90a5f2969328583ba22b36a2e12bd6a10260666d4d68a4b4956c7254",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_9x17x7",
+      "cycles": 236,
+      "canonical_stimulus_sha256": "07d087baf4e086fde37e8d75a5d59f38a690948b9e105f86b3e2b407791534ce",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_9x17x7.events.gz",
+        "complete_input_sha256": "7351fbb402d36684310e172c12cc25e85be92eed54b587083b788847f4b74746",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_9x17x7",
+      "cycles": 223,
+      "canonical_stimulus_sha256": "3d9f6dd5ebc458fea6451de0a2cd6c0c8038e87ef1ad0af5ef072ef37615357a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_9x17x7.events.gz",
+        "complete_input_sha256": "419b0d69f7522b7c1a84fe7f4d445e0634b8daa294cdc352819008ec6d15f8c2",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_9x17x7",
+      "cycles": 236,
+      "canonical_stimulus_sha256": "e82397883c99ccadd50a058d3b9678a8ca571a56f5e45874e12e4e6980d52326",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_9x17x7.events.gz",
+        "complete_input_sha256": "c4d94c5c799304013e8116dc592c10511c155c5915062ca31ed44772fe11ca81",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_9x17x7",
+      "cycles": 223,
+      "canonical_stimulus_sha256": "561a0db4f18dd16213390e3b6918dc034c07c9bea5995a21a4379571478b5002",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_9x17x7.events.gz",
+        "complete_input_sha256": "b9fa25b5b9d6c552324341b306b37ec0d2ec0165c22132623f7884d09636a865",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_2x3x17",
+      "cycles": 189,
+      "canonical_stimulus_sha256": "dc1b0ebf0cf4f870e4e68371863a51974a3037d52f769ada78454c4cf97f0e8d",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_2x3x17.events.gz",
+        "complete_input_sha256": "b6abbbcc4baee9897f3aa3c4903e164f73d59901db2e1b411a618ebef19837d3",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_2x3x17",
+      "cycles": 179,
+      "canonical_stimulus_sha256": "c56b4c69c196807ad1fb3ea80259194aafb11315448966da0e02f03a4f7cfc45",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_2x3x17.events.gz",
+        "complete_input_sha256": "4af92bc84c28e55673e1d4c31db1662a266e6cb1d9d2e1126b082dd97a245436",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_2x3x17",
+      "cycles": 189,
+      "canonical_stimulus_sha256": "a222eac8478d2adc33a3c3cd56ae8bce87c0041809160c425f4790f329f0b368",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_2x3x17.events.gz",
+        "complete_input_sha256": "9558deee08eee44b6be53d3af029bb9cd1aa3fb9d6a8564042512c7088844870",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_2x3x17",
+      "cycles": 179,
+      "canonical_stimulus_sha256": "8fbe0f57965f3e79f435b92216a88d756252a1755a4915532ad3b78433093259",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_2x3x17.events.gz",
+        "complete_input_sha256": "575d1aee60e7ea8e2b80891767b3c20978181e3f9db51b2663aa95f30dc6386b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_2x3x17",
+      "cycles": 189,
+      "canonical_stimulus_sha256": "d6a6b232875d616b1a9b8020794af655a0acc49427c6d15b8bd7a9a40b67a1d8",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_2x3x17.events.gz",
+        "complete_input_sha256": "9e77698b8aa4f1a40d31a86bb6d393bdd26371220fb331a5cecf8919128860bc",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_2x3x17",
+      "cycles": 179,
+      "canonical_stimulus_sha256": "fa03934f5bbb0b6e2d39022d50bcaa7f487920fd4d77fec89b514c8dbb06d0a4",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_2x3x17.events.gz",
+        "complete_input_sha256": "55b07645394c444c948cabdf13411989ad8b9b88e0c3267f092569df7583ab0b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_2x3x17",
+      "cycles": 189,
+      "canonical_stimulus_sha256": "3af6dddac2abb50b3653724a8f425b63120fc2cc014f171365704793bbaf1fbd",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_2x3x17.events.gz",
+        "complete_input_sha256": "9d232e604086d80b3440bb3210bb42ff016e794f620db7e49404dceabd671783",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_8x17x19",
+      "cycles": 237,
+      "canonical_stimulus_sha256": "0a4f0d52db4571023aded5171e12189e5335d9e3f7c21e8962d6f0e44102b1f5",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_8x17x19.events.gz",
+        "complete_input_sha256": "6bf3cc83d09ff52483b3c8b8fad7dbdd8a9063a8ab53296c09fcd5729fa82ce2",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_8x17x19",
+      "cycles": 248,
+      "canonical_stimulus_sha256": "8936830653b943e3ee8e2ac03a5068bdb389d4d828add991b31a6f50f0827193",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_8x17x19.events.gz",
+        "complete_input_sha256": "48a69ef0017f0c2c80842bda174c27a06770429a8e89a856dd011268233e43bf",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_8x17x19",
+      "cycles": 219,
+      "canonical_stimulus_sha256": "15794bf077a3d4707fae64a213669c2b5e77f57181b817f6eb5b8aefd64d5773",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_8x17x19.events.gz",
+        "complete_input_sha256": "eb7133e2e465b7b87e05eaaa251de1407fb00908f647d95878e3d4a7f66c5008",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_8x17x19",
+      "cycles": 248,
+      "canonical_stimulus_sha256": "a314f948499495ee050721c4cacc4e611bbb51a367677d1287074d8b19ee7b8c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_8x17x19.events.gz",
+        "complete_input_sha256": "b2138edfb12eab6ab29a6b5616e842843072456055d979925995f2df106b0df8",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_8x17x19",
+      "cycles": 219,
+      "canonical_stimulus_sha256": "1bb7f105175d7dc2a424e143a26fd3491c47eb2e372b509d815a80136360b2dd",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_8x17x19.events.gz",
+        "complete_input_sha256": "6a5666c4881b6b7e9be56076577f98cc863d2edca87ed644ffa65476e7f90d93",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_8x17x19",
+      "cycles": 248,
+      "canonical_stimulus_sha256": "eb0e97d7120ec87cb66d211c408c628aecb84472c59d669a507ea77eac64fd34",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_8x17x19.events.gz",
+        "complete_input_sha256": "1deae2bd7317449bc5e18714856d16c9a60c4f9409f39615b3c9f36019d4963c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_8x17x19",
+      "cycles": 219,
+      "canonical_stimulus_sha256": "9639088e5f0393dfba63515ff193f1d70c1cb9d0467fa94b2ff217f85702dca9",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_8x17x19.events.gz",
+        "complete_input_sha256": "90eef9dfef6305c74e01acaefe38c1a3c8e8173c96bb6094bd0b827194d98d66",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_8x16x16",
+      "cycles": 178,
+      "canonical_stimulus_sha256": "c3b3ec6060a12f223f28f2a3b77c5e92e4d2cedd6c72869b3dfde729700e53f1",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_8x16x16.events.gz",
+        "complete_input_sha256": "269a2d7ef8461cf4d0daae4c28f8c99c350a844a1d335fcc1c5c884b86b3cc7a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_8x16x16",
+      "cycles": 166,
+      "canonical_stimulus_sha256": "624377923cdc1c8fa178bcee05422a56d04c88d423e20a5a20c25764aa6d41a5",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_8x16x16.events.gz",
+        "complete_input_sha256": "8de9d3472433fabf2f77fcf8def97b960af7bfa1af441eab883b3496a07c8c32",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_8x16x16",
+      "cycles": 178,
+      "canonical_stimulus_sha256": "baad5679b41bf679298414e5799d7f1886635ba9e9eb98f1fc564cab33e24806",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_8x16x16.events.gz",
+        "complete_input_sha256": "d0163b4c8697ca20330962c8f7b7c4981a2a853334b4e0cce6db7d3114827c87",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_8x16x16",
+      "cycles": 166,
+      "canonical_stimulus_sha256": "41c8e760c35ef8c5e5a9fcd960a95a8353f54a10b8cc120e6f99e52966c94eb7",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_8x16x16.events.gz",
+        "complete_input_sha256": "21af0e097d43be789046811a4083e888af84c08e5e7f6b97e99bcdd992e77f04",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_8x16x16",
+      "cycles": 178,
+      "canonical_stimulus_sha256": "798d8bb922c0d98c74e3d1fbb0d6af0204ad125a00834960981b2f66900a87e3",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_8x16x16.events.gz",
+        "complete_input_sha256": "1b96220dc5080eb6f38f956942a63ba706036f373593fc3773171680bc38eea1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_8x16x16",
+      "cycles": 166,
+      "canonical_stimulus_sha256": "24f7c17ce5f39e03360603cfcd287e8cd2b7e54b9a9e382c53bd41a90158e829",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_8x16x16.events.gz",
+        "complete_input_sha256": "20b83937930f8398732a20a5f86f82f1b11646caf176c20b7e7215987136c5fc",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_8x16x16",
+      "cycles": 178,
+      "canonical_stimulus_sha256": "9fe6107d833145aad9c3ba3d7fcd5ffbe601e45ec0e6b5551d53803063600279",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_8x16x16.events.gz",
+        "complete_input_sha256": "a5883990a1e5c829e8211a61a4b7215a8a677d718d34497892e78c89fd84ff10",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_9x17x17",
+      "cycles": 314,
+      "canonical_stimulus_sha256": "0afddac5f20244614a6fb2d03baa490761c38973ec269fc771a9a24616df89e1",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_9x17x17.events.gz",
+        "complete_input_sha256": "4052358f9ed93c83d7abd1608983de8e971adf186d4fb18069f32fea9a25bc43",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_9x17x17",
+      "cycles": 371,
+      "canonical_stimulus_sha256": "6600a5b6b7cd7c174d755fd1c11dfd3a906abc8aca3d211171b8e4bb7f967a65",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_9x17x17.events.gz",
+        "complete_input_sha256": "dfe57ef03b6100c1227c9fe28ab640853a73e75a3b59d4a70b61fa67ce7e5736",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_9x17x17",
+      "cycles": 314,
+      "canonical_stimulus_sha256": "85d7dddc79a32346f442ba9a3658edd4a7083b0b04af10a3a2fa8cb46a31e15c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_9x17x17.events.gz",
+        "complete_input_sha256": "dfc51f5d87815c5b422c3c5112858bc7d6467d04bec14a3a50da93c417f0aa4a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_9x17x17",
+      "cycles": 371,
+      "canonical_stimulus_sha256": "9474eca3d39735b980259a85d220313b9d38449940e226d44aa07949aab97b8d",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_9x17x17.events.gz",
+        "complete_input_sha256": "f1dffde2f777d0e75050f7364ce0679f59e4a876ea823f9634cba64ccfd97f7e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_9x17x17",
+      "cycles": 314,
+      "canonical_stimulus_sha256": "3c44caf8a50476edd36497915775da315977fae1745347fb661b830bdc286dd9",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_9x17x17.events.gz",
+        "complete_input_sha256": "238401c32ed56b7feb4614aa163a3f60048ee79f2159a3397276856c1a844699",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_9x17x17",
+      "cycles": 371,
+      "canonical_stimulus_sha256": "5ab6e2999debd9e695ee2c2dc7870492d77dfcd6710f610b405cf4d5b1bfa44a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_9x17x17.events.gz",
+        "complete_input_sha256": "c508c6bbd2e49e21725d41b5315bdd459423aba5c391157cfbe824ffec8f4684",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_9x17x17",
+      "cycles": 314,
+      "canonical_stimulus_sha256": "3ced7b0762358144aff50d179e728b6506ed48bab63a78baf0adb01f3fa0f733",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_9x17x17.events.gz",
+        "complete_input_sha256": "6980430f10fb65bd11c464569899d8f0df480e95e6fc36d037061dfd120c65ea",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_5x9x13",
+      "cycles": 147,
+      "canonical_stimulus_sha256": "6c21e3c565b9f8f9b84049314b403a0647f0351d6b4e3fa64dfa9b41ee8be13c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_5x9x13.events.gz",
+        "complete_input_sha256": "b3f616be112965664af07d95440e71af1d3a9cf5e760439a7937740a87409072",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_5x9x13",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "09f6342f3868af04d19d9db4b979a9a0f60b7eda3ce074ec3fcd21705c24a4fb",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_5x9x13.events.gz",
+        "complete_input_sha256": "54ab6361743dfe4db708e5119848bce247bc2b3ee52cbf856019edbf603c89b6",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_5x9x13",
+      "cycles": 160,
+      "canonical_stimulus_sha256": "94f46f7057ac50192121cfb22b0ad97fa2bb1b067fa8afb71bd32eb45ab0b4dc",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_5x9x13.events.gz",
+        "complete_input_sha256": "e76020acfc917deef696915207c07218f3edad43843468f6bcaf4812fee2a544",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_5x9x13",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "30a875e73cf06073ac1e66a9b8af6cb543e56f460c80cd036bb6cbdb8f60c6e0",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_5x9x13.events.gz",
+        "complete_input_sha256": "ac0b527ef17255b3824dffa753980955503605955a2f7cea5b9674a2f22ddcaf",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_5x9x13",
+      "cycles": 160,
+      "canonical_stimulus_sha256": "5e4de4bf3558673be8ae41fad56f3d8741f34a736df366012df58bc2e8b5817c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_5x9x13.events.gz",
+        "complete_input_sha256": "c14b2acbdbf979483b9caf9d9bd5b5d426077100f093326f250e78d0ebf2cd5f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_5x9x13",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "63523281cb899e79d8403476f5b18efe700dc50a34041f97484fb48302fd616b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_5x9x13.events.gz",
+        "complete_input_sha256": "5ad14be65d6dbc2d6951b3edaec0c2e61cfabb93b7e5e01872861ef25276306e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_5x9x13",
+      "cycles": 160,
+      "canonical_stimulus_sha256": "263d0ada337d0b8379a98391981689633a21880ab9a56a9eec654ab7d20dcd23",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_5x9x13.events.gz",
+        "complete_input_sha256": "46de256450909ea24924aef57be303d9224d64d437b321087e291abea7b84a8f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_5x9x13",
+      "cycles": 171,
+      "canonical_stimulus_sha256": "b1d67daeb65bb5478790848528807de829818c414ca249943c42c6d088158a14",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_5x9x13.events.gz",
+        "complete_input_sha256": "25f0bb05148b8c7c78700cf1ac4804fecf518f3c5bd16abbe1719b41167ddb6c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_7x16x4",
+      "cycles": 146,
+      "canonical_stimulus_sha256": "64b1f9da783dceefb93f2e3e6c9cc2a9a72d5a8daa05677ac99ef60563133f1e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_7x16x4.events.gz",
+        "complete_input_sha256": "76f7a38633bb19a9fb0507216455f12cc9d48302ed026fcea7c6dda9cbb5532b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_7x16x4",
+      "cycles": 153,
+      "canonical_stimulus_sha256": "4eb4c5f898eb30b464dc1565d2f61da431b585403382b4e800572be2280c01b7",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_7x16x4.events.gz",
+        "complete_input_sha256": "dd7222d41a9fa7303d5987f27a0e8839ea4c8d7a8ec47c81314ae9dbb2fb71db",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_7x16x4",
+      "cycles": 165,
+      "canonical_stimulus_sha256": "76c98769ecaf5ad6209e277e66d11ffd198b83f1649517bc9966d81920638239",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_7x16x4.events.gz",
+        "complete_input_sha256": "496211c5cdb2e020e9ae84d9f745ad2f1512d7f25f726a4472b87b675ccfb79c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_7x16x4",
+      "cycles": 153,
+      "canonical_stimulus_sha256": "ae28b0307d528e5d23afd46f8a13d0abf03d1fc79f99826911d485dca0f2d499",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_7x16x4.events.gz",
+        "complete_input_sha256": "51af3d9bbd3cba99ae6a3fc22f777645d5e99de465b42d584546cc8a9009a327",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_7x16x4",
+      "cycles": 165,
+      "canonical_stimulus_sha256": "86e590ccdf72c24323d5ce50401cf3d573cd3be3f4ccabfe08546db4ccf9bb1d",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_7x16x4.events.gz",
+        "complete_input_sha256": "dc99585b6e0ddde86c20fa9f88b346c6e501d6747958258772f1b5b44e30e865",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_7x16x4",
+      "cycles": 153,
+      "canonical_stimulus_sha256": "4ae4a144d0b0581c070ef2ec0c281449b1d79bdbf52fa0ca9ebd5716b87ace8c",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_7x16x4.events.gz",
+        "complete_input_sha256": "5e1f4aa7c7e0d4caf93cc048ce04b25175335f6c1b7a27f7263e0e4dc79bd94b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_7x16x4",
+      "cycles": 165,
+      "canonical_stimulus_sha256": "48a635212bea16798edef91d651e68232bb4d3962b1b610803dfeeeb2de74185",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_7x16x4.events.gz",
+        "complete_input_sha256": "142cb367f0554efca0af91b7897437be58451d18eac71ba357f7d095a498265f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_7x16x4",
+      "cycles": 153,
+      "canonical_stimulus_sha256": "d2877202d0afbd47d8c3470e50e342e6e1e64f5b6f924aa3b73313572a166d04",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_7x16x4.events.gz",
+        "complete_input_sha256": "82759b1679fcdca8533e71daf152c849c643f5dcd50d98fa36748f5e270c15a4",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_9x8x16",
+      "cycles": 186,
+      "canonical_stimulus_sha256": "15056bd04c5de9691b78a1aba307dad67cace061229591e57134d624d19ecec2",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_9x8x16.events.gz",
+        "complete_input_sha256": "54f5e48eb38b17e7d49b36f306affe5d3e8da3cc6d2e86083a8ffea76b43693c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_9x8x16",
+      "cycles": 213,
+      "canonical_stimulus_sha256": "154e74790ba697e897308dd7b4d89af652852f15364ebddfc31dc89614f9fe27",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_9x8x16.events.gz",
+        "complete_input_sha256": "b54f2ad02f3288d7fb73d908294c18bef85a18359c8ba4853a22bf0b78984c8f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_9x8x16",
+      "cycles": 199,
+      "canonical_stimulus_sha256": "d8ead2811bb655344c0a7c52e753b6673926b6558a26fa90dc0078a6837acfd5",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_9x8x16.events.gz",
+        "complete_input_sha256": "487d35e82b23b293523137bc04eb88159119e842565ea3510e81a912d0fdb90e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_9x8x16",
+      "cycles": 213,
+      "canonical_stimulus_sha256": "5e30ddae0ec389515a0632ac90b488933a5f7e3a680435ae73673e040eb35fbb",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_9x8x16.events.gz",
+        "complete_input_sha256": "3753628eb14607420e4ea28a0c72b8c8a012f6ed90c3c1062fbf7f9984f33066",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_9x8x16",
+      "cycles": 199,
+      "canonical_stimulus_sha256": "a072bb1191b7370d20ef863acf00dab1fb1bce2d53a4d319bcece7e8d5e665e4",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_9x8x16.events.gz",
+        "complete_input_sha256": "344aa3cbd6dba33d41154672285519977036a54cb13fa9ed540ffc5decd5ceeb",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_9x8x16",
+      "cycles": 213,
+      "canonical_stimulus_sha256": "dd3e2050a69a23c046a5d3c1f40b2866a69e4327646127c20bdaf3bc7561b9f3",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_9x8x16.events.gz",
+        "complete_input_sha256": "21f0d5b955d463e71586e652d8f02a026e0fe079ec185dde4ce65072f4438297",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_9x8x16",
+      "cycles": 199,
+      "canonical_stimulus_sha256": "83c62e8b49917dc82aeab331e74e7d6ffe798cbf9747d34e3c44fc509cb0ece3",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_9x8x16.events.gz",
+        "complete_input_sha256": "0436180e9cfdc6e168ff42fef15c389f115acfceeca9071abcabba51acd4983c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_9x8x16",
+      "cycles": 213,
+      "canonical_stimulus_sha256": "137f2042a745fd779c94222397da61029a1a02076cda1b66149e73e1f9606f42",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_9x8x16.events.gz",
+        "complete_input_sha256": "5c5f8fd4e3636b4ebe1bc10cf4fd4e07f48fe04d78140460c57a8ce27c66ea8c",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_2x17x32",
+      "cycles": 214,
+      "canonical_stimulus_sha256": "f844d211592a251af84d0551180be208644cd9826141bbf66e22c5c608d4a72b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_2x17x32.events.gz",
+        "complete_input_sha256": "da1c7e2a12987267e1d4a033f0423e6fa281c03c69aa2c83fa98f633ad698cdb",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_2x17x32",
+      "cycles": 228,
+      "canonical_stimulus_sha256": "541d1143c2e5cf7aa91c56ed1b4b31aefd136f43259f0b4a31b6f4f16b71c9fb",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_2x17x32.events.gz",
+        "complete_input_sha256": "1f88491251b6fd39e3c84eb9b70d3cf967a3944bdd67b57d86e93ea215f7b10f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_2x17x32",
+      "cycles": 238,
+      "canonical_stimulus_sha256": "cab25842b521aee7526dbfaf9c0e612c048e61fe6f8cd2e6877827baf88c9305",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_2x17x32.events.gz",
+        "complete_input_sha256": "d3c6f49bd00ecb8b5daa6b60d17f312f1f68a21b2fd52fc627520f71213c172b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_2x17x32",
+      "cycles": 228,
+      "canonical_stimulus_sha256": "a2b4946325d1950602422884d6fdad4b391c5e9d3c0385410159435e979b44ed",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_2x17x32.events.gz",
+        "complete_input_sha256": "ce585143dff0942479bb2c52a5cb6f5f0bfff591aa8440ee754b4b0f69869bbf",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_2x17x32",
+      "cycles": 238,
+      "canonical_stimulus_sha256": "98f1461dcdafc65a589bde8242fd4ae8ae3c54a40c20280cb306397ab31b839b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_2x17x32.events.gz",
+        "complete_input_sha256": "f65310754f10c3edeaf04dd17caafed29e4e19068f67f2d5a9a05a86c4d5a8ed",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_2x17x32",
+      "cycles": 228,
+      "canonical_stimulus_sha256": "003145f122caf393341af43a9060351b5949c3deb7f2fd968c7380b2d1b01472",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_2x17x32.events.gz",
+        "complete_input_sha256": "d1a94350b009f6224b1c19b29fb7cc2cc10578f4ad1c14835d90e02123849f5e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_2x17x32",
+      "cycles": 238,
+      "canonical_stimulus_sha256": "d80197c19d7a91bc65b5f3bcfd021c8bcc58bb860d6b58871354255e79274081",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_2x17x32.events.gz",
+        "complete_input_sha256": "da5c246d2bb91720d5c821b29da10bbe8afb7c4dffedf34c7573a604a12082de",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_2x17x32",
+      "cycles": 228,
+      "canonical_stimulus_sha256": "d8e48645c3d0e716420907d4390733d22ffb0b6b3d804f2e095f9239bb4875ab",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_2x17x32.events.gz",
+        "complete_input_sha256": "0bf1f1e40137267783859eb84323cebc2eaac9ac0d5719e81fdcfe11747a9677",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op0_8x32x32",
+      "cycles": 250,
+      "canonical_stimulus_sha256": "9b527695dab9f595f01e2c0060ba0324925b3c8f52bcabf9c1fdf4fbb00194ae",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op0_8x32x32.events.gz",
+        "complete_input_sha256": "90f9422333eff17f2b32f9397bdae1c8c571bc5aa27c0d547f298c588ceafb3d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op1_8x32x32",
+      "cycles": 290,
+      "canonical_stimulus_sha256": "2cb845cee5577a0ba0fdd89b816f84398ec2266379393b933e97cb9e4f7019e0",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op1_8x32x32.events.gz",
+        "complete_input_sha256": "250a69139113ec620049e51675b1381e6d168a66a70fac28ab9cb3107d65779d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op2_8x32x32",
+      "cycles": 264,
+      "canonical_stimulus_sha256": "1b441f1b7d63b3a7bced5133e4102c89d030c8769d82bbb9a7df8377ef99fb45",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op2_8x32x32.events.gz",
+        "complete_input_sha256": "dbc43fefe7fdcf752ac359158d030fc623499b2f009624b1d82fa18e1dd3705a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op3_8x32x32",
+      "cycles": 290,
+      "canonical_stimulus_sha256": "f4897189bff87c4c58beadfacaa33cf30bcb1d6aa86b8dc6aa57fafc9c3beac0",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op3_8x32x32.events.gz",
+        "complete_input_sha256": "8ca10dc0b70ffe7f99d73ffeafe696300f29cb8afc452cb8160592dab6d3c80a",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op4_8x32x32",
+      "cycles": 264,
+      "canonical_stimulus_sha256": "bc38a797a58e4fad30787a843916671376ced8496c78ac0fb89eeca234d11a7e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op4_8x32x32.events.gz",
+        "complete_input_sha256": "5fa35b1c714e27f266715565db21008967b37a87d41a49909d7c9cad0a256d17",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op5_8x32x32",
+      "cycles": 290,
+      "canonical_stimulus_sha256": "c3cc045c6358b9776889c2d6000e88bd24168cf7414ec370ecf377381f0e9fcd",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op5_8x32x32.events.gz",
+        "complete_input_sha256": "f3d829ce79bc46fec78c0eec663906d9f076c4a819052d6dcaa3b0f7cbd31133",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op6_8x32x32",
+      "cycles": 264,
+      "canonical_stimulus_sha256": "3c9222105b9ab0f8116e0ec3c254ecc536aac512c6d2752e3b69f312efee02fe",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op6_8x32x32.events.gz",
+        "complete_input_sha256": "ac874ce90700c83b964a482a2d58522b8764789db042797728aab5287a0d589e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "grid_op7_8x32x32",
+      "cycles": 290,
+      "canonical_stimulus_sha256": "c2536d0f5b6600aa8c8b681f42ba8ffd4a12294fc74f25ac0f4c987dc9caa766",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/grid_op7_8x32x32.events.gz",
+        "complete_input_sha256": "d0eb981fa6aa15b533636f2cdb9f8f61618145a015de22a4f7634d7099b14f36",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_x_ready",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "471d1be87a00e50f36ccc9bbf41079f01ba3e0c89b697325e2a2a7693a28cb7e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_x_ready.events.gz",
+        "complete_input_sha256": "a7b63406d37872076fff3932ca0b849b3676229256f7385da333c2145bd8e74d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_w_ready",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "af9e4352414c8f1142bc72c8e44eeea6cc9f254c43401d6fde7cd962d04810d9",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_w_ready.events.gz",
+        "complete_input_sha256": "5ab3b51f8028d016a9ca6d44bcea44a1af567648c4cb60cdc15f64f44ee48e38",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_both_ready",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "e011b3aa63af6219878bc86a4eaac0a73aedefab9e21d9e457af959cbde1a86a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_both_ready.events.gz",
+        "complete_input_sha256": "94ac73054c1d79e72c41785c17a1672d36e7da8ad4d6a6dced61e8215b609688",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_x_stalls",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "eb4f30554333fa38cce96ff1683072480ea0c3b53b6fdb5988e8006b2eec8193",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_x_stalls.events.gz",
+        "complete_input_sha256": "1ef661c5f43c4b1350dca3861113394b2be2b6a8bff738aa70fa6f10319da4b7",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_w_stalls",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "3b6110df0eeed60da5fb8eaf0dcc76be981599644d8d6b4d91b92d3796365886",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_w_stalls.events.gz",
+        "complete_input_sha256": "ae7e09972a38eaf26520dcc15269ffb420759d165eb533e65934d76e036d7d9f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_send_both_stalls",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "b9a2fb62309396c2a4cc0df29622b68998f65b3fa3ccb5317854d7956e9ac5f5",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_send_both_stalls.events.gz",
+        "complete_input_sha256": "e1fa9922c876931002afc0e838ad3dea6591d9a42bc72cd3bd12f15a325e6aaf",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_receive_x",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "56b882ed9e32a9f64b0ab05f5ea26fbe3029d8475685a7fa32509bfee63e2ce6",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_receive_x.events.gz",
+        "complete_input_sha256": "86d71edd104aedc7c3a88bafddaaea718cbcb3fe0369107cec314201db651fdd",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_receive_w",
+      "cycles": 397,
+      "canonical_stimulus_sha256": "92856e961a9646a02a1f64867a0f7728242163ad856549b3aaf0821ae997f43a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_receive_w.events.gz",
+        "complete_input_sha256": "25e774dd9984c6ae58fab45714312bf7427c46103ad7a8a62e634482a5135c7f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "stream_abort_receive_both",
+      "cycles": 378,
+      "canonical_stimulus_sha256": "43a980128a5df82905cb12698410aef09c8fb1389e672f886b643f785755d95e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/stream_abort_receive_both.events.gz",
+        "complete_input_sha256": "9c70a29d3e2548cc8f68916bb80eff235f73c8f40e2212b0dbb062a5d4cfb0b1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "four_jobs_without_reset",
+      "cycles": 526,
+      "canonical_stimulus_sha256": "a1e300e09c6c5511bedd43e110d0b533b114f4ef46ef9e038374bdbb658e90a8",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/four_jobs_without_reset.events.gz",
+        "complete_input_sha256": "4a202df7bf70789d5aaf6b63f909d6990414a657547f92a5aad6de6dfc474af0",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "four_jobs_with_software_clear",
+      "cycles": 554,
+      "canonical_stimulus_sha256": "15193dd62cc98951d1f460fc0dd0c73940882c031abafedbc355f749b7fd5437",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/four_jobs_with_software_clear.events.gz",
+        "complete_input_sha256": "8f9427333c50001a933d68e83ddfb0436d860a777de2d7da18b517cbd45cc125",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_fp16_nonfinite",
+      "cycles": 106,
+      "canonical_stimulus_sha256": "1e4f631ddcbc4a1c9fb90d990b8cee987a90a048252bc23e1e5198c7de5d9197",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_fp16_nonfinite.events.gz",
+        "complete_input_sha256": "cce3ed6875ad472f1b4583a6e86fcb3467498d9f0e69f16154737a5d4c2fae0b",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_fp16_tiny",
+      "cycles": 106,
+      "canonical_stimulus_sha256": "b41cdfab2af71919d1c2f587723811fcce09f89672a84266dcd6b8690d184c9f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_fp16_tiny.events.gz",
+        "complete_input_sha256": "e3becdaa7ab27552d4c068ada4824354ae1127f03189409703dcde823939fd5f",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_fp8_input_packing",
+      "cycles": 113,
+      "canonical_stimulus_sha256": "66530cb75043e285c8dd8a54d5abffe8a7ba3eeafdce0030af44f5222736e40e",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_fp8_input_packing.events.gz",
+        "complete_input_sha256": "25fa61de85e364b5c4e699768f2ec0294ecab59ff4423aa320dfc5910e0366dd",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_n33_zero_guard",
+      "cycles": 153,
+      "canonical_stimulus_sha256": "bd3e2cf05ce9854777470c4399abacfa966d53f0674459d02b55ac3538ee0b72",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_n33_zero_guard.events.gz",
+        "complete_input_sha256": "3a09bb91dd13452de50bddd03234f7986dc6be7ab7917cd4c3aa0d1ed18ac323",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_queued_two_jobs",
+      "cycles": 273,
+      "canonical_stimulus_sha256": "12f8fb550d008f88a44e273396dec6c943a54f3d48cb4faf1f083046f45697de",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_queued_two_jobs.events.gz",
+        "complete_input_sha256": "f524b470ffa017bed229f3db6ded30c0f9a47cff886237c6033da9e015d61e07",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_stream_send_complete",
+      "cycles": 119,
+      "canonical_stimulus_sha256": "e02521e30055d65d61e32f677a8c29986429efda2dedd3304fc2b538a0772a1b",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_stream_send_complete.events.gz",
+        "complete_input_sha256": "d36c4b055fbd562b736aaaec415a058657f6323651cfdef7499a73c23b42e789",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "agent_stream_receive_complete",
+      "cycles": 107,
+      "canonical_stimulus_sha256": "a0b6e009db88231bfc3dabafb986920dd2ec91a9c573f58e368a6f3fc0e0e372",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/agent_stream_receive_complete.events.gz",
+        "complete_input_sha256": "dc12b46b551ae8ec1e81909e5ce8c7eb5d260eb1721d5494781fb9437d4fd1f1",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op2_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "d9216e9a9b7be40f94e6ca47850fa768313ecc20d6be0fcc65b39939941a1821",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op2_unordered_signedzero.events.gz",
+        "complete_input_sha256": "8ececec2642afe1b2f42780890b69fba064c8b507dd841d6fcc19768b07e1bce",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op3_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "22157eddbc8b8e1e92f4181196ebdd514dbc25f470bbcb51a14d6abe37d35d57",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op3_unordered_signedzero.events.gz",
+        "complete_input_sha256": "33ab869261c6f23071866282a6d635be847f12980fdc0802a3b157d7f76c6088",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op4_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "bfbe47cfdf33b5a4a529184fd740100300d7f3825bcc3fd20ede86dc6cb24d53",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op4_unordered_signedzero.events.gz",
+        "complete_input_sha256": "c6161b0f5ed1320e27f0683d8a0a6e03ac4f14f475320535c81cf546eb108f40",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op5_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "6a572d68177566dccc1941d10ec8dbc5d16801a313b4719d201baefe1fdfc448",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op5_unordered_signedzero.events.gz",
+        "complete_input_sha256": "053f80752df292501d4bc673faeb9de99a377798dfe96393cfe8c9348962e69d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op6_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "dc45d0835efaed42eabb7d8f975b29810450a015ab01553e577197920d115c4a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op6_unordered_signedzero.events.gz",
+        "complete_input_sha256": "df63916dcc4c7fd3613b6a65654f338568ac37c27b0b4760be4da2833fc78dae",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "numeric_op7_unordered_signedzero",
+      "cycles": 117,
+      "canonical_stimulus_sha256": "29f9ed6ed9ea3a0dd16d42d84feda93c9b5fb4a714e371d75dba789baada241a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/numeric_op7_unordered_signedzero.events.gz",
+        "complete_input_sha256": "12c6126f6156bd7b9f27d4cf7d7ee2fca65708ad711b742ba1b2f69dae5631f2",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "fma_single_round_cancellation",
+      "cycles": 110,
+      "canonical_stimulus_sha256": "5674d42aa6e5bbc5469eb06e1b685ced60cd32c3e655d2c9e4493ef1228478c7",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/fma_single_round_cancellation.events.gz",
+        "complete_input_sha256": "2aeccbfa0b46260820e7028fce447d0391904092d8adf145e2325fc8a7026dba",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "fma_tie_even_lattice",
+      "cycles": 110,
+      "canonical_stimulus_sha256": "a5cc800475672022455f8314d5cdf2d80c8c34dc63dbc1d80b7e68c659f7dd0f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/fma_tie_even_lattice.events.gz",
+        "complete_input_sha256": "420f485860570392221e93d35c765c6a06e684f64801a36b07e6c47933080e3d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "fma_finite_overflow",
+      "cycles": 110,
+      "canonical_stimulus_sha256": "540837c29369bd9019bdb58a4084fae0238edb8181a789b2ae74d00563efb279",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/fma_finite_overflow.events.gz",
+        "complete_input_sha256": "c24a23b04768828ce1248329530f285eb5527105c95fb4cee3d21f5942ddbc05",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "input_fp8alt_cast_edges",
+      "cycles": 151,
+      "canonical_stimulus_sha256": "7612d130cb4723e57f4afa172afe87fda5166c01bfd784593b5db35d8c9af357",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/input_fp8alt_cast_edges.events.gz",
+        "complete_input_sha256": "704ba9e74be2e081dc37853c44a3313fdf53cd3a2cff694cdec4fa908cefcc99",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "input_fp8_cast_edges",
+      "cycles": 151,
+      "canonical_stimulus_sha256": "638a3bdc52ae679b654571a5fbbb89c74184fb3027e9935b7fafd296e670b300",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/input_fp8_cast_edges.events.gz",
+        "complete_input_sha256": "d7badc2c12a377678ff53b8c43280401b7d6035e7b03f16046e6a37cc6262386",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "reset_inflight_recovery",
+      "cycles": 145,
+      "canonical_stimulus_sha256": "550ccf4dc273da43e97198be73cbd1f2739527aa0ae475c4d67d22b6212e79fb",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/reset_inflight_recovery.events.gz",
+        "complete_input_sha256": "bc5c20908ecb8f95cdeb176fa0907b26cd90716209cfb543cf765832286137fd",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "clear_inflight_recovery",
+      "cycles": 146,
+      "canonical_stimulus_sha256": "c623c3a958eda806c32099cf1bee45b8b15bd3c33e4fe4deab8fc0f7f3d7a86a",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/clear_inflight_recovery.events.gz",
+        "complete_input_sha256": "5c50e19db91024bc51079d754ffb148f95e0957f3d616626a203a5f2fb51567e",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "reset_after_store_recovery",
+      "cycles": 258,
+      "canonical_stimulus_sha256": "7718f67153e6d2c12fa8b1b274660983e9dbdb51a5d44cec1456d106f3a89964",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/reset_after_store_recovery.events.gz",
+        "complete_input_sha256": "7a101f2ce8c832e575aa4fb842fe5514e3b83cba43f818575ab56b24d85da708",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "clear_after_store_recovery",
+      "cycles": 259,
+      "canonical_stimulus_sha256": "84bb7a74ce10429ad48bedc80949f98e80471e6e7106f5087aa33b30045f544f",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/clear_after_store_recovery.events.gz",
+        "complete_input_sha256": "3218898cdf1a8e3334d31f8a91b002089cd3334a18e668efe095746d4f62755d",
+        "zero_edge_case": false
+      }
+    },
+    {
+      "id": "back_to_back_formats_in_queued_slots",
+      "cycles": 304,
+      "canonical_stimulus_sha256": "bc80526fcb5e27c060e705af051b6b3157f37e4a424857befebd3da8421516c7",
+      "evidence": {
+        "method": "count_absolute_event_primary_clock_rising_edges",
+        "clock": "clk",
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/redmule/tests/hidden/traces/back_to_back_formats_in_queued_slots.events.gz",
+        "complete_input_sha256": "28a2b9b7d367cba3ebf65825468cf07b5d737ba18d616886899af8feecfbad66",
+        "zero_edge_case": false
+      }
+    }
+  ],
+  "total_cycles": 31815
+}

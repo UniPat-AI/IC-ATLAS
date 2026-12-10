@@ -1,0 +1,490 @@
+{
+  "archive_sha256": "ac3670d9c693cb61385b7d3a6a619432a7facfa26cbbd5e1b90112dfe3ebad13",
+  "files": [
+    {
+      "link": "",
+      "path": "bin/iverilog",
+      "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+      "size": 453,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "bin/iverilog-vpi",
+      "sha256": "026ce8308cd64bcad917e833e28b3222c8129e405cb830ebddbc5ac0724afa8b",
+      "size": 3632,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+      "size": 485,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/_pli_types.h",
+      "sha256": "137d065d29901d444219bbc671bac851908ff34c64dcfdb645b91dc7c3507137",
+      "size": 2510,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/acc_user.h",
+      "sha256": "75a2d6e0918ab3353ac2a2da8fad8b3eb94e5dcd38a390b276bd32f025491c37",
+      "size": 7658,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/ivl_target.h",
+      "sha256": "2a95339d4d690ef90b8515dc4cbb8a280166927b2eafd6a9bc3e4c25e5b5a99a",
+      "size": 97717,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/libvvp.h",
+      "sha256": "b69b95937955b9ab1ec52c6f513534b709072fd9c0e9a58fa73c962b1a3994fd",
+      "size": 2579,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/sv_vpi_user.h",
+      "sha256": "1567de8c0b87042a0e0808fbc80d0997ff9b7a4df1dda06c238940a0f92f27df",
+      "size": 2610,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/veriuser.h",
+      "sha256": "b51a60ffa022ca48c095968c01e378a267ad6bd29aa58b0f317e72516a62a8ba",
+      "size": 11730,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "include/iverilog/vpi_user.h",
+      "sha256": "da07a35dd8857c5f336da01e2847007b6fd89062246eb7d3841f175bf8be61df",
+      "size": 25800,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/blif-s.conf",
+      "sha256": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c",
+      "size": 96,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/blif.conf",
+      "sha256": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c",
+      "size": 96,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/blif.tgt",
+      "sha256": "c05bec739a3b9e04f5591d9e68b3e36def28b98e1a24eaa49c92ee0c5f0059b5",
+      "size": 478432,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/flow-s.conf",
+      "sha256": "b18b052c800fe91008f08b7420a15b5b9d00c1da5ed4769a61b507fc7c450f2e",
+      "size": 96,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/flow.conf",
+      "sha256": "d8266cffcb456a99e2dacfbc66f2f3da4cd250a829b3f9d52f3dca3be9a25cc6",
+      "size": 49,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/flow.tgt",
+      "sha256": "2cf383a0a60c1578af8662dab6d33ebeee0df82cdfbd433b70661b94dc1fd75e",
+      "size": 147432,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/include",
+      "sha256": null,
+      "size": 0,
+      "type": "5"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/include/constants.vams",
+      "sha256": "48cb40767dd73f50a3288c0b8b5fc779a6462b4e27f565dd9aae31a53f4a6f09",
+      "size": 1377,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/include/disciplines.vams",
+      "sha256": "6540e1f3f01b64eee3a26239c1bab6fe80db5b1fca30e336fe40189b52add231",
+      "size": 1125,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/ivl",
+      "sha256": "888a4f5a9d0f381b72ba755cefa4b1dc036044428cab9e1f6ef4be9854b055fd",
+      "size": 389,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/ivlpp",
+      "sha256": "903113d60f198b8a072273a78c555124975e0ce12dd720b391f7964dbef8f784",
+      "size": 391,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/null-s.conf",
+      "sha256": "8a4b79342b5d58fcd576238e928403c986bf623e5e9c63fc7e199f5c5bf57fae",
+      "size": 65,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/null.conf",
+      "sha256": "313ef43d707cf69cabac9b02c1cee5223b7179007aa627c0963a567691751cd0",
+      "size": 18,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/null.tgt",
+      "sha256": "f03bc533b4ae76624bb120ff07977cf841fde0e511a3c6ba07c31aebd4a4b98b",
+      "size": 17368,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/pcb-s.conf",
+      "sha256": "2f184346cab431bfa26ef1bf0a906a8d78469aae495f93974896ec952dee3657",
+      "size": 95,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/pcb.conf",
+      "sha256": "5a84492e9e830658590cc28d5c39d8b137124ac2f6e5c111a838d91b99aa3cb9",
+      "size": 48,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/pcb.tgt",
+      "sha256": "2d7ffefb9abbdb9a2ea16f88af83843dbc36e0c4956873b11f6a09408d518460",
+      "size": 1058200,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/sizer-s.conf",
+      "sha256": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d",
+      "size": 97,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/sizer.conf",
+      "sha256": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d",
+      "size": 97,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/sizer.tgt",
+      "sha256": "4d5f1b6129384321c4cdea10c3825e1a4d179a57485aacf745893b56c13000c2",
+      "size": 444488,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/stub-s.conf",
+      "sha256": "ca77cff51d74ad77e33efd589c82fb410823ad88a5933a5e4aca86251250b302",
+      "size": 96,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/stub.conf",
+      "sha256": "03c9241decbe4502f087790fe7eaf6568fb7992788fbf56be0f69737a98c67fb",
+      "size": 49,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/stub.tgt",
+      "sha256": "0d86461466646ff004e09183342c94ba90fd9d2acceb29c50f83311044fe3faa",
+      "size": 298088,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/system.vpi",
+      "sha256": "fe83b84334b9aa0885fcf18e5211c7706deeb25b4e7af01cbf2634da881b87cb",
+      "size": 2480416,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/v2005_math.vpi",
+      "sha256": "07d7a4bd4d1ecadea546ff66770f67413c06fe316410954b1b7d1325f287734a",
+      "size": 49344,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/v2009.vpi",
+      "sha256": "583e696e6c59583f0fc9b42ff3d218ac271842542388d988fe1f73045f0b525e",
+      "size": 126632,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/va_math.vpi",
+      "sha256": "98fe6a77e7f9be9c44be267af0ea1b9895be0c07d363269546c72d439cc102c0",
+      "size": 34160,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdl-s.conf",
+      "sha256": "d9b3d7de12e25e14c86738110f4e2baf3711f60a161e34ad329104f13ccabc5d",
+      "size": 103,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdl.conf",
+      "sha256": "7f8563bd0a386bedf111f5f23ce827b8efd6749cb3b104cf236358324ccd840a",
+      "size": 86,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdl.tgt",
+      "sha256": "5efdd8943df3a16879be82b7e6e4c87efb914e4e6665817a16f978dbf9b490e1",
+      "size": 4278512,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdl_sys.vpi",
+      "sha256": "797dac47997ff022a0afcb946474b154d00fc787970d874013b84e7c22aa0d39",
+      "size": 68432,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdl_textio.vpi",
+      "sha256": "ee63fa3b846f945469032f5254894956879bb98a5be69c245508bcd1aea07f3d",
+      "size": 100016,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vhdlpp",
+      "sha256": "8b8b72590bc6582fcbf79534fdedb7b678bbc93a7118ada370a210780146235b",
+      "size": 392,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vlog95-s.conf",
+      "sha256": "f4f09237dc90f1e4e58658b2bb14bb446e93619c911b8ead10cc0240f64cad51",
+      "size": 141,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vlog95.conf",
+      "sha256": "47d4a923819bdf601c5fa62065b6787f81d2ea64cb0e6b33c33c4e9001d356c0",
+      "size": 57,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vlog95.tgt",
+      "sha256": "300939bab5b5aa3d8592e7975bb96eb2d90b9a95e4875491a5d2120a2415936a",
+      "size": 685232,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vpi_debug.vpi",
+      "sha256": "df96796b6675bb61c6a8ee34997286ee37f3dd14afed72c622fa487e5f54a208",
+      "size": 20280,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vvp-s.conf",
+      "sha256": "23af66f55cf0a1d3bbc8885c90c395c18989c4f248a7c56ac8701c2ff93a1abc",
+      "size": 96,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vvp.conf",
+      "sha256": "010640622bb192ad3d7b3d405e27b5c226955685b217b4f5c27cabf60ef99d6e",
+      "size": 49,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ivl/vvp.tgt",
+      "sha256": "b5373e03b943aeb1966b1538e48e28ce43c90e1fbaae485d844229af46616d4f",
+      "size": 914800,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/ld-linux-x86-64.so.2",
+      "sha256": "c5e80a563850d6ab5c2f2482e4202d9c1b71fbf44854b8c399e63527202c64e1",
+      "size": 254864,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libbz2.so.1.0",
+      "sha256": "4427719530606773e846e443d0288b32ee7fbdcf0a6f80638c5eda4c810e92eb",
+      "size": 83120,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libc.so.6",
+      "sha256": "a3947513a02831ec692ebf13053c07614882ab54a2101fb91a1b15724062ed0c",
+      "size": 2186512,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libffi.so.8",
+      "sha256": "1a0dc86f787f73e025a6e521056360afcbe70f2a82cd808132fefc2b4ee95daa",
+      "size": 64184,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libgcc_s.so.1",
+      "sha256": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+      "size": 187120,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libm.so.6",
+      "sha256": "beea4eeacfcfa2cd96011b959a826c97cf4a774017e214f6a34d7eea3d49cd88",
+      "size": 1198376,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libreadline.so.8",
+      "sha256": "d2e865b97bc4631f9eec46a202d69f5407695734a3bbaeb8c838a93d1bfe5902",
+      "size": 364656,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libstdc++.so.6",
+      "sha256": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+      "size": 2735712,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libtcl8.6.so",
+      "sha256": "6dfbe2faf2a776485be94cb87bed369337bcf9236ee4c955e45004f8253ade8a",
+      "size": 1786736,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libtinfo.so.6",
+      "sha256": "085dbbe5dc38619276bdd0af37ae588969b1308baded09a2990ce8824a602912",
+      "size": 212504,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libvpi.a",
+      "sha256": "b12032fd0ba3d1f72ae12041e6ea543aad2e838e89a10276f5bd1fdf984805bf",
+      "size": 3114,
+      "type": "0"
+    },
+    {
+      "link": "libvvp.so.1.14.0",
+      "path": "lib/libvvp.so.1",
+      "sha256": null,
+      "size": 0,
+      "type": "2"
+    },
+    {
+      "link": "",
+      "path": "lib/libvvp.so.1.14.0",
+      "sha256": "c1ab0bfdf7a2972bf16d63928fbf02d82746ee6b62e45a6f29e113e6eca45f0e",
+      "size": 11613872,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "lib/libz.so.1",
+      "sha256": "fbf56b0e59287033b6579bbbeae2f9de2fe86ad5bf2bd44d44aad67a15109318",
+      "size": 121272,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "libexec/iverilog",
+      "sha256": "7b6968a12aef0ce90d47a2c50a695393d8915565260c1c10ebf73a23165eae0f",
+      "size": 189744,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "libexec/ivl",
+      "sha256": "5ff542fce57d9ed20f0e284d1ba0bdbaac45167c7c6cd7195657bdf8e3fd5b0c",
+      "size": 41889080,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "libexec/ivlpp",
+      "sha256": "7359ae742445c31110ba44023d07fd61f9f0aefbc854ecb3a173c99bce4d520d",
+      "size": 204592,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "libexec/vhdlpp",
+      "sha256": "50724f99748086eb3288e989a99859aa5bca42efb977da3f717084a5f9479d41",
+      "size": 10023856,
+      "type": "0"
+    },
+    {
+      "link": "",
+      "path": "libexec/vvp",
+      "sha256": "e11e9b08b91018580da927edd9fb547822a7ea4f711da0cd6570e1d43096fb2a",
+      "size": 36688,
+      "type": "0"
+    }
+  ],
+  "format": "chip-standalone-native-subset-v1",
+  "source_carrier_sha256": "48d7905e9f8f0466e9e43360b447493e2a1bf925f5e3d5050df79d1b32b09138"
+}

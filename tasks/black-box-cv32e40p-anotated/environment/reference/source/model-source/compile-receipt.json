@@ -1,0 +1,86 @@
+{
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_events",
+    "-o",
+    "/out/model.vvp",
+    "/src/chip.v",
+    "/src/core.v",
+    "/opt/chip/netlist_private/models/cells.v",
+    "/src/tb_gen.v"
+  ],
+  "elapsed_seconds": 3.1224644491449,
+  "exit_code": 0,
+  "flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ],
+  "format": "cpb-v2-cv32e40p-producer-compile-v1",
+  "host_argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--name",
+    "cpb-cv32-opus-reference-compile",
+    "--network",
+    "none",
+    "--cpus",
+    "4",
+    "--memory",
+    "8g",
+    "--mount",
+    "type=bind,src=/data/chiprogrambench/work/cv32-opus-oracle-20261115/Task/environment/reference/model-source,dst=/src,readonly",
+    "--mount",
+    "type=bind,src=/data/chiprogrambench/work/cv32-opus-oracle-20261115/reference-build,dst=/out",
+    "127.0.0.1:5000/chiprogrambench/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
+    "python3",
+    "-B",
+    "/out/worker.py"
+  ],
+  "image": "127.0.0.1:5000/chiprogrambench/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
+  "inputs": [
+    {
+      "path": "/src/chip.v",
+      "sha256_after": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370",
+      "sha256_before": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370"
+    },
+    {
+      "path": "/src/core.v",
+      "sha256_after": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78",
+      "sha256_before": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78"
+    },
+    {
+      "path": "/opt/chip/netlist_private/models/cells.v",
+      "sha256_after": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_before": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    {
+      "path": "/src/tb_gen.v",
+      "sha256_after": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23",
+      "sha256_before": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23"
+    }
+  ],
+  "model": {
+    "host_path": "/data/chiprogrambench/work/cv32-opus-oracle-20261115/Task/environment/reference/circuit_reference/model.vvp",
+    "path": "/out/model.vvp",
+    "sha256": "381addd133f0df246cd95f944a8570d7b7b42201408a767073c46aeeb19c5a78"
+  },
+  "stderr": "",
+  "stdout": "",
+  "tools": [
+    {
+      "path": "/opt/ppa-cad/bin/iverilog",
+      "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+    },
+    {
+      "path": "/opt/ppa-cad/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    }
+  ],
+  "top": "cp_netlist_events"
+}

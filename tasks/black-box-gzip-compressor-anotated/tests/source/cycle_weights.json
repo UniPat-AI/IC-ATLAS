@@ -1,0 +1,1421 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "a8000fe9109d33dea230b660d35aa03bb71beed5063abcac3c3ee910ec31336f",
+      "cycles": 398,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a8000fe9109d33dea230b660d35aa03bb71beed5063abcac3c3ee910ec31336f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/align_0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "align_0"
+    },
+    {
+      "canonical_stimulus_sha256": "f0537118e5e2defab3f6f690525431c0b19c5c3adb5b361c8e11fb7638fa5147",
+      "cycles": 392,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f0537118e5e2defab3f6f690525431c0b19c5c3adb5b361c8e11fb7638fa5147",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/align_1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "align_1"
+    },
+    {
+      "canonical_stimulus_sha256": "1199c847d936d1344b278571e44f6afc9cdd817d15c2ad129369d7cfe230c8c5",
+      "cycles": 393,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1199c847d936d1344b278571e44f6afc9cdd817d15c2ad129369d7cfe230c8c5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/align_2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "align_2"
+    },
+    {
+      "canonical_stimulus_sha256": "605b42b67687a5684ad8a5e306189c63ae175878ba5d027956848ff441b1611c",
+      "cycles": 402,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "605b42b67687a5684ad8a5e306189c63ae175878ba5d027956848ff441b1611c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/align_3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "align_3"
+    },
+    {
+      "canonical_stimulus_sha256": "f283d894523919fab5b8f8aa29fa0962621d55a7998f35167b8a0f4c3c2a2149",
+      "cycles": 3040,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f283d894523919fab5b8f8aa29fa0962621d55a7998f35167b8a0f4c3c2a2149",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/alphabet3_2k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "alphabet3_2k"
+    },
+    {
+      "canonical_stimulus_sha256": "d78eec7f2be2663eb2c42c0fba03bb2ad8adb849a3a726338cbe60b39eabb64b",
+      "cycles": 24619,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d78eec7f2be2663eb2c42c0fba03bb2ad8adb849a3a726338cbe60b39eabb64b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_16383/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_16383"
+    },
+    {
+      "canonical_stimulus_sha256": "49ad9b8d62445c393a557ff8228043660556fe87f5a5f61ec7988f6242a496a9",
+      "cycles": 25335,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "49ad9b8d62445c393a557ff8228043660556fe87f5a5f61ec7988f6242a496a9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_16384/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_16384"
+    },
+    {
+      "canonical_stimulus_sha256": "68538e01fb50b9cae8c681969d2986aa9ef137b212b972eb9893ff438947e17d",
+      "cycles": 28857,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "68538e01fb50b9cae8c681969d2986aa9ef137b212b972eb9893ff438947e17d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_16384_plus_40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_16384_plus_40"
+    },
+    {
+      "canonical_stimulus_sha256": "347111180fb8a590f1f507a132a492e95714a37752717e2273e82fb84614c4a5",
+      "cycles": 25003,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "347111180fb8a590f1f507a132a492e95714a37752717e2273e82fb84614c4a5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_16385/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_16385"
+    },
+    {
+      "canonical_stimulus_sha256": "79e5edcf331ba81e74aa4160661d6c617eff2c2154afddbcdaeb2955a51c67d0",
+      "cycles": 28849,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "79e5edcf331ba81e74aa4160661d6c617eff2c2154afddbcdaeb2955a51c67d0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_boundary_match/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_boundary_match"
+    },
+    {
+      "canonical_stimulus_sha256": "e8a6294e2b72daf3cd1e3dc22009ceef9c5c8567a1d07dcdb8f91606c6d42ea7",
+      "cycles": 28862,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e8a6294e2b72daf3cd1e3dc22009ceef9c5c8567a1d07dcdb8f91606c6d42ea7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_then_short_packet/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_then_short_packet"
+    },
+    {
+      "canonical_stimulus_sha256": "4c42c484f49c02d954259b7ffc8a9ba02feb4c3a207c6bf53b35d0b0e55d4d09",
+      "cycles": 43187,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4c42c484f49c02d954259b7ffc8a9ba02feb4c3a207c6bf53b35d0b0e55d4d09",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/block_two_dynamic/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "block_two_dynamic"
+    },
+    {
+      "canonical_stimulus_sha256": "118e26b099ecfe2092992e8a54d08ec006171b29e38f798d73d1c906ba155376",
+      "cycles": 16540,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "118e26b099ecfe2092992e8a54d08ec006171b29e38f798d73d1c906ba155376",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/both_sides_random/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "both_sides_random"
+    },
+    {
+      "canonical_stimulus_sha256": "1381b526ba2d57047b2c947384eab0927a86f42845ef886eb7519079091c5dc5",
+      "cycles": 1177,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1381b526ba2d57047b2c947384eab0927a86f42845ef886eb7519079091c5dc5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/const_ff_1k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "const_ff_1k"
+    },
+    {
+      "canonical_stimulus_sha256": "334bff5780ab59ff1b26d1eae400d160fac4fe37d6cc40cfd534848c3f2c9a29",
+      "cycles": 23228,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "334bff5780ab59ff1b26d1eae400d160fac4fe37d6cc40cfd534848c3f2c9a29",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_all_codes_16k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_all_codes_16k"
+    },
+    {
+      "canonical_stimulus_sha256": "d2d242a0682b6ce95e206cb586a8b6883a2e0f04696305b45b27f0db0eb6ee8b",
+      "cycles": 15296,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d2d242a0682b6ce95e206cb586a8b6883a2e0f04696305b45b27f0db0eb6ee8b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_alphabet2_8k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_alphabet2_8k"
+    },
+    {
+      "canonical_stimulus_sha256": "3ea8dabcffd3d26d5e9cd50e65a9ac033253f5048a9e5dc8243e2fa4bd8c39af",
+      "cycles": 15844,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3ea8dabcffd3d26d5e9cd50e65a9ac033253f5048a9e5dc8243e2fa4bd8c39af",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_alphabet4_8k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_alphabet4_8k"
+    },
+    {
+      "canonical_stimulus_sha256": "1511f69c0eee7c4a419f871ae61550f4820cc419ebd9931d38ed091385174f51",
+      "cycles": 28596,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1511f69c0eee7c4a419f871ae61550f4820cc419ebd9931d38ed091385174f51",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_deep_literal_tree/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_deep_literal_tree"
+    },
+    {
+      "canonical_stimulus_sha256": "83bc61858da65b22ff28992cb3409b34a43bc8c8049bc75b019ea1e6269107df",
+      "cycles": 16705,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "83bc61858da65b22ff28992cb3409b34a43bc8c8049bc75b019ea1e6269107df",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_dist_skew/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_dist_skew"
+    },
+    {
+      "canonical_stimulus_sha256": "7555fbb026483f36a9df41854aca5bf48989af0d3808f8d9a8ff50bb09d9a9ed",
+      "cycles": 14697,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7555fbb026483f36a9df41854aca5bf48989af0d3808f8d9a8ff50bb09d9a9ed",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_highlit_range/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_highlit_range"
+    },
+    {
+      "canonical_stimulus_sha256": "872ae7a48f966a32de1cd26ed1406c11706a09012af8f4905054e96fbc1b84f6",
+      "cycles": 14703,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "872ae7a48f966a32de1cd26ed1406c11706a09012af8f4905054e96fbc1b84f6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_lowlit_range/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_lowlit_range"
+    },
+    {
+      "canonical_stimulus_sha256": "c8f65f13a601650ec281f088ce55e48189912870b3da0c0d3145d8ff696c4736",
+      "cycles": 21138,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c8f65f13a601650ec281f088ce55e48189912870b3da0c0d3145d8ff696c4736",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_maxlen_runs/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_maxlen_runs"
+    },
+    {
+      "canonical_stimulus_sha256": "4168f9d17b1132f63938cfc927b338ada0329c600d235303e7fd2c65f038fa4f",
+      "cycles": 19453,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4168f9d17b1132f63938cfc927b338ada0329c600d235303e7fd2c65f038fa4f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_mixed_12k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_mixed_12k"
+    },
+    {
+      "canonical_stimulus_sha256": "72401dc56591a1718881a694177fae54726e1b2d6643777dc23aab1529469383",
+      "cycles": 11156,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "72401dc56591a1718881a694177fae54726e1b2d6643777dc23aab1529469383",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_no_match/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_no_match"
+    },
+    {
+      "canonical_stimulus_sha256": "1d91e13eba7549cdef9c39ec4985cd4cd7a521a833e5eeb492c1704f45bd3773",
+      "cycles": 14027,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1d91e13eba7549cdef9c39ec4985cd4cd7a521a833e5eeb492c1704f45bd3773",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_one_distance/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_one_distance"
+    },
+    {
+      "canonical_stimulus_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+      "cycles": 13257,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_rand_6k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_rand_6k"
+    },
+    {
+      "canonical_stimulus_sha256": "6f8412e8aa224c5f2656b7dbd1eb42ab0763ca1413825c8ef7b766fb2a6a6839",
+      "cycles": 14428,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6f8412e8aa224c5f2656b7dbd1eb42ab0763ca1413825c8ef7b766fb2a6a6839",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_skew_lit_wide/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_skew_lit_wide"
+    },
+    {
+      "canonical_stimulus_sha256": "b5d106f8cde9ccfc2df7e06ccb71c381a81e424951e4c963394b241cba8f2507",
+      "cycles": 23559,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b5d106f8cde9ccfc2df7e06ccb71c381a81e424951e4c963394b241cba8f2507",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/dyn_text_14k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dyn_text_14k"
+    },
+    {
+      "canonical_stimulus_sha256": "32de5ac9db1ca0106568a8fbd660af33eaef07d3ac3127b6267c562f91121972",
+      "cycles": 28705,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "32de5ac9db1ca0106568a8fbd660af33eaef07d3ac3127b6267c562f91121972",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/far_distance_16000_len258/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "far_distance_16000_len258"
+    },
+    {
+      "canonical_stimulus_sha256": "a00dff46fe99302959eb71e4fca54849b31781e531cadf9e32c3a83c909915a9",
+      "cycles": 28833,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a00dff46fe99302959eb71e4fca54849b31781e531cadf9e32c3a83c909915a9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/far_distance_16380/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "far_distance_16380"
+    },
+    {
+      "canonical_stimulus_sha256": "1b478725e2538dcf839e2cd6b12df10d6acc0e448f3905da3f59a4d09383b590",
+      "cycles": 17739,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1b478725e2538dcf839e2cd6b12df10d6acc0e448f3905da3f59a4d09383b590",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/far_distance_8193/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "far_distance_8193"
+    },
+    {
+      "canonical_stimulus_sha256": "1b136aea19699382e49ab28cc62d6fab410409c11356c5be704a4eabe0fc3ccd",
+      "cycles": 3919,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1b136aea19699382e49ab28cc62d6fab410409c11356c5be704a4eabe0fc3ccd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/hash_collisions/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hash_collisions"
+    },
+    {
+      "canonical_stimulus_sha256": "ef0d8d6603d4d5757447c7298088e1b31e7154867560094df703623036bacbb9",
+      "cycles": 3289,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ef0d8d6603d4d5757447c7298088e1b31e7154867560094df703623036bacbb9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/idle_data_noise/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "idle_data_noise"
+    },
+    {
+      "canonical_stimulus_sha256": "572a43cc81e8b0d5bb255bf82ad8a5df098969fac0f44bf5f9bdffdac4b935f9",
+      "cycles": 218,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "572a43cc81e8b0d5bb255bf82ad8a5df098969fac0f44bf5f9bdffdac4b935f9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/len32_min/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "len32_min"
+    },
+    {
+      "canonical_stimulus_sha256": "351d37313988b6ce600cde9828b7f27cfef30c4e35243553970d99696b68f015",
+      "cycles": 205,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "351d37313988b6ce600cde9828b7f27cfef30c4e35243553970d99696b68f015",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/len32_zeros/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "len32_zeros"
+    },
+    {
+      "canonical_stimulus_sha256": "f83577d277fc69e3573facdf07e708b5bb40780d87de51b9b15395610fab8e80",
+      "cycles": 220,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f83577d277fc69e3573facdf07e708b5bb40780d87de51b9b15395610fab8e80",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/len33/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "len33"
+    },
+    {
+      "canonical_stimulus_sha256": "5d442c8b9df0b74e05accf362e3cd2414239868b118e0d6b2afdd09260a74c43",
+      "cycles": 422,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5d442c8b9df0b74e05accf362e3cd2414239868b118e0d6b2afdd09260a74c43",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/match_at_stream_end/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "match_at_stream_end"
+    },
+    {
+      "canonical_stimulus_sha256": "5d41273f9c49ea1227bf3a58bd3ce8181d819f9516df7242caf5bab6d1c82845",
+      "cycles": 1252,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5d41273f9c49ea1227bf3a58bd3ce8181d819f9516df7242caf5bab6d1c82845",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/match_len3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "match_len3"
+    },
+    {
+      "canonical_stimulus_sha256": "6e34cc1794470299100652344ad8fd3c18e49c5abeefeace903aa70c73cc533e",
+      "cycles": 1446,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6e34cc1794470299100652344ad8fd3c18e49c5abeefeace903aa70c73cc533e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/match_len4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "match_len4"
+    },
+    {
+      "canonical_stimulus_sha256": "2154a19c0b6dcefd37e45b9fc74577874f405a4bb5384f55eda0fe21ed76035e",
+      "cycles": 422,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2154a19c0b6dcefd37e45b9fc74577874f405a4bb5384f55eda0fe21ed76035e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/match_then_literal_end/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "match_then_literal_end"
+    },
+    {
+      "canonical_stimulus_sha256": "133b7647e41c6d4578722205f25938a0899a96a05e55e6fb6ec0c383ca19e757",
+      "cycles": 3737,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "133b7647e41c6d4578722205f25938a0899a96a05e55e6fb6ec0c383ca19e757",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/mixed_3k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mixed_3k"
+    },
+    {
+      "canonical_stimulus_sha256": "851adf55ee3cfaa8a665bba3ab1c3d7e6e4fe268e6a6f1bda9ceb8e91e252f59",
+      "cycles": 268,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "851adf55ee3cfaa8a665bba3ab1c3d7e6e4fe268e6a6f1bda9ceb8e91e252f59",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_burst_short/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_burst_short"
+    },
+    {
+      "canonical_stimulus_sha256": "b4cd8a6dd2e373d3a816b5d832e25b86584ccca73ac24b32f4e11f825ec9b4b6",
+      "cycles": 14760,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b4cd8a6dd2e373d3a816b5d832e25b86584ccca73ac24b32f4e11f825ec9b4b6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_bursts_dyn/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_bursts_dyn"
+    },
+    {
+      "canonical_stimulus_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+      "cycles": 7091,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_half/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_half"
+    },
+    {
+      "canonical_stimulus_sha256": "9c2288261a62fc07b24ba4ec6a705a1a6d77d0f51bf61d681f108e4021922e41",
+      "cycles": 2263,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "9c2288261a62fc07b24ba4ec6a705a1a6d77d0f51bf61d681f108e4021922e41",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_late_last/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_late_last"
+    },
+    {
+      "canonical_stimulus_sha256": "cbbb4ad025268b6a09e938ab8818421f1248fee1dafb82a4f56d71db21c63d2b",
+      "cycles": 15655,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cbbb4ad025268b6a09e938ab8818421f1248fee1dafb82a4f56d71db21c63d2b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_off_fifo_full/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_off_fifo_full"
+    },
+    {
+      "canonical_stimulus_sha256": "dac0ce081853c1c413d34844609f4c33175655b7321eb61d14d2516fa06a368d",
+      "cycles": 558,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "dac0ce081853c1c413d34844609f4c33175655b7321eb61d14d2516fa06a368d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_off_first_word/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_off_first_word"
+    },
+    {
+      "canonical_stimulus_sha256": "02ce9ed43f269fef649b0ba6c82eac9ad015f0ab9d651bc9b1ad22ab3532d56e",
+      "cycles": 55208,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "02ce9ed43f269fef649b0ba6c82eac9ad015f0ab9d651bc9b1ad22ab3532d56e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_off_long_buffer/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_off_long_buffer"
+    },
+    {
+      "canonical_stimulus_sha256": "1ef5ce5846367e9d7bcb4090d7c582ac6f09ec535fa596934107bb453025bdbc",
+      "cycles": 3977,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1ef5ce5846367e9d7bcb4090d7c582ac6f09ec535fa596934107bb453025bdbc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_off_release_early/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_off_release_early"
+    },
+    {
+      "canonical_stimulus_sha256": "a3e3d50762f51990b9056772b1a7b8c99d8567147dc46b395f27b15e89f7577b",
+      "cycles": 3928,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a3e3d50762f51990b9056772b1a7b8c99d8567147dc46b395f27b15e89f7577b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_sparse/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_sparse"
+    },
+    {
+      "canonical_stimulus_sha256": "e6c17de0ada891ee24a30a4f22c0ada1d61120ddb0d6a300f337c510c041113f",
+      "cycles": 4332,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e6c17de0ada891ee24a30a4f22c0ada1d61120ddb0d6a300f337c510c041113f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/otready_toggle/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "otready_toggle"
+    },
+    {
+      "canonical_stimulus_sha256": "415048ffab870733be00f3516dc9a19fa3e43cabf18352e7543319fdd8c24641",
+      "cycles": 3682,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "415048ffab870733be00f3516dc9a19fa3e43cabf18352e7543319fdd8c24641",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period1000_3k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period1000_3k"
+    },
+    {
+      "canonical_stimulus_sha256": "b714edd6c9bb06dad0e7479fa5249b11003bbf15a49db8091e5a5085e74fc2cb",
+      "cycles": 1806,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b714edd6c9bb06dad0e7479fa5249b11003bbf15a49db8091e5a5085e74fc2cb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period255_1500/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period255_1500"
+    },
+    {
+      "canonical_stimulus_sha256": "423ca68b8227c5313191c8fed1c3abc53b4f80df542ffdb1cb74a7d6dfd0d3ae",
+      "cycles": 1806,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "423ca68b8227c5313191c8fed1c3abc53b4f80df542ffdb1cb74a7d6dfd0d3ae",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period256_1500/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period256_1500"
+    },
+    {
+      "canonical_stimulus_sha256": "d1814cc1a861eab83925bb29b5854365101e953dbfa4470bf7d396ed0642d7c7",
+      "cycles": 775,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d1814cc1a861eab83925bb29b5854365101e953dbfa4470bf7d396ed0642d7c7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period2_600/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period2_600"
+    },
+    {
+      "canonical_stimulus_sha256": "8e2d2fd55cbc8fa512b32317f4126f1d7a2f8cea53e466018e43200cfdab3b46",
+      "cycles": 777,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8e2d2fd55cbc8fa512b32317f4126f1d7a2f8cea53e466018e43200cfdab3b46",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period3_600/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period3_600"
+    },
+    {
+      "canonical_stimulus_sha256": "2641de04d8889fed499607e4f2070f151d55b8120908cfde4a376f9cec045632",
+      "cycles": 1079,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2641de04d8889fed499607e4f2070f151d55b8120908cfde4a376f9cec045632",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/period7_900/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "period7_900"
+    },
+    {
+      "canonical_stimulus_sha256": "e736e8c86c3de404e8dd01146b3d280e06fd7d0108437ac13a38e5f7761a6085",
+      "cycles": 1583,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e736e8c86c3de404e8dd01146b3d280e06fd7d0108437ac13a38e5f7761a6085",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_back_to_back3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_back_to_back3"
+    },
+    {
+      "canonical_stimulus_sha256": "4be686c73858014e543a286039f9c7c6a647f0e5f1253982dbce0ed7e3f05b42",
+      "cycles": 11266,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4be686c73858014e543a286039f9c7c6a647f0e5f1253982dbce0ed7e3f05b42",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_dyn_then_static/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_dyn_then_static"
+    },
+    {
+      "canonical_stimulus_sha256": "5b235f41c9e0fe01e5f0c4d497a7146dfdf17ced3a07a6d3014fde53516b7101",
+      "cycles": 4378,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5b235f41c9e0fe01e5f0c4d497a7146dfdf17ced3a07a6d3014fde53516b7101",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_idle_gap/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_idle_gap"
+    },
+    {
+      "canonical_stimulus_sha256": "3e44dc0f85ea4fdfe8b3dbad03517cfb7223aa5407d91ad29f5eda9c31d592a8",
+      "cycles": 604,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3e44dc0f85ea4fdfe8b3dbad03517cfb7223aa5407d91ad29f5eda9c31d592a8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_len1_runs/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_len1_runs"
+    },
+    {
+      "canonical_stimulus_sha256": "9bb36e026c670361c09932ec744a94b0f76c191c41960fbf557186a472ed5630",
+      "cycles": 2378,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "9bb36e026c670361c09932ec744a94b0f76c191c41960fbf557186a472ed5630",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_many_small/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_many_small"
+    },
+    {
+      "canonical_stimulus_sha256": "6273b08ec27d6a55f8fb1ee8ed2dd72fca38c1c79a22ac16359376b4dd014ba2",
+      "cycles": 11085,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6273b08ec27d6a55f8fb1ee8ed2dd72fca38c1c79a22ac16359376b4dd014ba2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_short_between_dynamic/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_short_between_dynamic"
+    },
+    {
+      "canonical_stimulus_sha256": "675515cd48a92d950db6891ce00909dff76774ab5206780a9c39df3072d4fc7d",
+      "cycles": 11756,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "675515cd48a92d950db6891ce00909dff76774ab5206780a9c39df3072d4fc7d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_static_then_dyn/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_static_then_dyn"
+    },
+    {
+      "canonical_stimulus_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+      "cycles": 19996,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/pk_two_dynamic/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pk_two_dynamic"
+    },
+    {
+      "canonical_stimulus_sha256": "2b7ecab3e3fc4ea9b97b898cc63a7ac89c0a21e87f64b2f7f006caa6a37ba892",
+      "cycles": 1842,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2b7ecab3e3fc4ea9b97b898cc63a7ac89c0a21e87f64b2f7f006caa6a37ba892",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/ramp_bytes/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "ramp_bytes"
+    },
+    {
+      "canonical_stimulus_sha256": "f546ab810f0a157cc902f455b74ab81b55dfc2b9ea5d78bc13e48ff31412a4d3",
+      "cycles": 1670,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f546ab810f0a157cc902f455b74ab81b55dfc2b9ea5d78bc13e48ff31412a4d3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/rand_1k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "rand_1k"
+    },
+    {
+      "canonical_stimulus_sha256": "088a637364524819d671e83037e1dbec93106bf075a59a68198f9db98fc90201",
+      "cycles": 2014,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "088a637364524819d671e83037e1dbec93106bf075a59a68198f9db98fc90201",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_after_complete/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_after_complete"
+    },
+    {
+      "canonical_stimulus_sha256": "17ee59deff67e074fd8f8e9aa56dcb7cde9e7cdc9b296bdfe6354e6790300682",
+      "cycles": 2583,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "17ee59deff67e074fd8f8e9aa56dcb7cde9e7cdc9b296bdfe6354e6790300682",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_between_packets/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_between_packets"
+    },
+    {
+      "canonical_stimulus_sha256": "07163e1d8ad266f8957ada3f4a4f98872a2cd74e7cfc321c26111e1ec0706b8e",
+      "cycles": 3577,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "07163e1d8ad266f8957ada3f4a4f98872a2cd74e7cfc321c26111e1ec0706b8e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_during_output/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_during_output"
+    },
+    {
+      "canonical_stimulus_sha256": "b4bd699709f3e91b56ee50aa37b57784c179e4bc889a052cd84164e8f0f82f3f",
+      "cycles": 18742,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b4bd699709f3e91b56ee50aa37b57784c179e4bc889a052cd84164e8f0f82f3f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_during_second_block/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_during_second_block"
+    },
+    {
+      "canonical_stimulus_sha256": "f8fe521673ca9421290b64a38393684e7145a4a884d798ca699cff37822be8a1",
+      "cycles": 11757,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f8fe521673ca9421290b64a38393684e7145a4a884d798ca699cff37822be8a1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_during_tree/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_during_tree"
+    },
+    {
+      "canonical_stimulus_sha256": "6e8d4065936e0c5b6615dd5909225b6ebc8c35a2f6ffd999bcc1a7534aad4fc2",
+      "cycles": 1198,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6e8d4065936e0c5b6615dd5909225b6ebc8c35a2f6ffd999bcc1a7534aad4fc2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_long/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_long"
+    },
+    {
+      "canonical_stimulus_sha256": "174c06570ee6f2dbc210e5b4f8d38d2142bb30b02e1ef5827171eeb1c283e38f",
+      "cycles": 5619,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "174c06570ee6f2dbc210e5b4f8d38d2142bb30b02e1ef5827171eeb1c283e38f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_mid_dyn_input/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_mid_dyn_input"
+    },
+    {
+      "canonical_stimulus_sha256": "dc656941d7f4265fb403bdc0d2aaf2fcc101b8e38f9b0d6b51f16ce7f507fb36",
+      "cycles": 1424,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "dc656941d7f4265fb403bdc0d2aaf2fcc101b8e38f9b0d6b51f16ce7f507fb36",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_mid_input/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_mid_input"
+    },
+    {
+      "canonical_stimulus_sha256": "bb2c9c41cc63c1ab4006620616a7f2102b401ff226dd9c1dd9ec3100a7fa178b",
+      "cycles": 1996,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bb2c9c41cc63c1ab4006620616a7f2102b401ff226dd9c1dd9ec3100a7fa178b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_one_cycle/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_one_cycle"
+    },
+    {
+      "canonical_stimulus_sha256": "d043d76891daac5c0203df6d5fd61b65dfd48738f5e9fc4b7aa2e9b98a45555a",
+      "cycles": 5824,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d043d76891daac5c0203df6d5fd61b65dfd48738f5e9fc4b7aa2e9b98a45555a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_same_data_again/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_same_data_again"
+    },
+    {
+      "canonical_stimulus_sha256": "e45a67c65e1b0de9f8c24a3e9a0e41e027e2ea6a1fa95854f8de512e81099adf",
+      "cycles": 1298,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e45a67c65e1b0de9f8c24a3e9a0e41e027e2ea6a1fa95854f8de512e81099adf",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_short_initial/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_short_initial"
+    },
+    {
+      "canonical_stimulus_sha256": "2ea6e782830144eeabc1055d3735151580f3d66f176a43cde31cb76e75fb4ce7",
+      "cycles": 6169,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2ea6e782830144eeabc1055d3735151580f3d66f176a43cde31cb76e75fb4ce7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/reset_stalled_output/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "reset_stalled_output"
+    },
+    {
+      "canonical_stimulus_sha256": "2266f26c67334a3e74950a8bd7a6b28f7e4e41237e0d38cc712f632d7c633bf7",
+      "cycles": 243,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2266f26c67334a3e74950a8bd7a6b28f7e4e41237e0d38cc712f632d7c633bf7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len1"
+    },
+    {
+      "canonical_stimulus_sha256": "c4301252b31c8b78ddc5046a3578b97a5694922c593406d0bd7935091b48f676",
+      "cycles": 246,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c4301252b31c8b78ddc5046a3578b97a5694922c593406d0bd7935091b48f676",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len16/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len16"
+    },
+    {
+      "canonical_stimulus_sha256": "fd01b1e1485910af17588038cf6e4ce33ff5422928100075993977b9a59a0141",
+      "cycles": 244,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fd01b1e1485910af17588038cf6e4ce33ff5422928100075993977b9a59a0141",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len2"
+    },
+    {
+      "canonical_stimulus_sha256": "52e2326b2735cad06b65c340cff4d7a96cdbf56781664eff482d0282bfd99fdf",
+      "cycles": 254,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "52e2326b2735cad06b65c340cff4d7a96cdbf56781664eff482d0282bfd99fdf",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len24/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len24"
+    },
+    {
+      "canonical_stimulus_sha256": "cd97b360f7c33b5e0949f1003fd7550cc1242633c7c293686f23da0a51b6a4b1",
+      "cycles": 245,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cd97b360f7c33b5e0949f1003fd7550cc1242633c7c293686f23da0a51b6a4b1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len3"
+    },
+    {
+      "canonical_stimulus_sha256": "83fbf098e4e6778473ed87d770c84db3b870aef62becfce0a927b7df40dfa488",
+      "cycles": 260,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "83fbf098e4e6778473ed87d770c84db3b870aef62becfce0a927b7df40dfa488",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len30/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len30"
+    },
+    {
+      "canonical_stimulus_sha256": "7918102ef50dba0959576ca080e554f5dc15236f27bf9bd719268a3502736a26",
+      "cycles": 261,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7918102ef50dba0959576ca080e554f5dc15236f27bf9bd719268a3502736a26",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len31/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len31"
+    },
+    {
+      "canonical_stimulus_sha256": "c0088cf14631da51deb71906f1b191cf6110e42fb0f77e8804b47fc701a3e348",
+      "cycles": 246,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c0088cf14631da51deb71906f1b191cf6110e42fb0f77e8804b47fc701a3e348",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len4"
+    },
+    {
+      "canonical_stimulus_sha256": "e57f33ca5b154cf014efb1c2bc48f6a5fea4408e91ce6ec5e456b6c0e0e9ecaa",
+      "cycles": 247,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e57f33ca5b154cf014efb1c2bc48f6a5fea4408e91ce6ec5e456b6c0e0e9ecaa",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len5/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len5"
+    },
+    {
+      "canonical_stimulus_sha256": "cdea7638d94a920f97a6efb7bfad85046885a7f256b20680bb84e12d17b88b25",
+      "cycles": 248,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cdea7638d94a920f97a6efb7bfad85046885a7f256b20680bb84e12d17b88b25",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len6/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len6"
+    },
+    {
+      "canonical_stimulus_sha256": "d9aac7bca8ad11e92099682004c3bcf248335e42a27b8f347cca5378dcbcc4dc",
+      "cycles": 249,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d9aac7bca8ad11e92099682004c3bcf248335e42a27b8f347cca5378dcbcc4dc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len7/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len7"
+    },
+    {
+      "canonical_stimulus_sha256": "fe3345ffb86b667962387f68c9cbb0f92cf2db52896ced4d648f6d187a38b91e",
+      "cycles": 238,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fe3345ffb86b667962387f68c9cbb0f92cf2db52896ced4d648f6d187a38b91e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len8/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len8"
+    },
+    {
+      "canonical_stimulus_sha256": "a91b3bdba1adb2115191c72279c8c0088885e91592248f90c17f672bf4b447bc",
+      "cycles": 239,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a91b3bdba1adb2115191c72279c8c0088885e91592248f90c17f672bf4b447bc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_len9/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_len9"
+    },
+    {
+      "canonical_stimulus_sha256": "fa7ad1a83532261aba960197dcb6fcc212b0f2341cb409c4f9eca98f8e7601c4",
+      "cycles": 376,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fa7ad1a83532261aba960197dcb6fcc212b0f2341cb409c4f9eca98f8e7601c4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/short_mix_train/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "short_mix_train"
+    },
+    {
+      "canonical_stimulus_sha256": "16f124b74938160f8a567c508833d67c2ff5b47be8f2d2b44bc9a7896a709c07",
+      "cycles": 4509,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "16f124b74938160f8a567c508833d67c2ff5b47be8f2d2b44bc9a7896a709c07",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/stale_hash_later_pos/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "stale_hash_later_pos"
+    },
+    {
+      "canonical_stimulus_sha256": "75bad7c5f1a700a8d3ae06ca5b028b63b8143d2e90ba2a82883c89361dd461ec",
+      "cycles": 3054,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "75bad7c5f1a700a8d3ae06ca5b028b63b8143d2e90ba2a82883c89361dd461ec",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/stale_hash_two_streams/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "stale_hash_two_streams"
+    },
+    {
+      "canonical_stimulus_sha256": "032befab66de568a3f3cf8ceeac8391662328c0beed45269d6c7f7e8dd05c83f",
+      "cycles": 2941,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "032befab66de568a3f3cf8ceeac8391662328c0beed45269d6c7f7e8dd05c83f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/text_2k/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "text_2k"
+    },
+    {
+      "canonical_stimulus_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+      "cycles": 10403,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/threshold_dynamic_4097/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "threshold_dynamic_4097"
+    },
+    {
+      "canonical_stimulus_sha256": "a269e9042c107bf7e13278248d958dba64395fb4fb4f41aecc4358bb68bdf07c",
+      "cycles": 6314,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a269e9042c107bf7e13278248d958dba64395fb4fb4f41aecc4358bb68bdf07c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/threshold_fixed_4096/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "threshold_fixed_4096"
+    },
+    {
+      "canonical_stimulus_sha256": "a251bae20a4db3c048d155c39e83c237324bd74b7543775f5a884c96581a6a75",
+      "cycles": 14403,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a251bae20a4db3c048d155c39e83c237324bd74b7543775f5a884c96581a6a75",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_bursts/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_bursts"
+    },
+    {
+      "canonical_stimulus_sha256": "4623280062cf3ee9ebc284fc732eb573454074e33f0183e02fb7199a60fa78a7",
+      "cycles": 940,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4623280062cf3ee9ebc284fc732eb573454074e33f0183e02fb7199a60fa78a7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_gap_before_last/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_gap_before_last"
+    },
+    {
+      "canonical_stimulus_sha256": "c28ef84f00c6a579065bd6b38890b15a14e5d1ab2a408fd476127019ba9917e1",
+      "cycles": 20879,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c28ef84f00c6a579065bd6b38890b15a14e5d1ab2a408fd476127019ba9917e1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_gaps_dyn/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_gaps_dyn"
+    },
+    {
+      "canonical_stimulus_sha256": "baf23710928512ef950d512f88f87046ff927dc777b7cef5c1183cf580184795",
+      "cycles": 7371,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "baf23710928512ef950d512f88f87046ff927dc777b7cef5c1183cf580184795",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_half/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_half"
+    },
+    {
+      "canonical_stimulus_sha256": "e4c5a817230125953e57d75aaa8efcf0c728019e341ade4d53732910915a5ea3",
+      "cycles": 2174,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e4c5a817230125953e57d75aaa8efcf0c728019e341ade4d53732910915a5ea3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_long_gap_mid_match/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_long_gap_mid_match"
+    },
+    {
+      "canonical_stimulus_sha256": "7b729d0e80576321654b72175adb146dfed074ecc7fbe4a26a61ee410f2716e0",
+      "cycles": 8271,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7b729d0e80576321654b72175adb146dfed074ecc7fbe4a26a61ee410f2716e0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/tvalid_sparse/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "tvalid_sparse"
+    },
+    {
+      "canonical_stimulus_sha256": "50e299915f91f9cb06d15a8232284c91847bf59e90cf768a219a00f7b72a6421",
+      "cycles": 431,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "50e299915f91f9cb06d15a8232284c91847bf59e90cf768a219a00f7b72a6421",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/zeros_259/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zeros_259"
+    },
+    {
+      "canonical_stimulus_sha256": "6fcc77b1ed558785166b18f2f2b5db317db3cb1ee52a1036cc2a1f41c1ae5e56",
+      "cycles": 436,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6fcc77b1ed558785166b18f2f2b5db317db3cb1ee52a1036cc2a1f41c1ae5e56",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/zeros_262/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zeros_262"
+    },
+    {
+      "canonical_stimulus_sha256": "b46b892781a0f51ff8458f85859e4e6d76137aaa0b76cddde87e1ffb7ac6f4c1",
+      "cycles": 474,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b46b892781a0f51ff8458f85859e4e6d76137aaa0b76cddde87e1ffb7ac6f4c1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/zeros_300/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zeros_300"
+    },
+    {
+      "canonical_stimulus_sha256": "62698f771344fe49ceb5f2b8f10e6cf5f1a7f22baa2b6fd02642cd79e71068e8",
+      "cycles": 695,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "62698f771344fe49ceb5f2b8f10e6cf5f1a7f22baa2b6fd02642cd79e71068e8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/hidden/cases/zeros_520/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zeros_520"
+    }
+  ],
+  "format": "chip-cycle-weighted-functional-v1",
+  "functional_weight": 0.5,
+  "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
+  "optimization_requires": "every_case_passed",
+  "optimization_weight": 0.5,
+  "source_entry_sha256": "67b4a60e82455169e8b117c267a5adccb8d2800dc9a5332b1ce8b5d35d5c45d1",
+  "source_registry": {
+    "path": "/data/chiprogrambench/tasks/anonymous-v2/gzip_compressor/tests/runtime/functional_registry/functional-workload-evidence.json",
+    "sha256": "d1ca4b130da9cc1dcec303b8eeb414ce41d9a8364f80fe9b131119f12e4459f4"
+  },
+  "task": "gzip_compressor",
+  "total_cycles": 897163,
+  "zero_edge_rule": "A nonempty subcycle/reset-only case occupies one minimum test cycle."
+}

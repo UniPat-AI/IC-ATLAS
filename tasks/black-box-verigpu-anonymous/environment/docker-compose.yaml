@@ -30,8 +30,8 @@ services:
       timeout: 30s
       retries: 10
       start_period: 10s
-    image: ic-atlas-local/verigpu-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null
   reference-scratch: null

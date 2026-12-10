@@ -1,0 +1,54 @@
+{
+  "alignment": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/alignment.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "execution": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/case-execution.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "format": "chip-direct-netlist-event-power-case-v1",
+  "functional_case_id": "continuous_workloads_00",
+  "input_provenance": {
+    "comparator": {
+      "path": "/opt/circuit_verifier/binary_trace.py",
+      "sha256": "5c31e4ecf413683f55dda7146ce6d81c54b213e0ee4de9d0da50e3f18008ee86"
+    },
+    "dependency_sha256": {
+      "iverilog_binary_sim.py": "b047e80d54b94c4b782efcd7368716996f34785a92ade554a93a93a12d35a08d"
+    },
+    "event_alignment": {
+      "path": "/opt/chip/netlist_private/event_runtime/recorded_event_alignment.py",
+      "sha256": "3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906"
+    },
+    "event_runtime": {
+      "path": "/opt/chip/netlist_private/event_runtime/event_replay.py",
+      "sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab"
+    },
+    "gold": {
+      "path": "/opt/circuit_cases/traces/continuous_workloads_00.events.gz",
+      "sha256": "d9fc190d9baf76e54b71096afc4e549f73de206faa0ea320ee0cf2fa1ba70fe3"
+    },
+    "interface": {
+      "path": "/opt/circuit_private/interface.json",
+      "sha256": "f4cdcc383c0bf1f8ae6c0a8c9985275b2c7b874dae7b788c3bbb2a1a559228f9"
+    },
+    "original_case": {
+      "path": "/opt/chip/netlist_private/original-cases/continuous_workloads_00.json",
+      "sha256": "b42773f5e00775e7ad99cda060c57f0e7822412f9faa680860de50df635f5e5e"
+    }
+  },
+  "original_stimulus": {
+    "path": "/opt/chip/netlist_private/power-stimuli/continuous_workloads_00.stim",
+    "sha256": "c3ed7f9c245588a677638cf08e21aa8102aea709c8eaa4ff91b92c17bf7124ec"
+  },
+  "power_case_id": "continuous_workloads_00",
+  "replay_driver_sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab",
+  "scope": "cp_netlist_events/dut_inst",
+  "testcase_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "window_exact": {
+    "start_tick": 395000000,
+    "end_tick": 1150000000,
+    "time_unit_s": 1e-15
+  }
+}

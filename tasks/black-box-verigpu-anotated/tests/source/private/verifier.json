@@ -1,0 +1,88 @@
+{
+  "author_stage_resources": {
+    "Task_deadline_seconds": 16384,
+    "cpus": 32,
+    "memory_mib": 102400,
+    "scope": "Production headroom reservation, independent author bounded envelope not reused"
+  },
+  "canonical_configuration": {
+    "path": "/opt/circuit_private/canonical/configuration.json",
+    "sha256": "e08f47d1ccfe3129d505f0ca9e1bebc81d97d25970e4a94bf1324c5665b6eee3"
+  },
+  "canonical_runtime": {
+    "path": "/opt/circuit_private/canonical/canonical_input.py",
+    "sha256": "acc5af883f9a048a922dfd8cf0a142f56effdb3564a5e093b0a866bedfa993f8"
+  },
+  "case_parallelism": 32,
+  "case_timeout_sec": 2048,
+  "cell_model": {
+    "path": "/opt/circuit_verifier/official_cells/cells.v",
+    "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "compile_timeout_sec": 300,
+  "compiler": {
+    "path": "/opt/ppa-cad/bin/iverilog",
+    "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+  },
+  "corpus": {
+    "path": "/opt/circuit_cases/full-corpus.json",
+    "sha256": "09a8cf09aca46a72167685a533cf3ce10dc9ac35a19a79a724af504b920129ce"
+  },
+  "cycle_support": {
+    "path": "/opt/circuit_verifier/event_driver/cycle_replay.py",
+    "sha256": "904b314c07143b69afe4e4aae6d5ec733ae8190ec2b3ac78801a4be9c201ab98"
+  },
+  "event_driver": {
+    "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+    "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+  },
+  "format": "chip-external-boundary-netlist-verifier-v1",
+  "functional_binding": {
+    "path": "/opt/circuit_verifier/functional_binding.py",
+    "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+  },
+  "functional_timeout_sec": 8100,
+  "intake": {
+    "path": "/opt/circuit_verifier/engine_safe/netlist_intake.py",
+    "sha256": "c5995440ca4bc9a0613046626bfe6c4966c4c99c56bd47347e54c29a867dd03d"
+  },
+  "intake_config": {
+    "path": "/opt/circuit_private/intake-production.json",
+    "sha256": "91e8e46d6d052234029856a71b39138a652af429f062dbda253ceb0d671231dd"
+  },
+  "interface": {
+    "path": "/opt/circuit_verifier/interface.json",
+    "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+  },
+  "plugin": {
+    "path": "/opt/circuit_private/transport/named_settle.vpi",
+    "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+  },
+  "power_capture_case_ids": [
+    "alu-add-carry-chain",
+    "mul-dependent-reissue",
+    "divu-remu-dependent",
+    "float-add-mul-dependency",
+    "memory-highest-word",
+    "host-copy-last-word",
+    "launch-reset-abort-restart"
+  ],
+  "public_nohard_qualification": false,
+  "registry": {
+    "path": "/opt/circuit_private/functional-workload-evidence.json",
+    "sha256": "9a1768f884118cd45fc80288cdc31434ebdc715b82e8d4175d2694e5e88f9d05"
+  },
+  "runtime_manager": {
+    "path": "/opt/circuit_verifier/execution/bounded_runtime.py",
+    "sha256": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638"
+  },
+  "snapshot": {
+    "path": "/opt/circuit_verifier/engine_safe/safe_snapshot.py",
+    "sha256": "2ab035ff6380abe42dffe3bbc0b6ab63fa6309c1a2b7a9c4b16a7c296be8157b"
+  },
+  "snapshot_timeout_sec": 120,
+  "vvp": {
+    "path": "/opt/ppa-cad/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  }
+}

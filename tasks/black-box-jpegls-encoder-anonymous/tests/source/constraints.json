@@ -1,0 +1,100 @@
+{
+  "asynchronous_clock_groups": [],
+  "clock_transition_ns": 0.05,
+  "clocks": [
+    {
+      "name": "clk",
+      "period_ns": 10.0,
+      "port": "clk",
+      "waveform_ns": [
+        5.0,
+        10.0
+      ]
+    },
+    {
+      "name": "drive",
+      "period_ns": 10.0,
+      "port": null,
+      "waveform_ns": [
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "name": "sample",
+      "period_ns": 10.0,
+      "port": null,
+      "waveform_ns": [
+        4.0,
+        9.0
+      ]
+    }
+  ],
+  "default_io_clock": "drive",
+  "gating_policy": "propagate_characterized_cells",
+  "generated_clocks": [],
+  "input_delays": [
+    {
+      "clock": "drive",
+      "delay_ns": 0.0,
+      "ports": [
+        "rst",
+        "input4",
+        "input1",
+        "input3",
+        "input0",
+        "input2"
+      ]
+    },
+    {
+      "clock": "clk",
+      "delay_ns": 1.0,
+      "ports": [
+        "sram0_rdata",
+        "sram1_rdata"
+      ]
+    }
+  ],
+  "input_transition_ns": 0.05,
+  "output_delays": [
+    {
+      "clock": "sample",
+      "delay_ns": 0.0,
+      "ports": [
+        "output0",
+        "output1",
+        "output2"
+      ]
+    },
+    {
+      "clock": "clk",
+      "delay_ns": 0.0,
+      "ports": [
+        "sram0_we",
+        "sram0_waddr",
+        "sram0_wdata",
+        "sram0_raddr",
+        "sram1_we",
+        "sram1_waddr",
+        "sram1_wdata",
+        "sram1_raddr"
+      ]
+    }
+  ],
+  "output_load_pf": 0.01,
+  "reference_period_ns": 10.0,
+  "related_clock_pairs": [
+    [
+      "clk",
+      "drive"
+    ],
+    [
+      "clk",
+      "sample"
+    ],
+    [
+      "drive",
+      "sample"
+    ]
+  ]
+}

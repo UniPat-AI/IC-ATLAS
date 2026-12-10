@@ -11,7 +11,6 @@ collect = []
 [verifier.env]
 TRAJECTORY = "/logs/agent"
 [environment]
-docker_image = "ic-atlas-local/wb-dma-agent-anotated:20261211"
 cpus = 4
 memory_mb = 8192
 network_mode = "no-network"
@@ -24,7 +23,6 @@ interval_sec = 2.0
 timeout_sec = 180.0
 
 [verifier.environment]
-docker_image = "ic-atlas-local/wb-dma-verifier:20261211"
 cpus = 8
 memory_mb = 102400
 network_mode = "no-network"

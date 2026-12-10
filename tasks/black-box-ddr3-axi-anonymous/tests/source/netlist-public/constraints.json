@@ -1,0 +1,31 @@
+{
+  "asynchronous_clock_groups": [],
+  "capacitance_unit": "pF",
+  "clock_transition_ns": 0.05,
+  "clocks": [
+    {
+      "name": "clk",
+      "period_ns": 10,
+      "port": "clk",
+      "waveform_ns": [
+        5,
+        10
+      ]
+    }
+  ],
+  "default_input_delay_ns": 0,
+  "default_io_clock": "clk",
+  "default_output_delay_ns": 0,
+  "delay_definition": "reference_period_ns * max_over_capture_domains(max(0, 1-worst_setup_slack_ns/capture_period_ns))",
+  "delay_metric": "normalized_required_period_proxy",
+  "format": "chip-public-mechanical-ppa-workpoint-v1",
+  "gating_policy": "propagate_characterized_cells",
+  "generated_clocks": [],
+  "input_delays": [],
+  "input_transition_ns": 0.05,
+  "output_delays": [],
+  "output_load_pf": 0.01,
+  "reference_period_ns": 10,
+  "time_unit": "ns",
+  "wire_parasitics": "zero"
+}

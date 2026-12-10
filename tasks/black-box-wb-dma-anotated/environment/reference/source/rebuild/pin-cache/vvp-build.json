@@ -1,0 +1,31 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-s",
+    "oracle_tb",
+    "-o",
+    "native.vvp",
+    "-I/opt/oracle",
+    "/opt/oracle/model.v",
+    "/opt/oracle/cells.v",
+    "harness.v"
+   ],
+   "cwd": "/scratch/native-reference-build",
+   "output": "/scratch/native-reference-build/native.vvp",
+   "inputs": {
+    "/opt/oracle/model.v": "e33eb45adfceae1f4238b55f4d8ee3c4f050589adee468026e2ad1710d57cca2",
+    "/opt/oracle/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/scratch/native-reference-build/harness.v": "aacba2c100a53212c6d34703e2cd0617cac215dcea1dc228bd94520ff8a812f0"
+   },
+   "label_base": {
+    "heap": "55557409ecb0",
+    "mmap": "7fa8d11f77f8"
+   },
+   "sha256": "11f22f072e87600c33900f49ca20a09a8dafad860212e7574673f9304ef996b4"
+  }
+ ]
+}

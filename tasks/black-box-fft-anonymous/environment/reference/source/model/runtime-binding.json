@@ -1,0 +1,143 @@
+{
+  "cache_provenance": "Reference chip = the intake-rendered oracle core (functional_netlist_sha256, the graded graph) + three sram_dp instances, compiled with the verifier Icarus profile and official flags -g2012 -DTETRAMAX -gno-specify.",
+  "chip_netlist_sha256": "a7471232b9d570c90c645ace52f4dd8f9ca2da2ba6ecdee332b24bf4032ec717",
+  "compile_argv": [
+    "/opt/cad/bin/iverilog",
+    "-B",
+    "t/runtime/icarus-target-profile",
+    "-g2012",
+    "-DTETRAMAX",
+    "-gno-specify",
+    "-s",
+    "tb",
+    "-o",
+    "/opt/oracle/model/functional.vvp",
+    "/opt/oracle/model/dut.v",
+    "/opt/oracle/model/chip.v",
+    "/opt/oracle/model/sram_dp.v",
+    "/opt/oracle/model/cells.v",
+    "/opt/oracle/model/chip_replay.sv"
+  ],
+  "compile_receipt_sha256": "27e544d8490690b1d501b2965e5e3a9d17ae861af9c6f93224cceaab45770c1e",
+  "configuration": {
+    "BITREV": 0,
+    "COEFW": 18,
+    "DATAW": 16,
+    "HINT": 64,
+    "NPOINTS": 1024
+  },
+  "driver_sha256": "f258f48b0b9d7b59e61555d20439113351404e9fd9e493c914fa2732e2be252a",
+  "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "fixed_gold_release_sha256": "d635ea03a7dbc8d93b4b5e4c7aa5aad0dfae3217d285a136c873f655e8464bfd",
+  "format": "chip-fixed-gate-runtime-v1",
+  "functional_netlist_sha256": "45c2c98b682f4eb225f30e2c0360d5d88210bd554cbb37caa5760fe28d5895af",
+  "hardware_graph_sha256": "030d503a60c2660f4a3cb5edf95649131fa324eb215b711e1ef774d755c1becb",
+  "initial_state_sha256": "8c8ff170275f6da9842aa013d14e4e36afd3df2f4f9c4a4ea9bf6f67add047ff",
+  "initial_state_transport": "Unspecified standard-cell storage and SRAM contents (INIT_ZERO=0); no initialization parameters or declaration initializers. Only actual input/clock/reset operations establish state.",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "model": {
+    "path": "/opt/oracle/model/functional.vvp",
+    "sha256": "789af8a24d6cdf5b666f8a64379860c9fb329d821caa4d7f1d281a4431853cd1"
+  },
+  "oracle_submission_sha256": "45c2c98b682f4eb225f30e2c0360d5d88210bd554cbb37caa5760fe28d5895af",
+  "output_qualification_rule": "chip-sram-request-enable-and-v1-valid-qualified-fields-v1",
+  "output_qualification_rule_sha256": "7e97ebf45b68a7aac21f7d45c3ff8eebc0ddff62a3c18d75e8ad1beaf40ed7db",
+  "runtime": {
+    "path": "/opt/cad/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  },
+  "sample_protocol": {
+    "clock_high": 5,
+    "clock_low": 10,
+    "low_drive": 0,
+    "precision": "ps",
+    "row_period": 10,
+    "sample_first": 4,
+    "sample_second": 9,
+    "sram_rdata": "produced by the chip SRAM instances at the rising edge; reported at both samples",
+    "unit": "ns"
+  },
+  "sram_model_sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62",
+  "support_files": [
+    {
+      "path": "/opt/cad/lib/ivl/system.vpi",
+      "sha256": "d0ba0e20b6e8a27219a04d31aeba209c79112b969e86c8742834945c6a9727f9"
+    },
+    {
+      "path": "/opt/cad/lib/ivl/v2005_math.vpi",
+      "sha256": "07d7a4bd4d1ecadea546ff66770f67413c06fe316410954b1b7d1325f287734a"
+    },
+    {
+      "path": "/opt/cad/lib/ivl/v2009.vpi",
+      "sha256": "064e389292d23a96ab4dd690a1d12ef8c8102604c86444a3630a61d19f7fe114"
+    },
+    {
+      "path": "/opt/cad/lib/ivl/va_math.vpi",
+      "sha256": "98fe6a77e7f9be9c44be267af0ea1b9895be0c07d363269546c72d439cc102c0"
+    },
+    {
+      "path": "/opt/cad/lib/ivl/vhdl_sys.vpi",
+      "sha256": "797dac47997ff022a0afcb946474b154d00fc787970d874013b84e7c22aa0d39"
+    },
+    {
+      "path": "/opt/cad/lib/ivl/vhdl_textio.vpi",
+      "sha256": "ee63fa3b846f945469032f5254894956879bb98a5be69c245508bcd1aea07f3d"
+    },
+    {
+      "path": "/opt/cad/lib/ld-linux-x86-64.so.2",
+      "sha256": "c5e80a563850d6ab5c2f2482e4202d9c1b71fbf44854b8c399e63527202c64e1"
+    },
+    {
+      "path": "/opt/cad/lib/libbz2.so.1.0",
+      "sha256": "4427719530606773e846e443d0288b32ee7fbdcf0a6f80638c5eda4c810e92eb"
+    },
+    {
+      "path": "/opt/cad/lib/libc.so.6",
+      "sha256": "a3947513a02831ec692ebf13053c07614882ab54a2101fb91a1b15724062ed0c"
+    },
+    {
+      "path": "/opt/cad/lib/libffi.so.8",
+      "sha256": "1a0dc86f787f73e025a6e521056360afcbe70f2a82cd808132fefc2b4ee95daa"
+    },
+    {
+      "path": "/opt/cad/lib/libgcc_s.so.1",
+      "sha256": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee"
+    },
+    {
+      "path": "/opt/cad/lib/libm.so.6",
+      "sha256": "beea4eeacfcfa2cd96011b959a826c97cf4a774017e214f6a34d7eea3d49cd88"
+    },
+    {
+      "path": "/opt/cad/lib/libreadline.so.8",
+      "sha256": "d2e865b97bc4631f9eec46a202d69f5407695734a3bbaeb8c838a93d1bfe5902"
+    },
+    {
+      "path": "/opt/cad/lib/libstdc++.so.6",
+      "sha256": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
+    },
+    {
+      "path": "/opt/cad/lib/libtcl8.6.so",
+      "sha256": "6dfbe2faf2a776485be94cb87bed369337bcf9236ee4c955e45004f8253ade8a"
+    },
+    {
+      "path": "/opt/cad/lib/libtinfo.so.6",
+      "sha256": "085dbbe5dc38619276bdd0af37ae588969b1308baded09a2990ce8824a602912"
+    },
+    {
+      "path": "/opt/cad/lib/libvvp.so.1",
+      "sha256": "7913e77bb0099967cad504fd5f24dc05acab69810f31e07eb81f1f26e671d35c"
+    },
+    {
+      "path": "/opt/cad/lib/libz.so.1",
+      "sha256": "fbf56b0e59287033b6579bbbeae2f9de2fe86ad5bf2bd44d44aad67a15109318"
+    },
+    {
+      "path": "/opt/cad/lib/yosys-abc",
+      "sha256": "9a47b87ed0f705246d61b289669c5540a42f31203da2c7971e35baed9fdfb4cf"
+    },
+    {
+      "path": "/opt/cad/libexec/vvp",
+      "sha256": "e40cc5bee397df4a78dae248a08e637e0cf265ed74d71bec3b690fe66a6c6c4a"
+    }
+  ]
+}

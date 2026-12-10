@@ -29,7 +29,7 @@ services:
       timeout: 180s
       retries: 10
       start_period: 180s
-    image: ic-atlas-local/ita-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null

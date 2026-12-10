@@ -1,0 +1,144 @@
+{
+  "DUT_state_initialization_added": false,
+  "SV_plusarg_literal_paths": {
+    "CHIP_OWN_VCD": {
+      "encoding": "ASCII",
+      "max_bytes": 1023,
+      "packed_bits": 8192
+    },
+    "OUT": {
+      "encoding": "ASCII",
+      "max_bytes": 511,
+      "packed_bits": 4096
+    },
+    "STIM": {
+      "encoding": "ASCII",
+      "max_bytes": 511,
+      "packed_bits": 4096
+    }
+  },
+  "external_array_bits": 30976,
+  "format": "fft-sram-port-native-tb-profile-v1",
+  "input_row_fields": [
+    "rst",
+    "input0",
+    "input1_hex16",
+    "input2_hex16",
+    "input3",
+    "sram0_rdata",
+    "sram1_rdata",
+    "sram2_rdata"
+  ],
+  "literal_delay_steps_ns": [
+    4,
+    1,
+    1,
+    3,
+    1
+  ],
+  "native_argv_roles": [
+    "vvp",
+    "compiled_model",
+    "+STIM=materialized_rows",
+    "+OUT=observed",
+    "+CHIP_OWN_VCD=waveform",
+    "+CHIP_OWN_START_FS=exact_integer",
+    "optional:+CHIP_OWN_END_FS=exact_integer"
+  ],
+  "native_runtime_uid": 1300,
+  "original_comparator_sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a",
+  "original_extra_capture_flag_enabled": false,
+  "original_testbench_sha256": "13d1e602aad71b56231542e05a5d8f2ff165b15daddcd6a2b5983f6af3d76c88",
+  "output_widths": [
+    1,
+    1,
+    1,
+    16,
+    16,
+    1,
+    9,
+    9,
+    34,
+    1,
+    1,
+    8,
+    8,
+    36,
+    1,
+    1,
+    7,
+    7,
+    34,
+    1,
+    1,
+    9,
+    9,
+    34,
+    1,
+    1,
+    8,
+    8,
+    36,
+    1,
+    1,
+    7,
+    7,
+    34,
+    1,
+    1
+  ],
+  "period_fs": 10000000,
+  "rows_to_samples": "one complete36-field352-bit output row, including both physical sample events, for each complete8-field input row",
+  "runtime_sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+  "sample_groups": [
+    {
+      "fields": [
+        "output2",
+        "sram0_raddr",
+        "sram0_waddr",
+        "sram0_wdata",
+        "sram0_we",
+        "sram0_re",
+        "sram1_raddr",
+        "sram1_waddr",
+        "sram1_wdata",
+        "sram1_we",
+        "sram1_re",
+        "sram2_raddr",
+        "sram2_waddr",
+        "sram2_wdata",
+        "sram2_we",
+        "sram2_re"
+      ],
+      "offset_fs": 4000000
+    },
+    {
+      "fields": [
+        "output0",
+        "output1",
+        "output2",
+        "output3_bits16",
+        "output4_bits16",
+        "sram0_raddr",
+        "sram0_waddr",
+        "sram0_wdata",
+        "sram0_we",
+        "sram0_re",
+        "sram1_raddr",
+        "sram1_waddr",
+        "sram1_wdata",
+        "sram1_we",
+        "sram1_re",
+        "sram2_raddr",
+        "sram2_waddr",
+        "sram2_wdata",
+        "sram2_we",
+        "sram2_re"
+      ],
+      "offset_fs": 9000000
+    }
+  ],
+  "scope": "tb/u",
+  "source_timescale": "1ns/1ps",
+  "stimulus_parser_sha256": "fc74f4a0e147a7407ba973d4eb01b88110d8595b5efdcc9a59a4eb32f7ea5d1a"
+}

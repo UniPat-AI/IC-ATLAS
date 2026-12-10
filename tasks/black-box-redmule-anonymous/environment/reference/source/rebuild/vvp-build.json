@@ -1,0 +1,32 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/native_tools/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_events",
+    "-o",
+    "/out/model.vvp",
+    "/src/oracle.v",
+    "/src/chip.v",
+    "/src/cells.v",
+    "/src/tb_stream.sv"
+   ],
+   "cwd": "/",
+   "output": "/out/model.vvp",
+   "inputs": {
+    "/src/oracle.v": "a2335b305cef458a7a044bcccbc3e334c9e12fcb9ca5cde8181ce10fb0ecf293",
+    "/src/chip.v": "2ce971732eb1d4dbe8011db1611cc7c66e27858e15f39beceeca6184441daad1",
+    "/src/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/src/tb_stream.sv": "6a20b110b51f123b411e4d1101095bb2da8185d44d7a689853319e7e183021bf"
+   },
+   "label_base": {
+    "heap": "555563cf07e0"
+   },
+   "sha256": "0278d83d0f6c3a4135e5a607f42784fa31cb13c6f440462f9fd9b2fc87e77c4f"
+  }
+ ]
+}

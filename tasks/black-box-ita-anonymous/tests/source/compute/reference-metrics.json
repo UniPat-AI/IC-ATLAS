@@ -1,0 +1,195 @@
+{
+  "ad_context_id": "a42cc6a314048c79f5f3c116b3f2e9225dc6b53632f312779ce0ef8c15dca1c9",
+  "ad_sha256": "b24a523675eded0c2e9a1709068e62dec16de32161ceb747e0f388a92923b5a6",
+  "area": 406826.51800000004,
+  "configuration_sha256": "50d2ff5bc221c24d8bb937bda9b22e7fd5947f0b038d3b8c262909cacf9ba5af",
+  "delay": 49.986079,
+  "delay_definition": "reference_period_ns * max_over_capture_domains(max(0, 1-worst_setup_slack/capture_period_ns)); explicit waveforms/generated clocks/async groups, characterized clock-cell propagation, fixed zero wire parasitics",
+  "delay_metric": "normalized_required_period_proxy",
+  "intake_sha256": "2146fdb9c9c1d9bfbc4242785901c3acf6205878eea80742fe4c7ecab376d8a0",
+  "netlist_sha256": "5d074566ca5aa4e596e7d2ff53d2447f5ed7a5c979a73fe98041f4ce40e0735b",
+  "power": 0.01506142448634,
+  "power_cases": [
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/new-evidence/power/model.vvp",
+          "+INPUT=/new-evidence/power/uniform_twotwotwotwo_127/power-stimulus.bits",
+          "+OUTPUT=/new-evidence/power/uniform_twotwotwotwo_127/observed.bits",
+          "+WAVE=/new-evidence/power/uniform_twotwotwotwo_127/own.vcd",
+          "+CAPTURE_START=5950",
+          "+CAPTURE_END=25950"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/new-evidence/power/uniform_twotwotwotwo_127",
+        "elapsed_seconds": 153.2013818048872,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/new-evidence/power/uniform_twotwotwotwo_127/capture.stdout.runtime.json",
+          "sha256": "2bd31aaada337e29daf73f86d18aa5ad741cc66121765db16dba918523a79e11"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "ba391b88001b054e1b645c108ad56a3862ba7fa408ce198f63e6c87f225f54c7",
+        "timed_out": false
+      },
+      "duration_ns": 20000,
+      "energy_j": 3.0497182160620004e-07,
+      "id": "uniform_twotwotwotwo_127",
+      "metric_sha256": "e1c27b976184145dd55543b326e154d9c244a7b00062e9f1e910e907d56a04c3",
+      "power_w": 0.01524859108031,
+      "x_to_zero_bits": 30368
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/new-evidence/power/model.vvp",
+          "+INPUT=/new-evidence/power/ramp_twotwotwotwo_128/power-stimulus.bits",
+          "+OUTPUT=/new-evidence/power/ramp_twotwotwotwo_128/observed.bits",
+          "+WAVE=/new-evidence/power/ramp_twotwotwotwo_128/own.vcd",
+          "+CAPTURE_START=5950",
+          "+CAPTURE_END=25950"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/new-evidence/power/ramp_twotwotwotwo_128",
+        "elapsed_seconds": 114.4273318790365,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/new-evidence/power/ramp_twotwotwotwo_128/capture.stdout.runtime.json",
+          "sha256": "b5689b57fe01ccfedc2c3f28eac56ca76000473993a731c552d473b96398be15"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "667f9c2c7a62f4bd82f2802dc453cd2e84e5787a2e840d458b1ff603edb200c4",
+        "timed_out": false
+      },
+      "duration_ns": 20000,
+      "energy_j": 2.772525325418e-07,
+      "id": "ramp_twotwotwotwo_128",
+      "metric_sha256": "ec2cdb45cf9f840dc0ddb9e2eda14cecad29f2f25bbedac8f05364e7364e0def",
+      "power_w": 0.01386262662709,
+      "x_to_zero_bits": 30368
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/new-evidence/power/model.vvp",
+          "+INPUT=/new-evidence/power/cross_twotwotwotwo_129/power-stimulus.bits",
+          "+OUTPUT=/new-evidence/power/cross_twotwotwotwo_129/observed.bits",
+          "+WAVE=/new-evidence/power/cross_twotwotwotwo_129/own.vcd",
+          "+CAPTURE_START=5950",
+          "+CAPTURE_END=25950"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/new-evidence/power/cross_twotwotwotwo_129",
+        "elapsed_seconds": 189.5475068751257,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/new-evidence/power/cross_twotwotwotwo_129/capture.stdout.runtime.json",
+          "sha256": "9c1c76139b818cdb6a34a50202b58bbc70f4c53f569e0495607ae02e08ca4bd1"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "1fa043534e585e0f38da2b9a3db243fb7b41b8390f55f9761377052a66fff54d",
+        "timed_out": false
+      },
+      "duration_ns": 20000,
+      "energy_j": 3.4178506582980005e-07,
+      "id": "cross_twotwotwotwo_129",
+      "metric_sha256": "1ebb174eaebbecc4c97ee92f83a622ad462c32de4212211230015b3e735ce7cf",
+      "power_w": 0.01708925329149,
+      "x_to_zero_bits": 30368
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/new-evidence/power/model.vvp",
+          "+INPUT=/new-evidence/power/sparse_twotwotwotwo_130/power-stimulus.bits",
+          "+OUTPUT=/new-evidence/power/sparse_twotwotwotwo_130/observed.bits",
+          "+WAVE=/new-evidence/power/sparse_twotwotwotwo_130/own.vcd",
+          "+CAPTURE_START=5950",
+          "+CAPTURE_END=25950"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/new-evidence/power/sparse_twotwotwotwo_130",
+        "elapsed_seconds": 54.04738748818636,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/new-evidence/power/sparse_twotwotwotwo_130/capture.stdout.runtime.json",
+          "sha256": "341048abd62650e328ed57984be19626c755df20db56e9a2696d12927da13ed4"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "df4c0e107b0e31a9c3cfbf33fc5d358f58b6693c71e89766aeddbc6da34fdffc",
+        "timed_out": false
+      },
+      "duration_ns": 20000,
+      "energy_j": 2.4233086034660003e-07,
+      "id": "sparse_twotwotwotwo_130",
+      "metric_sha256": "2ae3e58bcf48e5d534ef09e855f8c52560842d449d3181e415251ee746181ec9",
+      "power_w": 0.01211654301733,
+      "x_to_zero_bits": 30368
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/new-evidence/power/model.vvp",
+          "+INPUT=/new-evidence/power/alternate_twotwotwotwo_131/power-stimulus.bits",
+          "+OUTPUT=/new-evidence/power/alternate_twotwotwotwo_131/observed.bits",
+          "+WAVE=/new-evidence/power/alternate_twotwotwotwo_131/own.vcd",
+          "+CAPTURE_START=5950",
+          "+CAPTURE_END=25950"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/new-evidence/power/alternate_twotwotwotwo_131",
+        "elapsed_seconds": 168.76961958105676,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/new-evidence/power/alternate_twotwotwotwo_131/capture.stdout.runtime.json",
+          "sha256": "7c17b53e650c0fcb68018aa2fab84402ae01bee433674677bf965c774dae59d4"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "0034ce2cc530c21bb6e3d5443131d65051a109a7df375a6bde99bdfb3595ea80",
+        "timed_out": false
+      },
+      "duration_ns": 20000,
+      "energy_j": 3.398021683096e-07,
+      "id": "alternate_twotwotwotwo_131",
+      "metric_sha256": "4beb06728e365f9e68dcdf273bc3f231862fb165ade8a5c554db90ed8800bdd6",
+      "power_w": 0.01699010841548,
+      "x_to_zero_bits": 30368
+    }
+  ],
+  "power_context_sha256": "77c977d37c27043e22a3aadddb5fb8ffbdce57889b045160b64d53aa64083ac8"
+}

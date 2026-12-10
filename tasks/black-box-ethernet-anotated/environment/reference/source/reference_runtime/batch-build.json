@@ -1,0 +1,84 @@
+{
+  "format": "chip-direct-netlist-functional-compile-v1",
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "/ctx/model/batch.vvp",
+    "/ctx/model/functional.v",
+    "/ctx/model/cells.v",
+    "/ctx/model/sram_dp.v",
+    "/ctx/model/chip.v",
+    "/ctx/model/observed_chip.v",
+    "/ctx/model/batch.sv"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.7110904948785901,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "inputs": [
+    {
+      "path": "/ctx/model/functional.v",
+      "sha256": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+      "sha256_before": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+      "sha256_after": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+      "argv_path": "/ctx/model/functional.v"
+    },
+    {
+      "path": "/ctx/model/cells.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_before": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_after": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "argv_path": "/ctx/model/cells.v"
+    },
+    {
+      "path": "/ctx/model/sram_dp.v",
+      "sha256": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf",
+      "sha256_before": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf",
+      "sha256_after": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf",
+      "argv_path": "/ctx/model/sram_dp.v"
+    },
+    {
+      "path": "/ctx/model/chip.v",
+      "sha256": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65",
+      "sha256_before": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65",
+      "sha256_after": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65",
+      "argv_path": "/ctx/model/chip.v"
+    },
+    {
+      "path": "/ctx/model/observed_chip.v",
+      "sha256": "5ce8594670945d215d42cbf2bd8650afdaeb990a9de8a64162f3261596d5bf53",
+      "sha256_before": "5ce8594670945d215d42cbf2bd8650afdaeb990a9de8a64162f3261596d5bf53",
+      "sha256_after": "5ce8594670945d215d42cbf2bd8650afdaeb990a9de8a64162f3261596d5bf53",
+      "argv_path": "/ctx/model/observed_chip.v"
+    },
+    {
+      "path": "/ctx/model/batch.sv",
+      "sha256": "89c08262fe135ac49e9f92b7da11af7c7c6b83951f386b19da872053e179de36",
+      "sha256_before": "89c08262fe135ac49e9f92b7da11af7c7c6b83951f386b19da872053e179de36",
+      "sha256_after": "89c08262fe135ac49e9f92b7da11af7c7c6b83951f386b19da872053e179de36",
+      "argv_path": "/ctx/model/batch.sv"
+    }
+  ],
+  "compiler": {
+    "path": "/opt/ppa-cad/bin/iverilog",
+    "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+  },
+  "model": {
+    "path": "/ctx/model/batch.vvp",
+    "sha256": "2bac8998e72e7761ac9d23ad23434bd02f7d17862dae14854e98bc7e5bac2d18"
+  },
+  "official_functional_flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ],
+  "top": "cp_netlist_tb",
+  "black_box": "core (functional.v, the intake rendering of the reference core) + sram_dp + chip + observed_chip",
+  "no_state_initialization": true,
+  "inputs_unchanged": true
+}

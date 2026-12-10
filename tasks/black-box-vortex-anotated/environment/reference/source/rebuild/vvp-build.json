@@ -1,0 +1,60 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-B",
+    "/opt/ppa-cad/lib/ivl",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/output/model.vvp",
+    "/input/runtime/chip_replay.v",
+    "/input/hardware/chip_model.v",
+    "/input/hardware/NangateOpenCellLibrary.v"
+   ],
+   "cwd": "/",
+   "output": "/output/model.vvp",
+   "inputs": {
+    "/input/runtime/chip_replay.v": "1d722e873f89388b766ee8a4ac1dc1608c969c30b44635bef966a762407ce202",
+    "/input/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
+    "/input/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+   },
+   "label_base": {
+    "heap": "55556bb65aa0"
+   },
+   "sha256": "3d89566e77666614ef318e2628c4fc87149bc52fa1cdab3606ed6b8652daf3d0"
+  },
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-B",
+    "/opt/ppa-cad/lib/ivl",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_session",
+    "-o",
+    "/output/session.vvp",
+    "/input/runtime/chip_session.v",
+    "/input/hardware/chip_model.v",
+    "/input/hardware/NangateOpenCellLibrary.v"
+   ],
+   "cwd": "/",
+   "output": "/output/session.vvp",
+   "inputs": {
+    "/input/runtime/chip_session.v": "f63a5e3411848494d5e328233619ae50f9b0c475b4af8fb18dd73bfc1acd3ff5",
+    "/input/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
+    "/input/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+   },
+   "label_base": {
+    "heap": "55558b4fe6b0"
+   },
+   "sha256": "2cadd0ddd49145ac2421bdd42c92239203ba16c7537d81bac74c9e4a77bc11b8"
+  }
+ ]
+}

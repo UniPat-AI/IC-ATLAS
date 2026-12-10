@@ -34,8 +34,8 @@ services:
       interval: 2s
       timeout: 180s
       retries: 5
-    image: ic-atlas-local/jpegls-encoder-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null
   probe-spool: null

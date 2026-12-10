@@ -1,0 +1,77 @@
+{
+  "format": "clx-output-qualify-spec-v1",
+  "outputs": [
+    [
+      "output0",
+      128
+    ],
+    [
+      "output1",
+      1
+    ],
+    [
+      "output2",
+      1
+    ],
+    [
+      "output3",
+      1
+    ],
+    [
+      "output4",
+      1
+    ],
+    [
+      "output5",
+      1
+    ],
+    [
+      "sram0_we",
+      1
+    ],
+    [
+      "sram0_re",
+      1
+    ],
+    [
+      "sram0_waddr",
+      4
+    ],
+    [
+      "sram0_raddr",
+      4
+    ],
+    [
+      "sram0_wdata",
+      416
+    ],
+    [
+      "sram0_rdata",
+      416
+    ]
+  ],
+  "groups": [
+    {
+      "id": "q0",
+      "qualifier": "output5",
+      "data": [
+        "output0"
+      ]
+    },
+    {
+      "id": "q1",
+      "qualifier": "sram0_we",
+      "data": [
+        "sram0_waddr",
+        "sram0_wdata"
+      ]
+    },
+    {
+      "id": "q2",
+      "qualifier": "sram0_re",
+      "data": [
+        "sram0_raddr"
+      ]
+    }
+  ]
+}

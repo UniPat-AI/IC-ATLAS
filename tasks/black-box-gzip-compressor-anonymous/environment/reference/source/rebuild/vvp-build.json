@@ -1,0 +1,58 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/opt/chip/private/probe/model.vvp",
+    "/opt/oracle/reference.v",
+    "/opt/oracle/NangateOpenCellLibrary.v",
+    "/opt/chip/private/probe/pin_replay.v"
+   ],
+   "cwd": "/",
+   "output": "/opt/chip/private/probe/model.vvp",
+   "inputs": {
+    "/opt/oracle/reference.v": "0b49612f7fefe3f763be25a17c01b0d641d86c7e315fa54252e4511875e96d52",
+    "/opt/oracle/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip/private/probe/pin_replay.v": "67c884915d8021eba49a53b335a3641ae2c54b3b26aaeeb81f559804ade8694e"
+   },
+   "label_base": {
+    "heap": "55556aec7c20",
+    "mmap": "7f8120733018"
+   },
+   "sha256": "e809c17ac2f176b39ae847d8d0dde0af365b09a79a949556e756a5a5aa7bba71"
+  },
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_session",
+    "-o",
+    "/opt/chip/private/probe/session.vvp",
+    "/opt/oracle/reference.v",
+    "/opt/oracle/NangateOpenCellLibrary.v",
+    "/opt/chip/private/probe/pin_session.v"
+   ],
+   "cwd": "/",
+   "output": "/opt/chip/private/probe/session.vvp",
+   "inputs": {
+    "/opt/oracle/reference.v": "0b49612f7fefe3f763be25a17c01b0d641d86c7e315fa54252e4511875e96d52",
+    "/opt/oracle/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip/private/probe/pin_session.v": "b0ff97c57fe94d7c74b5cf98f24a1285b285475aed2803242b971270d4b766dc"
+   },
+   "label_base": {
+    "heap": "55558e258c20",
+    "mmap": "7f41e8bb4018"
+   },
+   "sha256": "887b82d1fabdecdd10e06d0d213dfbe30c4c9d3eed92e88b58451b95c8e9f896"
+  }
+ ]
+}

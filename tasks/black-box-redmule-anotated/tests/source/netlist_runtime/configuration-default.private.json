@@ -1,0 +1,284 @@
+{
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "redmule",
+  "configuration_id": "default",
+  "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
+  "context": {
+    "task_kind": "redmule",
+    "configuration_id": "default",
+    "parameters": {},
+    "defines": [],
+    "include_dirs": [],
+    "transport": "absolute-pin-events-v1",
+    "input_format": "redmule-v2-core-absolute-native-events-v1",
+    "inputs": [
+      [
+        "clk",
+        1
+      ],
+      [
+        "rst",
+        1
+      ],
+      [
+        "input1",
+        1
+      ],
+      [
+        "input5",
+        1
+      ],
+      [
+        "input3",
+        1
+      ],
+      [
+        "input21",
+        288
+      ],
+      [
+        "input2",
+        1
+      ],
+      [
+        "input20",
+        1
+      ],
+      [
+        "input22",
+        8
+      ],
+      [
+        "input12",
+        1
+      ],
+      [
+        "input9",
+        1
+      ],
+      [
+        "input18",
+        1
+      ],
+      [
+        "input10",
+        1
+      ],
+      [
+        "input7",
+        1
+      ],
+      [
+        "input13",
+        32
+      ],
+      [
+        "input19",
+        1
+      ],
+      [
+        "input4",
+        4
+      ],
+      [
+        "input6",
+        32
+      ],
+      [
+        "input8",
+        4
+      ],
+      [
+        "input23",
+        1
+      ],
+      [
+        "input11",
+        256
+      ],
+      [
+        "input16",
+        32
+      ],
+      [
+        "input17",
+        1
+      ],
+      [
+        "input14",
+        256
+      ],
+      [
+        "input15",
+        32
+      ],
+      [
+        "input0",
+        1
+      ],
+      [
+        "input24",
+        1
+      ]
+    ],
+    "outputs": [
+      [
+        "output20",
+        1
+      ],
+      [
+        "output25",
+        1
+      ],
+      [
+        "output15",
+        1
+      ],
+      [
+        "output6",
+        1
+      ],
+      [
+        "output8",
+        32
+      ],
+      [
+        "output21",
+        1
+      ],
+      [
+        "output19",
+        288
+      ],
+      [
+        "output22",
+        36
+      ],
+      [
+        "output23",
+        1
+      ],
+      [
+        "output7",
+        8
+      ],
+      [
+        "output18",
+        1
+      ],
+      [
+        "output3",
+        1
+      ],
+      [
+        "output14",
+        1
+      ],
+      [
+        "output2",
+        1
+      ],
+      [
+        "output0",
+        1
+      ],
+      [
+        "output12",
+        32
+      ],
+      [
+        "output11",
+        1
+      ],
+      [
+        "output13",
+        4
+      ],
+      [
+        "output24",
+        1
+      ],
+      [
+        "output10",
+        1
+      ],
+      [
+        "output17",
+        1
+      ],
+      [
+        "output5",
+        256
+      ],
+      [
+        "output1",
+        32
+      ],
+      [
+        "output9",
+        1
+      ],
+      [
+        "output16",
+        256
+      ],
+      [
+        "output4",
+        32
+      ]
+    ],
+    "initial_events": [
+      {
+        "op": "fresh-source-native-constructor",
+        "time_fs": 0,
+        "first_vector_policy": "first fullD vector installed and eval at0, then first recorded D independently repeated",
+        "lifecycle": {
+          "process": "Fresh independent reference simulation and work directory per complete case.",
+          "time_zero": 0,
+          "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
+          "constructor_first_vector_drive": true,
+          "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
+          "consume_first_record_for_constructor": false,
+          "replay_first_D_again": true,
+          "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+          "DUT_initialization_flags": [],
+          "reference": "Gate-level v2 reference core (former external FIFO payload arrays inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0)."
+        }
+      }
+    ],
+    "end_policy": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+    "state_lifecycle": {
+      "process": "Fresh independent reference simulation and work directory per complete case.",
+      "time_zero": 0,
+      "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
+      "constructor_first_vector_drive": true,
+      "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
+      "consume_first_record_for_constructor": false,
+      "replay_first_D_again": true,
+      "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+      "DUT_initialization_flags": [],
+      "reference": "Gate-level v2 reference core (former external FIFO payload arrays inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0)."
+    },
+    "record_alphabet": "01x",
+    "first_drive_at_zero": true,
+    "maximum_record_bytes": 65536,
+    "defined_reference_symbols": "01",
+    "reference_files": [
+      {
+        "path": "solution/hardware/oracle.v",
+        "sha256": "2203fa6f05ff88d78d14571ab5ba78f42c7c868db5c7b9e330e0cf214adc7ec8"
+      },
+      {
+        "path": "environment/reference/model-source/chip.v",
+        "sha256": "2ce971732eb1d4dbe8011db1611cc7c66e27858e15f39beceeca6184441daad1"
+      }
+    ],
+    "protocol_files": [
+      {
+        "path": "environment/reference/model-source/tb_gen.sv",
+        "sha256": "00c93327f2731d267816d0de6534341ad4c5b1bc19775dc531ae05f28c77fb41"
+      }
+    ]
+  },
+  "configuration_context_sha256": "3ba35fc5f83eb7ccd54885196da41f562edb8d0086b8067b52c7c5794156ca61"
+}

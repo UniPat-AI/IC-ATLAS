@@ -1,0 +1,3607 @@
+[
+  {
+    "group": "registers",
+    "name": "register_channel_00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 0 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a943275e896fb823ab841fe186dc3bfe933027b3ede6d963771799e179aaa055"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 1 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bb6f5243b090bf279eee1e6eba88caead3bd50b7cdeff9cbd448bbf7e49c7cea"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_02",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 2 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_02.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "835cb8a0204af4d6b34826963604418d1da5f0d5f84742c08a810e8e4b8653b0"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_03",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 3 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_03.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "435104ed3b12ae69918d6fc3c4a990255824bdc31a1b96161dadc33498e6bdb1"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_04",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 4 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_04.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "44969669cf3941e2b4e9ef5f9162b54387ad936608a355c0e43673914372659c"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_05",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 5 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_05.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "57645d4932cdbcb5c42b5895e8666198d1b8132d9e1a133da9b23ae570c3da3d"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_06",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 6 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_06.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b4f039e29712d8cd40464b271fccf367e05c8d1a722b28d41c4646a3d0891e65"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_07",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 7 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_07.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "e515bd55ede5ebcddb2132e4084308b48ac6931377826f6255454872cee88c18"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_08",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 8 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_08.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7cd35a7a0c1abca9782f6da7e1d6f1df2f451eb27b4217e27bb8ed7c93b4fb32"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_09",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 9 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_09.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "04c3843f0c14cc73d0308b860d8f8257987563c057befb33341834bf453d4b06"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 10 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1b906edce8d1a5ee30b6828d86994f4d1db5eab9c7b792b0eba66b9a7ca5df42"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 11 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "c0e969f5e307f3ae03ddea6a6f420b5ce217d30a608a08041728453335f25d9b"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_12",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 12 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_12.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "2cba2a51544b4eea464effe7ddadcb3f5391952cd34fc4ee248e3b169f0340cc"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_13",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 13 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_13.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "26c607f8ad96e13cec68e9342140390cbd594968cd6ed602f89e584908fe5b61"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_14",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 14 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_14.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a3ed2c90ec62caabc1aa6b4a1c3111161840f02fb0a53eb421a3f71ee44e07ea"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_15",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 15 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_15.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ea335220a308f849692d3f75082e112c7e5e02603311d5f70ba2b78b5164ce6f"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_16",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 16 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_16.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ed3a022db4adc0e2d0c44d5e0ad3f5e9c637da35231111bcb36e85ee2d87e989"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_17",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 17 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_17.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "9a2a22e34d6cdb09737909ef91771ce44680c851f0d1129f79c3758277ef5a2c"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_18",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 18 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_18.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "6f35657a55c26be52df3b0eab50a6db85cc21febc4bfc823a73f4484d722742e"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_19",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 19 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_19.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d1ac26ebb313d34bbbc8cc9d9b7fd743407257e038b2d8a3bbd2ac1ae83edb9e"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_20",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 20 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_20.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7296ff2e567c8663321d9768002566f67e26319c328e547e59e440eb4fc0416d"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_21",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 21 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_21.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "971da85035f3c65d929ed855dada60e716a0f563cfd85f5fd49905017266cb1a"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_22",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 22 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_22.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5fee5a54ac722f1c08f377021d6aabd57855d978260ef5a637308bf1a85cc1cf"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_23",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 23 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_23.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5710490a8e85af0e96170c91d663a74d24e92210b4ee0023edd7ea72e0108993"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_24",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 24 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_24.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "344b319ce780fdaf51c593d08882bcf46b59f7a9d9df8a8e3c6d862acbef9715"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_25",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 25 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_25.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "af229da1f3d3bdb72a4b2d055d2b0b66a6b5c749f07fb47dc47aebe00ba28249"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_26",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 26 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_26.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5af5f47db705b69ac2ceb18362c7eb92ada50cae517c9a52da67196af4e7e461"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_27",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 27 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_27.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bb5f35fe6a5b544d3ae9b43ddcb8a8d40b98d19d3185af494f2f0b60898fe984"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_28",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 28 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_28.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "63114854128d353ed1917605948626241b6b136e2829ceaa408da0e2b6509848"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_29",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 29 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_29.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "17c14aef07016fc9d60dfca38f016bfd68bce1a55a24553046aaf2765c80f7f4"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "register_channel_30",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Channel 30 independent CSR, size, addresses, masks, descriptor, software-pointer and register aliases",
+    "trace": {
+      "cycles": 122,
+      "file": "traces/register_channel_30.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7466f1ec76753c7787b964b536d66e927faa10ccb9e7c1860bd5c0e2f43f437e"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_read",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ab698e2d74052b36519b3839238ea90155a4d797cc50127f72e7c625faf1d593"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_write",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Direction 0 bridge write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "157c473d1f96c1065f05f445cc2dd8f37382297291a8bf83f90e5569dcf86470"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_wait",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge wait",
+    "trace": {
+      "cycles": 24,
+      "file": "traces/bridge_0_wait.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a48a8ceb6f56856caa546a03cadc94fe4b16f871fb0fb0fa31877d938bf3283d"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_err_read",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge err_read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_err_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "f66b20a8b662b2e087b69a4e4bd424ec7c5e5de1673cd2606cb759021df8572d"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_err_write",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge err_write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_err_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7d76826e25cfca8e409ba219e71e8ed8b1eae819ff8c4562c978024eb40fe501"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_retry_read",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge retry_read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_retry_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5079548c87962d1dabe13bcc72aae399494d221378fa438b5f19770334c87ea2"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_retry_write",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge retry_write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_retry_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "e7f2241ca3b6cba4b3854ff25b9bf28aa4ff5cef53e5eaa14963d1327b18f14f"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_partial_1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge partial_1",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_partial_1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d5419f126bc736f5430e7a777597359fb521e61e4569c709d7e1aa8b7a474f37"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_partial_3",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge partial_3",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_partial_3.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "4e1d286cb1e22d10fc8fe4b7234865decf3c804211cb75a1f59ee21cccccd364"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_partial_7",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge partial_7",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_partial_7.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "6ad490218edb2d40b4cf4379ce4e4cdb95a1b5254a473e1b6d6b8878a4057675"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_0_partial_8",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 0 bridge partial_8",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_0_partial_8.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5d061bf3dfe3b09dafda85d140fe0fd8c7d2fc05c544d6a9068ff09f7d23e2dc"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_read",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "88895d78fd3a91e59e329a64bf74b001259363e8babf5b0342bdf057656485b4"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_write",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Direction 1 bridge write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bd90e0c3860e3a6ef1287b35aa72608e804326f5da293cfc9c41c6930bcfc65c"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_wait",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge wait",
+    "trace": {
+      "cycles": 24,
+      "file": "traces/bridge_1_wait.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5ca7c3b63c5336fbda4912d9b0ce236cdd8b13973f73d0801153cd9a92ccb232"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_err_read",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge err_read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_err_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "9fccf15941ebd79e3d8c2e55703f1d030443dc610e3d43c5377c86cf83b44b8e"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_err_write",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge err_write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_err_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0a3dea6f3a3e4c6b9a6db4ce1055307b781a3768f72e262c141487a7e0a43f2c"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_retry_read",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge retry_read",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_retry_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "3e33d6fe46c70fee26ae291fc54f02ac55563b8b3adf6b78ef0323649e7d993d"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_retry_write",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge retry_write",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_retry_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "3dfbcea628e99ac488ab5e16d92faeeaa7af2d32b7cf68db9bfd5a8e3714b71b"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_partial_1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge partial_1",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_partial_1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0470f21e33c27c390746493207fdd5cc67190507bac25e9e88dba6e4a69ba82c"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_partial_3",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge partial_3",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_partial_3.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "f40831e228efbe040ac7af742eb7463336a58ef870135396556ff212a4c1d355"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_partial_7",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge partial_7",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_partial_7.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d22873a41d6f2febe8856dfad1558e88df92e25bc12177ae638313e492aa09cc"
+    }
+  },
+  {
+    "group": "bridge",
+    "name": "bridge_1_partial_8",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Direction 1 bridge partial_8",
+    "trace": {
+      "cycles": 19,
+      "file": "traces/bridge_1_partial_8.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "50ff5149df98b9714ff732a6e09c0c75220427a5b8e44f066581466480e266d9"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_00_inc00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->0, source increment False, destination increment False",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_00_inc00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1dd18db11ae98c9e5113ac643ee2337fda0f539f109eb63ac38701995aa3a349"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_00_inc01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->0, source increment False, destination increment True",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_00_inc01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0f872e3aa702304f1391cc9e7fa43407bc54bd88e3fe0c0b853d15b69c8575dc"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_00_inc10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->0, source increment True, destination increment False",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_00_inc10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d639d20ed804ec651bb6077b62278aae61b16e96e83dc6b7d9678b650302a670"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_00_inc11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->0, source increment True, destination increment True",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_00_inc11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "527b94260a2a3f94b1e916510ed3ea67fc37761925914da88a98a6c08c27075b"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_01_inc00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->1, source increment False, destination increment False",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_01_inc00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "adf59edb03c8b1fe029a2f96a05843ec7aea4624b0cbb64ec5bd68b766e735bf"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_01_inc01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->1, source increment False, destination increment True",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_01_inc01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "59346c583e5a1317f4ce962f4c3afe201a22772486cf7a8b77dd30e1a35366b9"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_01_inc10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->1, source increment True, destination increment False",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_01_inc10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d8813c03bc4dd35d3ecc67ff4c0de4842326fd10b75e27a6c51cba51132ca491"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_01_inc11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 0->1, source increment True, destination increment True",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_01_inc11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "2a872cb22d5b45484d6074e3df5034e48aaffce94569e9a5cb828aa6d17e1231"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_10_inc00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->0, source increment False, destination increment False",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_10_inc00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "f76b6249083b76021e39470468c4d32e36650bd5f928209a2957f37dd995f66f"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_10_inc01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->0, source increment False, destination increment True",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_10_inc01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "38e3e8b8c86b5baf5ac88a820ed997ef3af06df2527507e2951760b02104e1da"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_10_inc10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->0, source increment True, destination increment False",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_10_inc10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "e784fba7d5af2ce31f5ed396da0919b053fe3bbf375e18c2208612449ea7a2ae"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_10_inc11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->0, source increment True, destination increment True",
+    "trace": {
+      "cycles": 137,
+      "file": "traces/copy_10_inc11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "017fb686adc69240cfc71b7d07457bb86068be137e386c7728aa8456928836a6"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_11_inc00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->1, source increment False, destination increment False",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_11_inc00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "88c55134a965a7e009ddcc2be4ddd34dddfa7dd6393485e5f11fd61a019f484c"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_11_inc01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->1, source increment False, destination increment True",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_11_inc01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b6f27a0f77dfebd6e28f4748cdd21d5c45f09c312e5446ad3a381205ff5b48e8"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_11_inc10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->1, source increment True, destination increment False",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_11_inc10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "6af3b48c1dec7268761804ed31436b09fd73e01ee6eebb48bf0fdd8e5bbb4c88"
+    }
+  },
+  {
+    "group": "copy",
+    "name": "copy_11_inc11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Route 1->1, source increment True, destination increment True",
+    "trace": {
+      "cycles": 124,
+      "file": "traces/copy_11_inc11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "35365f4faa65aa26b35148a7b10c53bf71b7342c8306a0f42085c31ddab23a17"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_1_chunk_0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 2,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Total 1 words, chunk 0; field and termination boundary",
+    "trace": {
+      "cycles": 79,
+      "file": "traces/size_1_chunk_0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "da4ae52bde950598556d414fa7a7b0bd19cb8ff8deb279eb3c3da63bbf03047f"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_2_chunk_1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Total 2 words, chunk 1; field and termination boundary",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/size_2_chunk_1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "da00dadd610333c10a87666d1364bfb94bb228bb4302d0809f7c103d5d2f93ab"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_3_chunk_2",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 6,
+      "request_ack_union": 0,
+      "write_transactions": 3
+    },
+    "purpose": "Total 3 words, chunk 2; field and termination boundary",
+    "trace": {
+      "cycles": 91,
+      "file": "traces/size_3_chunk_2.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "50883456a9a77110e3b7a429fc10a331b6a55fa2770554e014b1fe1938b7655f"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_4_chunk_3",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "Total 4 words, chunk 3; field and termination boundary",
+    "trace": {
+      "cycles": 95,
+      "file": "traces/size_4_chunk_3.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "55e014bdc822b9347f0fe9893a6285c91b5e3011551e07ebe5b13e4379329bb1"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_7_chunk_4",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "Total 7 words, chunk 4; field and termination boundary",
+    "trace": {
+      "cycles": 107,
+      "file": "traces/size_7_chunk_4.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "12eff7fc39262b48aa43e25b94fca5769033df75ed9332a6826cc9f32f5fba8d"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_8_chunk_8",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 16,
+      "request_ack_union": 0,
+      "write_transactions": 8
+    },
+    "purpose": "Total 8 words, chunk 8; field and termination boundary",
+    "trace": {
+      "cycles": 107,
+      "file": "traces/size_8_chunk_8.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "aeed002a36e56773a1e7b63b7a9a26e4ffeb3dca89e75b84831ea0d99e2e179f"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_15_chunk_7",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 30,
+      "request_ack_union": 0,
+      "write_transactions": 15
+    },
+    "purpose": "Total 15 words, chunk 7; field and termination boundary",
+    "trace": {
+      "cycles": 143,
+      "file": "traces/size_15_chunk_7.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7c4aaa5c4faa28a5c02ff319cef30cb49edd95baff4ef31d41e2930a291ee60c"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_16_chunk_15",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Total 16 words, chunk 15; field and termination boundary",
+    "trace": {
+      "cycles": 143,
+      "file": "traces/size_16_chunk_15.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5865beff41ab2ed0cb4fd05601c499d2b7452254afcada1c751bfeafec144d3a"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_255_chunk_31",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 510,
+      "request_ack_union": 0,
+      "write_transactions": 255
+    },
+    "purpose": "Total 255 words, chunk 31; field and termination boundary",
+    "trace": {
+      "cycles": 1127,
+      "file": "traces/size_255_chunk_31.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "10ab74deb4330f4767971393c9cfd5641651a1bed95195fe190f316dd0e9c944"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_4095_chunk_511",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8190,
+      "request_ack_union": 0,
+      "write_transactions": 4095
+    },
+    "purpose": "Total 4095 words, chunk 511; field and termination boundary",
+    "trace": {
+      "cycles": 16487,
+      "file": "traces/size_4095_chunk_511.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "8b14da691504f4a2bc58710b91c6d74d94d0e7e6ba6e88f0f032aeb52b82e03a"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_8_chunk_511",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 16,
+      "request_ack_union": 0,
+      "write_transactions": 8
+    },
+    "purpose": "Total 8 words, chunk 511; field and termination boundary",
+    "trace": {
+      "cycles": 107,
+      "file": "traces/size_8_chunk_511.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b5e966d03fe58cbb4f0f7adb8651bdb343208c95b0492ad5522455198ea06f4d"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_32_chunk_2047",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 64,
+      "request_ack_union": 0,
+      "write_transactions": 32
+    },
+    "purpose": "Total 32 words, chunk 2047; field and termination boundary",
+    "trace": {
+      "cycles": 203,
+      "file": "traces/size_32_chunk_2047.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "17a358e96cb4e4b58e8602ef7515674206643d6395a237cb06af380df1441cfe"
+    }
+  },
+  {
+    "group": "sizes",
+    "name": "size_0_chunk_0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 2,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Total 0 words, chunk 0; field and termination boundary",
+    "trace": {
+      "cycles": 264,
+      "file": "traces/size_0_chunk_0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bfc82f0610b5aa288ba627e68e13d559be82562ab53ae8dd13bde1fee652c440"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 0 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5a508ffcb5c3c7085204dab3a05414e2a1a50d3ee08a432741cd2f6b2ea3e74c"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 1 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "62642555012d5b86fb1e843cfac219ed139ca472764375206c5249b257711661"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_2",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 2 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_2.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "238ed8a1e0c2ecaa5797df3a1e9cd7f0ca43a9947d7849229f885e9912afed3c"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_3",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 3 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_3.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "79cc685fe65264fc908de48bcefd58794dddf125ea2eec89cd667f8ceaea8c4c"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_4",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 4 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_4.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "919ae862e288010d587ed9ee86c5b105a2724e8c5338caf510198e5059c50ae4"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_5",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 5 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_5.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "95611ef0859b9218931394b6511f2a867a0b80537fbcd7cefc1b833e8fe10123"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_6",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 6 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_6.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "4227892085c19879a472fd8dba44885df0460c3a8e0b4d236cdcb2d982df6737"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "priority_7",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 32,
+      "request_ack_union": 0,
+      "write_transactions": 16
+    },
+    "purpose": "Priority 7 against its opposite and equal-priority round-robin chunks",
+    "trace": {
+      "cycles": 243,
+      "file": "traces/priority_7.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "67b46f03f8328e52b1b6880f112fbafe93cd8988185de54877eab6bb734be71f"
+    }
+  },
+  {
+    "group": "arbitration",
+    "name": "arbitration_all_31",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 62,
+      "request_ack_union": 0,
+      "write_transactions": 31
+    },
+    "purpose": "All31 channel capacity, simultaneous eligibility, equal-priority round robin",
+    "trace": {
+      "cycles": 1755,
+      "file": "traces/arbitration_all_31.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1919347d3ab3200e5d7c23f2b5666fce3b9db06d7d8ed5addaf359b9347ffef8"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk0_held1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk0, held request",
+    "trace": {
+      "cycles": 128,
+      "file": "traces/handshake_chunk0_held1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a1e7ea0d5239236bf0f09fb6cf591375dc1b40b454f6d0959fcea398b6a7f149"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk1_held1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk1, held request",
+    "trace": {
+      "cycles": 158,
+      "file": "traces/handshake_chunk1_held1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7125539b293f7309c069efc9116dac332e7b1c3140f37e3d17ded0557a8837a8"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk2_held1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk2, held request",
+    "trace": {
+      "cycles": 143,
+      "file": "traces/handshake_chunk2_held1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "973ad92c17a0bfd9e70a4891daa002c7f04e4ca36cbb5e3c4b425d0f6b8d612a"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk3_held1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk3, held request",
+    "trace": {
+      "cycles": 138,
+      "file": "traces/handshake_chunk3_held1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0b209370116add426fa2ed43ebffbc03652afec9b8175e542efb8a26e3906e14"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk7_held1",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk7, held request",
+    "trace": {
+      "cycles": 128,
+      "file": "traces/handshake_chunk7_held1.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "334041a739862b258ca2799b5a92d8f4b8f3bce8443e3979e3b4486035c08757"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk1_held0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk1, request deasserted at each acknowledge",
+    "trace": {
+      "cycles": 182,
+      "file": "traces/handshake_chunk1_held0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "fb1ef688951464d1069140710cb1f9250a981dcd4eb535d2dbf5c3f6ca51e693"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk2_held0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk2, request deasserted at each acknowledge",
+    "trace": {
+      "cycles": 155,
+      "file": "traces/handshake_chunk2_held0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ddcca745de34230c101d96e1742d638897694c745ac0346fda62ea3efb20b395"
+    }
+  },
+  {
+    "group": "handshake",
+    "name": "handshake_chunk3_held0",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 14,
+      "request_ack_union": 1,
+      "write_transactions": 7
+    },
+    "purpose": "Hardware request mode chunk3, request deasserted at each acknowledge",
+    "trace": {
+      "cycles": 146,
+      "file": "traces/handshake_chunk3_held0.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1614bf19f0e36917b8be88e9eaa91801e1556a5c199d57058620ba187154b816"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_0_0_err",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Bus0 read err",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_0_0_err.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "68c241ee465a81d3ea835a56db55e13525b134b67fd7544a64432922451095c2"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_0_0_retry",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "Bus0 read retry",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_0_0_retry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "973debf13b3a2e1697aaeb22454d31c3fbd4ab3273fd7fcf3b412e26171cfff1"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_0_1_err",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 2,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Bus0 write err",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_0_1_err.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "9ab3e865730dbf575e06bf1bbb26d31a2d1708dbc7e1683223362603ab1ea381"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_0_1_retry",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "Bus0 write retry",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_0_1_retry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "96e2feea224f51d34c9383f9d9b0fa62275623338ef35a7da52e9ce9cf2b7f77"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_1_0_err",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 1,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Bus1 read err",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_1_0_err.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bdff9b7d53192514273b89698a16f117e17acfa16afab9fbe45d448d3809453f"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_1_0_retry",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "Bus1 read retry",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_1_0_retry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b33d77e72c5f311be8ec26f23aa0a4e2ff8e1f9d30b80e2a439c71c90e5c87b0"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_1_1_err",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 2,
+      "request_ack_union": 0,
+      "write_transactions": 1
+    },
+    "purpose": "Bus1 write err",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_1_1_err.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b043d510bab4b544b086f83b3f709cbca41acd17ee66b4c406814cd29fd195d3"
+    }
+  },
+  {
+    "group": "termination",
+    "name": "termination_1_1_retry",
+    "observed": {
+      "error_retry_responses": 1,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "Bus1 write retry",
+    "trace": {
+      "cycles": 214,
+      "file": "traces/termination_1_1_retry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "363495344beaaad4dd512d2454f8f61b934d4344141d2817971a1c2b28d33a6c"
+    }
+  },
+  {
+    "group": "recovery",
+    "name": "pause_resume",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "pause_resume",
+    "trace": {
+      "cycles": 846,
+      "file": "traces/pause_resume.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a1e1c2a6b0bfa085586c442f017ea2293692749f50f7b32ac665804b20cfbd43"
+    }
+  },
+  {
+    "group": "recovery",
+    "name": "software_stop",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "software_stop",
+    "trace": {
+      "cycles": 185,
+      "file": "traces/software_stop.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "be9c1700f88f59888d3b0c3145b6a6be469d75074a6e74047a5645a4b9a0bde8"
+    }
+  },
+  {
+    "group": "recovery",
+    "name": "reset_readwait",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "reset_readwait",
+    "trace": {
+      "cycles": 306,
+      "file": "traces/reset_readwait.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ae8dfb5f49bcdb334d3d5289f7e10bd51049e54fddefd0be0eb80ddf88e59ab9"
+    }
+  },
+  {
+    "group": "recovery",
+    "name": "reset_writewait",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 8,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "reset_writewait",
+    "trace": {
+      "cycles": 305,
+      "file": "traces/reset_writewait.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a39f4b9f2dfcfb398d03a399f381de4ecb036c4bc0f8a46b0673dbebc1d0c096"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_single_00",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 12,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor single_00",
+    "trace": {
+      "cycles": 400,
+      "file": "traces/descriptor_single_00.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "657ebe0efed485457bf4ee309208fd3fb9649597ffd1d66c27951a5dc52a8b41"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_single_01",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 12,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor single_01",
+    "trace": {
+      "cycles": 400,
+      "file": "traces/descriptor_single_01.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1545adaac1a874a6006f8da1ebd26687962e3a38e8cfefc198066e84ee6e3433"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_single_10",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 12,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor single_10",
+    "trace": {
+      "cycles": 400,
+      "file": "traces/descriptor_single_10.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "8c3cc6ba3679ca11b16be7c0040e9f9577251c30f40c6b2e0f13b36005cf0f3c"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_single_11",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 12,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor single_11",
+    "trace": {
+      "cycles": 400,
+      "file": "traces/descriptor_single_11.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0dbedb8e693812907f9e2236c15219cee97cf23486c28c20a77e8b3201def0e1"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_chain_two",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 22,
+      "request_ack_union": 0,
+      "write_transactions": 7
+    },
+    "purpose": "External descriptor chain_two",
+    "trace": {
+      "cycles": 400,
+      "file": "traces/descriptor_chain_two.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "f86ff0903bd471b9220463cb8ab7e9a2d40dac7987f0eef2129f960072f4cea8"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_force_before",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 16,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor force_before",
+    "trace": {
+      "cycles": 338,
+      "file": "traces/descriptor_force_before.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b81c07a6f70a1ec762fd1bb5800cc3267b061e9bc914bda8987bf5736e50675a"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_force_together",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 16,
+      "request_ack_union": 0,
+      "write_transactions": 4
+    },
+    "purpose": "External descriptor force_together",
+    "trace": {
+      "cycles": 372,
+      "file": "traces/descriptor_force_together.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "fe83433f8c037445e42a1dff0f6c8b2fe5ef78ff6981fadf4cd290e1f8169dd5"
+    }
+  },
+  {
+    "group": "descriptors",
+    "name": "descriptor_writeback",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 7,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "External descriptor writeback",
+    "trace": {
+      "cycles": 378,
+      "file": "traces/descriptor_writeback.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "6cb4e3439ecf52d84765566efde60cd5ee4b48b88cff29c9bfbd1932a86aac8e"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_source",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation source",
+    "trace": {
+      "cycles": 254,
+      "file": "traces/circular_source.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "587e74f3d0e65210b82288a34c251a58c7e759b5f86bcbbd6c9ca5ce002d330b"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_destination",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation destination",
+    "trace": {
+      "cycles": 254,
+      "file": "traces/circular_destination.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "7dcacdb48a2244d55984b6ea713d25c99d5842e9202256ae79202abae4aa91c8"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_both",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation both",
+    "trace": {
+      "cycles": 254,
+      "file": "traces/circular_both.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b96027d43422eb0a01e457c5423d539f5f40f57450a0fb6b1c704a956c834421"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_sparse",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation sparse",
+    "trace": {
+      "cycles": 254,
+      "file": "traces/circular_sparse.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "daf49de0ea0b459460bae758068c463be5a577ae63ffdaf5aa801345a3263ac6"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_swptr_truncation_source",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation fifo_source",
+    "trace": {
+      "cycles": 460,
+      "file": "traces/circular_swptr_truncation_source.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "394b3f8b98bce4ebe79971e8cb047f0205e73bceac95b063450a1203090be20b"
+    }
+  },
+  {
+    "group": "circular",
+    "name": "circular_swptr_truncation_destination",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 24,
+      "request_ack_union": 0,
+      "write_transactions": 12
+    },
+    "purpose": "Circular addressing / software-pointer write truncation fifo_destination",
+    "trace": {
+      "cycles": 460,
+      "file": "traces/circular_swptr_truncation_destination.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "6c6482c6ea3bd981700ee1741e1865f47e4c1e205c5a77b36c9fba2d7a76d53f"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "software_pointer_write_truncation",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Actual software pointer write truncation; FIFO enable bit is inaccessible",
+    "trace": {
+      "cycles": 98,
+      "file": "traces/software_pointer_write_truncation.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "bc25720e52940b6f66af3916489058ad04bc442caa939074755a464328346d75"
+    }
+  },
+  {
+    "group": "registers",
+    "name": "secondary_register_window",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 0,
+      "request_ack_union": 0,
+      "write_transactions": 0
+    },
+    "purpose": "Secondary bus register-window reads zero and writes have no effect on primary registers",
+    "trace": {
+      "cycles": 38,
+      "file": "traces/secondary_register_window.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "c253bacad5b0348f8dfbb546e55ba440980d527d94382fd4c546101664048d74"
+    }
+  },
+  {
+    "group": "input20",
+    "name": "auto_reload",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 68,
+      "request_ack_union": 0,
+      "write_transactions": 34
+    },
+    "purpose": "Automatic reload / hardware restart auto_reload",
+    "trace": {
+      "cycles": 410,
+      "file": "traces/auto_reload.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "25a98c8d57f989a3e66fcbfdb55ac7bcb4a1a292139d5d47be57f24c94df6f68"
+    }
+  },
+  {
+    "group": "input20",
+    "name": "restart_after_chunk",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 0,
+      "memory_acks": 6,
+      "request_ack_union": 0,
+      "write_transactions": 3
+    },
+    "purpose": "Automatic reload / hardware restart restart_after_chunk",
+    "trace": {
+      "cycles": 277,
+      "file": "traces/restart_after_chunk.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "307f6407dc715f5c1846e2a90717233163b7ed20ce2cff336b13af253f4e16be"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_0_a",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel0 masked interrupt routing a, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_0_a.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "c57898f16e33ae363ab8f8d04df0fa2874ddd7883e9c0da444ba9ea093f26287"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_0_b",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 2,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel0 masked interrupt routing b, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_0_b.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "3f14794e5128f26edd9bf72e14552e4f863446fa3180294616a4efd4430844c6"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_0_both",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel0 masked interrupt routing both, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_0_both.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "c6075d4ef7757a70f4e96ee079805253db99240a49a19156915a52bdce164401"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_30_a",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel30 masked interrupt routing a, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_30_a.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "55f6666e723d99951f45a398eb20d2ff6bc5352372507f66d216babcdd1010fe"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_30_b",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 2,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel30 masked interrupt routing b, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_30_b.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "41a01b72fb4c6444e42781701688fbe11d65c3720ce8ce03f5d4ff8399c21265"
+    }
+  },
+  {
+    "group": "interrupts",
+    "name": "interrupt_30_both",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 3,
+      "memory_acks": 4,
+      "request_ack_union": 0,
+      "write_transactions": 2
+    },
+    "purpose": "Channel30 masked interrupt routing both, channel read clear and source readback",
+    "trace": {
+      "cycles": 204,
+      "file": "traces/interrupt_30_both.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5d0e289fe4a3c94f5ffe5b1425fbf3191719c7787041dba9cf7eb78b8f7c7e46"
+    }
+  },
+  {
+    "group": "infinite",
+    "name": "infinite_stream_stop",
+    "observed": {
+      "error_retry_responses": 0,
+      "interrupt_outputs_seen": 1,
+      "memory_acks": 63,
+      "request_ack_union": 0,
+      "size_read": 298980,
+      "status_after_stop": 6164507,
+      "status_before_stop": 5112859,
+      "write_transactions": 31,
+      "writes_after_stop_settled": 31,
+      "writes_before_stop": 29
+    },
+    "purpose": "Size bit15=1 independent unbounded transfer, sustained beyond multiple chunks, then software STOP",
+    "trace": {
+      "cycles": 404,
+      "file": "traces/infinite_stream_stop.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "36d0a6c6069d1cf6e401f304d0a130c4214f0640386244a2532eb1b38355378b"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_source_split_carry",
+    "observed": {
+      "destination_addresses": [
+        32768,
+        32772,
+        32776,
+        32780,
+        32784,
+        32788
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        262136,
+        262140,
+        262144,
+        262148,
+        262152,
+        262156
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Source byte-address increment crosses the pipelined incrementor split at bit18 during valid reads, copied data checked.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/boundary_source_split_carry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "cc10d8267e363f4067a58629822140f11c0bf05de1d0b867425aed18f8b01089"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_destination_split_carry",
+    "observed": {
+      "destination_addresses": [
+        262136,
+        262140,
+        262144,
+        262148,
+        262152,
+        262156
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4096,
+        4100,
+        4104,
+        4108,
+        4112,
+        4116
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Destination byte-address increment crosses bit18 during valid writes.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/boundary_destination_split_carry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "c4994dbb9cdebca6da261ba3d88404d39c7cdc7ed74688d11c02cb065e1475f1"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_source_32bit_wrap",
+    "observed": {
+      "destination_addresses": [
+        32768,
+        32772,
+        32776,
+        32780,
+        32784,
+        32788
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4294967288,
+        4294967292,
+        0,
+        4,
+        8,
+        12
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Source increment crosses 0xfffffffc to0 and continues valid reads/data writes.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/boundary_source_32bit_wrap.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "369cd5c75524db274ce06e717bc9686b12e0a825d6786205e003ec836880a998"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_destination_mask31_retention",
+    "observed": {
+      "destination_addresses": [
+        4294967288,
+        4294967292,
+        2147483648,
+        2147483652,
+        2147483656,
+        2147483660
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4096,
+        4100,
+        4104,
+        4108,
+        4112,
+        4116
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Destination masked increment crosses full32-bit overflow while mask31=0 retains the old high bit.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/boundary_destination_mask31_retention.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "1a8d21ffb20d665a41eab0453b3c8f9b2c9afdeed16ff99c511613781b70423e"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_chunk512_alias_zero",
+    "observed": {
+      "completed_words": 513,
+      "dma_ack_reads": 513,
+      "dma_ack_writes": 513,
+      "effective_chunk": 0,
+      "request_ack_edge_count": 1,
+      "request_ack_edges": [
+        {
+          "cycle": 1092,
+          "mask": 1
+        }
+      ],
+      "stored_chunk": 512
+    },
+    "purpose": "Stored chunk512 has effective low9bits zero:513-word hardware request is one whole chunk, with one completion acknowledge.",
+    "trace": {
+      "cycles": 1107,
+      "file": "traces/boundary_chunk512_alias_zero.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "d9d94eb49b309266d0f7e23db92686c4a09ded52df1af5481dfc54465de31900"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_all31_second_round",
+    "observed": {
+      "all31_concurrently_requested": true,
+      "dma_ack_reads": 62,
+      "dma_ack_writes": 62,
+      "request_ack_edges": [
+        {
+          "cycle": 1502,
+          "mask": 1
+        },
+        {
+          "cycle": 1508,
+          "mask": 2
+        },
+        {
+          "cycle": 1514,
+          "mask": 4
+        },
+        {
+          "cycle": 1520,
+          "mask": 8
+        },
+        {
+          "cycle": 1526,
+          "mask": 16
+        },
+        {
+          "cycle": 1532,
+          "mask": 32
+        },
+        {
+          "cycle": 1538,
+          "mask": 64
+        },
+        {
+          "cycle": 1544,
+          "mask": 128
+        },
+        {
+          "cycle": 1550,
+          "mask": 256
+        },
+        {
+          "cycle": 1556,
+          "mask": 512
+        },
+        {
+          "cycle": 1562,
+          "mask": 1024
+        },
+        {
+          "cycle": 1568,
+          "mask": 2048
+        },
+        {
+          "cycle": 1574,
+          "mask": 4096
+        },
+        {
+          "cycle": 1580,
+          "mask": 8192
+        },
+        {
+          "cycle": 1586,
+          "mask": 16384
+        },
+        {
+          "cycle": 1592,
+          "mask": 32768
+        },
+        {
+          "cycle": 1598,
+          "mask": 65536
+        },
+        {
+          "cycle": 1604,
+          "mask": 131072
+        },
+        {
+          "cycle": 1610,
+          "mask": 262144
+        },
+        {
+          "cycle": 1616,
+          "mask": 524288
+        },
+        {
+          "cycle": 1622,
+          "mask": 1048576
+        },
+        {
+          "cycle": 1628,
+          "mask": 2097152
+        },
+        {
+          "cycle": 1634,
+          "mask": 4194304
+        },
+        {
+          "cycle": 1640,
+          "mask": 8388608
+        },
+        {
+          "cycle": 1646,
+          "mask": 16777216
+        },
+        {
+          "cycle": 1652,
+          "mask": 33554432
+        },
+        {
+          "cycle": 1658,
+          "mask": 67108864
+        },
+        {
+          "cycle": 1664,
+          "mask": 134217728
+        },
+        {
+          "cycle": 1670,
+          "mask": 268435456
+        },
+        {
+          "cycle": 1676,
+          "mask": 536870912
+        },
+        {
+          "cycle": 1682,
+          "mask": 1073741824
+        },
+        {
+          "cycle": 1688,
+          "mask": 1
+        },
+        {
+          "cycle": 1694,
+          "mask": 2
+        },
+        {
+          "cycle": 1700,
+          "mask": 4
+        },
+        {
+          "cycle": 1706,
+          "mask": 8
+        },
+        {
+          "cycle": 1712,
+          "mask": 16
+        },
+        {
+          "cycle": 1718,
+          "mask": 32
+        },
+        {
+          "cycle": 1724,
+          "mask": 64
+        },
+        {
+          "cycle": 1730,
+          "mask": 128
+        },
+        {
+          "cycle": 1736,
+          "mask": 256
+        },
+        {
+          "cycle": 1742,
+          "mask": 512
+        },
+        {
+          "cycle": 1748,
+          "mask": 1024
+        },
+        {
+          "cycle": 1754,
+          "mask": 2048
+        },
+        {
+          "cycle": 1760,
+          "mask": 4096
+        },
+        {
+          "cycle": 1766,
+          "mask": 8192
+        },
+        {
+          "cycle": 1772,
+          "mask": 16384
+        },
+        {
+          "cycle": 1778,
+          "mask": 32768
+        },
+        {
+          "cycle": 1784,
+          "mask": 65536
+        },
+        {
+          "cycle": 1790,
+          "mask": 131072
+        },
+        {
+          "cycle": 1796,
+          "mask": 262144
+        },
+        {
+          "cycle": 1802,
+          "mask": 524288
+        },
+        {
+          "cycle": 1808,
+          "mask": 1048576
+        },
+        {
+          "cycle": 1814,
+          "mask": 2097152
+        },
+        {
+          "cycle": 1820,
+          "mask": 4194304
+        },
+        {
+          "cycle": 1826,
+          "mask": 8388608
+        },
+        {
+          "cycle": 1832,
+          "mask": 16777216
+        },
+        {
+          "cycle": 1838,
+          "mask": 33554432
+        },
+        {
+          "cycle": 1844,
+          "mask": 67108864
+        },
+        {
+          "cycle": 1850,
+          "mask": 134217728
+        },
+        {
+          "cycle": 1856,
+          "mask": 268435456
+        },
+        {
+          "cycle": 1862,
+          "mask": 536870912
+        },
+        {
+          "cycle": 1868,
+          "mask": 1073741824
+        }
+      ],
+      "write_channel_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "writes_per_channel": {
+        "0": 2,
+        "1": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2,
+        "13": 2,
+        "14": 2,
+        "15": 2,
+        "16": 2,
+        "17": 2,
+        "18": 2,
+        "19": 2,
+        "2": 2,
+        "20": 2,
+        "21": 2,
+        "22": 2,
+        "23": 2,
+        "24": 2,
+        "25": 2,
+        "26": 2,
+        "27": 2,
+        "28": 2,
+        "29": 2,
+        "3": 2,
+        "30": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2
+      }
+    },
+    "purpose": "All31 equal-priority hardware channels remain eligible for a second chunk; actual30->0 arbitration wrap and two writes per channel.",
+    "trace": {
+      "cycles": 1874,
+      "file": "traces/boundary_all31_second_round.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "45ea7ebc0e8e8f99c098d536f4888ea3832fda4d31dc761e2e198d6a475c9c50"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_blocked_write_reset_recovery",
+    "observed": {
+      "blocked_pre_reset_writes": 0,
+      "dma_ack_reads": 4,
+      "dma_ack_writes": 3,
+      "recovery_completed_words": 3,
+      "recovery_write_addresses": [
+        36864,
+        36868,
+        36872
+      ],
+      "request_ack_edges": [],
+      "reset_predecessor": {
+        "ack": 0,
+        "address": 32768,
+        "cycle": 60,
+        "write_valid": true
+      }
+    },
+    "purpose": "Asynchronous reset while a valid bus1 write is blocked withACK=ERR=RTY=0, followed by independently reconfigured successful copy.",
+    "trace": {
+      "cycles": 145,
+      "file": "traces/boundary_blocked_write_reset_recovery.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "10a8c32dae81943e00d2553b07ed295dc9bfe79f71bcf9f49b09e059a4249b5f"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "boundary_restart_between_chunks",
+    "observed": {
+      "after_size": 3,
+      "after_source": 4096,
+      "before_size": 2,
+      "before_source": 4100,
+      "completed_words_after_restart": 3,
+      "dma_ack_reads": 4,
+      "dma_ack_writes": 4,
+      "request_ack_edges": [
+        {
+          "cycle": 68,
+          "mask": 1
+        },
+        {
+          "cycle": 123,
+          "mask": 1
+        },
+        {
+          "cycle": 130,
+          "mask": 1
+        },
+        {
+          "cycle": 137,
+          "mask": 1
+        }
+      ],
+      "valid_write_addresses": [
+        32768,
+        32768,
+        32772,
+        32776
+      ],
+      "waiting_csr": 4522043
+    },
+    "purpose": "Legal external restart while an enabled hardware channel is idle between chunks reloads remaining count and original addresses, then performs three new copies.",
+    "trace": {
+      "cycles": 146,
+      "file": "traces/boundary_restart_between_chunks.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "a67537a4a7d6c2e620e0a1f8673366073c18207cbad9141e09a78a6a260700b9"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_bridge0_stb_gap",
+    "observed": {
+      "dma_ack_reads": 1,
+      "dma_ack_writes": 0,
+      "interruption_outputs": {
+        "output0": 0,
+        "output1": 0,
+        "output10": 0,
+        "output11": 0,
+        "output12": 0,
+        "output13": 0,
+        "output14": 0,
+        "output15": 0,
+        "output16": 2529385125,
+        "output17": 2860193020,
+        "output18": 2293764,
+        "output19": 1,
+        "output2": 0,
+        "output20": 0,
+        "output21": 0,
+        "output22": 0,
+        "output3": 15,
+        "output4": 0,
+        "output5": 0,
+        "output6": 0,
+        "output7": 15,
+        "output8": 0,
+        "output9": 0
+      },
+      "pending_before_interruption": {
+        "outputs": {
+          "output0": 0,
+          "output1": 0,
+          "output10": 0,
+          "output11": 0,
+          "output12": 0,
+          "output13": 0,
+          "output14": 0,
+          "output15": 0,
+          "output16": 2529385125,
+          "output17": 2860193020,
+          "output18": 2293764,
+          "output19": 1,
+          "output2": 1,
+          "output20": 0,
+          "output21": 0,
+          "output22": 0,
+          "output3": 15,
+          "output4": 0,
+          "output5": 0,
+          "output6": 0,
+          "output7": 15,
+          "output8": 0,
+          "output9": 0
+        },
+        "row": 11
+      },
+      "recovery_ack_row": 16,
+      "recovery_request": {
+        "input0": 2293764,
+        "input11": 1,
+        "input12": 1,
+        "input5": 2529385125,
+        "input9": 0
+      },
+      "request_ack_edges": []
+    },
+    "purpose": "Forwarded bridge transaction with stb_gap; pending master pins and recovery observed.",
+    "trace": {
+      "cycles": 24,
+      "file": "traces/x2_bridge0_stb_gap.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "cf2543b0a8d8528402b4959daae02a7f72e010229bbb63cf89bec66021a37e1f"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_bridge1_cancel_pending",
+    "observed": {
+      "dma_ack_reads": 0,
+      "dma_ack_writes": 1,
+      "interruption_outputs": {
+        "output0": 0,
+        "output1": 0,
+        "output10": 0,
+        "output11": 0,
+        "output12": 0,
+        "output13": 0,
+        "output14": 0,
+        "output15": 0,
+        "output16": 0,
+        "output17": 0,
+        "output18": 0,
+        "output19": 0,
+        "output2": 0,
+        "output20": 0,
+        "output21": 0,
+        "output22": 0,
+        "output3": 15,
+        "output4": 0,
+        "output5": 0,
+        "output6": 0,
+        "output7": 15,
+        "output8": 0,
+        "output9": 0
+      },
+      "pending_before_interruption": {
+        "outputs": {
+          "output0": 0,
+          "output1": 0,
+          "output10": 2293764,
+          "output11": 0,
+          "output12": 0,
+          "output13": 1,
+          "output14": 0,
+          "output15": 1,
+          "output16": 0,
+          "output17": 0,
+          "output18": 0,
+          "output19": 0,
+          "output2": 0,
+          "output20": 0,
+          "output21": 1,
+          "output22": 0,
+          "output3": 15,
+          "output4": 256343323,
+          "output5": 2529385125,
+          "output6": 0,
+          "output7": 15,
+          "output8": 0,
+          "output9": 0
+        },
+        "row": 11
+      },
+      "recovery_ack_row": 16,
+      "recovery_request": {
+        "input1": 1,
+        "input13": 1516880700,
+        "input2": 1,
+        "input22": 3407880,
+        "input3": 1
+      },
+      "request_ack_edges": []
+    },
+    "purpose": "Forwarded bridge transaction with cancel_pending; pending master pins and recovery observed.",
+    "trace": {
+      "cycles": 24,
+      "file": "traces/x2_bridge1_cancel_pending.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "b41ecbe096b9bda43c17c9684ba2b8f7afd869936267e60f68a285556f072eda"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_hw_request_before_enable",
+    "observed": {
+      "dma_ack_reads": 3,
+      "dma_ack_writes": 3,
+      "no_transfer_after_old_request": true,
+      "request_ack_edges": [
+        {
+          "cycle": 109,
+          "mask": 1
+        },
+        {
+          "cycle": 116,
+          "mask": 1
+        },
+        {
+          "cycle": 123,
+          "mask": 1
+        }
+      ]
+    },
+    "purpose": "Request pulse while channel disabled must not masquerade as a later new request.",
+    "trace": {
+      "cycles": 132,
+      "file": "traces/x2_hw_request_before_enable.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "332a8e65a0e4f383127be8752a64986b618301c3e4e2718e1a1edcf3dc792982"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_hw_withdraw_pending_read",
+    "observed": {
+      "ack_edges_without_request": [
+        {
+          "cycle": 72,
+          "mask": 1
+        }
+      ],
+      "dma_ack_reads": 4,
+      "dma_ack_writes": 4,
+      "read_pending_before_withdrawal": {
+        "output0": 0,
+        "output1": 0,
+        "output10": 4096,
+        "output11": 0,
+        "output12": 0,
+        "output13": 0,
+        "output14": 0,
+        "output15": 1,
+        "output16": 0,
+        "output17": 262203,
+        "output18": 4096,
+        "output19": 0,
+        "output2": 0,
+        "output20": 0,
+        "output21": 1,
+        "output22": 0,
+        "output3": 15,
+        "output4": 0,
+        "output5": 0,
+        "output6": 0,
+        "output7": 15,
+        "output8": 0,
+        "output9": 0
+      },
+      "request_ack_edges": [
+        {
+          "cycle": 72,
+          "mask": 1
+        },
+        {
+          "cycle": 110,
+          "mask": 1
+        }
+      ],
+      "writes_without_request": 2
+    },
+    "purpose": "Withdraw a request after the DMA read is visible but before its response; reassert to finish.",
+    "trace": {
+      "cycles": 119,
+      "file": "traces/x2_hw_withdraw_pending_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "87e41fd907fdfd1069d8a8f8bad2701b945bbfe8be725b8f17dcedef2b94f217"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_irq_enable_after_completion",
+    "observed": {
+      "dma_ack_reads": 3,
+      "dma_ack_writes": 3,
+      "pending_exposed_without_new_dma": true,
+      "request_ack_edges": []
+    },
+    "purpose": "Expose a stored completion by changing only the interrupt mask, without another transfer.",
+    "trace": {
+      "cycles": 103,
+      "file": "traces/x2_irq_enable_after_completion.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "3af994dc9cfa04095800f40b6382120ba05ab13beaf653f36984478769a45a12"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_irq_read_clear_one_channel",
+    "observed": {
+      "dma_ack_reads": 4,
+      "dma_ack_writes": 4,
+      "pending_after_first_clear": 2,
+      "pending_before_clear": 3,
+      "request_ack_edges": []
+    },
+    "purpose": "Two completed channels retain separate interrupt state when one channel is read-clear acknowledged.",
+    "trace": {
+      "cycles": 163,
+      "file": "traces/x2_irq_read_clear_one_channel.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "729a32de94870471f2b0268147f355b888157e08e384a73423a4f23ad80d790a"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_software_disable_pending_read",
+    "observed": {
+      "blocked_before_disable": {
+        "output0": 0,
+        "output1": 0,
+        "output10": 4096,
+        "output11": 0,
+        "output12": 0,
+        "output13": 0,
+        "output14": 0,
+        "output15": 1,
+        "output16": 0,
+        "output17": 263195,
+        "output18": 4096,
+        "output19": 1,
+        "output2": 0,
+        "output20": 0,
+        "output21": 1,
+        "output22": 0,
+        "output3": 15,
+        "output4": 0,
+        "output5": 0,
+        "output6": 0,
+        "output7": 15,
+        "output8": 0,
+        "output9": 0
+      },
+      "dma_ack_reads": 7,
+      "dma_ack_writes": 7,
+      "new_epoch_writes": [
+        {
+          "ack": 1,
+          "address": 45056,
+          "bus": 1,
+          "cycle": 136,
+          "data": 3443252191,
+          "err": 0,
+          "rty": 0,
+          "write": 1
+        },
+        {
+          "ack": 1,
+          "address": 45060,
+          "bus": 1,
+          "cycle": 138,
+          "data": 1142799643,
+          "err": 0,
+          "rty": 0,
+          "write": 1
+        }
+      ],
+      "request_ack_edges": [],
+      "status_after_disable": 6293504
+    },
+    "purpose": "Software disables a channel during an externally witnessed blocked DMA transaction, then restarts at new addresses.",
+    "trace": {
+      "cycles": 145,
+      "file": "traces/x2_software_disable_pending_read.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "455797ac61283e18f26bfcaa7d66ec8f4a1a4cfa6346513e457dff84ce286eb6"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_software_disable_pending_write",
+    "observed": {
+      "blocked_before_disable": {
+        "output0": 0,
+        "output1": 1,
+        "output10": 32768,
+        "output11": 0,
+        "output12": 0,
+        "output13": 0,
+        "output14": 0,
+        "output15": 1,
+        "output16": 1691126751,
+        "output17": 263195,
+        "output18": 32768,
+        "output19": 1,
+        "output2": 1,
+        "output20": 0,
+        "output21": 0,
+        "output22": 0,
+        "output3": 15,
+        "output4": 0,
+        "output5": 1691126751,
+        "output6": 0,
+        "output7": 15,
+        "output8": 0,
+        "output9": 0
+      },
+      "dma_ack_reads": 7,
+      "dma_ack_writes": 7,
+      "new_epoch_writes": [
+        {
+          "ack": 1,
+          "address": 45056,
+          "bus": 1,
+          "cycle": 136,
+          "data": 3443252191,
+          "err": 0,
+          "rty": 0,
+          "write": 1
+        },
+        {
+          "ack": 1,
+          "address": 45060,
+          "bus": 1,
+          "cycle": 138,
+          "data": 1142799643,
+          "err": 0,
+          "rty": 0,
+          "write": 1
+        }
+      ],
+      "request_ack_edges": [],
+      "status_after_disable": 6293504
+    },
+    "purpose": "Software disables a channel during an externally witnessed blocked DMA transaction, then restarts at new addresses.",
+    "trace": {
+      "cycles": 145,
+      "file": "traces/x2_software_disable_pending_write.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "ac45d59148306f0e871f866ff9dfd8471c4236ddab942d53f835e5af2ab35f94"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_source_sparse_mask_carry",
+    "observed": {
+      "destination_addresses": [
+        32768,
+        32772,
+        32776,
+        32780,
+        32784,
+        32788
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4124,
+        4144,
+        4148,
+        4152,
+        4156,
+        4112
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Isolated address carry and fixed mask-bit interaction with external read/write address and data witnesses.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/x2_source_sparse_mask_carry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "5b914c53b9bc821ac553013592e5ef6a1daa48ca84f92f0fc05ca613a680a688"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_destination_sparse_mask_carry",
+    "observed": {
+      "destination_addresses": [
+        32796,
+        32816,
+        32820,
+        32824,
+        32828,
+        32784
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4096,
+        4100,
+        4104,
+        4108,
+        4112,
+        4116
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Isolated address carry and fixed mask-bit interaction with external read/write address and data witnesses.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/x2_destination_sparse_mask_carry.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "cdf16f06e314d30d380b036a4f7a37c006095784adc088642eae658697f47546"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_source_mask31_retention",
+    "observed": {
+      "destination_addresses": [
+        32768,
+        32772,
+        32776,
+        32780,
+        32784,
+        32788
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4294967288,
+        4294967292,
+        2147483648,
+        2147483652,
+        2147483656,
+        2147483660
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Isolated address carry and fixed mask-bit interaction with external read/write address and data witnesses.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/x2_source_mask31_retention.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "df36090f06306d7761d2fab3ba427c05ba0a9d30cc48fffaddbac8ae597bc799"
+    }
+  },
+  {
+    "group": "independent_boundaries",
+    "name": "x2_destination_full_wrap",
+    "observed": {
+      "destination_addresses": [
+        4294967288,
+        4294967292,
+        0,
+        4,
+        8,
+        12
+      ],
+      "dma_ack_reads": 6,
+      "dma_ack_writes": 6,
+      "request_ack_edges": [],
+      "source_addresses": [
+        4096,
+        4100,
+        4104,
+        4108,
+        4112,
+        4116
+      ],
+      "valid_data_words_match_captured_reads": true
+    },
+    "purpose": "Isolated address carry and fixed mask-bit interaction with external read/write address and data witnesses.",
+    "trace": {
+      "cycles": 87,
+      "file": "traces/x2_destination_full_wrap.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "78964c3cedd80476d9720c09972c393d3662f7b4ad360e6b605d81e097779543"
+    }
+  },
+  {
+    "group": "stop_timing_boundaries",
+    "name": "boundary_stop_disable_chunk_gap",
+    "purpose": "Software STOP and channel disable at the chunk-completion arbitration gap; read channel0 and active-channel CSR afterward.",
+    "trace": {
+      "cycles": 67,
+      "file": "traces/boundary_stop_disable_chunk_gap.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "21fda2b893afecec61c829fc7a663b736003da78125328a80c57425534dc627e"
+    }
+  },
+  {
+    "group": "stop_timing_boundaries",
+    "name": "boundary_stop_interrupt_reassert",
+    "purpose": "Change interrupt mask while writing STOP to a channel with pending interrupt; observe interrupt drop/reassert and read-clear CSR timing.",
+    "trace": {
+      "cycles": 119,
+      "file": "traces/boundary_stop_interrupt_reassert.gz",
+      "format": "pin-four-state-v1",
+      "sha256": "0b6eb72ddc2eca70d2b7ff0d89c70d04c67111eceecf255456fb89db5cce18a1"
+    }
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "actual_canonical_load_configuration_passed": true,
+  "baseline_power": "New actual complete P measurement under the deterministic external startup context, then official reference composition. Prior complete F reused under unchanged producer/input/model/gold identities; actual stock rerun recorded separately.",
+  "canonical_reader": {
+    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/jpeg_decoder/baseline-evidence/Task/tests/runtime/canonical_input.py",
+    "sha256": "82fe034d02e001734eaf4c015600d7302d0d7617c2ab5b31a3abcc73b4db045f"
+  },
+  "descriptor": {
+    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/jpeg_decoder/baseline-evidence/Task/tests/runtime/functional_registry/configuration-default.private.json",
+    "sha256": "d0aa36e141790a1296c15da90df7259caf9cfb35805f5e4eb6d20af85619b196"
+  },
+  "full_official_actual_measurement": "/data/chiprogrambench/work/v2-power-startup-20261114/jpeg_decoder/measurement",
+  "full_public_closed_loop": {
+    "passed": 168,
+    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/jpeg_decoder/probe-all-local/RESULT.json",
+    "sha256": "35844e025f23f1ea1e3773d221feb497b83e89c16f7b3921a21ee92a23e12091"
+  },
+  "gold_release_and_runtime_unmodified": true,
+  "historical_complete_task": "/data/chiprogrambench/work/v2-core-opt-20261114/jpeg_decoder/baseline-evidence/Task",
+  "historical_complete_task_files_sha256": "636d33c6444bcdb5401269ba5e67481ad6889ab59e47e480071317902b667eb5",
+  "new_functional_binding_sha256": "b486b033cfe2330cfb7e151eeac86b1eacce34cb4991687b03707bd1d05e8194",
+  "new_reference_metrics_sha256": "bf2316beff0af12d074235fabc003abaabe604f24af3a4c6447f45bf69e5beef",
+  "new_solution": {
+    "path": "solution/hardware/submit.v",
+    "sha256": "4a19f685fba3601478a96b12c4212753402356c1b2d9c6f74894952fbdae2371"
+  },
+  "optimization": "array-only HDL partition with exact preserved control cell type, parameter and pin-alias connections",
+  "origin": "JLS descriptor refers to original sealed stage-A core/chip/SRAM/tb source root (five dependencies archived with exact hashes), while JPEG descriptor refers to old complete Task. Both remain the immutable historical gold producer, not the optimized netlist.",
+  "power_startup_successor": {
+    "actual_measurement_execution": {
+      "path": "/data/chiprogrambench/work/v2-power-startup-20261114/jpeg_decoder/measurement/EXECUTION.json",
+      "sha256": "0203058258840b224ba1719e75e9a21a168021cb3dd85966fb07552daa2e228c"
+    },
+    "actual_reference_composition": {
+      "path": "/data/chiprogrambench/work/v2-power-startup-20261114/jpeg_decoder/package/REBASELINE.json",
+      "sha256": "b2fa5bc471f0bf523e4f16ea8ff5e49136923ddfca81ecf77788e17b268bd745"
+    },
+    "change": "Only designated external SRAM response driver declarations become zero before original procedural stimulus. All original procedural assignments and timestamps remain.",
+    "core_and_F_probe_gold_masks_library_AD_unchanged": true,
+    "functional_reuse": {
+      "path": "/data/chiprogrambench/work/v2-power-startup-20261114/jpeg_decoder/measurement/F-REUSE.json",
+      "sha256": "b4e6084461992d86146f4231199aa4ef3b0543c3ed929d253a92dfb9cdcdcc06"
+    },
+    "new_context_id": "47627201a2fb0daacd0da66fbd5eb028757c3a8f1716a7c06958f16fafc01a62",
+    "previous_context_id": "12c2e51a29a36fa4d15cc9a714165533c1150c40d9a1f2ff28382a99c657be87"
+  },
+  "previous_measurement_provenance": {
+    "path": "/data/chiprogrambench/work/v2-power-startup-20261114/jpeg_decoder/baseline-before-startup/reference-provenance.json",
+    "sha256": "c76b5fda6102e25f73b8d2ffbfc23e7e2e4e1e653024ea6f651b30bbd3bc5ce5"
+  },
+  "protocol_files": [
+    {
+      "path": "tests/runtime/original_tb.sv",
+      "sha256": "3240dccf08b1691d238bf2b02e2ce5dd1290fbedbdffa0db57172ee6702ddbf9"
+    },
+    {
+      "path": "tests/runtime/ports.json",
+      "sha256": "77eb3533bb606735f8dfccf271d83b28f8f74ad90a48285d44a30b9c9a552611"
+    },
+    {
+      "path": "tests/runtime/output-qualification.json",
+      "sha256": "fb10c97dc5141c75e9943a0ea0f8d9bf52e1b5414a394350427e50e7302b6ef6"
+    }
+  ],
+  "reference_files": [
+    {
+      "path": "solution/hardware/submit.v",
+      "sha256": "ebba0378c2c6705bbc772109c3d1a69a9674854f4a16a3a23e663c10aff6fd46"
+    },
+    {
+      "path": "environment/sram/sram_1rw.v",
+      "sha256": "14ee7a3c0a3656f715425d56edc8121f9801ed865c7c223ef3127f73e9b008c1"
+    },
+    {
+      "path": "environment/sram/sram_1w1r.v",
+      "sha256": "dff2742fa7309b3296e8e26cef01c9bf6329ee8cd6676e228909fb86966001a4"
+    },
+    {
+      "path": "environment/sram/chip.v",
+      "sha256": "53c2e52fb9c901f0259dfef006f93b2b432bace77eed8dd961f5e02c70ae8747"
+    }
+  ],
+  "reference_files_root": "/data/chiprogrambench/work/v2-core-opt-20261114/jpeg_decoder/baseline-evidence/Task"
+}

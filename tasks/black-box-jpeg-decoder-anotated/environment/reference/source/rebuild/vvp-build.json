@@ -1,0 +1,38 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "jpeg_probe_tb",
+    "-o",
+    "/opt/oracle/batch.vvp",
+    "/opt/oracle/mapped.v",
+    "/opt/oracle/sram_1rw.v",
+    "/opt/oracle/sram_1w1r.v",
+    "/opt/oracle/chip.v",
+    "/opt/oracle/chip_view.v",
+    "/opt/oracle/cells.v",
+    "/opt/oracle/replay_tb.v"
+   ],
+   "cwd": "/",
+   "output": "/opt/oracle/batch.vvp",
+   "inputs": {
+    "/opt/oracle/mapped.v": "b89f317abfc75fe2413a65a7bbbb1af46efe57397aa8f630231f27aeb9ba64c3",
+    "/opt/oracle/sram_1rw.v": "14ee7a3c0a3656f715425d56edc8121f9801ed865c7c223ef3127f73e9b008c1",
+    "/opt/oracle/sram_1w1r.v": "dff2742fa7309b3296e8e26cef01c9bf6329ee8cd6676e228909fb86966001a4",
+    "/opt/oracle/chip.v": "53c2e52fb9c901f0259dfef006f93b2b432bace77eed8dd961f5e02c70ae8747",
+    "/opt/oracle/chip_view.v": "8db7872525b1d17c6710864e85d0c1eac3f3816b49964d183523a2a019935b64",
+    "/opt/oracle/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/oracle/replay_tb.v": "b6287d7298baa8e681e18fda5fc853dad93bcdb2722e2ef1458e294866fb87e0"
+   },
+   "label_base": {
+    "heap": "55556d592c20"
+   },
+   "sha256": "199739ccd16b36bf34fdcfd8759983f694399f31d9fab179a62c3c7a3e18b047"
+  }
+ ]
+}

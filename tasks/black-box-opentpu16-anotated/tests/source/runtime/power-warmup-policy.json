@@ -1,0 +1,96 @@
+{
+  "all_candidates_same_inputs": true,
+  "format": "chip-fixed-real-pin-power-prefix-policy-v1",
+  "input_bits": 2035,
+  "prefix_rows": 4676,
+  "prefix_sha256": "6c127328c9b68799e73c0a86f4e90082bdac358a4cedac7b0ebbbc6e329d4d9d",
+  "row_step_ns": 25,
+  "segments": [
+    {
+      "id": "layer_n255_none",
+      "inputs": [
+        {
+          "bytes": 2036,
+          "path": "/opt/grader/cases/layer_n255_none/setup.bits",
+          "sha256": "c144b58fe7a1b689c64f719055909f5989d09eee37f4ad75628b59315e62b4ab"
+        },
+        {
+          "bytes": 5018740,
+          "path": "/opt/grader/cases/layer_n255_none/stimulus.bits",
+          "sha256": "aac231c4c1d79c6f0cb448a1a4cfffb95abec1f9715b3a4daa690490d8901aa3"
+        }
+      ],
+      "rows": 2466
+    },
+    {
+      "id": "weightfifo_5t_SSSSS",
+      "inputs": [
+        {
+          "bytes": 2036,
+          "path": "/opt/grader/cases/weightfifo_5t_SSSSS/setup.bits",
+          "sha256": "c144b58fe7a1b689c64f719055909f5989d09eee37f4ad75628b59315e62b4ab"
+        },
+        {
+          "bytes": 4497524,
+          "path": "/opt/grader/cases/weightfifo_5t_SSSSS/stimulus.bits",
+          "sha256": "fb92cda3532ba091dcb101bfa130d075e9db66baa6ada4f57348493865995bd9"
+        }
+      ],
+      "rows": 2210
+    }
+  ],
+  "windows": [
+    {
+      "id": "layer_n255_none",
+      "new_window": {
+        "end_tick": 176276000000,
+        "start_tick": 118101000000,
+        "time_unit_s": 1e-15
+      },
+      "original_window": {
+        "end_tick": 59376000000,
+        "start_tick": 1201000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "id": "layer_n64_sigmoid",
+      "new_window": {
+        "end_tick": 135776000000,
+        "start_tick": 123126000000,
+        "time_unit_s": 1e-15
+      },
+      "original_window": {
+        "end_tick": 18876000000,
+        "start_tick": 6226000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "id": "transfer_4",
+      "new_window": {
+        "end_tick": 143126000000,
+        "start_tick": 118101000000,
+        "time_unit_s": 1e-15
+      },
+      "original_window": {
+        "end_tick": 26226000000,
+        "start_tick": 1201000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "id": "mlp_d3_n200_9",
+      "new_window": {
+        "end_tick": 188576000000,
+        "start_tick": 134526000000,
+        "time_unit_s": 1e-15
+      },
+      "original_window": {
+        "end_tick": 71676000000,
+        "start_tick": 17626000000,
+        "time_unit_s": 1e-15
+      }
+    }
+  ]
+}

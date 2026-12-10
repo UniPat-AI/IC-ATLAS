@@ -1,0 +1,3928 @@
+{
+  "INIT_Q_supported_cell_types": [],
+  "all_cell_parameters_allowed": false,
+  "cells": {
+    "AND2_X1": {
+      "module_sha256": "bd147dbe895bc1e9fcf5e3492c2da1635ed9596240c3feb4a7b7bf50ad827335",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND2_X2": {
+      "module_sha256": "9d8032acd270aa84ba3ab2a355df714b2fc8c92c786af02d4697143e7dadff48",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND2_X4": {
+      "module_sha256": "d179fd7c5deedfaff771ee018cf6214c98832f8ba436ddf481ae9941f69236f2",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND3_X1": {
+      "module_sha256": "583f32e524870d7ccf884a79eabd2ffb6c7e5af6c877cba12fa2f9e35629aea5",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND3_X2": {
+      "module_sha256": "153561d8e108dc6db175bc25b8d8438c6724e857e863656d641322be71208ae5",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND3_X4": {
+      "module_sha256": "fee264b5ea62c355fc843cefb685bbebf866df04c93bfdf95a971447195efac9",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND4_X1": {
+      "module_sha256": "7c2ad8e65ae92e9c8c56c685226c2337193261471219f1f207afc9ade6e44716",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND4_X2": {
+      "module_sha256": "f17d952364b52c9118fab32096c59e8023ecae8afd81548792ef0afe6e2a655f",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AND4_X4": {
+      "module_sha256": "97a9cb06b75047dd37d727e9efe45674a4f234bad911a33e7b75a5350d525255",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "ANTENNA_X1": {
+      "module_sha256": "61d8c3397708d2128f49e25b9190be325984bc541ef72c073118d1853c3637af",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "AOI211_X1": {
+      "module_sha256": "9a73234d5e8ddc25f22e42df39f57d1f851053825717a1b9a80913734274b393",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI211_X2": {
+      "module_sha256": "dcde805d61889c5fc7760deb330a0b87ba12285acf1e168de93aaffeaa1dfa60",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI211_X4": {
+      "module_sha256": "239c9c307f6971ba33a8a26a952eee8799c8e284dc89c1e19948a52e3231125e",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI21_X1": {
+      "module_sha256": "4d5eda0f15eb714f3c5a2f7d22b24b2832760dbc11b263f4b76ea4a89384b930",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI21_X2": {
+      "module_sha256": "7aa126039bbb7ba7eafe9b45f3eb8c18442ad28474e004df578d13289fab9c57",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI21_X4": {
+      "module_sha256": "b08c4ee9da29ecdfb8fb2b75c1bd6b96df23511767db219c089d58e31cd3d6a7",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI221_X1": {
+      "module_sha256": "f2e437d3474699e23524d3356d7b49daeca2a587432ae6b4256e76a58d95b056",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI221_X2": {
+      "module_sha256": "4be16f6803c1d53374a6889c9e40d67869c42d90b06c6687f9cf7d4763f39a66",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI221_X4": {
+      "module_sha256": "a9e68dda3d5263394b92cf19d90c9935ac5fb140d3b641d9d955352b5c501065",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI222_X1": {
+      "module_sha256": "8feac38fd604dcb164599fa2f87c925e18f6ebf329da33e0892f5867eef6e0d4",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI222_X2": {
+      "module_sha256": "e9415d1828264240db4cf69f5ac32606214fc08977bb93179a28c870cb1a73a2",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI222_X4": {
+      "module_sha256": "46ef244a36a27060185eae5463517b0ef67b76347a8702a46c4e53177b79ab2e",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI22_X1": {
+      "module_sha256": "812a8ab332688dbcc698ee4da380a08b2fc290199a585a70012dbcd35aaf0c5a",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI22_X2": {
+      "module_sha256": "b72f767df6e9103be86b9c8707d174015916d45355d9a94ae01980f14d967652",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "AOI22_X4": {
+      "module_sha256": "534b5fa9ec9d172a9da031568e8082d97e202cf44686d1773d2ff073ce34e88f",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X1": {
+      "module_sha256": "c07c74201b9dc801029206fafffd6bea57b2a48668c1ae51a40bd9723324b45b",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X16": {
+      "module_sha256": "2f918f4939c9f5c3cfc824159bdc4767235a58fae47d7b390818fe20382a60b3",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X2": {
+      "module_sha256": "5fa5ac655b47167c2d8ba248705239d74496e2694dae1dff9f931d10084e2858",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X32": {
+      "module_sha256": "b0fb3b2c78e53d1ed0f6010e61e71eff63220e5d4a28ae183fe3af8251cddf04",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X4": {
+      "module_sha256": "beae927902a7684b8ad90fae5e0a83789fe6a63cfa3cbf3a94b0f36c57fc7fc4",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "BUF_X8": {
+      "module_sha256": "520e41c846a9630b11f01aed6e940149c75e1084388f5381bbf2df7bc126856e",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKBUF_X1": {
+      "module_sha256": "76baaad55192e8bc789cffb03bd457f94c734b53fed00bce54b9a99285ce955b",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKBUF_X2": {
+      "module_sha256": "b4061f087ed0ddcc6a592ecf300224294357a77df17273b2bc0bbcda73e897a2",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKBUF_X3": {
+      "module_sha256": "e2c48ef833a4ff7af7d3e7d2ed782e401c7d75c218906e192bd01ceda71aba3f",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATETST_X1": {
+      "module_sha256": "e4055b82081ff747d9b1624ab23c5054b401232b3941353b9fcef5c4448e18a2",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATETST_X2": {
+      "module_sha256": "711395d042a27a593cd3f2646c55ac7c0b9060bfcaf31104626da90c1f23fb34",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATETST_X4": {
+      "module_sha256": "a61e2c2ea1c7fd4bfe0710e86d68c28e73fa65bc2d99e1165c2344cb1961feb0",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATETST_X8": {
+      "module_sha256": "dc36fbadaec4d75616e459c7a8266552544f4b15a6e20c49ab422c3bb3b559b0",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATE_X1": {
+      "module_sha256": "13d920dcd79ebfa92dbf9e279c09681622f2825af392943ec7f81322b4bb3806",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATE_X2": {
+      "module_sha256": "c9a2d758c1e1c838fd667290959af7b359e6f78cc2e437f503cc347477d6873c",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATE_X4": {
+      "module_sha256": "5ed347fa9871a01aa45a87e6bfdab22546f0b275ea3acc8edea64dcc570ffcbb",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "CLKGATE_X8": {
+      "module_sha256": "737639c50336eb14d7bb26ef459d903d7e160d1dc1fdb8769350c1872c396694",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DFFRS_X1": {
+      "module_sha256": "e93141455d1a2f75659456eecb67585340c0e81ce003139d5f618d78bd9a821f",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFFRS_X2": {
+      "module_sha256": "dc685ea713fdf62de9603d5deadc4511194b753c4885f520b54ecb3c0f53724d",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFFR_X1": {
+      "module_sha256": "049c2ff009b4198787bd14b23605b0ff14ee31dd217e197055d6978503a3f3a0",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFFR_X2": {
+      "module_sha256": "144f688bbf55becd47d5c6c8930882e80237dcf8c061bde35ebd6ef555a7371f",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFFS_X1": {
+      "module_sha256": "c1280441267dde8c9f8663b136d04c7e48073fc7a5b22b574ec5f45c79fa751e",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFFS_X2": {
+      "module_sha256": "c43a0462fc41c9e7d7a73e30395f49f7d0b8e755063c21998b531d20f40a73c5",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "DFF_X1": {
+      "module_sha256": "63a93948e3ae65b6827d761ca91927c12dea87efac59704465bd417d267366df",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DFF_X2": {
+      "module_sha256": "93c67ef5ff537d7a6599f16dd4d15d4fbff3bd81103aca7901aaf1c7132d96db",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DLH_X1": {
+      "module_sha256": "cb04a019c9e5a1dc680c0c4f926664ff589c7dcf7a6fc196f8cd505f8a900b07",
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DLH_X2": {
+      "module_sha256": "fe1d414c6ad5309a40905521fe2552a0b135156d24491ccce9372066ff4345a2",
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DLL_X1": {
+      "module_sha256": "f5f7e0209b68da16d09908b0fb68735a58b2493658a304ebf5b9ec15d22ddfc1",
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "GN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "DLL_X2": {
+      "module_sha256": "5b6d6527c8f1ac2899eedeec79b9d2ad37b79587e7ba25ad8b57e1588014ee29",
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "GN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "FA_X1": {
+      "module_sha256": "558d6ec1925c77f4d63ee13bf494079f0dc68b7b623d917fc3395adc4b24e073",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "CI": {
+          "direction": "input",
+          "width": 1
+        },
+        "CO": {
+          "direction": "output",
+          "width": 1
+        },
+        "S": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "FILLCELL_X1": {
+      "module_sha256": "cc0cd68dbb0c03b2ca1d9325b75f0172cc1b97bf212c1fb056770aa82c5733f5",
+      "pins": {}
+    },
+    "FILLCELL_X16": {
+      "module_sha256": "5dc7e81cfce6857827095e16f77d00268c2d66b2bcb2195a1c0f03799a1c175c",
+      "pins": {}
+    },
+    "FILLCELL_X2": {
+      "module_sha256": "68f13dca4697ca1e5eac2ac20283669f5a6d8142745d28a601bf6007e9c1a8f0",
+      "pins": {}
+    },
+    "FILLCELL_X32": {
+      "module_sha256": "a480b0d10c12680e2033c5e1da5a913e337b7abd659cd5931964c13bceb24439",
+      "pins": {}
+    },
+    "FILLCELL_X4": {
+      "module_sha256": "6d7605d40c4b7d1fead7616f58796475d4574a63fe526481d935efbae641e7ca",
+      "pins": {}
+    },
+    "FILLCELL_X8": {
+      "module_sha256": "a81ea1e044c589287bf792ea371e4cbf9cc6cc9103f65b5e684c9f4b72812fb3",
+      "pins": {}
+    },
+    "HA_X1": {
+      "module_sha256": "8b28a5ba6d9a7d50385d7ee71dde399c52ad5b68ff68c2c82dd65c2bc8d1d634",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "CO": {
+          "direction": "output",
+          "width": 1
+        },
+        "S": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X1": {
+      "module_sha256": "6846ece3e924ff4f30a90a39c2d0c819b2710bf917396e80f603755dec3c4d6d",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X16": {
+      "module_sha256": "79436b05da178725f6802a7515b3aeb1a14f2696cd0dfe334e53a0ca3ac3011a",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X2": {
+      "module_sha256": "e1fba9c06d9a4eb44f2397f5f78b8d62db1ec4bfaa70f13518adbd7fe6e7abdc",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X32": {
+      "module_sha256": "0eb5cd366483b7e281d56dffa3049e9d3bd0c56b618876a629a8695a54e5cca9",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X4": {
+      "module_sha256": "fc3437a62259fa4e6740255e3219cbd2142ba27e6609ad1d065ecae187b77a6d",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "INV_X8": {
+      "module_sha256": "06e4460280adf11b99b71089cd04b76c5e8bf04a9d6f09b9423e55a66c73ce75",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "LOGIC0_X1": {
+      "module_sha256": "781d93b69d306b1f0cfc9f9a6035502c4e3b5a78deb1045dafbe66559b386fe7",
+      "pins": {
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "LOGIC1_X1": {
+      "module_sha256": "42285b1d02837ffa7dd5ce0ea2df6d5d7de48f3ee0d1e338a85c34a8fd77f14d",
+      "pins": {
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "MUX2_X1": {
+      "module_sha256": "1abfbd3d5e90b566a223ea75b498c0d54169fb08f3f34e9cc690cae510c5c6dd",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "S": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "MUX2_X2": {
+      "module_sha256": "773d2a99c656e9b24c8e7b7dce32a31f605165b52ada834678cc936a52533006",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "S": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND2_X1": {
+      "module_sha256": "52d4ec9cd9dee6e8eefa787ce104da576a7ac19bdaa9a2117c1aefde0631dd0d",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND2_X2": {
+      "module_sha256": "0efe008d32fc63ce4bc989ff286b3d67ba3f15e700d681a83224f8e279a5aecd",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND2_X4": {
+      "module_sha256": "1fa73b166813df5e3b2ea99e333322a0d181155d717ec771e148e72696638706",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND3_X1": {
+      "module_sha256": "ea0e50cb092fa4429017177c711bffc418f23c267c1f5fa4eb32b5eb82d7259e",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND3_X2": {
+      "module_sha256": "82c8b436849d7e4d111e84278ef3d5ac9d01b7d91f7a45474eacb691c76f718f",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND3_X4": {
+      "module_sha256": "6f317cf7880a92fe35e676ff306873b8388100bf9a5402dfdb541ec03a67204c",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND4_X1": {
+      "module_sha256": "c05807113144eaafe6019d092beb1045ae64b2b3bb77c0deefe5538884a08f82",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND4_X2": {
+      "module_sha256": "955f7e9c732f4be813d2fc6eba8ce67357e32e91fbb7edfb4ee1b2822e1c465b",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NAND4_X4": {
+      "module_sha256": "62b3f94a683620f453d1a0d257fa3eb7163ba7b4c2c05c343b6dbdda41c8d232",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR2_X1": {
+      "module_sha256": "9f734e6ed996c63c8dda48804d4dcae75200eee6233ceed414f118795f6fe65a",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR2_X2": {
+      "module_sha256": "2989a418ab9f177bc7bc2e79647f0c94714d71afa0f2fa030fb84f13e2e5c648",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR2_X4": {
+      "module_sha256": "50495dc717944010bfb2a082fce8779527c38a4b2bea0d21ed15ee1d29cd5e6d",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR3_X1": {
+      "module_sha256": "0a58c15fe42259d9662d4d84813bea04c0a9e0629bad4d358bc2f3fb4dccad5f",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR3_X2": {
+      "module_sha256": "8902979824d591e4f3cbb114a650572841cf61b15b27117a67832e7461d7b6f5",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR3_X4": {
+      "module_sha256": "f78d2502c3d396dd01fb1bd2c20b6fefd84bbc9e2727646e35831e6a56667f30",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR4_X1": {
+      "module_sha256": "d74ddf5c7d8b930d05e74e7320f6a39d63acb4b64d0570e6bd4dab1b410b795a",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR4_X2": {
+      "module_sha256": "e70ae05cddba0b2c57ecadc10bb4137fddac2ed83e52f61bb036d7189c6bb2ab",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "NOR4_X4": {
+      "module_sha256": "d80cb4429d9b7d095bf3cc9d4ea8d4233fa31871768a94d9f9096abe7b941318",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI211_X1": {
+      "module_sha256": "e4032aa054311b72347231b09e64897f122e2a679f9b8cc61dfe3cd0046ef07d",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI211_X2": {
+      "module_sha256": "5c738dae76cc5d84fb4894f1ed21718f978a5032b448b3ec4e88ccb4b901d178",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI211_X4": {
+      "module_sha256": "0c2af08216f17e295f3b8f81268705dde01de6794c60495ea16834769164b916",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI21_X1": {
+      "module_sha256": "c81ec8c6d575b9b22057bdf773272d23d9e7a2e0bb56bfc234d903aeb702ace9",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI21_X2": {
+      "module_sha256": "0b43abb27a1fe0b4b59e6a49943478ff531df77cdf1bc335c05189518ba21d51",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI21_X4": {
+      "module_sha256": "1120de5446b9d2c8384aec839e199af8c5ae8d4073d45aaeda2c82fdf104930d",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI221_X1": {
+      "module_sha256": "b5639b353625c60eddc3e246632492c3a4b570b75eb1a50713f78595c1c0329e",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI221_X2": {
+      "module_sha256": "e1fa629f92b58a71e8a2133ac1030115804d8752a1bac88eb4fcf6c505c56dcb",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI221_X4": {
+      "module_sha256": "af9a5db2bdef35b176d069d315663e7b25dad752cf31242e2ded4368364c2e1e",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI222_X1": {
+      "module_sha256": "9135caaa898f29ffabcd93ff04818ea0db992cad3a23022a44affa150c2b7b5d",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI222_X2": {
+      "module_sha256": "7021649f5ca3aa5d6190b680b3753cb2ef595d9d91f6a2ea10947547db8ab392",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI222_X4": {
+      "module_sha256": "dafa1678565008391731960c91f78b3b7a78367477b2cf918adf00ed378ecf9b",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "C1": {
+          "direction": "input",
+          "width": 1
+        },
+        "C2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI22_X1": {
+      "module_sha256": "ab51afedcbd1c4af4ed8166b21c4fbf0f4c498117cc1a1b0bd744750e1615279",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI22_X2": {
+      "module_sha256": "bebe5ec6ea7b3d115d1abca582776627cd671e3d3726b89686965d339c96e7e8",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI22_X4": {
+      "module_sha256": "cace6ba6f49d346b27a33832894e116ce2626f57c15d99e543a6ab2fe15ff1b3",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OAI33_X1": {
+      "module_sha256": "1edad7cd0b44dd069ba641c932a7db2ab40d5250aea54fa340fc6cd29751d07d",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "B1": {
+          "direction": "input",
+          "width": 1
+        },
+        "B2": {
+          "direction": "input",
+          "width": 1
+        },
+        "B3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR2_X1": {
+      "module_sha256": "e9402939f25313ea55262f283b9e34950900b35143bd6ded797513eea8b2fbc0",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR2_X2": {
+      "module_sha256": "db7bc12771cd96da4ccc7810161d113c0754129d5490516732797bb00c8975cc",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR2_X4": {
+      "module_sha256": "a7a3e5a525ca658359d857933eb6a15fdfbda35b2db2e3cde6ce523b89d15002",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR3_X1": {
+      "module_sha256": "d4b0815a295ac20fcf627cf35c790fbcf0953bd8d9e97a7a238efed93e0e6943",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR3_X2": {
+      "module_sha256": "a0b5e677f1b8e0f0ff755db375f8cf0848ccc9d637ca29bb7dd3f5546334b823",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR3_X4": {
+      "module_sha256": "95d404ca9bd3ac2d1ff543cf2d8a74cb8302bd32c49b7116df109b50ca2c272b",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR4_X1": {
+      "module_sha256": "272f872f0234d52a07c2f82a41dd2c55b2a062ba11caaf09aa3fb4c3c4bd3b6c",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR4_X2": {
+      "module_sha256": "f2a43e7a0fb93d8f7f24fa3a28c530300d9ff74562025654fdf7b70d800a0b25",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "OR4_X4": {
+      "module_sha256": "8f46d817e8e8452feccbc727a8ee0a731622893c0ca8f944f60f25c317c108f8",
+      "pins": {
+        "A1": {
+          "direction": "input",
+          "width": 1
+        },
+        "A2": {
+          "direction": "input",
+          "width": 1
+        },
+        "A3": {
+          "direction": "input",
+          "width": 1
+        },
+        "A4": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "SDFFRS_X1": {
+      "module_sha256": "27ef086b0a85013dfecde9c256aca26c99a713144dc8ef8eeca5e9c744a6c81d",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFFRS_X2": {
+      "module_sha256": "ae88ec3588facd588142a5ad424a3cd211eb74a00e10f8cfdd05232982fcf601",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFFR_X1": {
+      "module_sha256": "35e1ee8be780607666d05f24c2b9366b15c5db45c7785755c71704ab1c91e170",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFFR_X2": {
+      "module_sha256": "f77966fe9732e500e058b083ce9ff0efa17fa886237431d94a33a26a624eebfb",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFFS_X1": {
+      "module_sha256": "26f8308df09858d2bb33620842c0bcb6323e9548988bfce6c74fb76c165e1d87",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFFS_X2": {
+      "module_sha256": "17744ba19fea6e4d92375ab49745a7945a9e581f464f72d1b12238dcd78a3fd8",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFF_X1": {
+      "module_sha256": "73a7f6db0af2e342ef0e6ae5aee7d56644d41223903cfa98a8ba29a2be6d5909",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "SDFF_X2": {
+      "module_sha256": "3f9d138918879be20ed3117df362de3361106409b5771840bc07939700275fe2",
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      }
+    },
+    "TBUF_X1": {
+      "module_sha256": "2ff9742d31c741f05a19a51d1ce85331534430f5f4c70e805ecba10fd3a63c48",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TBUF_X16": {
+      "module_sha256": "9644227046e6a00f21e5f1c2a1eb2ab3a960c8a6aee44b56a29fe4a6dc3361c2",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TBUF_X2": {
+      "module_sha256": "a8269b64ca85e43070654d0d44e3362e6d5826882e42bf504e6a136a49080e16",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TBUF_X4": {
+      "module_sha256": "852e17500e525d52ca74e3407949b7e23ae66277dd812d60f3885580d2b57a65",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TBUF_X8": {
+      "module_sha256": "68702104e94908306f746a612a155408db23c3a32bd126de757ba6381975f350",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TINV_X1": {
+      "module_sha256": "8ed784dcc7676024ceb5c0e3f76966f7eabb4c3e6e8330666799e564dc5edb49",
+      "pins": {
+        "EN": {
+          "direction": "input",
+          "width": 1
+        },
+        "I": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "TLAT_X1": {
+      "module_sha256": "480cc5e00aace24f9c3094a63ce1e37ddda1fc5e060c59aaa42e8e5c3c8b66c6",
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "OE": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "XNOR2_X1": {
+      "module_sha256": "2338d5dfcbe832b89c40b84cb484abce5d90ec5d01800d4cbb34cf9f776329db",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "XNOR2_X2": {
+      "module_sha256": "6147b51bb553a399f2c75bc3b37823ca2190ce9aedbf607ce19af81e6809fafc",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "ZN": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "XOR2_X1": {
+      "module_sha256": "457ac00b72ad9b264091707a56b7d1dea9a624d2a03792cbfa40721d8c7e5226",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "XOR2_X2": {
+      "module_sha256": "28e87afc299a616755dc75cc3761fcf4cb557ebdef07e60e75a58fda68800b32",
+      "pins": {
+        "A": {
+          "direction": "input",
+          "width": 1
+        },
+        "B": {
+          "direction": "input",
+          "width": 1
+        },
+        "Z": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    }
+  },
+  "external_pin_rule": "Only module input/output/inout pins. Liberty direction=internal is not a physical connection.",
+  "format": "chip-official-nangate-private-catalog-v1",
+  "functional_initialization": "Implicit unknown UDP state until actual pin reset, clock or write; no injected state.",
+  "functional_profile": {
+    "defines": [
+      "TETRAMAX"
+    ],
+    "sdf": false,
+    "specify": false,
+    "undefined": [
+      "NTC",
+      "RECREM"
+    ]
+  },
+  "liberty_internal_pins": {
+    "CLKGATETST_X1": [
+      "IQ"
+    ],
+    "CLKGATETST_X2": [
+      "IQ"
+    ],
+    "CLKGATETST_X4": [
+      "IQ"
+    ],
+    "CLKGATETST_X8": [
+      "IQ"
+    ],
+    "CLKGATE_X1": [
+      "IQ"
+    ],
+    "CLKGATE_X2": [
+      "IQ"
+    ],
+    "CLKGATE_X4": [
+      "IQ"
+    ],
+    "CLKGATE_X8": [
+      "IQ"
+    ]
+  },
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "missing_physical_only_cell_types": [
+    "TAPCELL_X1"
+  ],
+  "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "other_instance_parameters_allowed": false,
+  "power_initialization": "Separate private UDP-initial-value clones only; actual later table events may recreate X and are never overwritten.",
+  "private_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+  "simulation_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "state_cells": {
+    "CLKGATETST_X1": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "e4055b82081ff747d9b1624ab23c5054b401232b3941353b9fcef5c4448e18a2",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATETST_X1",
+      "primitive_sha256": "81b1f1126d5b9a765f9204a65e06ba168b46b2a12ec60d2e42e8b5726ed6bcdd",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATETST_X2": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "711395d042a27a593cd3f2646c55ac7c0b9060bfcaf31104626da90c1f23fb34",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATETST_X2",
+      "primitive_sha256": "5a1641369272b05f4321abf607bc0e768cc29f4d40c7269164d46568757b17c3",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATETST_X4": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "a61e2c2ea1c7fd4bfe0710e86d68c28e73fa65bc2d99e1165c2344cb1961feb0",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATETST_X4",
+      "primitive_sha256": "43bd1b018262e289f9887207783c51570198e6c9b52dad0e2b5804332b2b9e51",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATETST_X8": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "dc36fbadaec4d75616e459c7a8266552544f4b15a6e20c49ab422c3bb3b559b0",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATETST_X8",
+      "primitive_sha256": "312f89cabfe43a5521151afba26d5378b81cf221cf00f7198e4e04b3f58eeba3",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATE_X1": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "13d920dcd79ebfa92dbf9e279c09681622f2825af392943ec7f81322b4bb3806",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATE_X1",
+      "primitive_sha256": "8fb339422c54e6a2bf21f4a185207b00c7721244ae15675c789596a583c8dd18",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATE_X2": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "c9a2d758c1e1c838fd667290959af7b359e6f78cc2e437f503cc347477d6873c",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATE_X2",
+      "primitive_sha256": "12ae8de4bd7ef7ded0b452af208e500916f8cb9b090b92615be13dd3c054f710",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATE_X4": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "5ed347fa9871a01aa45a87e6bfdab22546f0b275ea3acc8edea64dcc570ffcbb",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATE_X4",
+      "primitive_sha256": "acee34989fad7dddf4cdeddb3d90fbd7861d7f7dee2962e14b40a336988462ac",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "CLKGATE_X8": {
+      "initial_value": "x",
+      "kind": "statetable",
+      "logical_state_bits": 1,
+      "module_sha256": "737639c50336eb14d7bb26ef459d903d7e160d1dc1fdb8769350c1872c396694",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "E": {
+          "direction": "input",
+          "width": 1
+        },
+        "GCK": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_CLKGATE_X8",
+      "primitive_sha256": "b74f9d7202f8f9bbdab0c44096891094817903b0dc67270bfc6dd86fd81e0223",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFRS_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "e93141455d1a2f75659456eecb67585340c0e81ce003139d5f618d78bd9a821f",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFRS_X1",
+      "primitive_sha256": "383a0cff33a1e59e2de56baa5865a003eb5001013d8982a05739e8692d2ba90d",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFRS_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "dc685ea713fdf62de9603d5deadc4511194b753c4885f520b54ecb3c0f53724d",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFRS_X2",
+      "primitive_sha256": "0b1249a8cb917fcaae566e1595bec1b283139f303c4a75bbef023e290e2c95a2",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFR_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "049c2ff009b4198787bd14b23605b0ff14ee31dd217e197055d6978503a3f3a0",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFR_X1",
+      "primitive_sha256": "82a0757398eb455123bff08366122f7be35f131a9fe4ed24c0057d8899d94747",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFR_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "144f688bbf55becd47d5c6c8930882e80237dcf8c061bde35ebd6ef555a7371f",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFR_X2",
+      "primitive_sha256": "c8a0d8c05843d76e22de7ea4390c52658b0d0b0d5f0373e7a6e36aac86c9b0d6",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFS_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "c1280441267dde8c9f8663b136d04c7e48073fc7a5b22b574ec5f45c79fa751e",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFS_X1",
+      "primitive_sha256": "302aa5f25681c017beba22f8aff939023b4f962eded258cf12f038fd669d33b6",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFFS_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "c43a0462fc41c9e7d7a73e30395f49f7d0b8e755063c21998b531d20f40a73c5",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFFS_X2",
+      "primitive_sha256": "85f2b7ef218b3935e944422125ff34984b847446f6a8fd4d0e0e334e36984f38",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFF_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "63a93948e3ae65b6827d761ca91927c12dea87efac59704465bd417d267366df",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFF_X1",
+      "primitive_sha256": "530667ec0e57d3d84e46d676aba0496099e58cfc66d69e1c9641330e5a5a1666",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DFF_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "93c67ef5ff537d7a6599f16dd4d15d4fbff3bd81103aca7901aaf1c7132d96db",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DFF_X2",
+      "primitive_sha256": "21f57a719864b15c3e18c0407b5981d0ac824f301e38f8fc2f28740cb3bc2272",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DLH_X1": {
+      "initial_value": "x",
+      "kind": "latch",
+      "logical_state_bits": 1,
+      "module_sha256": "cb04a019c9e5a1dc680c0c4f926664ff589c7dcf7a6fc196f8cd505f8a900b07",
+      "notifier_is_storage": false,
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DLH_X1",
+      "primitive_sha256": "e747fabfd259989290fdd92da504dbe0aeff629535e4c9031b6f244170f78f31",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DLH_X2": {
+      "initial_value": "x",
+      "kind": "latch",
+      "logical_state_bits": 1,
+      "module_sha256": "fe1d414c6ad5309a40905521fe2552a0b135156d24491ccce9372066ff4345a2",
+      "notifier_is_storage": false,
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DLH_X2",
+      "primitive_sha256": "6c2a418dc491a7f5cec7d73a51eba304765aaff40942cd94a139537dc8c5e53c",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DLL_X1": {
+      "initial_value": "x",
+      "kind": "latch",
+      "logical_state_bits": 1,
+      "module_sha256": "f5f7e0209b68da16d09908b0fb68735a58b2493658a304ebf5b9ec15d22ddfc1",
+      "notifier_is_storage": false,
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "GN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DLL_X1",
+      "primitive_sha256": "c7a63eea21e1c2c9dc9a950dee8ca1a87980bd1af15f253506243a51a9be7055",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "DLL_X2": {
+      "initial_value": "x",
+      "kind": "latch",
+      "logical_state_bits": 1,
+      "module_sha256": "5b6d6527c8f1ac2899eedeec79b9d2ad37b79587e7ba25ad8b57e1588014ee29",
+      "notifier_is_storage": false,
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "GN": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_DLL_X2",
+      "primitive_sha256": "e9471e74b5c1c313f3ae3254bcffbae94b9585fcda8bffa15ce3e734383c47c9",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFRS_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "27ef086b0a85013dfecde9c256aca26c99a713144dc8ef8eeca5e9c744a6c81d",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFRS_X1",
+      "primitive_sha256": "1cd3c342f41f423aa9abbe6f4ecf7d36d47e60ef782d37c7b4aa99c583dc36b1",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFRS_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "ae88ec3588facd588142a5ad424a3cd211eb74a00e10f8cfdd05232982fcf601",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFRS_X2",
+      "primitive_sha256": "b20ab2c5fa03086072955e6b968deb903de57cff50c69041b299a09b0e34318c",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFR_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "35e1ee8be780607666d05f24c2b9366b15c5db45c7785755c71704ab1c91e170",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFR_X1",
+      "primitive_sha256": "7d2b16fc8908eb227f806f6ae3e57e3cf5c6f963aa7b1194d8ac2d843fd7c0ad",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFR_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "f77966fe9732e500e058b083ce9ff0efa17fa886237431d94a33a26a624eebfb",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "RN": {
+          "direction": "input",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFR_X2",
+      "primitive_sha256": "d598ed5c148f23d7104e25321c65f8fcffd960cb16087d869764c52e42e9b75a",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFS_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "26f8308df09858d2bb33620842c0bcb6323e9548988bfce6c74fb76c165e1d87",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFS_X1",
+      "primitive_sha256": "24af8137c39d0303f6ffd735607774682ace210dc26a14acd2e2a1e7941b1295",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFFS_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "17744ba19fea6e4d92375ab49745a7945a9e581f464f72d1b12238dcd78a3fd8",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        },
+        "SN": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFFS_X2",
+      "primitive_sha256": "2ce47d9eb8e3a30926db5cbbba7e9f80d493972899caa9ff265eddd7ef3adfb8",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFF_X1": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "73a7f6db0af2e342ef0e6ae5aee7d56644d41223903cfa98a8ba29a2be6d5909",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFF_X1",
+      "primitive_sha256": "c9032eac9bfdc83b90494088cec42e0fd71187afa90158351bedabfab6a46a42",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "SDFF_X2": {
+      "initial_value": "x",
+      "kind": "ff",
+      "logical_state_bits": 1,
+      "module_sha256": "3f9d138918879be20ed3117df362de3361106409b5771840bc07939700275fe2",
+      "notifier_is_storage": false,
+      "pins": {
+        "CK": {
+          "direction": "input",
+          "width": 1
+        },
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        },
+        "QN": {
+          "direction": "output",
+          "width": 1
+        },
+        "SE": {
+          "direction": "input",
+          "width": 1
+        },
+        "SI": {
+          "direction": "input",
+          "width": 1
+        }
+      },
+      "primitive": "seq_SDFF_X2",
+      "primitive_sha256": "22165e259821ecc1e8d78fcaecd79aa60bffcebca592854c4c9bdaf20f3989d1",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    },
+    "TLAT_X1": {
+      "initial_value": "x",
+      "kind": "latch",
+      "logical_state_bits": 1,
+      "module_sha256": "480cc5e00aace24f9c3094a63ce1e37ddda1fc5e060c59aaa42e8e5c3c8b66c6",
+      "notifier_is_storage": false,
+      "pins": {
+        "D": {
+          "direction": "input",
+          "width": 1
+        },
+        "G": {
+          "direction": "input",
+          "width": 1
+        },
+        "OE": {
+          "direction": "input",
+          "width": 1
+        },
+        "Q": {
+          "direction": "output",
+          "width": 1
+        }
+      },
+      "primitive": "seq_TLAT_X1",
+      "primitive_sha256": "a340d3e81e8a4acb20518c0c8c484ab27e63806b104ac651b69c15a3068b7aef",
+      "state_location": "Anonymous sequential UDP reg IQ; cell IQ is a wire, NOTIFIER is not storage.",
+      "udp_state": "IQ"
+    }
+  },
+  "status": "Pinned private structural inventory; backend and P qualification are separate.",
+  "supported_cell_types": [
+    "AND2_X1",
+    "AND2_X2",
+    "AND2_X4",
+    "AND3_X1",
+    "AND3_X2",
+    "AND3_X4",
+    "AND4_X1",
+    "AND4_X2",
+    "AND4_X4",
+    "ANTENNA_X1",
+    "AOI211_X1",
+    "AOI211_X2",
+    "AOI211_X4",
+    "AOI21_X1",
+    "AOI21_X2",
+    "AOI21_X4",
+    "AOI221_X1",
+    "AOI221_X2",
+    "AOI221_X4",
+    "AOI222_X1",
+    "AOI222_X2",
+    "AOI222_X4",
+    "AOI22_X1",
+    "AOI22_X2",
+    "AOI22_X4",
+    "BUF_X1",
+    "BUF_X16",
+    "BUF_X2",
+    "BUF_X32",
+    "BUF_X4",
+    "BUF_X8",
+    "CLKBUF_X1",
+    "CLKBUF_X2",
+    "CLKBUF_X3",
+    "CLKGATETST_X1",
+    "CLKGATETST_X2",
+    "CLKGATETST_X4",
+    "CLKGATETST_X8",
+    "CLKGATE_X1",
+    "CLKGATE_X2",
+    "CLKGATE_X4",
+    "CLKGATE_X8",
+    "DFFRS_X1",
+    "DFFRS_X2",
+    "DFFR_X1",
+    "DFFR_X2",
+    "DFFS_X1",
+    "DFFS_X2",
+    "DFF_X1",
+    "DFF_X2",
+    "DLH_X1",
+    "DLH_X2",
+    "DLL_X1",
+    "DLL_X2",
+    "FA_X1",
+    "FILLCELL_X1",
+    "FILLCELL_X16",
+    "FILLCELL_X2",
+    "FILLCELL_X32",
+    "FILLCELL_X4",
+    "FILLCELL_X8",
+    "HA_X1",
+    "INV_X1",
+    "INV_X16",
+    "INV_X2",
+    "INV_X32",
+    "INV_X4",
+    "INV_X8",
+    "LOGIC0_X1",
+    "LOGIC1_X1",
+    "MUX2_X1",
+    "MUX2_X2",
+    "NAND2_X1",
+    "NAND2_X2",
+    "NAND2_X4",
+    "NAND3_X1",
+    "NAND3_X2",
+    "NAND3_X4",
+    "NAND4_X1",
+    "NAND4_X2",
+    "NAND4_X4",
+    "NOR2_X1",
+    "NOR2_X2",
+    "NOR2_X4",
+    "NOR3_X1",
+    "NOR3_X2",
+    "NOR3_X4",
+    "NOR4_X1",
+    "NOR4_X2",
+    "NOR4_X4",
+    "OAI211_X1",
+    "OAI211_X2",
+    "OAI211_X4",
+    "OAI21_X1",
+    "OAI21_X2",
+    "OAI21_X4",
+    "OAI221_X1",
+    "OAI221_X2",
+    "OAI221_X4",
+    "OAI222_X1",
+    "OAI222_X2",
+    "OAI222_X4",
+    "OAI22_X1",
+    "OAI22_X2",
+    "OAI22_X4",
+    "OAI33_X1",
+    "OR2_X1",
+    "OR2_X2",
+    "OR2_X4",
+    "OR3_X1",
+    "OR3_X2",
+    "OR3_X4",
+    "OR4_X1",
+    "OR4_X2",
+    "OR4_X4",
+    "SDFFRS_X1",
+    "SDFFRS_X2",
+    "SDFFR_X1",
+    "SDFFR_X2",
+    "SDFFS_X1",
+    "SDFFS_X2",
+    "SDFF_X1",
+    "SDFF_X2",
+    "TBUF_X1",
+    "TBUF_X16",
+    "TBUF_X2",
+    "TBUF_X4",
+    "TBUF_X8",
+    "TINV_X1",
+    "TLAT_X1",
+    "XNOR2_X1",
+    "XNOR2_X2",
+    "XOR2_X1",
+    "XOR2_X2"
+  ],
+  "whole_task_qualified": false
+}

@@ -1,0 +1,30 @@
+{
+  "format": "chip-exact-physical-AD-cache-v1",
+  "scope": "Exact c086 measured physical graph and native AD; only the reviewed four-inert-directive parser delta is a nonconsumer.",
+  "source_graph": {
+    "path": "/opt/circuit_private/ad-cache/source-graph.json",
+    "sha256": "9491ef01eef7f0b85e50b8c8ff1e9ff06dd195e07b7825d2ac4ea75d7bad59f7"
+  },
+  "source_metric": {
+    "path": "/opt/circuit_private/ad-cache/source-ad.json",
+    "sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f"
+  },
+  "source_physical": {
+    "path": "/opt/circuit_private/ad-cache/source-physical.v",
+    "sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b"
+  },
+  "verification_sources": {
+    "dag_intake.py": {
+      "path": "/opt/circuit_private/ad-cache/source-dag_intake.py",
+      "sha256": "1d75f67257a67839aab99f476a23dba723dc9bc85a5a0fa136d48b0bdfc08d96"
+    },
+    "netlist_intake.py": {
+      "path": "/opt/circuit_private/ad-cache/source-netlist_intake.py",
+      "sha256": "c5995440ca4bc9a0613046626bfe6c4966c4c99c56bd47347e54c29a867dd03d"
+    },
+    "structural_verilog.py": {
+      "path": "/opt/circuit_private/ad-cache/source-structural_verilog.py",
+      "sha256": "b31b3d39c5932ced64e5182ef88068721ae443154f512b958b55c923d454f7e0"
+    }
+  }
+}

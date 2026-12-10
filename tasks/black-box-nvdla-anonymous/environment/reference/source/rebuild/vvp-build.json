@@ -1,0 +1,58 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/ctx/runtime/model.vvp",
+    "/ctx/hardware/oracle.v",
+    "/cells.v",
+    "/ctx/runtime/pin_replay.v"
+   ],
+   "cwd": "/",
+   "output": "/ctx/runtime/model.vvp",
+   "inputs": {
+    "/ctx/hardware/oracle.v": "96be405b361968d0cd8bf8921d7818b3a5bc60517ea0a2f7b54c13855b047d64",
+    "/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/ctx/runtime/pin_replay.v": "3f0aa4b41443b2782fbda13b8aab52fdb3fff533d15457af102f05eda602a570"
+   },
+   "label_base": {
+    "heap": "5555564eec20",
+    "mmap": "7f4103cca018"
+   },
+   "sha256": "159571235aa680b3682ab4482643ab37f58ba2b01154ed28392261b09a220a49"
+  },
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_session",
+    "-o",
+    "/ctx/runtime/session.vvp",
+    "/ctx/hardware/oracle.v",
+    "/cells.v",
+    "/ctx/runtime/pin_session.v"
+   ],
+   "cwd": "/",
+   "output": "/ctx/runtime/session.vvp",
+   "inputs": {
+    "/ctx/hardware/oracle.v": "96be405b361968d0cd8bf8921d7818b3a5bc60517ea0a2f7b54c13855b047d64",
+    "/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/ctx/runtime/pin_session.v": "5ae598e561445ff39e01edd3c4adbfaeb2251fac4fb96587f1fb7fb72472fe9d"
+   },
+   "label_base": {
+    "heap": "555589d4fc20",
+    "mmap": "7fab00fb4018"
+   },
+   "sha256": "d30be8616a9fa3aec64cacdc03cd87a6b0bc4531c8b0a57f788068a44bb66b3d"
+  }
+ ]
+}

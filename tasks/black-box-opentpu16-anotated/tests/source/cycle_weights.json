@@ -1,0 +1,2396 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "f7cb68ebafddef820aca81b5af2b49c6db843612686e70251d478a4f9deb0c57",
+      "cycles": 326,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f7cb68ebafddef820aca81b5af2b49c6db843612686e70251d478a4f9deb0c57",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k2_n1_ext/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k2_n1_ext"
+    },
+    {
+      "canonical_stimulus_sha256": "d7312014833ba09675c58fee93dd9ecc98a99b638efc598fb4e4595dffbfc7b7",
+      "cycles": 704,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d7312014833ba09675c58fee93dd9ecc98a99b638efc598fb4e4595dffbfc7b7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k2_n64_rand/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k2_n64_rand"
+    },
+    {
+      "canonical_stimulus_sha256": "901026d14f060526f96a1a106458eb222787113facfe175515d89a6c61368b88",
+      "cycles": 368,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "901026d14f060526f96a1a106458eb222787113facfe175515d89a6c61368b88",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k2_n8_rand/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k2_n8_rand"
+    },
+    {
+      "canonical_stimulus_sha256": "83c4a3b05270024e9376ab6083e63d94738299f587689fd8fee7fe9e18594166",
+      "cycles": 667,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "83c4a3b05270024e9376ab6083e63d94738299f587689fd8fee7fe9e18594166",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k3_n30_ext/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k3_n30_ext"
+    },
+    {
+      "canonical_stimulus_sha256": "e6f173bed4647ff72b59658f77ed612543cada9f0e51ab4bdf16d922490bd16c",
+      "cycles": 491,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e6f173bed4647ff72b59658f77ed612543cada9f0e51ab4bdf16d922490bd16c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k3_n8_rand/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k3_n8_rand"
+    },
+    {
+      "canonical_stimulus_sha256": "1adc51b30ddd156492098adf12dd48e6536df134ac8470bfdc64faa8e6bc57f2",
+      "cycles": 694,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1adc51b30ddd156492098adf12dd48e6536df134ac8470bfdc64faa8e6bc57f2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k4_n16_ext/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k4_n16_ext"
+    },
+    {
+      "canonical_stimulus_sha256": "812afb82d099d2f73e6075c92b7c4ab195e2ccb4219c4c23885532654230ec5d",
+      "cycles": 689,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "812afb82d099d2f73e6075c92b7c4ab195e2ccb4219c4c23885532654230ec5d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k5_n4_ext/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k5_n4_ext"
+    },
+    {
+      "canonical_stimulus_sha256": "a42370fa34a85a60d4270174819105251b27f9b6f6db309e6cdc45518b787ac8",
+      "cycles": 776,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a42370fa34a85a60d4270174819105251b27f9b6f6db309e6cdc45518b787ac8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/accumulate_k6_n2_ext/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "accumulate_k6_n2_ext"
+    },
+    {
+      "canonical_stimulus_sha256": "92d6d0831e7a16588a33efcc4961993791b94d4530f1fe8198e76a16c9e05b17",
+      "cycles": 253,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "92d6d0831e7a16588a33efcc4961993791b94d4530f1fe8198e76a16c9e05b17",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_0_ub4090_acc0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_0_ub4090_acc0"
+    },
+    {
+      "canonical_stimulus_sha256": "f583299ff7d81c23963be49eccb07dd2276c8e010c3f7a3f688fbd3ae2a4c35b",
+      "cycles": 253,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f583299ff7d81c23963be49eccb07dd2276c8e010c3f7a3f688fbd3ae2a4c35b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_1_ub0_acc65530/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_1_ub0_acc65530"
+    },
+    {
+      "canonical_stimulus_sha256": "e07d2974681d3c17e02480f10faa66f364adcdd67418dc4e42db0d0aa82e3f57",
+      "cycles": 229,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e07d2974681d3c17e02480f10faa66f364adcdd67418dc4e42db0d0aa82e3f57",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_2_ub0_acc0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_2_ub0_acc0"
+    },
+    {
+      "canonical_stimulus_sha256": "3814c85f65e5e03d5870a560b2ef5c565c82a8bdc2e1aa9c266bf3af1fee991d",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3814c85f65e5e03d5870a560b2ef5c565c82a8bdc2e1aa9c266bf3af1fee991d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_3_ub2048_acc32768/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_3_ub2048_acc32768"
+    },
+    {
+      "canonical_stimulus_sha256": "c01706d1eb8e38374e0a42ace14b2cafa9f4c10fa40447f3ee22c79caa8168fe",
+      "cycles": 225,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c01706d1eb8e38374e0a42ace14b2cafa9f4c10fa40447f3ee22c79caa8168fe",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_4_ub4095_acc65535/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_4_ub4095_acc65535"
+    },
+    {
+      "canonical_stimulus_sha256": "c92f1f21d5657a3c4219ce2f73b89c1803f9a0c0766062c203b5f9e1ca9a0f81",
+      "cycles": 245,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c92f1f21d5657a3c4219ce2f73b89c1803f9a0c0766062c203b5f9e1ca9a0f81",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_5_ub100_acc200/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_5_ub100_acc200"
+    },
+    {
+      "canonical_stimulus_sha256": "a07cc3590934bc3405b87c609840d0b8ebb09b423a1e614469c2dced89d98ec8",
+      "cycles": 233,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a07cc3590934bc3405b87c609840d0b8ebb09b423a1e614469c2dced89d98ec8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_6_ub50_acc60/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_6_ub50_acc60"
+    },
+    {
+      "canonical_stimulus_sha256": "7c0e7148209ffa97006e903b0d179f02b0a6921137cf423a5f60e982eca13a5a",
+      "cycles": 693,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7c0e7148209ffa97006e903b0d179f02b0a6921137cf423a5f60e982eca13a5a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/address_7_ub4000_acc1000/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "address_7_ub4000_acc1000"
+    },
+    {
+      "canonical_stimulus_sha256": "cae5811d8b4a1d6cce340a1fa26ea457bb499992f38c7a52d26f60a21ff4eaf0",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cae5811d8b4a1d6cce340a1fa26ea457bb499992f38c7a52d26f60a21ff4eaf0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_all_max_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_all_max_none"
+    },
+    {
+      "canonical_stimulus_sha256": "0349d0c11de701eaf66c3e77d830880ed2bed6a166a1dd69d656f0fadc2a4319",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "0349d0c11de701eaf66c3e77d830880ed2bed6a166a1dd69d656f0fadc2a4319",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_all_max_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_all_max_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "b639c79b8f9dec7dc99b7ad7d514aafa0efb10f32df74a2a7b7f18649398281f",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b639c79b8f9dec7dc99b7ad7d514aafa0efb10f32df74a2a7b7f18649398281f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_all_min_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_all_min_none"
+    },
+    {
+      "canonical_stimulus_sha256": "3431eca981d82dab38a3464d9287c9491bedc120b2b3d6bcd03511b0e6975b5f",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3431eca981d82dab38a3464d9287c9491bedc120b2b3d6bcd03511b0e6975b5f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_all_min_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_all_min_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "64971791037100e9fe3bb193841b22b2e01f680612f903c8c59ae185e95a927e",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "64971791037100e9fe3bb193841b22b2e01f680612f903c8c59ae185e95a927e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_alternating_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_alternating_none"
+    },
+    {
+      "canonical_stimulus_sha256": "3569b777089c840dff6dceaaab2de472e640f917fad766f54fa8db98f23e2052",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3569b777089c840dff6dceaaab2de472e640f917fad766f54fa8db98f23e2052",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_alternating_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_alternating_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "1e749786d5a4202a21df83f98b5939c072e0dcaea2bfe9ed222b8a7a64437e80",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1e749786d5a4202a21df83f98b5939c072e0dcaea2bfe9ed222b8a7a64437e80",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_identity_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_identity_none"
+    },
+    {
+      "canonical_stimulus_sha256": "dfc1ab35040504a458e4599eaa25235b5bee691b78e09e7f1b84bc2766668203",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "dfc1ab35040504a458e4599eaa25235b5bee691b78e09e7f1b84bc2766668203",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_identity_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_identity_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "d1b10f7e6778768a4d9abb18679f5a021c0f6bea659d0d1f559d9a920ec9d139",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d1b10f7e6778768a4d9abb18679f5a021c0f6bea659d0d1f559d9a920ec9d139",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_min_times_max_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_min_times_max_none"
+    },
+    {
+      "canonical_stimulus_sha256": "5d37c8f9ae4adaa5d4fad88ffbdb3a99ef989c06524b047ac10f5f2eb171e800",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5d37c8f9ae4adaa5d4fad88ffbdb3a99ef989c06524b047ac10f5f2eb171e800",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_min_times_max_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_min_times_max_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "74a54da0f665719d21b7e51f9af0b4d22c6186eb327babc85040e6a83861480e",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "74a54da0f665719d21b7e51f9af0b4d22c6186eb327babc85040e6a83861480e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_neg_one_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_neg_one_none"
+    },
+    {
+      "canonical_stimulus_sha256": "5d52eb9f6202816c8508f69f7272ca625614283f20ee81386b8034d5b41f98a6",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5d52eb9f6202816c8508f69f7272ca625614283f20ee81386b8034d5b41f98a6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_neg_one_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_neg_one_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "bb36539ee521d277364815850c0f5ee89bd8db4ef8f0e6c721c484a0428b59fb",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bb36539ee521d277364815850c0f5ee89bd8db4ef8f0e6c721c484a0428b59fb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_ramp_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_ramp_none"
+    },
+    {
+      "canonical_stimulus_sha256": "b920c9457449fd673a54f81e872291d97ca696b5c2ecf92cdb0416963ba5e0a9",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b920c9457449fd673a54f81e872291d97ca696b5c2ecf92cdb0416963ba5e0a9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_ramp_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_ramp_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "d919f1a2e5585bc9af99481fdb03f661fb81ed9cc23c067efc29dfa1ccb4fc4d",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d919f1a2e5585bc9af99481fdb03f661fb81ed9cc23c067efc29dfa1ccb4fc4d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_single_one_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_single_one_none"
+    },
+    {
+      "canonical_stimulus_sha256": "cbc40b15a6df131c5df35ca1d791a7d95c4af152538adb9df318ea37cffbced0",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cbc40b15a6df131c5df35ca1d791a7d95c4af152538adb9df318ea37cffbced0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_single_one_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_single_one_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "f7053e3041db07e961e60f05dba58974f45d17b1c2e4c661c6a58cea96d3156c",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f7053e3041db07e961e60f05dba58974f45d17b1c2e4c661c6a58cea96d3156c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_sparse_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_sparse_none"
+    },
+    {
+      "canonical_stimulus_sha256": "a46c20d5c93536ac8f0cb5512a0eb716c417275a08255b3805132eca7d240b79",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a46c20d5c93536ac8f0cb5512a0eb716c417275a08255b3805132eca7d240b79",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_sparse_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_sparse_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "69e72a591d1fd44905d0c98d2a8ea25705319d1cc53f66d6049a7de13ce31cb6",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "69e72a591d1fd44905d0c98d2a8ea25705319d1cc53f66d6049a7de13ce31cb6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_zeros_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_zeros_none"
+    },
+    {
+      "canonical_stimulus_sha256": "f4db799fbf518fda6c3ae321f295442e200fa87b5f5b2c482d394cb38081d8b0",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f4db799fbf518fda6c3ae321f295442e200fa87b5f5b2c482d394cb38081d8b0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/data_zeros_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "data_zeros_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "d3435726b1fdb693d533f7657c79380fdd84189b3f0be6dedca3125af525ea0f",
+      "cycles": 5,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d3435726b1fdb693d533f7657c79380fdd84189b3f0be6dedca3125af525ea0f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/halt_first/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "halt_first"
+    },
+    {
+      "canonical_stimulus_sha256": "ce94304e92d8f79b189b4661bbdff657b055f7a79605c3f379f7f58caab57648",
+      "cycles": 311,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ce94304e92d8f79b189b4661bbdff657b055f7a79605c3f379f7f58caab57648",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_act_back_to_back/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_act_back_to_back"
+    },
+    {
+      "canonical_stimulus_sha256": "caab83d4d8f5be9e30ff01b83875764bd7f5fe06ac08796b63ca72197be0a834",
+      "cycles": 255,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "caab83d4d8f5be9e30ff01b83875764bd7f5fe06ac08796b63ca72197be0a834",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_act_during_mmc/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_act_during_mmc"
+    },
+    {
+      "canonical_stimulus_sha256": "c612ebfaaba356d526379aab58e5c281e56413e4c319d2cee12e0050d6912e9a",
+      "cycles": 255,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c612ebfaaba356d526379aab58e5c281e56413e4c319d2cee12e0050d6912e9a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_mmc_after_rhm/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_mmc_after_rhm"
+    },
+    {
+      "canonical_stimulus_sha256": "7b0f8eb7cab1e645e21299133f4f9e0f7ba62d4976b9101177e4c0f361836e4b",
+      "cycles": 342,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7b0f8eb7cab1e645e21299133f4f9e0f7ba62d4976b9101177e4c0f361836e4b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_mmc_back_to_back/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_mmc_back_to_back"
+    },
+    {
+      "canonical_stimulus_sha256": "103c6caf450fcb648338a9404fb31cc02c510efe8dd6e25391592fa9ac41ab31",
+      "cycles": 209,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "103c6caf450fcb648338a9404fb31cc02c510efe8dd6e25391592fa9ac41ab31",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_rhm_while_whm/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_rhm_while_whm"
+    },
+    {
+      "canonical_stimulus_sha256": "d1c0e5a612338beb4596b65367d9b6ae84159aee7b7fe7c616934e6b2c182750",
+      "cycles": 392,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d1c0e5a612338beb4596b65367d9b6ae84159aee7b7fe7c616934e6b2c182750",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_rw_during_mmc/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_rw_during_mmc"
+    },
+    {
+      "canonical_stimulus_sha256": "a0387d1a78ac9339832d32085bb074db48da5717d85dc659c80981789159142d",
+      "cycles": 229,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a0387d1a78ac9339832d32085bb074db48da5717d85dc659c80981789159142d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_switch_empty_fifo/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_switch_empty_fifo"
+    },
+    {
+      "canonical_stimulus_sha256": "cbb0b7669127a01ecd4b3dc1ff84bbba3af24a10eb5e05ef99a6c23c469a90cc",
+      "cycles": 230,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cbb0b7669127a01ecd4b3dc1ff84bbba3af24a10eb5e05ef99a6c23c469a90cc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/hazard_whm_during_act/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hazard_whm_during_act"
+    },
+    {
+      "canonical_stimulus_sha256": "07bc81a10f9b1df9e0b2e03d79147a3bcd69187d341df0a9ba89a63a4a648fdf",
+      "cycles": 273,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "07bc81a10f9b1df9e0b2e03d79147a3bcd69187d341df0a9ba89a63a4a648fdf",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n15_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n15_none"
+    },
+    {
+      "canonical_stimulus_sha256": "fbda87c926d03614bf1ec4d6d24395494e68e99caa3f028a25c8cff0e4810e92",
+      "cycles": 273,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fbda87c926d03614bf1ec4d6d24395494e68e99caa3f028a25c8cff0e4810e92",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n15_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n15_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "4b6eb9a27c708fb9e1e6a786a9db19a388d19a22ef984eb6cb9a95c3139e03e1",
+      "cycles": 273,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4b6eb9a27c708fb9e1e6a786a9db19a388d19a22ef984eb6cb9a95c3139e03e1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n15_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n15_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "d71d7b5215e2cd61dc24fa141b776086ffab4084003844e5e34a540018285410",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d71d7b5215e2cd61dc24fa141b776086ffab4084003844e5e34a540018285410",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n16_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n16_none"
+    },
+    {
+      "canonical_stimulus_sha256": "89cd4d7015714bac2fe04d44d1b5a0600e85c494a0e7954f69c33a58ac5b86e3",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "89cd4d7015714bac2fe04d44d1b5a0600e85c494a0e7954f69c33a58ac5b86e3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n16_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n16_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "b322c29754d2c36f6174df7031d946d942d6fe08df9089cdb68c6022eec72dac",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b322c29754d2c36f6174df7031d946d942d6fe08df9089cdb68c6022eec72dac",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n16_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n16_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "901b4619d69bbc2a1262d847474c42a2cf1b81b93695bcbffafacfee370d6d1c",
+      "cycles": 281,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "901b4619d69bbc2a1262d847474c42a2cf1b81b93695bcbffafacfee370d6d1c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n17_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n17_none"
+    },
+    {
+      "canonical_stimulus_sha256": "15982c395909d3128b3cb939b8a2ccf205430bb8bd88ae8f65c0476f92a3ecf4",
+      "cycles": 281,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "15982c395909d3128b3cb939b8a2ccf205430bb8bd88ae8f65c0476f92a3ecf4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n17_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n17_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "8c943c0272767d0a0eee0ef5919b0fff5f0e0869506d529dd8144bbfa156d0c6",
+      "cycles": 281,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8c943c0272767d0a0eee0ef5919b0fff5f0e0869506d529dd8144bbfa156d0c6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n17_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n17_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "c576be97dd399453fc6854a93fd8ab35e57fa7e9a39795889148425a80dcde5b",
+      "cycles": 217,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c576be97dd399453fc6854a93fd8ab35e57fa7e9a39795889148425a80dcde5b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n1_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n1_none"
+    },
+    {
+      "canonical_stimulus_sha256": "e12febf7fab1f76775951dbb707b73f7b72a85deac9052b6336779f4905624d7",
+      "cycles": 217,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e12febf7fab1f76775951dbb707b73f7b72a85deac9052b6336779f4905624d7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n1_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n1_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "03df610f6057fb19652446b782bbd5d03cf399e332d7663a6d32e1cd99890d98",
+      "cycles": 217,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "03df610f6057fb19652446b782bbd5d03cf399e332d7663a6d32e1cd99890d98",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n1_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n1_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "3e74245d225495b46a9c4e09977127acdcc16a0f674d74f9e6103124aed69664",
+      "cycles": 1233,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3e74245d225495b46a9c4e09977127acdcc16a0f674d74f9e6103124aed69664",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n255_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n255_none"
+    },
+    {
+      "canonical_stimulus_sha256": "6dfc27c87862fe1d0301e1d134d89de023c58a57c128b229e7d338699267a3be",
+      "cycles": 1233,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6dfc27c87862fe1d0301e1d134d89de023c58a57c128b229e7d338699267a3be",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n255_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n255_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "43d1fcad3b955ce56034aeb160247ea5bd3ed61a04c5d302f76a52b9df43507f",
+      "cycles": 1233,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "43d1fcad3b955ce56034aeb160247ea5bd3ed61a04c5d302f76a52b9df43507f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n255_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n255_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "56e072c1dd3e2353a3edbefa608ad9c66ca9d27b5728e21f49b11039f43822c4",
+      "cycles": 221,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "56e072c1dd3e2353a3edbefa608ad9c66ca9d27b5728e21f49b11039f43822c4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n2_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n2_none"
+    },
+    {
+      "canonical_stimulus_sha256": "54bde2c5297f861cb8160038876ed4bb28e3860a3ca587f56518bc0f049d1d3a",
+      "cycles": 221,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "54bde2c5297f861cb8160038876ed4bb28e3860a3ca587f56518bc0f049d1d3a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n2_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n2_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "e3b4ede5c324cc90a52c25f0b66055f20efba3ae4d3b90701add3b14cdc5796e",
+      "cycles": 221,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e3b4ede5c324cc90a52c25f0b66055f20efba3ae4d3b90701add3b14cdc5796e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n2_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n2_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "250f56f3f0b17beba010a05698a5077b8dbcf008f581e582c653da01281eafd2",
+      "cycles": 469,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "250f56f3f0b17beba010a05698a5077b8dbcf008f581e582c653da01281eafd2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n64_none/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n64_none"
+    },
+    {
+      "canonical_stimulus_sha256": "afb6853d6ea47be6ae914aae22136e2c8f254c708a9702a352939e7d20df5b5f",
+      "cycles": 469,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "afb6853d6ea47be6ae914aae22136e2c8f254c708a9702a352939e7d20df5b5f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n64_relu/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n64_relu"
+    },
+    {
+      "canonical_stimulus_sha256": "950f7d2a8dd6513b3782f59d923acf6a0d1c872257a3f1ed9f764efd83558fa5",
+      "cycles": 469,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "950f7d2a8dd6513b3782f59d923acf6a0d1c872257a3f1ed9f764efd83558fa5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/layer_n64_sigmoid/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "layer_n64_sigmoid"
+    },
+    {
+      "canonical_stimulus_sha256": "11985983a397c33d3b7e908569168d8f8e9de81ad39d7bdfb8b2ccecfa3fd79b",
+      "cycles": 1316,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "11985983a397c33d3b7e908569168d8f8e9de81ad39d7bdfb8b2ccecfa3fd79b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/long_mixed_0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "long_mixed_0"
+    },
+    {
+      "canonical_stimulus_sha256": "2af6d563a636065ce326bd6b18fc62ef89a20ba485b64f85bbd7721f679533c0",
+      "cycles": 1316,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2af6d563a636065ce326bd6b18fc62ef89a20ba485b64f85bbd7721f679533c0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/long_mixed_1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "long_mixed_1"
+    },
+    {
+      "canonical_stimulus_sha256": "d22e0ba81073cc650cce5dd288b4b92083749246895eda994154a3f6242c0df1",
+      "cycles": 966,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d22e0ba81073cc650cce5dd288b4b92083749246895eda994154a3f6242c0df1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d2_n100_5/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d2_n100_5"
+    },
+    {
+      "canonical_stimulus_sha256": "aecfa77a8719dcca36f7b447b776d674587444aff5d7ae84109ef7fd3d1753f6",
+      "cycles": 426,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "aecfa77a8719dcca36f7b447b776d674587444aff5d7ae84109ef7fd3d1753f6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d2_n10_0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d2_n10_0"
+    },
+    {
+      "canonical_stimulus_sha256": "0b156336c6086627429b0d75b5a97f460c4cc37817f84c429eddb51522926b7a",
+      "cycles": 372,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "0b156336c6086627429b0d75b5a97f460c4cc37817f84c429eddb51522926b7a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d2_n1_7/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d2_n1_7"
+    },
+    {
+      "canonical_stimulus_sha256": "01a1799ca32b7dd1410db3bc0e1f61010d78a5d8b685d3edb216ddabc60d575c",
+      "cycles": 558,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "01a1799ca32b7dd1410db3bc0e1f61010d78a5d8b685d3edb216ddabc60d575c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d2_n32_2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d2_n32_2"
+    },
+    {
+      "canonical_stimulus_sha256": "f32d2f3847d06d54cd889ec856fdbce1669124dc4f51ff610f6cef64074acfb5",
+      "cycles": 599,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f32d2f3847d06d54cd889ec856fdbce1669124dc4f51ff610f6cef64074acfb5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d3_n10_1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d3_n10_1"
+    },
+    {
+      "canonical_stimulus_sha256": "1b9bb2379a56251c58614fdd67952ec252943e4a61d2fd541ad1825d0c9bf91e",
+      "cycles": 2119,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1b9bb2379a56251c58614fdd67952ec252943e4a61d2fd541ad1825d0c9bf91e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d3_n200_9/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d3_n200_9"
+    },
+    {
+      "canonical_stimulus_sha256": "fc2f8057cedd76d0498bc55eee048af3d1da97437df7cd7d96a1730151671b7c",
+      "cycles": 903,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fc2f8057cedd76d0498bc55eee048af3d1da97437df7cd7d96a1730151671b7c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d3_n48_6/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d3_n48_6"
+    },
+    {
+      "canonical_stimulus_sha256": "2479871788b9e2812d5733332e573b588e940159e20f9f8d74edb8c953bf959b",
+      "cycles": 583,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2479871788b9e2812d5733332e573b588e940159e20f9f8d74edb8c953bf959b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d3_n8_3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d3_n8_3"
+    },
+    {
+      "canonical_stimulus_sha256": "ff8eba1ddcf967c5eb89d2af0bc087436080b1a15c3294eed12b7d57bbd91e7e",
+      "cycles": 872,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ff8eba1ddcf967c5eb89d2af0bc087436080b1a15c3294eed12b7d57bbd91e7e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d4_n20_8/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d4_n20_8"
+    },
+    {
+      "canonical_stimulus_sha256": "bb65b41fe9f0c3b5c98888509a7ed4f6063b52c994b06c62ef0b30d35183c79b",
+      "cycles": 722,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bb65b41fe9f0c3b5c98888509a7ed4f6063b52c994b06c62ef0b30d35183c79b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/mlp_d4_n5_4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "mlp_d4_n5_4"
+    },
+    {
+      "canonical_stimulus_sha256": "a8494ccd39e0bb3d1c46cd69940e51611bd75f5673096d52c10668d05a21525f",
+      "cycles": 405,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a8494ccd39e0bb3d1c46cd69940e51611bd75f5673096d52c10668d05a21525f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/no_halt/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "no_halt"
+    },
+    {
+      "canonical_stimulus_sha256": "681329697e9eecf474a39b54f98f5b8e3afda141d81a7444f334fcedf3a8f872",
+      "cycles": 305,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "681329697e9eecf474a39b54f98f5b8e3afda141d81a7444f334fcedf3a8f872",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/nops_then_halt/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "nops_then_halt"
+    },
+    {
+      "canonical_stimulus_sha256": "32bf36a88795917f470686faf106999b85a87b8c4004251570a998b7fe471a39",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "32bf36a88795917f470686faf106999b85a87b8c4004251570a998b7fe471a39",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sigmoid_range_1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sigmoid_range_1"
+    },
+    {
+      "canonical_stimulus_sha256": "cfd798b037f45b4f24b344d1e30c4010970648bf06119be245904fbaf58097a7",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cfd798b037f45b4f24b344d1e30c4010970648bf06119be245904fbaf58097a7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sigmoid_range_10/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sigmoid_range_10"
+    },
+    {
+      "canonical_stimulus_sha256": "a91c5982c4afb8a039e74b298b714e53f2500abd62ac5f8620ce7d234d1e6bfb",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a91c5982c4afb8a039e74b298b714e53f2500abd62ac5f8620ce7d234d1e6bfb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sigmoid_range_127/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sigmoid_range_127"
+    },
+    {
+      "canonical_stimulus_sha256": "1ccb54dd417a51ea4c446b6c8944c3bf7f005e4bc2b9fbecf9b9f052b0ace8be",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1ccb54dd417a51ea4c446b6c8944c3bf7f005e4bc2b9fbecf9b9f052b0ace8be",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sigmoid_range_3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sigmoid_range_3"
+    },
+    {
+      "canonical_stimulus_sha256": "f95a74447c4bff99af28d39a9c90e711844faa6a60acd48930a93d71c445b79d",
+      "cycles": 277,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f95a74447c4bff99af28d39a9c90e711844faa6a60acd48930a93d71c445b79d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sigmoid_range_40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sigmoid_range_40"
+    },
+    {
+      "canonical_stimulus_sha256": "5ffd6cb11b59f05efaca3b914aac072a3f1811b11dcd068b82153bdf33c0327e",
+      "cycles": 75,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5ffd6cb11b59f05efaca3b914aac072a3f1811b11dcd068b82153bdf33c0327e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/sync_then_halt/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "sync_then_halt"
+    },
+    {
+      "canonical_stimulus_sha256": "c801c7ffd03506e937b1755666c687042395ba40247c10d44a3eee9b0c79005e",
+      "cycles": 62,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c801c7ffd03506e937b1755666c687042395ba40247c10d44a3eee9b0c79005e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_0"
+    },
+    {
+      "canonical_stimulus_sha256": "7b7977549ca333412cf8dd6879d216953ba6c13119a95a161bbd14232a6bd7b7",
+      "cycles": 70,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7b7977549ca333412cf8dd6879d216953ba6c13119a95a161bbd14232a6bd7b7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_1"
+    },
+    {
+      "canonical_stimulus_sha256": "35b978dd5f07c88a93d0a029e6692066f233015b4b0045efb04e5f0e03a060a2",
+      "cycles": 154,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "35b978dd5f07c88a93d0a029e6692066f233015b4b0045efb04e5f0e03a060a2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_2"
+    },
+    {
+      "canonical_stimulus_sha256": "f74da45892f5158f65bea17a291ca2170c6bcaac95e149b0bfe2e61180ed8196",
+      "cycles": 260,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f74da45892f5158f65bea17a291ca2170c6bcaac95e149b0bfe2e61180ed8196",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_3"
+    },
+    {
+      "canonical_stimulus_sha256": "0085bf7a2896b2f2e45ddf05ec4a4320b0c44b988765ab2b30d07b6cc53f321e",
+      "cycles": 570,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "0085bf7a2896b2f2e45ddf05ec4a4320b0c44b988765ab2b30d07b6cc53f321e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_4"
+    },
+    {
+      "canonical_stimulus_sha256": "5a8f5d245b37441b1f487bce198d7580805f5c42fc4a1e0d08b09ec92bc3e971",
+      "cycles": 166,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5a8f5d245b37441b1f487bce198d7580805f5c42fc4a1e0d08b09ec92bc3e971",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_5/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_5"
+    },
+    {
+      "canonical_stimulus_sha256": "bc7cf9a157ae4073edef5e90f027559ce5a673f550551e0cffeb8d1011e81ae6",
+      "cycles": 140,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bc7cf9a157ae4073edef5e90f027559ce5a673f550551e0cffeb8d1011e81ae6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_6/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_6"
+    },
+    {
+      "canonical_stimulus_sha256": "eddb930d7aa3bcc3087bd16bb618c3368585cf1525881a03a3334feb464d6798",
+      "cycles": 298,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "eddb930d7aa3bcc3087bd16bb618c3368585cf1525881a03a3334feb464d6798",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/transfer_7/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "transfer_7"
+    },
+    {
+      "canonical_stimulus_sha256": "128969d1dee567b900b853cae1233361f7572edae29af435d2577a97631f62e6",
+      "cycles": 73,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "128969d1dee567b900b853cae1233361f7572edae29af435d2577a97631f62e6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/undefined_opcode_08/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "undefined_opcode_08"
+    },
+    {
+      "canonical_stimulus_sha256": "441fffe13176dff294040b6daba4b08ec6447a116c82a1fd896d53cca930a947",
+      "cycles": 73,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "441fffe13176dff294040b6daba4b08ec6447a116c82a1fd896d53cca930a947",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/undefined_opcode_0f/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "undefined_opcode_0f"
+    },
+    {
+      "canonical_stimulus_sha256": "837652b574ea45c4158079ebe04877f5c439b2d964ff8033a0f76de9fad03466",
+      "cycles": 73,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "837652b574ea45c4158079ebe04877f5c439b2d964ff8033a0f76de9fad03466",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/undefined_opcode_80/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "undefined_opcode_80"
+    },
+    {
+      "canonical_stimulus_sha256": "6bb619e7b08b14123a6c4d7e3d53246613b58cd5afcbeca0e6f0e8776e936857",
+      "cycles": 73,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6bb619e7b08b14123a6c4d7e3d53246613b58cd5afcbeca0e6f0e8776e936857",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/undefined_opcode_ff/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "undefined_opcode_ff"
+    },
+    {
+      "canonical_stimulus_sha256": "0908bec504eb375a9239c7985a96dc973b7e550d1eac3c256de87f78dcebc875",
+      "cycles": 426,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "0908bec504eb375a9239c7985a96dc973b7e550d1eac3c256de87f78dcebc875",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/upstream_boston/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "upstream_boston"
+    },
+    {
+      "canonical_stimulus_sha256": "8c9e6682ba652bec74e50c15915f603c6cd98bd5f161431ccbd0b67903423785",
+      "cycles": 408,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8c9e6682ba652bec74e50c15915f603c6cd98bd5f161431ccbd0b67903423785",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_1t_Sr/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_1t_Sr"
+    },
+    {
+      "canonical_stimulus_sha256": "33603b9db7cb084abf56d269c4291d54e9dac98d388984b1215544ab3b751b3b",
+      "cycles": 408,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "33603b9db7cb084abf56d269c4291d54e9dac98d388984b1215544ab3b751b3b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_1t_rr/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_1t_rr"
+    },
+    {
+      "canonical_stimulus_sha256": "07f12f7da53e65cc6d8b04cd548aa534d2c085a61b058c57074f597884338a0e",
+      "cycles": 454,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "07f12f7da53e65cc6d8b04cd548aa534d2c085a61b058c57074f597884338a0e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_2t_SS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_2t_SS"
+    },
+    {
+      "canonical_stimulus_sha256": "57e98c522332279f7c1a1f335795ce28347663211ac92d52155d0cf8510bd1c3",
+      "cycles": 796,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "57e98c522332279f7c1a1f335795ce28347663211ac92d52155d0cf8510bd1c3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_2t_SrrS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_2t_SrrS"
+    },
+    {
+      "canonical_stimulus_sha256": "4d437c3ee298a483b66cf520a949ecfd126a920b69c4452ab4b82ebf06d0acb0",
+      "cycles": 671,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4d437c3ee298a483b66cf520a949ecfd126a920b69c4452ab4b82ebf06d0acb0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_3t_SSS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_3t_SSS"
+    },
+    {
+      "canonical_stimulus_sha256": "6e6ff199ef1cf075127562327a3d8ecff8b9864d9a8cbca84bda1a1f86717c56",
+      "cycles": 1013,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "6e6ff199ef1cf075127562327a3d8ecff8b9864d9a8cbca84bda1a1f86717c56",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_3t_SrSrS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_3t_SrSrS"
+    },
+    {
+      "canonical_stimulus_sha256": "700d9d02e7865057be13544b87c922a0a9e1d44b9d7d8b4c67da14351f8263e4",
+      "cycles": 888,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "700d9d02e7865057be13544b87c922a0a9e1d44b9d7d8b4c67da14351f8263e4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_4t_SSSS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_4t_SSSS"
+    },
+    {
+      "canonical_stimulus_sha256": "e6277a98fb52e3ca874c516410928467d20070fe89d0f948e0e5f224c7357e4d",
+      "cycles": 1105,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e6277a98fb52e3ca874c516410928467d20070fe89d0f948e0e5f224c7357e4d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/weightfifo_5t_SSSSS/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "weightfifo_5t_SSSSS"
+    },
+    {
+      "canonical_stimulus_sha256": "b2948bb78d898fb107ae50f2228f0b7d63b04a8a1a331db46a57540da8af4a9d",
+      "cycles": 195,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b2948bb78d898fb107ae50f2228f0b7d63b04a8a1a331db46a57540da8af4a9d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/zero_length_act/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zero_length_act"
+    },
+    {
+      "canonical_stimulus_sha256": "8a51d891f60a17330ff378101350350dd92c77a2d98c477eb2270ac3fb303e55",
+      "cycles": 195,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8a51d891f60a17330ff378101350350dd92c77a2d98c477eb2270ac3fb303e55",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/zero_length_mmc/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zero_length_mmc"
+    },
+    {
+      "canonical_stimulus_sha256": "1d39704fe29c256a5b5f5df35131e4d6d106e0bb1e7cfb430ec83838e0a97099",
+      "cycles": 195,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "1d39704fe29c256a5b5f5df35131e4d6d106e0bb1e7cfb430ec83838e0a97099",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/zero_length_rhm/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zero_length_rhm"
+    },
+    {
+      "canonical_stimulus_sha256": "acbf08ea1095a2ed1ec24ccb41d29b340ee35c4583b18cbef348f9359ea38804",
+      "cycles": 195,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "acbf08ea1095a2ed1ec24ccb41d29b340ee35c4583b18cbef348f9359ea38804",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/zero_length_whm/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "zero_length_whm"
+    },
+    {
+      "canonical_stimulus_sha256": "38e0d78ed542c924d66d668a5a750c4d87af13fdab496996469a0b8389a25b88",
+      "cycles": 172,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "38e0d78ed542c924d66d668a5a750c4d87af13fdab496996469a0b8389a25b88",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b00"
+    },
+    {
+      "canonical_stimulus_sha256": "5521bb67a870f06bf228fb3a2b7ee16367b87735f362fa1c204c4f96cfd5c921",
+      "cycles": 174,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5521bb67a870f06bf228fb3a2b7ee16367b87735f362fa1c204c4f96cfd5c921",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b02/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b02"
+    },
+    {
+      "canonical_stimulus_sha256": "359caa3df6149c8418a5c33ac572b785b711d1d96c08d396a4ea6a7a6eb29c1b",
+      "cycles": 176,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "359caa3df6149c8418a5c33ac572b785b711d1d96c08d396a4ea6a7a6eb29c1b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b04/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b04"
+    },
+    {
+      "canonical_stimulus_sha256": "8fb10c3122a48ff31e31fa4fa43795aaabf83287a1f32e1396ca952b37d3a381",
+      "cycles": 178,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "8fb10c3122a48ff31e31fa4fa43795aaabf83287a1f32e1396ca952b37d3a381",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b06/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b06"
+    },
+    {
+      "canonical_stimulus_sha256": "a6c82f8e8a2ec8629dd2c756a088e0056d948334d434a6428b0157c330f963b6",
+      "cycles": 196,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a6c82f8e8a2ec8629dd2c756a088e0056d948334d434a6428b0157c330f963b6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b24/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b24"
+    },
+    {
+      "canonical_stimulus_sha256": "abb199913c959a89b6d0caf48db66b31f221b61cac34cc39e0cb9986b086a9a8",
+      "cycles": 198,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "abb199913c959a89b6d0caf48db66b31f221b61cac34cc39e0cb9986b086a9a8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b26/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b26"
+    },
+    {
+      "canonical_stimulus_sha256": "e3dd615a390122e2cb440b0122f7b56e614e6d93beeefb2e09120b72b10b46ba",
+      "cycles": 200,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "e3dd615a390122e2cb440b0122f7b56e614e6d93beeefb2e09120b72b10b46ba",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b28/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b28"
+    },
+    {
+      "canonical_stimulus_sha256": "ad3816f9918392e3a70ee99f94456b2f90248926d02b11cc842c5f6e16883de7",
+      "cycles": 204,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ad3816f9918392e3a70ee99f94456b2f90248926d02b11cc842c5f6e16883de7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b32/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b32"
+    },
+    {
+      "canonical_stimulus_sha256": "59cd976bf4de9d0e9ae69b250c8bef890e728c8c08f20c6041b40f4e719bf91a",
+      "cycles": 212,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "59cd976bf4de9d0e9ae69b250c8bef890e728c8c08f20c6041b40f4e719bf91a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b40"
+    },
+    {
+      "canonical_stimulus_sha256": "9e7a184abc9719aa20a0bf1f42ebfea9ccd80789cdaec76a1791cd1f15dcd107",
+      "cycles": 220,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "9e7a184abc9719aa20a0bf1f42ebfea9ccd80789cdaec76a1791cd1f15dcd107",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b48/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b48"
+    },
+    {
+      "canonical_stimulus_sha256": "17c55e8dd1f3778145afddd2a2b7b5e9ca9012d6ba99273d14a14928f521ec13",
+      "cycles": 236,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "17c55e8dd1f3778145afddd2a2b7b5e9ca9012d6ba99273d14a14928f521ec13",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rw_b64/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rw_b64"
+    },
+    {
+      "canonical_stimulus_sha256": "a963c1d2afb1e0b929fe30eccefe8f30fb81a418c4abaabb639c78d3e668c5f7",
+      "cycles": 184,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a963c1d2afb1e0b929fe30eccefe8f30fb81a418c4abaabb639c78d3e668c5f7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b00"
+    },
+    {
+      "canonical_stimulus_sha256": "d1a3f2f178b0457d6dbfaf8ae5cd179e0a36df3e0c5aa879952671c075ddcdc6",
+      "cycles": 186,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "d1a3f2f178b0457d6dbfaf8ae5cd179e0a36df3e0c5aa879952671c075ddcdc6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b02/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b02"
+    },
+    {
+      "canonical_stimulus_sha256": "754a44eb2a8bc1187b94198c5deae57517491698d5624073a52c2d57b3878128",
+      "cycles": 188,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "754a44eb2a8bc1187b94198c5deae57517491698d5624073a52c2d57b3878128",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b04/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b04"
+    },
+    {
+      "canonical_stimulus_sha256": "39fc78155fc1150715151c114ff4e4f0655a4279bd7360bd4c8f37b3c5f25313",
+      "cycles": 208,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "39fc78155fc1150715151c114ff4e4f0655a4279bd7360bd4c8f37b3c5f25313",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b24/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b24"
+    },
+    {
+      "canonical_stimulus_sha256": "f5262b9857ed25ad4548b112d84b7ef2b0a0c484c1bfefa100ee5eee3022bfd6",
+      "cycles": 210,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f5262b9857ed25ad4548b112d84b7ef2b0a0c484c1bfefa100ee5eee3022bfd6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b26/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b26"
+    },
+    {
+      "canonical_stimulus_sha256": "7260b7043705fb70e85ec1da533afe722257d746e742e075be11f89ec6c15452",
+      "cycles": 212,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "7260b7043705fb70e85ec1da533afe722257d746e742e075be11f89ec6c15452",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b28/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b28"
+    },
+    {
+      "canonical_stimulus_sha256": "efb1b3e19af3ff3d8e61d9b694e85a689c42f6ecf4b0cac2c101f5a642af9d8b",
+      "cycles": 216,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "efb1b3e19af3ff3d8e61d9b694e85a689c42f6ecf4b0cac2c101f5a642af9d8b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b32/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b32"
+    },
+    {
+      "canonical_stimulus_sha256": "9ace7d66e5290247efd9974d80c7cbbfef28335b7d702fef5bc05a4786bf577e",
+      "cycles": 224,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "9ace7d66e5290247efd9974d80c7cbbfef28335b7d702fef5bc05a4786bf577e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b40"
+    },
+    {
+      "canonical_stimulus_sha256": "f11bf04461c8f40395f006341c0e842d8493bf5b459d217feeaaa933300c9c7a",
+      "cycles": 232,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f11bf04461c8f40395f006341c0e842d8493bf5b459d217feeaaa933300c9c7a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b48/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b48"
+    },
+    {
+      "canonical_stimulus_sha256": "0c344ec6f1cf83be02281c9ecf4268fdb5edf43e3da1afffaa1fb64ad54bb2a3",
+      "cycles": 248,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "0c344ec6f1cf83be02281c9ecf4268fdb5edf43e3da1afffaa1fb64ad54bb2a3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_first_rhm_b64/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_first_rhm_b64"
+    },
+    {
+      "canonical_stimulus_sha256": "938e5f419cb875db9edb7f7b2cd2ba43893ae6e4bd198e3b5e51730742a3c2cb",
+      "cycles": 319,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "938e5f419cb875db9edb7f7b2cd2ba43893ae6e4bd198e3b5e51730742a3c2cb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s00"
+    },
+    {
+      "canonical_stimulus_sha256": "a8d576986335a516afca05bb4b7d93e7d7a611bf8a45d58a9060de8a57b6761a",
+      "cycles": 355,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a8d576986335a516afca05bb4b7d93e7d7a611bf8a45d58a9060de8a57b6761a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s36/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s36"
+    },
+    {
+      "canonical_stimulus_sha256": "2c6dd56e6194b2a67c1edf32a7ee14d53a5865337afc828e652ac70eec0c0f31",
+      "cycles": 359,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2c6dd56e6194b2a67c1edf32a7ee14d53a5865337afc828e652ac70eec0c0f31",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s40"
+    },
+    {
+      "canonical_stimulus_sha256": "257e3e742f6b47834d08f67e90bbe387be9e8cd442708973b2a6c9a646c5e638",
+      "cycles": 363,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "257e3e742f6b47834d08f67e90bbe387be9e8cd442708973b2a6c9a646c5e638",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s44/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s44"
+    },
+    {
+      "canonical_stimulus_sha256": "b1f87e4c35167d2b734cd4dbafbd9c77b324246e497c92aa35946e0a54b90357",
+      "cycles": 371,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b1f87e4c35167d2b734cd4dbafbd9c77b324246e497c92aa35946e0a54b90357",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s52/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s52"
+    },
+    {
+      "canonical_stimulus_sha256": "2d34d9456ac606215017c45ff9df81148e093204eca0a78497b7e78ee6c38479",
+      "cycles": 383,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2d34d9456ac606215017c45ff9df81148e093204eca0a78497b7e78ee6c38479",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s64/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s64"
+    },
+    {
+      "canonical_stimulus_sha256": "3c69f860626b447f3a018f1d0a901be46be418176620fc768c3e564a52357dfd",
+      "cycles": 399,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3c69f860626b447f3a018f1d0a901be46be418176620fc768c3e564a52357dfd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n1_s80/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n1_s80"
+    },
+    {
+      "canonical_stimulus_sha256": "bacd288e8cc8e6352c0529f4f9ae8222eae00b139c1d76f4af788cbfda3d2e37",
+      "cycles": 322,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bacd288e8cc8e6352c0529f4f9ae8222eae00b139c1d76f4af788cbfda3d2e37",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s00"
+    },
+    {
+      "canonical_stimulus_sha256": "2037aebf754c7b999c71c81e503dc9e33fa01036921c3984947cb32039f96db2",
+      "cycles": 358,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2037aebf754c7b999c71c81e503dc9e33fa01036921c3984947cb32039f96db2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s36/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s36"
+    },
+    {
+      "canonical_stimulus_sha256": "fa19507073c4f16384331d8bf045c15e60320e2dfa356e1cf13df56eae3829eb",
+      "cycles": 362,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "fa19507073c4f16384331d8bf045c15e60320e2dfa356e1cf13df56eae3829eb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s40"
+    },
+    {
+      "canonical_stimulus_sha256": "cc6d71a8085ae131d8eb56e1419f434348466ec046c53614434822863e837b63",
+      "cycles": 366,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cc6d71a8085ae131d8eb56e1419f434348466ec046c53614434822863e837b63",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s44/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s44"
+    },
+    {
+      "canonical_stimulus_sha256": "c0f6584b95407d840d5619921eb3cf896cfffe37713a0826e5d8021ca4124eb5",
+      "cycles": 374,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c0f6584b95407d840d5619921eb3cf896cfffe37713a0826e5d8021ca4124eb5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s52/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s52"
+    },
+    {
+      "canonical_stimulus_sha256": "3542de4af21db4ff669d16e3de80bcdbd8c5eb7f79ccac13e95abc20d18192d5",
+      "cycles": 386,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3542de4af21db4ff669d16e3de80bcdbd8c5eb7f79ccac13e95abc20d18192d5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s64/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s64"
+    },
+    {
+      "canonical_stimulus_sha256": "142e19e4f11be1f9f6f8fdfa5927a09f63d8c3c6e8945b4455ac11f8ff18d361",
+      "cycles": 402,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "142e19e4f11be1f9f6f8fdfa5927a09f63d8c3c6e8945b4455ac11f8ff18d361",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_pair_n4_s80/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_pair_n4_s80"
+    },
+    {
+      "canonical_stimulus_sha256": "db06cac3fc0db6fe00dc0c6bf876a7e89d340fb40a8b5d3cb80eb95a5ce577c6",
+      "cycles": 484,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "db06cac3fc0db6fe00dc0c6bf876a7e89d340fb40a8b5d3cb80eb95a5ce577c6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s00"
+    },
+    {
+      "canonical_stimulus_sha256": "4350460055ae6c855a8eee661df0b32cef30c5e60c200d01ab1d215cfbd47874",
+      "cycles": 504,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4350460055ae6c855a8eee661df0b32cef30c5e60c200d01ab1d215cfbd47874",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s05/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s05"
+    },
+    {
+      "canonical_stimulus_sha256": "b24084b9a724cc3414a2ad77d249c67333ea7b8ca3f8ea1e0d926f262ce8ee91",
+      "cycles": 624,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b24084b9a724cc3414a2ad77d249c67333ea7b8ca3f8ea1e0d926f262ce8ee91",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s35/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s35"
+    },
+    {
+      "canonical_stimulus_sha256": "40788e0c99a8e7230cbebe2b9599525cc32084b6647f1fb44d116dcac47b1c04",
+      "cycles": 644,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "40788e0c99a8e7230cbebe2b9599525cc32084b6647f1fb44d116dcac47b1c04",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s40"
+    },
+    {
+      "canonical_stimulus_sha256": "ba9312d80bfcf8e0d47e693259c9331985e86025ef147ef974e8bd642311a9a2",
+      "cycles": 664,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ba9312d80bfcf8e0d47e693259c9331985e86025ef147ef974e8bd642311a9a2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s45/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s45"
+    },
+    {
+      "canonical_stimulus_sha256": "70db45d0fa763e63739918c459fd5035cfef532766b5aa1faaa9d33a1d6aafdf",
+      "cycles": 704,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "70db45d0fa763e63739918c459fd5035cfef532766b5aa1faaa9d33a1d6aafdf",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s55/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s55"
+    },
+    {
+      "canonical_stimulus_sha256": "4b214331f56242c3e98f286f536afc942162fcee736d7ec5606d0c4f21513210",
+      "cycles": 764,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "4b214331f56242c3e98f286f536afc942162fcee736d7ec5606d0c4f21513210",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s70/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s70"
+    },
+    {
+      "canonical_stimulus_sha256": "c35e8f64520d50fc7aadd748224059d16f83405a02be09b979399e7634116b34",
+      "cycles": 804,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c35e8f64520d50fc7aadd748224059d16f83405a02be09b979399e7634116b34",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_chain_s80/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_chain_s80"
+    },
+    {
+      "canonical_stimulus_sha256": "c34e6fa83d541bf7c39be3c2626c684a32ec7291f6bcb3a5897e8b452fe79d02",
+      "cycles": 390,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c34e6fa83d541bf7c39be3c2626c684a32ec7291f6bcb3a5897e8b452fe79d02",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_01/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_01"
+    },
+    {
+      "canonical_stimulus_sha256": "adc6846b2bbfa2da705c5959a6cde41f92057af063df44644c78730be9d0ec76",
+      "cycles": 453,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "adc6846b2bbfa2da705c5959a6cde41f92057af063df44644c78730be9d0ec76",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_02/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_02"
+    },
+    {
+      "canonical_stimulus_sha256": "ccace106f347905d17766ec2e6a14da28def1544ef8063ca77ecabf3b6e02852",
+      "cycles": 660,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ccace106f347905d17766ec2e6a14da28def1544ef8063ca77ecabf3b6e02852",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_03/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_03"
+    },
+    {
+      "canonical_stimulus_sha256": "3ed85e80131ac8145277daa9af725d86b0bb8ceda084118419e466b82beb6336",
+      "cycles": 449,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3ed85e80131ac8145277daa9af725d86b0bb8ceda084118419e466b82beb6336",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_06/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_06"
+    },
+    {
+      "canonical_stimulus_sha256": "9fce3b30a8156dd0947a3bfc7b00fb9208ac9453509c3e3b9624dec66d1d7339",
+      "cycles": 635,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "9fce3b30a8156dd0947a3bfc7b00fb9208ac9453509c3e3b9624dec66d1d7339",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_07/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_07"
+    },
+    {
+      "canonical_stimulus_sha256": "da350ed34db3d22a265a250f0d32208ba5cd0afee57fd27c0cb50a8028bd2c75",
+      "cycles": 766,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "da350ed34db3d22a265a250f0d32208ba5cd0afee57fd27c0cb50a8028bd2c75",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_10/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_10"
+    },
+    {
+      "canonical_stimulus_sha256": "b6336a92b5e98ba701f3adb85a79d4110fe1a1439a5417aeed475d88a38983e3",
+      "cycles": 458,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b6336a92b5e98ba701f3adb85a79d4110fe1a1439a5417aeed475d88a38983e3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_14/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_14"
+    },
+    {
+      "canonical_stimulus_sha256": "ecb9f9a38d9ea7e23d8f509882f14e80e00a9950c9927f34ac6e0bb7d424457e",
+      "cycles": 837,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ecb9f9a38d9ea7e23d8f509882f14e80e00a9950c9927f34ac6e0bb7d424457e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_17/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_17"
+    },
+    {
+      "canonical_stimulus_sha256": "3cdc876235eccaee79addf32e4eb32f058ef320701913d87558c9b09635a10ec",
+      "cycles": 475,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3cdc876235eccaee79addf32e4eb32f058ef320701913d87558c9b09635a10ec",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_21/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_21"
+    },
+    {
+      "canonical_stimulus_sha256": "a50ef03ccce7256b622ef5eb9d0e01f0e6eac62fc142f7fb9e7f496dfafea3fb",
+      "cycles": 614,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a50ef03ccce7256b622ef5eb9d0e01f0e6eac62fc142f7fb9e7f496dfafea3fb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_22/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_22"
+    },
+    {
+      "canonical_stimulus_sha256": "3f410bc682be7af61fdd165952f0823bdabb1a97d9097e4b98f4ef6e82fe6662",
+      "cycles": 677,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3f410bc682be7af61fdd165952f0823bdabb1a97d9097e4b98f4ef6e82fe6662",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_24/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_24"
+    },
+    {
+      "canonical_stimulus_sha256": "ea6dcd0861305cf19425ab4978219757c165ae4010ac633865b8eb2c3ec7fe8a",
+      "cycles": 414,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ea6dcd0861305cf19425ab4978219757c165ae4010ac633865b8eb2c3ec7fe8a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_25/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_25"
+    },
+    {
+      "canonical_stimulus_sha256": "598d7877044ef0d472bc368c60ad1c74e856c22bd88755546207f68692e96205",
+      "cycles": 435,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "598d7877044ef0d472bc368c60ad1c74e856c22bd88755546207f68692e96205",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_28/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_28"
+    },
+    {
+      "canonical_stimulus_sha256": "b9a155f929beae65605a5e9115729bc763067e871e05f4649ef36b66aa1ea97e",
+      "cycles": 819,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "b9a155f929beae65605a5e9115729bc763067e871e05f4649ef36b66aa1ea97e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_32/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_32"
+    },
+    {
+      "canonical_stimulus_sha256": "465ddf8735d85cecccc3eca373fdb9b393a3997069c9652a660ba70c149d17a3",
+      "cycles": 436,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "465ddf8735d85cecccc3eca373fdb9b393a3997069c9652a660ba70c149d17a3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_35/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_35"
+    },
+    {
+      "canonical_stimulus_sha256": "a45b976ae9eb764db50a24e5993878dac3e428573e167495804666e289a234be",
+      "cycles": 467,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a45b976ae9eb764db50a24e5993878dac3e428573e167495804666e289a234be",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_45/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_45"
+    },
+    {
+      "canonical_stimulus_sha256": "cad0dbd7e329c82384620a46156c715299a205a947a5d741cb0edfc98c0cf182",
+      "cycles": 524,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "cad0dbd7e329c82384620a46156c715299a205a947a5d741cb0edfc98c0cf182",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_rand_46/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_rand_46"
+    },
+    {
+      "canonical_stimulus_sha256": "2708e2ff9b90c0acd0475f89387946d8c5714c46e2b71ed8be843bb6ba630b8e",
+      "cycles": 356,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "2708e2ff9b90c0acd0475f89387946d8c5714c46e2b71ed8be843bb6ba630b8e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c00/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c00"
+    },
+    {
+      "canonical_stimulus_sha256": "669243a6b9812273dd597495bf3c928500eca0d8a9106a124b75b0cfb23c17d1",
+      "cycles": 360,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "669243a6b9812273dd597495bf3c928500eca0d8a9106a124b75b0cfb23c17d1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c04/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c04"
+    },
+    {
+      "canonical_stimulus_sha256": "f01be2f77809fd918ca30b3f5644579b0bdfa71f36816ed5c17c6b57d360f24c",
+      "cycles": 364,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "f01be2f77809fd918ca30b3f5644579b0bdfa71f36816ed5c17c6b57d360f24c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c08/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c08"
+    },
+    {
+      "canonical_stimulus_sha256": "baaccfd1e248e308e9b2f10e04caa830a990c4d8ab9f5a16fdacaadb6c91d51d",
+      "cycles": 384,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "baaccfd1e248e308e9b2f10e04caa830a990c4d8ab9f5a16fdacaadb6c91d51d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c28/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c28"
+    },
+    {
+      "canonical_stimulus_sha256": "bf44efd3a1ffd0c02e22d2f8614d1a3d7caacfbf4c2d2c10acc1285b4f0fa207",
+      "cycles": 388,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "bf44efd3a1ffd0c02e22d2f8614d1a3d7caacfbf4c2d2c10acc1285b4f0fa207",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c32/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c32"
+    },
+    {
+      "canonical_stimulus_sha256": "3ea936184dc601423e350c6304253b0e5f57bff71661a46e4d5f194f612fa884",
+      "cycles": 392,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "3ea936184dc601423e350c6304253b0e5f57bff71661a46e4d5f194f612fa884",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c36/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c36"
+    },
+    {
+      "canonical_stimulus_sha256": "a005de5d6f09584c0bfdaefde12b2ccf81a0d9f904d04639c337bbcb2a0181d9",
+      "cycles": 396,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "a005de5d6f09584c0bfdaefde12b2ccf81a0d9f904d04639c337bbcb2a0181d9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c40/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c40"
+    },
+    {
+      "canonical_stimulus_sha256": "ae76f05f9c9cfe3ef957b9a29bdc64616f9cb53738de82459dfbc8fe2432d2e5",
+      "cycles": 400,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "ae76f05f9c9cfe3ef957b9a29bdc64616f9cb53738de82459dfbc8fe2432d2e5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c44/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c44"
+    },
+    {
+      "canonical_stimulus_sha256": "c4b901c4c65d75f0f5f53d303814adb1b3803ba0d6207d632bccfb6459fab3d9",
+      "cycles": 404,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "c4b901c4c65d75f0f5f53d303814adb1b3803ba0d6207d632bccfb6459fab3d9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c48/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c48"
+    },
+    {
+      "canonical_stimulus_sha256": "5dc34b8b24d73df7cbdb910d14efc8aca8e16419e834bb9185944b7a74fa571a",
+      "cycles": 408,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "5dc34b8b24d73df7cbdb910d14efc8aca8e16419e834bb9185944b7a74fa571a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c52/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c52"
+    },
+    {
+      "canonical_stimulus_sha256": "078f733144f1d451663eb2b1dad3ebfad61f696872adab600b9bb7a86c4eea32",
+      "cycles": 412,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "078f733144f1d451663eb2b1dad3ebfad61f696872adab600b9bb7a86c4eea32",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c56/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c56"
+    },
+    {
+      "canonical_stimulus_sha256": "42868b36414781b5ec8b9e03e9a93bb0994dc9753950a9a6fd29d8fef7c0b3a2",
+      "cycles": 416,
+      "evidence": {
+        "clock": "clk",
+        "complete_input_sha256": "42868b36414781b5ec8b9e03e9a93bb0994dc9753950a9a6fd29d8fef7c0b3a2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 0,
+        "source": "/data/chiprogrambench/tasks/anonymous-v2/opentpu16/tests/hidden/cases/dense_reload_c60/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dense_reload_c60"
+    }
+  ],
+  "format": "chip-cycle-weighted-functional-v1",
+  "functional_weight": 0.5,
+  "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
+  "optimization_requires": "every_case_passed",
+  "optimization_weight": 0.5,
+  "source_entry_sha256": "c9f6990c1f08b3d385b22580e8b83e2b0603e17cd973d815ae630b1474fd68f8",
+  "source_registry": {
+    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/opentpu16/Task/tests/runtime/functional_registry/functional-workload-evidence.json",
+    "sha256": "894847f3fb24cb2c29dee4e018e1f2e02a1732421697e53249a25450389cffb1"
+  },
+  "task": "opentpu16",
+  "total_cycles": 74461,
+  "zero_edge_rule": "A nonempty subcycle/reset-only case occupies one minimum test cycle."
+}

@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "0dea388261bd06ae169e1d557b4a52659c3e1a7f2390377fbd28e1bfe2e28c39",
+      "functional_case_id": "mixed_random_full_rate",
+      "id": "mixed_random_full_rate",
+      "oracle_gold_sha256": "58d31d7c54069716bc793dac0fcfc9f32e4d7cdd1641be109fb840bbb5b1a74a",
+      "stimulus_sha256": "0dea388261bd06ae169e1d557b4a52659c3e1a7f2390377fbd28e1bfe2e28c39",
+      "window": {
+        "end_tick": 3901000000,
+        "start_tick": 1901000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ac50f7df67b94756c5db985859f5f9bc45d274245d7f7178df9af7a1932ef945",
+      "functional_case_id": "repeated_resets",
+      "id": "repeated_resets",
+      "oracle_gold_sha256": "d9b1507443500db9728aecae665f6b68f49b3c29bf7afbae650c7830bff10cb5",
+      "stimulus_sha256": "ac50f7df67b94756c5db985859f5f9bc45d274245d7f7178df9af7a1932ef945",
+      "window": {
+        "end_tick": 6001000000,
+        "start_tick": 4001000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732",
+      "functional_case_id": "stream_full_rate_dec_256",
+      "id": "stream_full_rate_dec_256",
+      "oracle_gold_sha256": "a864d7f8848d77ddc8155d43e22a7b384921d4ad3a079397bb351a177a3a6561",
+      "stimulus_sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732",
+      "window": {
+        "end_tick": 4001000000,
+        "start_tick": 2001000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "abe9159139710807f9a2f5e631f01ea64bf0242fea522dbc8fcec5f7fec54b03",
+      "functional_case_id": "reset_long_assertion",
+      "id": "reset_long_assertion",
+      "oracle_gold_sha256": "4c2d7258c0252c4e94cb3554bd7bbf0c3067c2212ca6848ab0d10285c3187864",
+      "stimulus_sha256": "abe9159139710807f9a2f5e631f01ea64bf0242fea522dbc8fcec5f7fec54b03",
+      "window": {
+        "end_tick": 4951000000,
+        "start_tick": 2951000000,
+        "time_unit_s": 1e-15
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "2a66bc2b69db5ff336936332ec4a65540dd637c67cbd8bed7c7e3e03fad8af9b",
+  "expected_case_ids": [
+    "mixed_random_full_rate",
+    "repeated_resets",
+    "stream_full_rate_dec_256",
+    "reset_long_assertion"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "97b554a1c7da89f4971dc6e67a77815baed8fb8ce3a26c4587fd07e797b00531",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "a668a37b26649335919bf0deab64c6ec15d9bef00004a0f76aef5b65675fa4b7",
+  "source_context": {
+    "cases": [
+      {
+        "canonical_stimulus_sha256": "0dea388261bd06ae169e1d557b4a52659c3e1a7f2390377fbd28e1bfe2e28c39",
+        "functional_case_id": "mixed_random_full_rate",
+        "id": "mixed_random_full_rate",
+        "oracle_gold_sha256": "58d31d7c54069716bc793dac0fcfc9f32e4d7cdd1641be109fb840bbb5b1a74a",
+        "stimulus_sha256": "0dea388261bd06ae169e1d557b4a52659c3e1a7f2390377fbd28e1bfe2e28c39",
+        "window": {
+          "end_tick": 3901000000,
+          "start_tick": 1901000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "ac50f7df67b94756c5db985859f5f9bc45d274245d7f7178df9af7a1932ef945",
+        "functional_case_id": "repeated_resets",
+        "id": "repeated_resets",
+        "oracle_gold_sha256": "d9b1507443500db9728aecae665f6b68f49b3c29bf7afbae650c7830bff10cb5",
+        "stimulus_sha256": "ac50f7df67b94756c5db985859f5f9bc45d274245d7f7178df9af7a1932ef945",
+        "window": {
+          "end_tick": 6001000000,
+          "start_tick": 4001000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732",
+        "functional_case_id": "stream_full_rate_dec_256",
+        "id": "stream_full_rate_dec_256",
+        "oracle_gold_sha256": "a864d7f8848d77ddc8155d43e22a7b384921d4ad3a079397bb351a177a3a6561",
+        "stimulus_sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732",
+        "window": {
+          "end_tick": 4001000000,
+          "start_tick": 2001000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "abe9159139710807f9a2f5e631f01ea64bf0242fea522dbc8fcec5f7fec54b03",
+        "functional_case_id": "reset_long_assertion",
+        "id": "reset_long_assertion",
+        "oracle_gold_sha256": "4c2d7258c0252c4e94cb3554bd7bbf0c3067c2212ca6848ab0d10285c3187864",
+        "stimulus_sha256": "abe9159139710807f9a2f5e631f01ea64bf0242fea522dbc8fcec5f7fec54b03",
+        "window": {
+          "end_tick": 4951000000,
+          "start_tick": 2951000000,
+          "time_unit_s": 1e-15
+        }
+      }
+    ],
+    "constraints_sha256": "2a66bc2b69db5ff336936332ec4a65540dd637c67cbd8bed7c7e3e03fad8af9b",
+    "driver_sha256": "6901425b3c2b202fac4c11d6dd02775d4ade380c4d3f4ecac3903ef7263ec37c",
+    "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
+    "functional_workload_sha256": "771e7565e042aca528d4f80c2395d0ea88cfe6eb2a73d75e958d573974c32aed",
+    "interface_sha256": "24f2c2c390464e70edf80a219667f21de3dedd77796cc28f4818e5b86bb17ad8",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "status": "fixed_true_workload_before_common_direct_plan_seal; no numerical P or native physical-pin qualification"
+}

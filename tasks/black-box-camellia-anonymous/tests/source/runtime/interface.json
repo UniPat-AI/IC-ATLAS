@@ -1,0 +1,51 @@
+{
+  "parameters": {},
+  "ports": [
+    {
+      "direction": "input",
+      "name": "clk",
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "rst",
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "input1",
+      "width": 128
+    },
+    {
+      "direction": "input",
+      "name": "input2",
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "input3",
+      "width": 256
+    },
+    {
+      "direction": "input",
+      "name": "input0",
+      "width": 2
+    },
+    {
+      "direction": "input",
+      "name": "input4",
+      "width": 1
+    },
+    {
+      "direction": "output",
+      "name": "output1",
+      "width": 128
+    },
+    {
+      "direction": "output",
+      "name": "output0",
+      "width": 1
+    }
+  ],
+  "top": "dut"
+}

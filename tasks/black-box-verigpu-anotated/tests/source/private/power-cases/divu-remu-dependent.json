@@ -1,0 +1,17 @@
+{
+  "cycles": 2478,
+  "expected": "traces/divu-remu-dependent.samples",
+  "expected_sha256": "32a56a271ac05de062d36464f8b1f3e49a50cf36aaf1567be21d6296cac6e850",
+  "family": "integer",
+  "input": "traces/divu-remu-dependent.cycles",
+  "input_sha256": "634dad196c95e9f5929a550011faac5f941da252a0a804d55dde78b1a2863d56",
+  "kind": "program",
+  "name": "divu-remu-dependent",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 4956,
+  "semantic_result_count": 3,
+  "source_case_gold_sha256": "6d99cd6a47fb75c8983e7ee557f54d3ed63997e4dbdbaf8944a55d0292fe807f",
+  "source_case_input_sha256": "6c3b4d9162c32c997fff98ada3de85f7b8e282377b2efb909fa9f9bf6c0b2be1"
+}

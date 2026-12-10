@@ -1,0 +1,52 @@
+{
+  "format": "chip-external-memory-independent-input-registry-receipt-v1",
+  "task_kind": "verigpu",
+  "status": "issued_static_full_case_registry_with_current_reference_source_and_comparer_bytes",
+  "registry": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-registry-releases/verigpu/source-r1/functional-workload-evidence.json",
+    "sha256": "0f1e8e451885d19a2c6e17ef4dd49ae478314fc8cddf7c96339b7b0f8a992dae"
+  },
+  "configuration": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-registry-releases/verigpu/source-r1/configuration-default.private.json",
+    "sha256": "8328af29ef7193ddea46a9cc4ccd630cc4619dc70491c050ec0b3d2b77debea8"
+  },
+  "source_policy": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-registry-releases/verigpu/source-r1/source-policy.json",
+    "sha256": "a17b71d418bf7e83c55f0b0c8ef515d7925e1ed1937ba90011c34475664164fb"
+  },
+  "canonical_runtime_release": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-input-r1/api-release.json",
+    "sha256": "ba6da473a0a34fb70ff40f474e641e5d7eee47a1c7035b151cb1266460bfb071"
+  },
+  "full_facts": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-input-r1/facts/verigpu/case-facts.json",
+    "sha256": "def4311d1a5046f32ff5bdb0e47e0a2c66536a688cbf538815c4fa5d866d5557"
+  },
+  "shared_schema_validator": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/ppa-integration-20261102/scoring/v5-product-audit-transport-r1/ppa_scoring.py",
+    "sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+  },
+  "actual_counts": {
+    "cycles": 836008,
+    "samples": 1672016,
+    "gold_records": 1672016,
+    "sample_events": 1672016,
+    "oracle_defined_bits": 438068192,
+    "event_count": 10032380,
+    "drive_events": 3344032
+  },
+  "exact_input_duplicate_groups": [],
+  "comparer_static_validation": [
+    "exact 4sample all262field rendered fixture passes",
+    "known bit mismatch rejects",
+    "candidate X on defined gold rejects",
+    "wrong absolute sample time infra rejects"
+  ],
+  "actual_gate_model_F_P_SDK_qualified": false,
+  "parent_epoch_retained": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/registry-releases/verigpu/source-r4/functional-workload-evidence.json",
+    "sha256": "c6f7c326d4383143f353c15b684ad34baf8f89648ae172ae27adc045f2bd9c1f"
+  },
+  "no_Task_modified_by_producer": true,
+  "resource_note": "Fact worker set one CPU affinity and RLIMIT_AS=1GiB. Prior raw ru_maxrss in facts may be inherited from exec parent; it is not current worker RSS."
+}

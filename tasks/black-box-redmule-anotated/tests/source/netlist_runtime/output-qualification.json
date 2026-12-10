@@ -1,0 +1,40 @@
+{
+  "format": "chip-private-output-qualification-v1",
+  "interface_sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d",
+  "groups": [
+    {
+      "qualifier": "output6",
+      "data": [
+        "output8",
+        "output21",
+        "output19",
+        "output22",
+        "output23",
+        "output7",
+        "output3"
+      ]
+    },
+    {
+      "qualifier": "output11",
+      "data": [
+        "output12",
+        "output13"
+      ]
+    },
+    {
+      "qualifier": "output17",
+      "data": [
+        "output5",
+        "output1"
+      ]
+    },
+    {
+      "qualifier": "output9",
+      "data": [
+        "output16",
+        "output4"
+      ]
+    }
+  ],
+  "rule": "mask data only when qualifier is known zero; unknown qualifier preserves known payload bits"
+}

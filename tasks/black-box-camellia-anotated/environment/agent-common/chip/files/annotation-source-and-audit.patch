@@ -1,0 +1,88 @@
+--- a/power/Power.cc
++++ b/power/Power.cc
+@@ -1052,6 +1052,19 @@
+       BfsFwdIterator bfs(BfsIndex::other, &activity_srch_pred, this);
+       launch_period_cache_.clear();
+       seedActivities(bfs);
++      // A measured annotation is a source of activity even if the pin is
++      // outside every non-clock primary-input cone (e.g. a free-running FF
++      // feedback loop). Queue the annotated vertices themselves so the usual
++      // visitor consumes the original density/duty and sequential bookkeeping.
++      for (const auto &entry : user_activity_map_) {
++        const Pin *pin = entry.first;
++        Vertex *load_vertex = graph_->pinLoadVertex(pin);
++        Vertex *drvr_vertex = graph_->pinDrvrVertex(pin);
++        if (load_vertex)
++          bfs.enqueue(load_vertex);
++        if (drvr_vertex && drvr_vertex != load_vertex)
++          bfs.enqueue(drvr_vertex);
++      }
+       seedFuncLessOutputActivities(bfs);
+       PropActivityVisitor visitor(this, scene_->mode(), &bfs);
+       // Propagate activities through combinational logic.
+--- a/power/Power.hh
++++ b/power/Power.hh
+@@ -122,6 +122,8 @@
+ 			    float density,
+ 			    float duty);
+   void unsetInputPortActivity(const Port *input_port);
++  // Modified integration audit accessor; reuses the original native limit.
++  float annotationMinRfSlew(const Pin *pin) { return getMinRfSlew(pin); }
+   PwrActivity pinActivity(const Pin *pin,
+                           const Scene *scene);
+   void setUserActivity(const Pin *pin,
+--- a/power/Power.i
++++ b/power/Power.i
+@@ -183,6 +183,52 @@
+   return power->setUserActivity(pin, activity, duty, PwrActivityOrigin::user);
+ }
+ 
++// Modified OpenSTA integration API, annotation-activity audit revision 2.
++// The snapshot query never starts propagation or modifies the annotation map.
++int
++power_activity_audit_version()
++{
++  return 2;
++}
++
++FloatSeq
++power_activity_annotation_values(const Pin *pin)
++{
++  Power *power = Sta::sta()->power();
++  bool annotated = power->hasUserActivity(pin);
++  FloatSeq values;
++  values.push_back(annotated ? 1.0F : 0.0F);
++  if (annotated) {
++    const PwrActivity &raw = power->userActivity(pin);
++    values.push_back(raw.density());
++    values.push_back(raw.duty());
++    values.push_back(static_cast<float>(raw.origin()));
++  }
++  else {
++    values.push_back(-1.0F);
++    values.push_back(-1.0F);
++    values.push_back(static_cast<float>(PwrActivityOrigin::unknown));
++  }
++  return values;
++}
++
++// Call after the ordinary native report_power/design_power preparation. Current
++// annotation values can have the native slew clamp applied; they are NOT the
++// independent original VCD snapshot. No density/duty or power formula is changed.
++FloatSeq
++power_activity_consumed_values(const Pin *pin,
++                              const Scene *scene)
++{
++  Power *power = Sta::sta()->power();
++  PwrActivity actual = power->pinActivity(pin, scene);
++  FloatSeq values = power_activity_annotation_values(pin);
++  values.push_back(actual.density());
++  values.push_back(actual.duty());
++  values.push_back(static_cast<float>(actual.origin()));
++  values.push_back(power->annotationMinRfSlew(pin));
++  return values;
++}
++
+ void
+ unset_power_pin_activity(const Pin *pin)
+ {

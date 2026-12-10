@@ -1,0 +1,141 @@
+{
+  "first_input_policy": "first_original_D_installed_at_model_time_zero_then_original_events_unchanged",
+  "format": "chip-netlist-reference-runtime-v1",
+  "identity": {
+    "black_box_sha256": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370",
+    "compile_receipt_sha256": "d89174cecef5ef484ce524e0e14a138a587e24fafd262623e4b3a7bd2e77ab0a",
+    "driver_sha256": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23",
+    "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "full_functional_qualification_sha256": "640a833743d8cabd9790748fc9797611d60b0c89e9ad932bf8c8213d8f9245a5",
+    "functional_simulation_netlist_sha256": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78",
+    "hardware_graph_sha256": "290c30cbf1ba3e60d1b45899d9205f61e71d588f374be99d32fd85ae052bd71a",
+    "initial_state_sha256": "14886ceb235cbd013bc6182e8fa9382ca7df4c16c8ff898767b9594ce9410b57",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "public_simulation_profile_sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15",
+    "qualification_scope": "Exact functional projection of the retained submitted hardware graph and initial-state record. The same compiled model passed all 396 public probe replays byte-for-byte, including X, and batch/session/VCD checks; the canonical oracle passed stock Harbor oracle=1 and nop=0.",
+    "submitted_oracle_sha256": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78"
+  },
+  "input_port_order": [
+    "clk",
+    "rst",
+    "input4",
+    "input9",
+    "input14",
+    "input5",
+    "input2",
+    "input8",
+    "input0",
+    "input6",
+    "input12",
+    "input13",
+    "input11",
+    "input3",
+    "input7",
+    "input1",
+    "input10",
+    "input15"
+  ],
+  "interface": {
+    "inputs": {
+      "clk": 1,
+      "input0": 32,
+      "input1": 32,
+      "input10": 1,
+      "input11": 1,
+      "input12": 1,
+      "input13": 32,
+      "input14": 32,
+      "input15": 1,
+      "input2": 32,
+      "input3": 1,
+      "input4": 1,
+      "input5": 32,
+      "input6": 1,
+      "input7": 32,
+      "input8": 32,
+      "input9": 1,
+      "rst": 1
+    },
+    "outputs": {
+      "output0": 1,
+      "output1": 1,
+      "output10": 32,
+      "output11": 4,
+      "output12": 1,
+      "output2": 1,
+      "output3": 1,
+      "output4": 32,
+      "output5": 32,
+      "output6": 1,
+      "output7": 5,
+      "output8": 1,
+      "output9": 1
+    }
+  },
+  "logic_state_model": "official-Nangate-four-state-real-pin-v1",
+  "model": {
+    "path": "model.vvp",
+    "sha256": "381addd133f0df246cd95f944a8570d7b7b42201408a767073c46aeeb19c5a78"
+  },
+  "output_port_order": [
+    "output1",
+    "output4",
+    "output12",
+    "output2",
+    "output11",
+    "output5",
+    "output10",
+    "output3",
+    "output7",
+    "output6",
+    "output8",
+    "output0",
+    "output9"
+  ],
+  "output_qualification": [
+    {
+      "data": [
+        "output4"
+      ],
+      "qualifier": "output1"
+    },
+    {
+      "data": [
+        "output2",
+        "output11",
+        "output5"
+      ],
+      "qualifier": "output12"
+    },
+    {
+      "all_qualifiers": [
+        "output12",
+        "output2"
+      ],
+      "data": [
+        "output10"
+      ]
+    },
+    {
+      "data": [
+        "output7"
+      ],
+      "qualifier": "output3"
+    }
+  ],
+  "plugin": {
+    "path": "named_settle.vpi",
+    "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+  },
+  "session_io": {
+    "path": "session_io.so",
+    "sha256": "3f60250f994c5410ae66aba765c6d81d4ef7f5e65cad120d915e8628f60ed707"
+  },
+  "stateful_execution_slots": 1,
+  "stateful_policy": "One persistent cached native-model process per session. Drive and advance retain its PID, state and absolute time until explicit close; read returns the settled cached snapshot without model input or time change.",
+  "storage_policy": "Official original Nangate model, TETRAMAX, no specify or SDF. This reference is the same canonical netlist as the oracle; the task has no external SRAM. Sequential state starts unknown and is initialized only by actual input activity.",
+  "vvp": {
+    "path": "/opt/ppa-cad/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  }
+}

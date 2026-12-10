@@ -1,0 +1,32 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_events",
+    "-o",
+    "/out/model.vvp",
+    "/src/chip.v",
+    "/src/core.v",
+    "/opt/chip/netlist_private/models/cells.v",
+    "/src/tb_gen.v"
+   ],
+   "cwd": "/",
+   "output": "/out/model.vvp",
+   "inputs": {
+    "/src/chip.v": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370",
+    "/src/core.v": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78",
+    "/opt/chip/netlist_private/models/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/src/tb_gen.v": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23"
+   },
+   "label_base": {
+    "heap": "5555567c6c20"
+   },
+   "sha256": "381addd133f0df246cd95f944a8570d7b7b42201408a767073c46aeeb19c5a78"
+  }
+ ]
+}

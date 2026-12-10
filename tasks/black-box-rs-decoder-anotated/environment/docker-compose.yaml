@@ -34,8 +34,8 @@ services:
       interval: 2s
       timeout: 30s
       retries: 30
-    image: ic-atlas-local/rs-decoder-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null
   reference-spool: null

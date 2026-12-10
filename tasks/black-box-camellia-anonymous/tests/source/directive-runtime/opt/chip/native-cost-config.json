@@ -1,0 +1,214 @@
+{
+  "format": "chip-whole-pin-delay25-native-cost-v1",
+  "functional_settings": {
+    "path": "/opt/grader/functional-settings.json",
+    "sha256": "d9b8907721e9b81809a7a5a87f5f8d4bd82931691e22a94345e660c20b7ea3bc"
+  },
+  "power_plan": {
+    "path": "/opt/chip/ppa_private/workload-plan-native.json",
+    "sha256": "8a4016fb410e14445897f2facca271a4762f90a81f77e04428b949d61ab38d9f"
+  },
+  "power_warmup": {
+    "module": {
+      "path": "/opt/chip/power_warmup.py",
+      "sha256": "e21d0b2fe8e2d2517e6dc0fcfe989b655845e26a050786265f837699934b6d90"
+    },
+    "policy": {
+      "path": "/opt/chip/power-warmup-policy.json",
+      "sha256": "894ed929029b5cd3b06d167b247471b3ca2f1ceb02650e93c1b1055bcad9bf8a"
+    }
+  },
+  "production": {
+    "path": "/opt/chip/whole_pin_delay25/official_whole_pin.py",
+    "sha256": "e78c5dd9b58881e8ee1d98cb316f47d4c158810168e8512d2a138ed27527c669"
+  },
+  "production_inputs": {
+    "ad_config": {
+      "path": "/opt/chip/netlist-config.json",
+      "sha256": "26e60229491198720ea09219ee2b9dff5a536389d4fc6b6346464ba4f6152d9f"
+    },
+    "ad_engine": {
+      "path": "/opt/chip/netlist_engine/direct_ad.py",
+      "sha256": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd"
+    },
+    "baseline_helpers": {
+      "path": "/opt/chip/whole_pin_delay25/baseline_helpers.py",
+      "sha256": "514a4939f65938af3287249132c41c432ce5aa99a8efad1bcba5481617d4f96b"
+    },
+    "binding_validator": {
+      "path": "/opt/chip/netlist_binding/functional_binding.py",
+      "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+    },
+    "composer": {
+      "path": "/opt/chip/whole_pin_delay25/whole_pin_scoring.py",
+      "sha256": "fcf2a2d03f6a23a235ec8b5f1e817fc5fac67fcda88bc5d8d23053eef138e811"
+    },
+    "expected_functional_case_ids": [
+      "all_ones_dec_128",
+      "all_ones_dec_192",
+      "all_ones_dec_256",
+      "all_ones_enc_128",
+      "all_ones_enc_192",
+      "all_ones_enc_256",
+      "all_zero_dec_128",
+      "all_zero_dec_192",
+      "all_zero_dec_256",
+      "all_zero_enc_128",
+      "all_zero_enc_192",
+      "all_zero_enc_256",
+      "clock_pause_high",
+      "clock_pause_low",
+      "degenerate_key_right_equals_left_256",
+      "degenerate_key_right_ones_256",
+      "degenerate_key_right_zero_256",
+      "degenerate_key_upper_right_complement_192",
+      "direction_toggle_128",
+      "direction_toggle_192",
+      "direction_toggle_256",
+      "first_edge_after_reset_release",
+      "inputs_change_during_high_phase",
+      "kat_dec_128",
+      "kat_dec_128_code01",
+      "kat_dec_192",
+      "kat_dec_256",
+      "kat_enc_128",
+      "kat_enc_128_code01",
+      "kat_enc_192",
+      "kat_enc_256",
+      "key_agility_dec_128",
+      "key_agility_dec_192",
+      "key_agility_dec_256",
+      "key_agility_enc_128",
+      "key_agility_enc_192",
+      "key_agility_enc_256",
+      "key_length_toggle_dec",
+      "key_length_toggle_enc",
+      "mixed_random_full_rate",
+      "mixed_soak_0",
+      "mixed_soak_1",
+      "repeated_resets",
+      "reset_async_during_high_phase",
+      "reset_async_during_low_phase",
+      "reset_at_first_output",
+      "reset_inflight_dec_192",
+      "reset_inflight_dec_256",
+      "reset_inflight_depth01",
+      "reset_inflight_depth02",
+      "reset_inflight_depth05",
+      "reset_inflight_depth06",
+      "reset_inflight_depth07",
+      "reset_inflight_depth12",
+      "reset_inflight_depth13",
+      "reset_inflight_depth18",
+      "reset_inflight_depth19",
+      "reset_inflight_depth24",
+      "reset_inflight_depth25",
+      "reset_inflight_depth30",
+      "reset_inflight_depth31",
+      "reset_inflight_depth33",
+      "reset_long_assertion",
+      "reset_with_valid_held",
+      "round_trip_128",
+      "round_trip_192",
+      "round_trip_256",
+      "single_code00_dec",
+      "single_code00_enc",
+      "single_code01_dec",
+      "single_code01_enc",
+      "single_code10_dec",
+      "single_code10_enc",
+      "single_code11_dec",
+      "single_code11_enc",
+      "stream_full_rate_dec_128",
+      "stream_full_rate_dec_192",
+      "stream_full_rate_dec_256",
+      "stream_full_rate_enc_128",
+      "stream_full_rate_enc_192",
+      "stream_full_rate_enc_256",
+      "stream_gaps_dec_128",
+      "stream_gaps_dec_192",
+      "stream_gaps_dec_256",
+      "stream_gaps_enc_128",
+      "stream_gaps_enc_192",
+      "stream_gaps_enc_256",
+      "unused_key_bits_dec_128",
+      "unused_key_bits_dec_192",
+      "unused_key_bits_enc_128",
+      "unused_key_bits_enc_192",
+      "valid_only_during_high_phase",
+      "walking_data_byte00",
+      "walking_data_byte01",
+      "walking_data_byte02",
+      "walking_data_byte03",
+      "walking_data_byte04",
+      "walking_data_byte05",
+      "walking_data_byte06",
+      "walking_data_byte07",
+      "walking_data_byte08",
+      "walking_data_byte09",
+      "walking_data_byte10",
+      "walking_data_byte11",
+      "walking_data_byte12",
+      "walking_data_byte13",
+      "walking_data_byte14",
+      "walking_data_byte15",
+      "walking_key_word0_128",
+      "walking_key_word0_256",
+      "walking_key_word1_128",
+      "walking_key_word1_256",
+      "walking_key_word2_128",
+      "walking_key_word2_256",
+      "walking_key_word3_128",
+      "walking_key_word3_256",
+      "walking_key_word4_192",
+      "walking_key_word4_256",
+      "walking_key_word5_192",
+      "walking_key_word5_256",
+      "walking_key_word6_256",
+      "walking_key_word7_256",
+      "cold_start_no_reset_128",
+      "cold_start_no_reset_192",
+      "cold_start_sparse_valid_256"
+    ],
+    "functional_workload_evidence": {
+      "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
+      "sha256": "0a1cf0d6a9b00d0b36355e9583a341280b26f65e012a29052dc39952e917c643"
+    },
+    "input_validator": {
+      "path": "/opt/chip/whole_pin_delay25/native_case.py",
+      "sha256": "bbd8c47f8e19369a041758a3a74c1d6f321115a0c0696328f4980bab161b9748"
+    },
+    "policy": {
+      "cost_metrics": [
+        "power",
+        "area",
+        "delay"
+      ],
+      "cost_normalization": "product",
+      "format": "chip-ppa-policy-v4",
+      "functional_weight": 0.5,
+      "optimization_mapping": "unbounded_reciprocal_cost",
+      "optimization_weight": 0.5
+    },
+    "power_adapter": {
+      "path": "/opt/chip/whole_pin_delay25/direct_power.py",
+      "sha256": "91b3a8b7cc99391569c3c4b5ee8a2e680512f78994451e8c24b2885fcd55534d"
+    },
+    "power_config": {
+      "path": "/opt/chip/power-config.json",
+      "sha256": "f522e25c0b54c3dbcc66faf5325d07a879756466a591f42c8ba0843b5bef0554"
+    },
+    "power_core": {
+      "path": "/opt/chip/power_core/power_core.py",
+      "sha256": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54"
+    },
+    "scorer": {
+      "path": "/opt/chip/scoring/ppa_scoring.py",
+      "sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+    }
+  },
+  "source_power_plan": {
+    "path": "/opt/chip/source-plan.json",
+    "sha256": "c07435870ffcdae98d02e22c0b5c8c8c0e47fcd0283b5f89a4e474e9284b540b"
+  }
+}

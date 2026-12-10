@@ -1,0 +1,290 @@
+{
+ "format": "clx-output-qualify-spec-v1",
+ "outputs": [
+  [
+   "output1",
+   1
+  ],
+  [
+   "output4",
+   1
+  ],
+  [
+   "output2",
+   32
+  ],
+  [
+   "output3",
+   1
+  ],
+  [
+   "output0",
+   4
+  ],
+  [
+   "sram0_we",
+   1
+  ],
+  [
+   "sram0_re",
+   1
+  ],
+  [
+   "sram0_addr",
+   12
+  ],
+  [
+   "sram0_wdata",
+   14
+  ],
+  [
+   "sram1_we",
+   1
+  ],
+  [
+   "sram1_waddr",
+   12
+  ],
+  [
+   "sram1_raddr",
+   12
+  ],
+  [
+   "sram1_wdata",
+   8
+  ],
+  [
+   "sram2_we",
+   1
+  ],
+  [
+   "sram2_waddr",
+   12
+  ],
+  [
+   "sram2_raddr",
+   12
+  ],
+  [
+   "sram2_wdata",
+   8
+  ],
+  [
+   "sram3_we",
+   1
+  ],
+  [
+   "sram3_waddr",
+   12
+  ],
+  [
+   "sram3_raddr",
+   12
+  ],
+  [
+   "sram3_wdata",
+   8
+  ],
+  [
+   "sram4_we",
+   1
+  ],
+  [
+   "sram4_waddr",
+   12
+  ],
+  [
+   "sram4_raddr",
+   12
+  ],
+  [
+   "sram4_wdata",
+   8
+  ],
+  [
+   "sram5_we",
+   1
+  ],
+  [
+   "sram5_waddr",
+   14
+  ],
+  [
+   "sram5_raddr",
+   14
+  ],
+  [
+   "sram5_wdata",
+   26
+  ],
+  [
+   "sram6_we",
+   1
+  ],
+  [
+   "sram6_waddr",
+   10
+  ],
+  [
+   "sram6_raddr",
+   10
+  ],
+  [
+   "sram6_wdata",
+   66
+  ],
+  [
+   "sram7_we",
+   1
+  ],
+  [
+   "sram7_waddr",
+   12
+  ],
+  [
+   "sram7_raddr",
+   12
+  ],
+  [
+   "sram7_wdata",
+   18
+  ],
+  [
+   "sram8_we",
+   1
+  ],
+  [
+   "sram8_addr",
+   8
+  ],
+  [
+   "sram8_wdata",
+   18
+  ],
+  [
+   "sram9_we",
+   1
+  ],
+  [
+   "sram9_waddr",
+   10
+  ],
+  [
+   "sram9_raddr",
+   10
+  ],
+  [
+   "sram9_wdata",
+   35
+  ]
+ ],
+ "groups": [
+  {
+   "id": "functional|output4",
+   "kind": "default",
+   "data": [
+    "output2",
+    "output3",
+    "output0"
+   ],
+   "qualifier": "output4"
+  },
+  {
+   "id": "sram0_wdata|sram0_we",
+   "kind": "sram-request",
+   "data": [
+    "sram0_wdata"
+   ],
+   "qualifier": "sram0_we"
+  },
+  {
+   "id": "sram0_addr|sram0_we,sram0_re",
+   "kind": "sram-request",
+   "data": [
+    "sram0_addr"
+   ],
+   "qualifier": "sram0_we | sram0_re"
+  },
+  {
+   "id": "sram1_waddr,wdata|sram1_we",
+   "kind": "sram-request",
+   "data": [
+    "sram1_waddr",
+    "sram1_wdata"
+   ],
+   "qualifier": "sram1_we"
+  },
+  {
+   "id": "sram2_waddr,wdata|sram2_we",
+   "kind": "sram-request",
+   "data": [
+    "sram2_waddr",
+    "sram2_wdata"
+   ],
+   "qualifier": "sram2_we"
+  },
+  {
+   "id": "sram3_waddr,wdata|sram3_we",
+   "kind": "sram-request",
+   "data": [
+    "sram3_waddr",
+    "sram3_wdata"
+   ],
+   "qualifier": "sram3_we"
+  },
+  {
+   "id": "sram4_waddr,wdata|sram4_we",
+   "kind": "sram-request",
+   "data": [
+    "sram4_waddr",
+    "sram4_wdata"
+   ],
+   "qualifier": "sram4_we"
+  },
+  {
+   "id": "sram5_waddr,wdata|sram5_we",
+   "kind": "sram-request",
+   "data": [
+    "sram5_waddr",
+    "sram5_wdata"
+   ],
+   "qualifier": "sram5_we"
+  },
+  {
+   "id": "sram6_waddr,wdata|sram6_we",
+   "kind": "sram-request",
+   "data": [
+    "sram6_waddr",
+    "sram6_wdata"
+   ],
+   "qualifier": "sram6_we"
+  },
+  {
+   "id": "sram7_waddr,wdata|sram7_we",
+   "kind": "sram-request",
+   "data": [
+    "sram7_waddr",
+    "sram7_wdata"
+   ],
+   "qualifier": "sram7_we"
+  },
+  {
+   "id": "sram8_wdata|sram8_we",
+   "kind": "sram-request",
+   "data": [
+    "sram8_wdata"
+   ],
+   "qualifier": "sram8_we"
+  },
+  {
+   "id": "sram9_waddr,wdata|sram9_we",
+   "kind": "sram-request",
+   "data": [
+    "sram9_waddr",
+    "sram9_wdata"
+   ],
+   "qualifier": "sram9_we"
+  }
+ ],
+ "rule": "a group is printed x when its qualifier is known 0 in the same reference output row: output2/output3/output0 when output4 is 0; SRAM write address and data when its we is 0; SRAM 0 addr when we and re are both 0. Qualifier bits and SRAM read data are never masked."
+}

@@ -1,0 +1,403 @@
+{
+  "ad_config": {
+    "path": "/run/pilot/direct-ad-config.json",
+    "sha256": "9ac31807edf4d4f42936b9356ce6c13f6d0c4bb2f0422b8dd03bf8e48b3a5877"
+  },
+  "case_timeout_sec": 900,
+  "cell_model": {
+    "path": "/run/pilot/model/cells.v",
+    "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "cleanup_reserve_sec": 300,
+  "comparator": {
+    "path": "/opt/circuit_verifier/binary_trace.py",
+    "sha256": "924048fc47523d5661748965d7dfda3d56049759ee5661f522578dd583eaae4b"
+  },
+  "comparator_dependencies": {
+    "iverilog_binary_sim.py": "e0e9178300a6f71bc4986fdcb55c18ff5cdd39a9f4bc8728d2c418b9f4aee531",
+    "iverilog_build.py": "dcaea2afe4d2c6746365ecf88f6979b439edfaae3535774a10901d07001fc2bf"
+  },
+  "compile_timeout_sec": 1800,
+  "compiler": {
+    "path": "/opt/ppa-cad/bin/iverilog",
+    "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+  },
+  "corpus": {
+    "path": "/run/pilot/corpus.json",
+    "sha256": "d5b1c14eae0937b954db58e563ffbd4a54aa15c172e2689f13811662c4c4dc49"
+  },
+  "current_gold": {
+    "expected_producer_binding": {
+      "black_box_sha256": "2ce971732eb1d4dbe8011db1611cc7c66e27858e15f39beceeca6184441daad1",
+      "core_netlist_sha256": "2203fa6f05ff88d78d14571ab5ba78f42c7c868db5c7b9e330e0cf214adc7ec8",
+      "driver_sha256": "00c93327f2731d267816d0de6534341ad4c5b1bc19775dc531ae05f28c77fb41",
+      "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "functional_compile_receipt_sha256": "cdd03b9744bb9021911b382bf1cab116ca2ef5e8f59b5600e3d45b515884284f",
+      "functional_model_sha256": "fe346896464bc29bf36d57f44991b7e441241db4226c86562be240bde1aecec1",
+      "functional_netlist_sha256": "43ffa2d85875a3fc7ea9f4997f1922bc84b2a865b3d4a1bda107b9029541806f",
+      "gold_rerun_sha256": "171eee462b5b373bd81d464f79cd31f3c385b4c00c1d1f285897637a5c023f61",
+      "grader_testbench_sha256": "4eb4bea95729a4d8a2a8afe50993c6a261e0fe85bcf57869d13d42a2266f7b5a",
+      "hardware_graph_sha256": "f9f37cfdb9b659768c280eb85e40bc4c144047074af83bb5cb8b670b24913cec",
+      "initial_state_sha256": "41d496e8d4700e136a379928947798599029f01834c53059ca0e6d223827ea41",
+      "interface_sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d",
+      "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "official_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+      "physical_netlist_sha256": "43ffa2d85875a3fc7ea9f4997f1922bc84b2a865b3d4a1bda107b9029541806f",
+      "probe_driver_sha256": "6a20b110b51f123b411e4d1101095bb2da8185d44d7a689853319e7e183021bf",
+      "probe_rerun_sha256": "3f67c66d688e2f497a000ad80f35e1b3e1bc31adefc4ee54aa8be4e2d93f6411",
+      "reference_compile_receipt_sha256": "6d8061e4ef886e85507833dc064c0e95840592e031d69ecf072e16833dae4426",
+      "reference_model_sha256": "35b92304102cb8a11608243987da2b13e61e89be86c0f11e285b97dd67db259f",
+      "stage_a_check_sha256": "38420504e6ad7052cac4377971a73286e17f626cafb08c0c26aa626144194898"
+    },
+    "module": {
+      "path": "/run/pilot/released_gold.py",
+      "sha256": "e3f5152f03853d4dfe793c4fa1fb7f323dd6f329a2bd57f098595457ae1b67aa"
+    },
+    "producer": {
+      "path": "/run/pilot/gold-release.json",
+      "sha256": "ce6ccf7c1721836859e1bdfd3c6530e24afa66f0e15d4fe2276a6b81469dd376"
+    }
+  },
+  "cycle_runtime": {
+    "path": "/run/pilot/event/cycle_replay.py",
+    "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+  },
+  "event_alignment": {
+    "path": "/run/pilot/event/recorded_event_alignment.py",
+    "sha256": "22e72debf012b367262f1639498c37679f1b67615a6bab1b7550eb3a3b5e516d"
+  },
+  "event_runtime": {
+    "path": "/run/pilot/event/event_replay.py",
+    "sha256": "bf73699c24d464736ac86f95efbf103ce601e7f945f6cbed572b5adcec29b0fb"
+  },
+  "format": "chip-private-direct-netlist-functional-job-v1",
+  "functional_binding": {
+    "path": "/run/pilot/binding/functional_binding.py",
+    "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+  },
+  "functional_timeout_sec": 5700,
+  "functional_workers": 8,
+  "hidden_root": "/opt/circuit_cases",
+  "intake": {
+    "path": "/run/pilot/engine/netlist_intake.py",
+    "sha256": "f1d5e5b6ab4373a2dbbb876aa01af2f09c26c8e0835e0a71f7d66e64ea562fce"
+  },
+  "interface": {
+    "path": "/run/pilot/interface.json",
+    "sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d"
+  },
+  "memory_bytes": 34359738368,
+  "memory_headroom_factor": 1.5,
+  "original_power_stimuli": {
+    "agent_fp16_nonfinite": {
+      "path": "/run/pilot/original-stimuli/agent_fp16_nonfinite.events",
+      "sha256": "8148572d3e14f847f0d6cc46997da87e85373c7d735c2480f10c232b7fc09766"
+    },
+    "agent_fp8_input_packing": {
+      "path": "/run/pilot/original-stimuli/agent_fp8_input_packing.events",
+      "sha256": "5fc39e4c6b25a8dd3bcda14dfc82e45e50bd9ae32f8dbec7cb1dd2451fadfd7f"
+    },
+    "agent_stream_receive_complete": {
+      "path": "/run/pilot/original-stimuli/agent_stream_receive_complete.events",
+      "sha256": "db8e88257c7f49a954bcef7eee17396bc32de96f3843da7daef315dda5763650"
+    },
+    "agent_stream_send_complete": {
+      "path": "/run/pilot/original-stimuli/agent_stream_send_complete.events",
+      "sha256": "8ae3e471cb96580c1972454a34273f4a30392a061aca332852213869a16b6a4e"
+    },
+    "gemm_8x17x19": {
+      "path": "/run/pilot/original-stimuli/gemm_8x17x19.events",
+      "sha256": "fdd3e5e333417314b9a68b8dbd387a10dd459798f278a0e222f23a5fda9391bf"
+    },
+    "matmul_8x16x16": {
+      "path": "/run/pilot/original-stimuli/matmul_8x16x16.events",
+      "sha256": "839fb544558b1cda7eea1222169d8b6ab1a9e29b5f2b81ee84c5b023d24432e8"
+    },
+    "operator_2": {
+      "path": "/run/pilot/original-stimuli/operator_2.events",
+      "sha256": "469db683a3aecbaccc17f5b2e8920edc767f472aeb01cecfa306ad46c025ef06"
+    },
+    "operator_3": {
+      "path": "/run/pilot/original-stimuli/operator_3.events",
+      "sha256": "aaa44f5ce8264930434b31be604c4ab50f4435f3158d40424377749b2224d924"
+    },
+    "operator_4": {
+      "path": "/run/pilot/original-stimuli/operator_4.events",
+      "sha256": "9df764748a387ed76cea1895471e89615167d3366e1816d0f1af0ca7d3def940"
+    },
+    "operator_5": {
+      "path": "/run/pilot/original-stimuli/operator_5.events",
+      "sha256": "c987d3d21505cb3e93ff48d09cc44679340bf6113886ca2b7a99cf6ff060a508"
+    },
+    "operator_6": {
+      "path": "/run/pilot/original-stimuli/operator_6.events",
+      "sha256": "c2bdae143a2bb7d475e939ebb6ee222c30491952c6d1bcd93e624d475fba363b"
+    },
+    "operator_7": {
+      "path": "/run/pilot/original-stimuli/operator_7.events",
+      "sha256": "d3ad26ac6b2db9ee9ff7a837de842b6cf1690e706444637720d7d3307e7b1de2"
+    }
+  },
+  "plugin": {
+    "path": "/run/pilot/plugin/named_settle.vpi",
+    "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+  },
+  "power_catalog": {
+    "path": "/run/pilot/model/model-contract.json",
+    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+  },
+  "power_init": {
+    "path": "/run/pilot/power-init/power_init.py",
+    "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+  },
+  "power_job_template": {
+    "path": "/run/pilot/power-job-template.json",
+    "sha256": "6c4db5073f570745ac10b8d02c445549619c0950856342feb0bfe59a1e653ac3"
+  },
+  "power_plan": {
+    "path": "/run/pilot/direct-fixed-plan.json",
+    "sha256": "1e1eb1cb0344cd06b727751f033f1bc839e31e9411ce1932b13300907873733e"
+  },
+  "power_startup": {
+    "path": "/run/pilot/power-init/power_startup.py",
+    "sha256": "ed226be37c8cb1f693591e6c6626ae89b64745322730894167c6de2d83c82d2e"
+  },
+  "power_startup_inventory": {
+    "path": "/run/pilot/power-init/power-startup-inputs.json",
+    "sha256": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532"
+  },
+  "power_startup_policy": {
+    "path": "/run/pilot/power-init/power-startup-policy.json",
+    "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+  },
+  "registry": {
+    "path": "/run/pilot/registry.json",
+    "sha256": "0da68e0c907e2590ee5e1cbd0d0ec6917da85acc6e843d47791f511b5bd93e50"
+  },
+  "safe_snapshot": {
+    "path": "/run/pilot/engine/safe_snapshot.py",
+    "sha256": "2ab035ff6380abe42dffe3bbc0b6ab63fa6309c1a2b7a9c4b16a7c296be8157b"
+  },
+  "trusted_files": [
+    {
+      "path": "/run/pilot/interface.json",
+      "sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d"
+    },
+    {
+      "path": "/run/pilot/corpus.json",
+      "sha256": "d5b1c14eae0937b954db58e563ffbd4a54aa15c172e2689f13811662c4c4dc49"
+    },
+    {
+      "path": "/run/pilot/registry.json",
+      "sha256": "0da68e0c907e2590ee5e1cbd0d0ec6917da85acc6e843d47791f511b5bd93e50"
+    },
+    {
+      "path": "/run/pilot/power-core/common.py",
+      "sha256": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4"
+    },
+    {
+      "path": "/run/pilot/power-core/power_core.py",
+      "sha256": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_6.events",
+      "sha256": "c2bdae143a2bb7d475e939ebb6ee222c30491952c6d1bcd93e624d475fba363b"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/agent_stream_send_complete.events",
+      "sha256": "8ae3e471cb96580c1972454a34273f4a30392a061aca332852213869a16b6a4e"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_4.events",
+      "sha256": "9df764748a387ed76cea1895471e89615167d3366e1816d0f1af0ca7d3def940"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_3.events",
+      "sha256": "aaa44f5ce8264930434b31be604c4ab50f4435f3158d40424377749b2224d924"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_2.events",
+      "sha256": "469db683a3aecbaccc17f5b2e8920edc767f472aeb01cecfa306ad46c025ef06"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/agent_stream_receive_complete.events",
+      "sha256": "db8e88257c7f49a954bcef7eee17396bc32de96f3843da7daef315dda5763650"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_7.events",
+      "sha256": "d3ad26ac6b2db9ee9ff7a837de842b6cf1690e706444637720d7d3307e7b1de2"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/agent_fp16_nonfinite.events",
+      "sha256": "8148572d3e14f847f0d6cc46997da87e85373c7d735c2480f10c232b7fc09766"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/operator_5.events",
+      "sha256": "c987d3d21505cb3e93ff48d09cc44679340bf6113886ca2b7a99cf6ff060a508"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/matmul_8x16x16.events",
+      "sha256": "839fb544558b1cda7eea1222169d8b6ab1a9e29b5f2b81ee84c5b023d24432e8"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/agent_fp8_input_packing.events",
+      "sha256": "5fc39e4c6b25a8dd3bcda14dfc82e45e50bd9ae32f8dbec7cb1dd2451fadfd7f"
+    },
+    {
+      "path": "/run/pilot/original-stimuli/gemm_8x17x19.events",
+      "sha256": "fdd3e5e333417314b9a68b8dbd387a10dd459798f278a0e222f23a5fda9391bf"
+    },
+    {
+      "path": "/run/pilot/ad-legacy-pin/cells.v",
+      "sha256": "c4c86d862b1c16f8c1cd6c0e53e942a4d5c9fd6e2a8a7ff093d6b14f026f8c79"
+    },
+    {
+      "path": "/run/pilot/plugin/named_settle.vpi",
+      "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+    },
+    {
+      "path": "/run/pilot/engine/netlist_intake.py",
+      "sha256": "f1d5e5b6ab4373a2dbbb876aa01af2f09c26c8e0835e0a71f7d66e64ea562fce"
+    },
+    {
+      "path": "/run/pilot/engine/direct_ad.py",
+      "sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16"
+    },
+    {
+      "path": "/run/pilot/engine/structural_verilog.py",
+      "sha256": "23b03b1dfa47864f79b14f538e1cc990696a633ef44dccc58fc7a2bee9f150a9"
+    },
+    {
+      "path": "/run/pilot/engine/safe_snapshot.py",
+      "sha256": "2ab035ff6380abe42dffe3bbc0b6ab63fa6309c1a2b7a9c4b16a7c296be8157b"
+    },
+    {
+      "path": "/run/pilot/engine/oracle_export.py",
+      "sha256": "ec376bee22da94fea71490faa5b1bc58b4bf9f54d96ba38bd02db7a814df013b"
+    },
+    {
+      "path": "/run/pilot/event/event_replay.py",
+      "sha256": "bf73699c24d464736ac86f95efbf103ce601e7f945f6cbed572b5adcec29b0fb"
+    },
+    {
+      "path": "/run/pilot/event/recorded_event_alignment.py",
+      "sha256": "22e72debf012b367262f1639498c37679f1b67615a6bab1b7550eb3a3b5e516d"
+    },
+    {
+      "path": "/run/pilot/event/cycle_replay.py",
+      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+    },
+    {
+      "path": "/run/pilot/event-power/event_input_binding.py",
+      "sha256": "42e8be64f303382b0fcf8b2a1792f5e79edef785f1522b9fb7bc562dacad60a7"
+    },
+    {
+      "path": "/run/pilot/event-power/direct_power.py",
+      "sha256": "7a79aecc69f22cccb47965986fbd7860dba5c03095a1ef2e05d1b44953411f6d"
+    },
+    {
+      "path": "/run/pilot/binding/functional_binding.py",
+      "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+    },
+    {
+      "path": "/run/pilot/model/cells.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    {
+      "path": "/run/pilot/model/model-contract.json",
+      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    },
+    {
+      "path": "/opt/circuit_verifier/iverilog_binary_sim.py",
+      "sha256": "e0e9178300a6f71bc4986fdcb55c18ff5cdd39a9f4bc8728d2c418b9f4aee531"
+    },
+    {
+      "path": "/opt/circuit_verifier/policy.json",
+      "sha256": "27d113256f59735c800949e80dcab900d7e5874a67cfbcb8893de7f7eb7dabbd"
+    },
+    {
+      "path": "/opt/circuit_verifier/interface.json",
+      "sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d"
+    },
+    {
+      "path": "/opt/circuit_verifier/iverilog_build.py",
+      "sha256": "dcaea2afe4d2c6746365ecf88f6979b439edfaae3535774a10901d07001fc2bf"
+    },
+    {
+      "path": "/opt/circuit_verifier/binary_trace.py",
+      "sha256": "924048fc47523d5661748965d7dfda3d56049759ee5661f522578dd583eaae4b"
+    },
+    {
+      "path": "/run/pilot/direct-ad-config.json",
+      "sha256": "9ac31807edf4d4f42936b9356ce6c13f6d0c4bb2f0422b8dd03bf8e48b3a5877"
+    },
+    {
+      "path": "/run/pilot/output-qualification.json",
+      "sha256": "128380eeddc3c2e608509b54f5d5d3cd2bbc23ef38be31722d9b3d0bcd76ee48"
+    },
+    {
+      "path": "/run/pilot/power-init/power_init.py",
+      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+    },
+    {
+      "path": "/run/pilot/released_gold.py",
+      "sha256": "e3f5152f03853d4dfe793c4fa1fb7f323dd6f329a2bd57f098595457ae1b67aa"
+    },
+    {
+      "path": "/run/pilot/gold-release.json",
+      "sha256": "ce6ccf7c1721836859e1bdfd3c6530e24afa66f0e15d4fe2276a6b81469dd376"
+    },
+    {
+      "path": "/run/pilot/model/functional-profile.json",
+      "sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0"
+    },
+    {
+      "path": "/run/pilot/scoring/event_scoring.py",
+      "sha256": "af0c7d26773a11e0af773dcf8e79c595482ccbe8b3215c94adcf3b2c8027cba5"
+    },
+    {
+      "path": "/run/pilot/official_direct.py",
+      "sha256": "235f47d6d50094b0eac7ff96c2a1cb5eaf0cbea2def05a17081dd32aedfa459f"
+    },
+    {
+      "path": "/run/pilot/power-startup/event_input_binding.py",
+      "sha256": "565cf9c72d740cd3af06003e2d7ca5bc31d31733fc2bf7aff7abd656500286b3"
+    },
+    {
+      "path": "/run/pilot/power-startup/direct_power.py",
+      "sha256": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0"
+    },
+    {
+      "path": "/run/pilot/power-init/power_startup.py",
+      "sha256": "ed226be37c8cb1f693591e6c6626ae89b64745322730894167c6de2d83c82d2e"
+    },
+    {
+      "path": "/run/pilot/power-init/power-startup-inputs.json",
+      "sha256": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532"
+    },
+    {
+      "path": "/run/pilot/power-init/power-startup-policy.json",
+      "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+    },
+    {
+      "path": "/run/pilot/power-init/startup_compile_relation.py",
+      "sha256": "7d3c3c8de2c66ad4f6d1b8eea91fadddb269162f1a28180f66963960c710e0cf"
+    },
+    {
+      "path": "/run/pilot/power-config.json",
+      "sha256": "8df9512719fd2c57cc29da2125109973b20dd2775ba60e407c92e91a6905ef31"
+    },
+    {
+      "path": "/run/pilot/direct-fixed-plan.json",
+      "sha256": "1e1eb1cb0344cd06b727751f033f1bc839e31e9411ce1932b13300907873733e"
+    },
+    {
+      "path": "/run/pilot/power-job-template.json",
+      "sha256": "6c4db5073f570745ac10b8d02c445549619c0950856342feb0bfe59a1e653ac3"
+    }
+  ],
+  "vvp": {
+    "path": "/opt/ppa-cad/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "analysis_library_sha256": "2cc11ea5941d61a701a9467f3dc6e9c8d6dfbc59b890ee4184c40de242a64879",
+  "clone_arc_definition_sha256": "3485a2b958366f819e205a75df63a3c0f1c7cad0e0cca5beb3f4f2d9f787eca2",
+  "excluded_claims": [
+    "Fmax",
+    "latch borrowing or closure",
+    "functional waiting-time or latency upper bound"
+  ],
+  "execution_successor": {
+    "native_parallel_and_cleanup_qualification": "must pass before publication",
+    "original_definition_sha256": "2b4ef29684cd117c9840a535bbf79ea1c333f2bac994559c6118a79a551feae2",
+    "render_byte_equality_evidence_sha256": "c8757fb0066339f899b03b825ab9e8e7498dc3abf17caf61ddf50d606dfc474c",
+    "scope": "Exact indexed Tcl rendering and supervised independent-view execution; every view, endpoint, arc, fixed slew/load, primitive comparison, reduction and native tool remains required.",
+    "source_original_metric_qualification": {
+      "tiny_review_sha256": "186cd5f2b9a609690bd071f90e0482e50da0feca91fe47e70431543bc0897ef3",
+      "whole_graph_review_sha256": "b7f1855024e30828eda06c84a9985fc0152e503eba3dfbeee00f8a8cb7677ea7"
+    }
+  },
+  "format": "chip-latch-envelope-source-definition-v1",
+  "metric": "Maximum characterized propagation across all-transparent plus each single-held-Q timing view, fixed slew and full original RF load; all candidates including zero latches use this definition.",
+  "name": "maximum_latch_propagation_envelope_ns",
+  "physical_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "qualification_method": {
+    "tiny_review_sha256": "186cd5f2b9a609690bd071f90e0482e50da0feca91fe47e70431543bc0897ef3",
+    "whole_graph_review_sha256": "b7f1855024e30828eda06c84a9985fc0152e503eba3dfbeee00f8a8cb7677ea7"
+  },
+  "qualified_runtime_source_hashes": {
+    "bounded_runtime": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638",
+    "headroom_probe": "fdb9c6e97bc4d38c653456ed936ebc5fe68e87eb4057780eabf84239adb0c14e",
+    "headroom_runtime": "001f5b7af6ff0ca59029b18e6779c02aee159cc8f008026b03a39f8263b94416",
+    "runtime_composition": "f7f1a44b353469d4e2edfae5fa922eaac48d33b5e5018d9e32483828655adf68"
+  },
+  "source_hashes": {
+    "__init__.py": "1f6a29ffcb989445087ece7fe8f19f242c09b88a8d50d25b54b50201e5354924",
+    "actual_reader.py": "7e3b0fa1e1eae48e15e9a7fb1cfb1752b53e287724a30e83e8c6e3506578c482",
+    "latch_envelope.py": "dedf70dc6116959890aa8e1d5557668e44013a5f939244784f75edf967b1c470",
+    "reference_queries.py": "e978e703adcd6fbd62dcb6dd1fec727db81ff1a995c8048ea78f5a956a732904",
+    "runner.py": "9ddd9404333ea0e9086a4ba84125fe7b440e650bf79b78436bade8bec4bd683f",
+    "runtime_adapter.py": "967f8b9b53cd2fa33b0a9584ccd97e3328f6a218fab7d2fce3a8abb21783a077",
+    "structural_verilog.py": "7c01c2ac7adea5dd7330c72287687c8420e938eae176ff0709cba5ab3c4e5921",
+    "structure.py": "57cfc81ee45d493eec7c7cd8926a6c0bd58a24ac97b093439334c16f4f358fa6",
+    "view_projection_audit.py": "490f3ea031a86f138c572cb353e15a6ce5ba55b0ecc118fca00f4828b3bd479f"
+  },
+  "version": 1
+}

@@ -1,0 +1,232 @@
+{
+  "format": "chip-power-startup-driver-inventory-v1",
+  "rule": "chip-power-only-static-external-startup-v1",
+  "source_driver_sha256": "b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159",
+  "interface_sha256": "8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952",
+  "approved_policy_sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8",
+  "primary_clocks": [
+    "clk"
+  ],
+  "source_initial_clock_levels": {
+    "clk": "0"
+  },
+  "drivers": [
+    {
+      "name": "clk",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "clk=0;",
+      "role": "primary_clock"
+    },
+    {
+      "name": "rst",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "rst=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input0",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "input0=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input1",
+      "width": 1024,
+      "initial_bits": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "original_initial_assignment": "input1=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input2",
+      "width": 2,
+      "initial_bits": "00",
+      "original_initial_assignment": "input2=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input3",
+      "width": 106,
+      "initial_bits": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "original_initial_assignment": "input3=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input4",
+      "width": 2,
+      "initial_bits": "00",
+      "original_initial_assignment": "input4=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input5",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "input5=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input6",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "input6=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input7",
+      "width": 12,
+      "initial_bits": "000000000000",
+      "original_initial_assignment": "input7=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input8",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "input8=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "sram0_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram0_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram1_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram1_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram2_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram2_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram3_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram3_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram4_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram4_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram5_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram5_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram6_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram6_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram7_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram7_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram8_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram8_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram9_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram9_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram10_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram10_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram11_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram11_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram12_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram12_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram13_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram13_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram14_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram14_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram15_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram15_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram16_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram16_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram17_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram17_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram18_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram18_rdata=0;",
+      "role": "P_zero_storage_response"
+    },
+    {
+      "name": "sram19_rdata",
+      "width": 32,
+      "initial_bits": "00000000000000000000000000000000",
+      "original_initial_assignment": "sram19_rdata=0;",
+      "role": "P_zero_storage_response"
+    }
+  ]
+}

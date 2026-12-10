@@ -1,30 +1,16 @@
 # IC-ATLAS
 
-IC-ATLAS contains 18 digital circuit reconstruction tasks in two settings. In the `anonymous` setting, the agent receives an external interface and a probe. In the `anotated` setting, it also receives the circuit's purpose and port descriptions. Each pair shares the reference circuit, oracle solution and grading backend. The [task directory](tasks/) lists all 36 names. The [size audit](SIZE-AUDIT.md) lists every pair.
+The [36 Harbor tasks](tasks/) cover 18 digital circuits. Each circuit has an `anonymous` setting with a probe and an external interface, and an `anotated` setting that also describes the circuit and its ports.
 
-## Build and run
+## Run a circuit
 
-The operator builds the Docker images on the execution host. The repository contains the task trees, agent Dockerfiles and shared toolchain recipe. The [downloads branch](https://github.com/UniPat-AI/IC-ATLAS/tree/downloads-2026-12-11) supplies the encrypted source and grading inputs for the reference services and verifiers. An authorized operator needs the decryption key separately.
-
-Use a trusted Linux amd64 host with Docker Engine, the default Buildx builder, Docker Compose, Python 3.11+, Harbor, GitHub CLI, GNU tar, zstd and GnuPG. Builds fetch pinned Ubuntu packages and upstream EDA dependencies and require internet access. Repeated builds on the same host reuse Docker's build cache.
-
-From the repository root, fetch the downloads into a fresh private directory and verify their checksums. The operator archive is split into numbered parts.
+On a Linux amd64 host with Harbor, Docker Engine, BuildKit and Docker Compose, run one of the following commands from the repository root. A first build downloads digest-pinned Ubuntu or Debian base images, snapshot packages and upstream EDA dependencies. Docker caches build layers on the execution host.
 
 ```sh
-umask 077
-mkdir -p private
-gh repo clone UniPat-AI/IC-ATLAS private/downloads -- \
-  --depth 1 --single-branch --branch downloads-2026-12-11
-cat private/downloads/operator-build.tar.zst.gpg.part* > private/operator-build.tar.zst.gpg
-(cd private && sha256sum -c ../runtime/SHA256SUMS)
-gpg --batch --pinentry-mode loopback --passphrase-file /secure/operator.key \
-  --output private/operator-build.tar.zst --decrypt private/operator-build.tar.zst.gpg
-tar --zstd -xf private/operator-build.tar.zst -C private
-python3 runtime/build.py private/operator-build --task nvdla
 harbor trials start -p tasks/black-box-nvdla-anonymous -a nop --trial-name nvdla-empty
-harbor trials start -p tasks/black-box-nvdla-anonymous -a oracle --trial-name nvdla-solution
+harbor trials start -p tasks/black-box-nvdla-anonymous -a oracle --trial-name nvdla-oracle
 ```
 
-Omit `--task nvdla` to build all 18 pairs. The build makes one shared agent base, two agent images per circuit, one reference service and one verifier per circuit. Private sources, solutions, Docker access and operator keys belong on the operator host. Agents receive their Harbor environment and the probe socket.
+Each directory is a self-contained Harbor task. The operator can copy a single task to another machine. The agent receives the instructions, client tools and a probe socket. Harbor builds the reference service from `environment/reference/` and grades the submission in a separate verifier built from `tests/`. Hidden cases are ordinary repository files available to the operator. Harbor keeps them outside the agent container. The oracle implementation and its notices live in `solution/`.
 
-The standalone `tasks.tar.zst` download contains the task directories and shared build recipe for operators working without a Git checkout. The [December 9 validation record](runtime/validation.json) covers the circuit and scoring revision used as the source for this distribution. Third-party designs and build dependencies retain their individual licenses.
+See the [size audit](SIZE-AUDIT.md) for per-circuit checkout sizes.

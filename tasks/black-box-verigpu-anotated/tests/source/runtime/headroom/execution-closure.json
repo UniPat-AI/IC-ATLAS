@@ -1,0 +1,28 @@
+{
+  "aliases": {
+    "ppa_measure.py": "ppa_measure_nohard.py",
+    "trusted_process.py": "trusted_process_headroom.py"
+  },
+  "files": {
+    "headroom-policy.json": "69ac8fdfb1f116971bedb6c587a2bd4f65cae43b05cd3708cadbfc8536221e16",
+    "health_canary.py": "8eb29351ca01fcb40b5eb12ae7102d2ea3f5db9ad52bfac334a3cc98f67d073c",
+    "legacy_diagnostics.py": "e1ef256dc6f48b7333918ccca66d4e4098e82c3d7de68c3226044918e9dade60",
+    "literal_chunks.py": "b1e5bba26a20663b5345e82a970ac81fa095ead79819531c4e0d384e57d88a91",
+    "ppa_measure.py": "e7b8875c4c34c159870c8a21be1d1c724884ca55aa6cfad433e6cbc6cb7c8c37",
+    "ppa_measure_nohard.py": "e7b8875c4c34c159870c8a21be1d1c724884ca55aa6cfad433e6cbc6cb7c8c37",
+    "runtime_policy.py": "55914ef4d5d009f2f472e04fff240637f269fa306cf0cf6227c5cd2c3516a84f",
+    "runtime_probe.py": "e2cc290bc16a1530b958ae838f5f1c0ce071a61b8e3d0618b1f2bbae8906b470",
+    "sandbox_headroom.py": "d088329f7233d26c486455c69490a1293f90533ff94004e9e5c2f33a38862649",
+    "supervisor.py": "5b6f7792c4a3611e656e46a55fc434d6b733e7d3b740a12f8485bad48a403e09",
+    "trusted_process.py": "b388d4e376af88189d48877b534463d463b2d962544dfc0fd3ca82b180f10c53",
+    "trusted_process_headroom.py": "b388d4e376af88189d48877b534463d463b2d962544dfc0fd3ca82b180f10c53",
+    "typed_graph_bridge.py": "539e4d7ec45461d58901a5c0115b62a406d831d409a1b80f6c5b2d4c8d16c8a2"
+  },
+  "format": "chip-headroom-execution-closure-v3",
+  "full_consumer_import_smoke_sha256": "4c7e719685153571f8eb250cfc5f8401f14c98c6c7577cdacfa9df75ca58c89b",
+  "math_unchanged": true,
+  "self_cmdline_actual_RID": "20261103T035953-3a4758c4",
+  "self_cmdline_actual_result_sha256": "839b46cdfa4fd67822e65516b92385d446753f36e461001e2f1a1faa3745470c",
+  "source_AD_freeze_sha256": "4f59debf85ddb603833f85dcf70aad946563539e61ff55a932e6bf4188e1bf3e",
+  "source_F_adapter_freeze_sha256": "686be45f6ae65c1977d1a5ded8bdd3337d32a19ae49d448422a532b0315aa710"
+}

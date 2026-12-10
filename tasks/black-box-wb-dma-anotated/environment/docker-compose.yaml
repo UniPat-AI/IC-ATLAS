@@ -32,8 +32,8 @@ services:
       timeout: 180s
       retries: 5
       start_period: 60s
-    image: ic-atlas-local/wb-dma-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null
   reference-spool: null

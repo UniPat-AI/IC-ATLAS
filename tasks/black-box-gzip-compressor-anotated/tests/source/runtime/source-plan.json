@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+      "functional_case_id": "pk_two_dynamic",
+      "id": "pk_two_dynamic",
+      "oracle_gold_sha256": "838d35dbd12530b16e11faaf441e5c956fec6085ec28b571f79952464fdee514",
+      "stimulus_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+      "window": {
+        "end_tick": 537501000000,
+        "start_tick": 412501000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+      "functional_case_id": "dyn_rand_6k",
+      "id": "dyn_rand_6k",
+      "oracle_gold_sha256": "b113a3becc3d033ed93214d7acba4d03fe2bfd737bab8ab46dd53b4e17c034ca",
+      "stimulus_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+      "window": {
+        "end_tick": 177501000000,
+        "start_tick": 52501000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+      "functional_case_id": "threshold_dynamic_4097",
+      "id": "threshold_dynamic_4097",
+      "oracle_gold_sha256": "b7bb73b7500da555109e8f5d1a3b318fb0852a65838f7fd04ce2a6d31624ad01",
+      "stimulus_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+      "window": {
+        "end_tick": 515001000000,
+        "start_tick": 415001000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+      "functional_case_id": "otready_half",
+      "id": "otready_half",
+      "oracle_gold_sha256": "6ee67968c17f5dd7c685d70e5887e4e834e70ccd7c11cf13ef1410a7c94c8364",
+      "stimulus_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+      "window": {
+        "end_tick": 351476000000,
+        "start_tick": 252501000000,
+        "time_unit_s": 1e-15
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "a1138c549fad8736bd090a147d8a4686088441d3ca447c0221b7c16fea43ecf1",
+  "expected_case_ids": [
+    "pk_two_dynamic",
+    "dyn_rand_6k",
+    "threshold_dynamic_4097",
+    "otready_half"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "efe20de858ac2ad86966064488e3ae123ad8d5a23e5ed96b48700d2a81a5eba8",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "743b9fd7e32fb58af64ac81ea1e18dc4599c144f66d2e2f4e06aed653b7dc3b3",
+  "source_context": {
+    "cases": [
+      {
+        "canonical_stimulus_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+        "functional_case_id": "pk_two_dynamic",
+        "id": "pk_two_dynamic",
+        "oracle_gold_sha256": "838d35dbd12530b16e11faaf441e5c956fec6085ec28b571f79952464fdee514",
+        "stimulus_sha256": "8b06ab579b96c797493947b1b4229b8e499d440f76498522702cc75ca5e5032f",
+        "window": {
+          "end_tick": 537501000000,
+          "start_tick": 412501000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+        "functional_case_id": "dyn_rand_6k",
+        "id": "dyn_rand_6k",
+        "oracle_gold_sha256": "b113a3becc3d033ed93214d7acba4d03fe2bfd737bab8ab46dd53b4e17c034ca",
+        "stimulus_sha256": "086258065144cda4a62763601cd81ad6bf1d403725cafc03f56e58a7d6465bfc",
+        "window": {
+          "end_tick": 177501000000,
+          "start_tick": 52501000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+        "functional_case_id": "threshold_dynamic_4097",
+        "id": "threshold_dynamic_4097",
+        "oracle_gold_sha256": "b7bb73b7500da555109e8f5d1a3b318fb0852a65838f7fd04ce2a6d31624ad01",
+        "stimulus_sha256": "711cc1c10b1b4d16d70b1978071c59602d663bcbf3ee2a5b2c001cb098803b2f",
+        "window": {
+          "end_tick": 515001000000,
+          "start_tick": 415001000000,
+          "time_unit_s": 1e-15
+        }
+      },
+      {
+        "canonical_stimulus_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+        "functional_case_id": "otready_half",
+        "id": "otready_half",
+        "oracle_gold_sha256": "6ee67968c17f5dd7c685d70e5887e4e834e70ccd7c11cf13ef1410a7c94c8364",
+        "stimulus_sha256": "809d407077fdaaa01f283d75a2797eb09339d6a1edabfef5e509a2378671bab2",
+        "window": {
+          "end_tick": 351476000000,
+          "start_tick": 252501000000,
+          "time_unit_s": 1e-15
+        }
+      }
+    ],
+    "constraints_sha256": "a1138c549fad8736bd090a147d8a4686088441d3ca447c0221b7c16fea43ecf1",
+    "driver_sha256": "7aa79ed50ce342f36b427c5bff4c389456c78cf84d944ebd6d4e84412bfb9913",
+    "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
+    "functional_workload_sha256": "efe20de858ac2ad86966064488e3ae123ad8d5a23e5ed96b48700d2a81a5eba8",
+    "interface_sha256": "47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "status": "v2_closed_loop_gold_qualified; four_distinct_actual_row_windows; numeric_capture_pending"
+}

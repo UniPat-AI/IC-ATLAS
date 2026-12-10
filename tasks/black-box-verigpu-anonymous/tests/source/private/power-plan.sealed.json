@@ -1,0 +1,152 @@
+{
+  "cases": [
+    {
+      "activity": "integer arithmetic carry",
+      "canonical_stimulus_sha256": "f537ee8d397934511926e1582555d8c98f7344db82626c4a025b851b62095304",
+      "functional_case_id": "alu-add-carry-chain",
+      "id": "alu-add-carry-chain",
+      "oracle_defined_bits": 329776,
+      "oracle_gold_sha256": "5f812b4f5cc028258d4120f4bf26ab05bb9f8d4284936148364aa2e8cddc1eeb",
+      "samples": 4680,
+      "stimulus_sha256": "6c37c28d380ee75caec82d1eb0d5cb79708448bd8b65be9b665880174a9b93b0",
+      "window": {
+        "end_tick": 3960,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "integer multiply dependency",
+      "canonical_stimulus_sha256": "36069f8634363da5bebb31477ec5f90188ae8b623a3ac3b946917d8af7bc5f8b",
+      "functional_case_id": "mul-dependent-reissue",
+      "id": "mul-dependent-reissue",
+      "oracle_defined_bits": 330044,
+      "oracle_gold_sha256": "d5a64462cd1333df7a8e08c688dce37617df5ee30285c974e189a5afc5c081b3",
+      "samples": 4682,
+      "stimulus_sha256": "180bf822f6a08fd74bf86c788ad8ca62c71a0ef88f839dd6a76ec345053c7bd9",
+      "window": {
+        "end_tick": 4390,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "divide/remainder dependency",
+      "canonical_stimulus_sha256": "7eaab85c329b1eee9dddf66039613b2a268fbb3af5c888f5c46290651adee990",
+      "functional_case_id": "divu-remu-dependent",
+      "id": "divu-remu-dependent",
+      "oracle_defined_bits": 350632,
+      "oracle_gold_sha256": "32a56a271ac05de062d36464f8b1f3e49a50cf36aaf1567be21d6296cac6e850",
+      "samples": 4956,
+      "stimulus_sha256": "634dad196c95e9f5929a550011faac5f941da252a0a804d55dde78b1a2863d56",
+      "window": {
+        "end_tick": 5480,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "floating add/multiply dependency",
+      "canonical_stimulus_sha256": "ba3f3fb7f7d57dd02b11c1c40879e00193d634a8605e8d045ebee75327745cb5",
+      "functional_case_id": "float-add-mul-dependency",
+      "id": "float-add-mul-dependency",
+      "oracle_defined_bits": 330044,
+      "oracle_gold_sha256": "5488a8fc5c59434512f985e6cf9513afb956befe227eb563506d044c84c0a67e",
+      "samples": 4682,
+      "stimulus_sha256": "f6799b05260f36c7e0113e8da5a7648acc3ba943546507297c7459d278358961",
+      "window": {
+        "end_tick": 4350,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "GPU external-response load path",
+      "canonical_stimulus_sha256": "099798906305c23469b6363df7931a128986ec468023c63759c6d19721c69da9",
+      "functional_case_id": "memory-highest-word",
+      "id": "memory-highest-word",
+      "oracle_defined_bits": 330208,
+      "oracle_gold_sha256": "8c6915ef183332a775f276abe8619fd40fe15b0bcfc7fe99bcca5cd91b292a45",
+      "samples": 4688,
+      "stimulus_sha256": "5485f93146d7f441653bb71b3a4034cbc95d7a124e052402b5d734c5af8a2b94",
+      "window": {
+        "end_tick": 3940,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "host controller external-memory path",
+      "canonical_stimulus_sha256": "f50c72b3f53a9dcb09f5d06bd37fa9edd687f20c9f409d780ae403f0262f56e3",
+      "functional_case_id": "host-copy-last-word",
+      "id": "host-copy-last-word",
+      "oracle_defined_bits": 37636,
+      "oracle_gold_sha256": "4b6314e64cab72f1927f4c5642133e60258bd7f10dd039394bf9c65342cba525",
+      "samples": 534,
+      "stimulus_sha256": "cbe8cfa14bd8985c2cec8bfdf45b612b62d0f2ef2dac480a186930074f88b9cf",
+      "window": {
+        "end_tick": 2670,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "activity": "reset/abort/relaunch control",
+      "canonical_stimulus_sha256": "29ae93dd1afe93074d6dfefc6589ea2680fad2441c7a5a018acea1be03c5330f",
+      "functional_case_id": "launch-reset-abort-restart",
+      "id": "launch-reset-abort-restart",
+      "oracle_defined_bits": 401272,
+      "oracle_gold_sha256": "45025b68e71441e9700fa9e4e01363d43a4582bb5998ecdb7bfc9c4d8e9bf01a",
+      "samples": 5652,
+      "stimulus_sha256": "fd275d9737feb7044ebcafa489da32f445490399ddf7a8165a38f31af805fcab",
+      "window": {
+        "end_tick": 8120,
+        "start_tick": 2450,
+        "time_unit_s": 1e-09
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "7c3c600d8cb059554d744b144bc122c518b2665ff05e87b292620901e1157730",
+  "direct_measurement_context": {
+    "constraints_sha256": "7c3c600d8cb059554d744b144bc122c518b2665ff05e87b292620901e1157730",
+    "direct_runtime_sha256": {
+      "bounded_runtime": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638",
+      "common": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
+      "direct_ad": "36d50f5590e07e7908e56f23f610440d245619a2e2fea88b280c11397e8bcdbf",
+      "event_input_validator": "c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde",
+      "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
+      "headroom_runtime": "001f5b7af6ff0ca59029b18e6779c02aee159cc8f008026b03a39f8263b94416",
+      "power_capture": "dd59d42367505d5fe1c4c55e527e7845979c3bce193c7786a6f8bd445730770f",
+      "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
+      "power_init": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+      "runtime_composition": "f7f1a44b353469d4e2edfae5fa922eaac48d33b5e5018d9e32483828655adf68",
+      "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+    },
+    "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "format": "chip-direct-netlist-power-context-v1",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
+    "power_config_sha256": "b7053f138905b4f5dbd6c7256c556d7f36ae9f24bc0d187dd687f6380a1fe3ff",
+    "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
+    "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
+  },
+  "expected_case_ids": [
+    "alu-add-carry-chain",
+    "mul-dependent-reissue",
+    "divu-remu-dependent",
+    "float-add-mul-dependency",
+    "memory-highest-word",
+    "host-copy-last-word",
+    "launch-reset-abort-restart"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "21f1a79dd0d04e73468c23a7c1cea67bbbf775da571fa7e6b5e7e33979e44cf9",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "34e50ac538a2a3424bba57a0b941ab891779f2fe9f48f59f66b0974c69042f9f",
+  "qualification_scope": "Seven existing activity domains, current normal-memory program stimuli; post-real-initialization active body through final visible operation plus20 cycles, bounded by case end. New P baseline required.",
+  "source_plan": {
+    "path": "/opt/circuit_private/power-plan.inputs.json",
+    "sha256": "f6aa8544494cdfef8d24affd8a077ff18d8d725e1a1ebd84d41f6a351a7ebc0c"
+  }
+}

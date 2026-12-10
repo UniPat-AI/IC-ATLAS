@@ -1,0 +1,39 @@
+{
+  "format": "chip-opensta-annotation-source-v2",
+  "upstream_commit": "f2f431abf02a409f3e46aa8d95557353ef6f6a3a",
+  "base_R1_actual_build_RID": "20261103T032710-fc7e4d73",
+  "power_cc_sha256": "e77004c1556612bdbfc67a1cf2dcfd128a75691452e0b5063a15d9b6a30241c3",
+  "original_power_hh_sha256": "f27de8bdf480ec1e845bd3a1cc17a88a3d5f4bd860dfdf698589ae1c86d356c9",
+  "patched_power_hh_sha256": "a2f5d9f22d9ebb3b24a5d87d0b8242f49d4669ac746f2ed471a4fb2269f67c1f",
+  "base_R1_power_i_sha256": "5eaf2e85cdfa6e486206fa3806ee38942aeefc221bced40933eb904909f6955a",
+  "patched_power_i_sha256": "19cf2f46455567feb20448b101fdfaf748b8887c33df6fbaa3ee071b662ff7ac",
+  "annotation_snapshot_columns": [
+    "annotated",
+    "density_per_s",
+    "duty",
+    "origin_enum"
+  ],
+  "consumed_columns": [
+    "annotated_now",
+    "current_map_density_per_s",
+    "current_map_duty",
+    "current_map_origin",
+    "findActivity_density_per_s",
+    "findActivity_duty",
+    "findActivity_origin",
+    "native_min_rf_slew_seconds"
+  ],
+  "origins": [
+    "global",
+    "input",
+    "user",
+    "vcd",
+    "saif",
+    "propagated",
+    "clock",
+    "constant",
+    "unknown"
+  ],
+  "no_power_or_slew_limit_formula_changed": true,
+  "original_toolchain_unchanged": true
+}

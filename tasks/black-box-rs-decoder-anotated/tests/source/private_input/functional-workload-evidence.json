@@ -1,0 +1,3420 @@
+{
+  "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
+  "case_count": 112,
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "2fc740c2db3544618ba2059eea572aad74ae9ed17895e588e8ba16fe4844768e",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/clean_0.raw",
+        "sha256": "d2aa944df4eed7581ac76193e33ffad34c6ef490fe331cd98675da7d5d21e40c"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "clean_0",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 636862,
+      "oracle_gold_sha256": "339122b18843b1abb944ccaa4c5803ccb7bce1faaf6f3f807707fc9dc2f79524",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "d2aa944df4eed7581ac76193e33ffad34c6ef490fe331cd98675da7d5d21e40c"
+      },
+      "raw_stimulus_sha256": "7ff6312ad7b0eb79f7e4e8bfc59c6e8c477daf10451b2c9f72ba62c2cc954300",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "f96e400087c56b7d9e894dbcbb110e3e2a9d85abd1d862810d3478e2384100d0",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/clean_1.raw",
+        "sha256": "2f52050a64a4737b2000a458edc6a9775e46e991daedadc312624644879ab6f8"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "clean_1",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 636862,
+      "oracle_gold_sha256": "db6a8ac84dd540dbdb34b68bbf7035b45fe34336ad42fa93fd38f03ea0c38fcd",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2f52050a64a4737b2000a458edc6a9775e46e991daedadc312624644879ab6f8"
+      },
+      "raw_stimulus_sha256": "947900daf59a3c68e535e018ec5cef3d476769c431ddc5eff35ef9a46f00203c",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "a6f84ed62a189ad9783af00acf1cd88321bb4119a1ea9d5bb78cd5a70b016502",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/clean_2.raw",
+        "sha256": "5477babef48cb354a80c0aaa5ebfb5b88a7e28732c9fb0e79f0a352314d47cc3"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "clean_2",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 636862,
+      "oracle_gold_sha256": "0e5d75eed09a4399e2a8212bf9d669e9070e56c0977e227cc76cccf332f78141",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "5477babef48cb354a80c0aaa5ebfb5b88a7e28732c9fb0e79f0a352314d47cc3"
+      },
+      "raw_stimulus_sha256": "fcdd9457d5fe450b0a145f202944265ad45f9bb30f25b0f1efd57404abc48d74",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "1f1fd4540013dd4dbd02e7360299127f75b63bfced15326d3ddd6e6a422f7111",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/clean_3.raw",
+        "sha256": "bd8d1d53adf7f0d1039c1d502e4d399f18fd057bea8d24a1ff130f4fdcd21634"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "clean_3",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 636862,
+      "oracle_gold_sha256": "cb9b93cb551929844dd34ecd3584f451b26c173c2676f076d25925737125e62a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "bd8d1d53adf7f0d1039c1d502e4d399f18fd057bea8d24a1ff130f4fdcd21634"
+      },
+      "raw_stimulus_sha256": "f2485d686e20d026677f667f39392ac9e9f86531825fdfd1a6032663407199b0",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "2829f00311bdab859187c8204ffff59c7bec0b22e53b3c593730773eb51a2786",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_1_0.raw",
+        "sha256": "f94f517216ff7f7a3eab54ea149c5fe062609e13e8b757b5a83a999baae65fee"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_1_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819518,
+      "oracle_gold_sha256": "3de8907c85d1c50efbe9a332051c993df23c2740b2e1b2b4a8d1be827f8c7036",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "f94f517216ff7f7a3eab54ea149c5fe062609e13e8b757b5a83a999baae65fee"
+      },
+      "raw_stimulus_sha256": "f1ade2d7fec55a5fe877be160909d4d5bb9d6186fe8371335090b9e3df77f219",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "8e37888d6d510d8ebe3a5945fbedbc17d39180d97dfaf6641c098e1eac319b98",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_1_1.raw",
+        "sha256": "4dd627c02f58185b1fd911a545bda939a76e2228b63987d421a316b9930612c3"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_1_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819550,
+      "oracle_gold_sha256": "a68151802ee6f711db204da06d7a2a6d8d76bf5157a19284b9c67b196ef39f25",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "4dd627c02f58185b1fd911a545bda939a76e2228b63987d421a316b9930612c3"
+      },
+      "raw_stimulus_sha256": "b91e25a4738790b4ba0af636eb595f93cf1e217f1cb58e8cc36146767a10c039",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "e4c7b1ea87566e2e6ecdc9c5df1dbe29a3d1aced431f4975c1a4fc178183d9ae",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_2_0.raw",
+        "sha256": "a123800d89cafb418dd382eb1a0c9dad627480ec73d441ab189e835e808e90ef"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_2_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819566,
+      "oracle_gold_sha256": "0bf649e3103c8664c82a574034bb3f4680d7d4d6b08b2c368ca87ef12df7f50a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "a123800d89cafb418dd382eb1a0c9dad627480ec73d441ab189e835e808e90ef"
+      },
+      "raw_stimulus_sha256": "9a57ff848fcba25f504425fd4650ab3bcad962d31e454ca085d8b34c06f7e389",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "9b88b242b5d750124f9547b55c20df43504deea288ca93126c230f55e2b12de6",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_2_1.raw",
+        "sha256": "4af998f387d079166a4528c8a28af494be0d71248b27d562c92476dfb95803f8"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_2_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819566,
+      "oracle_gold_sha256": "05b12c898dd1e8221c9ef631cf39ef7e008caa9e3f97f54f032bcfb36e89293e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "4af998f387d079166a4528c8a28af494be0d71248b27d562c92476dfb95803f8"
+      },
+      "raw_stimulus_sha256": "fa778b8654460247470c8f99ac2d34fb2106fdf0c9e866026ce5f92e7a9a141e",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "8d8be9768d136cbb17b1c60540f7589403f85a6f768176d7039cdb8d8e2a2a9a",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_3_0.raw",
+        "sha256": "efa048980a556ed31e2cb4f0eaf17ddfe0e2ef93104b249c478b01fd3441fbb0"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_3_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819614,
+      "oracle_gold_sha256": "c34eb5ada261ae2a38220ea3726de6091a69919f6e0b1679c97ba32f20014c3f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "efa048980a556ed31e2cb4f0eaf17ddfe0e2ef93104b249c478b01fd3441fbb0"
+      },
+      "raw_stimulus_sha256": "67ccf7651d127586d64492155bcbe6f2b6c32d4c22a960d182acb4c1d781c8bc",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "2a4d12f2632464e504f23b230d05955964e59683b21b5fd50c9670fa4c89df79",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_3_1.raw",
+        "sha256": "cbec416ecc534507b2f5fa98100e6031b620f04cc8d9ed15adb1fb3444b9b5a9"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_3_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819646,
+      "oracle_gold_sha256": "29846fbef46d418de1ad298061a267cf4641e4feab499fb8a2e83d9f4c88cd0f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cbec416ecc534507b2f5fa98100e6031b620f04cc8d9ed15adb1fb3444b9b5a9"
+      },
+      "raw_stimulus_sha256": "12faf7494fa60ae39ad55cf236d64da7038f42a58353b966f948d4a70a0bcb42",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "76428f77028ddc6cc3a3dea03bc5f0b28af36641d9484162f497424bda6ffd33",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_4_0.raw",
+        "sha256": "9cb4faa9205bb12f3d9da343aca2810b85399704bd6c1a7d9730f817870d5460"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_4_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819598,
+      "oracle_gold_sha256": "6f757975001dce0632554395b34b6a421e206999b7fcd1806e3a3f8d7b331758",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "9cb4faa9205bb12f3d9da343aca2810b85399704bd6c1a7d9730f817870d5460"
+      },
+      "raw_stimulus_sha256": "6f39fd82707eeef656a184a4ba6e5e6ee1956ebf88b2620551b6ed211105d9e7",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "0fa6c7e29d2cbf62b990378f6ff814945aff8e287d01956581ac8208f90e4497",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_4_1.raw",
+        "sha256": "8dcee6e565130340c02ab8d5ddcbccc6dd828d0c83be04a089d0fa214682ab69"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_4_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819694,
+      "oracle_gold_sha256": "4daeeea29a69e7c11a99af414317836011935022f5fa80d36ad15c5d087d0e46",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "8dcee6e565130340c02ab8d5ddcbccc6dd828d0c83be04a089d0fa214682ab69"
+      },
+      "raw_stimulus_sha256": "f18e96b709a03030af5428ee13c2e0f6c56e252e70a2b136ac45f4c00a3cc253",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "7ac319c61234d8545af48ae76fae7169734f760ef3dd2d917c757993197d3b11",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_5_0.raw",
+        "sha256": "fa23e4e8e53dcbf06567d899a4c2b43db4f27dd11fd611da027c420f7626846b"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_5_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819710,
+      "oracle_gold_sha256": "0a0a4ce5b8be02958198e462041f7baa4bd044dc94a778e3c67c88177ae35cc6",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "fa23e4e8e53dcbf06567d899a4c2b43db4f27dd11fd611da027c420f7626846b"
+      },
+      "raw_stimulus_sha256": "c5bb32dea864f9ea4885e3640b410efe6800561225746b7123ca6a5b2663424c",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "7fc0441a62400854e3de7b564d18c66d710553bad06c90279f0b9d631e90d5ff",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_5_1.raw",
+        "sha256": "1bcf1c623b1a5e60c8d48f5271abce258709e350a707b7334a39d4367c2049d7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_5_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819678,
+      "oracle_gold_sha256": "a6cc77d99886384b1eeab6cc32db1b4cd30b4409c22ff80882b9a1fbd1c440f6",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "1bcf1c623b1a5e60c8d48f5271abce258709e350a707b7334a39d4367c2049d7"
+      },
+      "raw_stimulus_sha256": "6b6d129ccf5df57a9e61312ab176bf589a8ab0bd3dc03533872a57ea87cb5401",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "5a6870011c9bcdbb84d84d1a012eff81bba1f90e6c384ff717b04c84212cee58",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_6_0.raw",
+        "sha256": "184c5a3804081fd751f945d17e6a97dd2c96fdbaea0a6e0067903f752a5f4809"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_6_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819726,
+      "oracle_gold_sha256": "e9a717fd9c4520bc7ef3e934fd79e04b7930277b0784f63cdfd97845459af826",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "184c5a3804081fd751f945d17e6a97dd2c96fdbaea0a6e0067903f752a5f4809"
+      },
+      "raw_stimulus_sha256": "f84b579e7b0ccfbf6fae06eaa63949bffcf15630d5388f4c72a508bbe757cb47",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "f5deeaf453c28e907cda121109c2b802c05c2c7428336869e9558665f3929d93",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_6_1.raw",
+        "sha256": "3ef84a201d8d7a557eb0951038e4c0154888fd3f70615dd3936175d4272379ab"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_6_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819662,
+      "oracle_gold_sha256": "538a4969b7fbd7dd731dd21b27f0aef52c3f6c220a0a5cc29a4be1cb5661562a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "3ef84a201d8d7a557eb0951038e4c0154888fd3f70615dd3936175d4272379ab"
+      },
+      "raw_stimulus_sha256": "5b2ef99accdd2e43998875fd7c682aa016d7cdd15aecfdcbfc3496beaef2e7e2",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "0ef1a6b96fc849646ee97673e0cd2b0de6dc5f99bf77e5ec3a6824d26f70b77b",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_7_0.raw",
+        "sha256": "8538748b6ab76f6a9ffcbad00e1999b892e7c9268c3821e930b6ff163999b991"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_7_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819806,
+      "oracle_gold_sha256": "aadc671187c1356e56dbdbc87a7d22c7ff5916e2a8146c33a8571009ce036622",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "8538748b6ab76f6a9ffcbad00e1999b892e7c9268c3821e930b6ff163999b991"
+      },
+      "raw_stimulus_sha256": "be2e3bd702fd187be998ba6880a52f2d47d12b64a4f163552335156856e553a4",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "50630e05630025f3b2e5d24db8e2499f23857c95a2c3ca5dadb417bd2fe79696",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_7_1.raw",
+        "sha256": "cdb7f0336e75aafa3ce3e9c451ec21dcaa4e77726b7c2ee3765eee7fff8d22ac"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_7_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819806,
+      "oracle_gold_sha256": "b36626423d2f82d1191d89171848548cb70924af7177df2938ae12d0dd87ce1a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cdb7f0336e75aafa3ce3e9c451ec21dcaa4e77726b7c2ee3765eee7fff8d22ac"
+      },
+      "raw_stimulus_sha256": "b9a52004de840444506774a3103db41ec529b7f50ecc85461929bf5dacb66759",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "8d4601b69fc181a61e34165ca919d3b34746c8f72f56eef5fec0741d1a671a50",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_8_0.raw",
+        "sha256": "46fdc304d9d3e38e77185bbe9b4229ae87ff6e2ad469ce8d8180fa731248dc02"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_8_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819822,
+      "oracle_gold_sha256": "a69abddc7ca180dc0745643d3bb3db7aec4b04d9e6a87bee1602a8c68a870b55",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "46fdc304d9d3e38e77185bbe9b4229ae87ff6e2ad469ce8d8180fa731248dc02"
+      },
+      "raw_stimulus_sha256": "96a84ac3b8230877d80a4d5df35974593ebb76d61c8528b6ff82df6e6682d32c",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "f638729c653dd34c27f0c97f68e3375057d0f238ae101645a29911626abf3814",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/errors_8_1.raw",
+        "sha256": "cbca05d4756b84a933219bc22b4165bcf26af98c9ce8c81e302de80908c9d94b"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "errors_8_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819822,
+      "oracle_gold_sha256": "6b78e41c05e64bb357d900a5a1fb0f7feae83e6c4c9c50e6ebb8223e42c10547",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cbca05d4756b84a933219bc22b4165bcf26af98c9ce8c81e302de80908c9d94b"
+      },
+      "raw_stimulus_sha256": "19879d178492c7f87bafb39b68d3ff76a5319941502ae37b9d141771a47b67bb",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "9eb6aec194950db5bb8f0757fa040296acf231f1feffc894498270d5ccb1cce7",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/parity_only_0.raw",
+        "sha256": "704679d50ec7a8deee1ff6a88479985e8945924e57a0e4af996f65da05a4d1fe"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "parity_only_0",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637198,
+      "oracle_gold_sha256": "5d41f8f14de347d854ac1317af1e92b76793f4e5763b366c7d20220111c0a6bc",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "704679d50ec7a8deee1ff6a88479985e8945924e57a0e4af996f65da05a4d1fe"
+      },
+      "raw_stimulus_sha256": "eb250860b98d17ac97eb15f5db3d675746cb39b2338610f204d6d63e09a9ae1d",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "a2f389b8bf85c2afec01f08753ce17e894fec0e9397b22a64f05406e18ffd448",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/parity_only_1.raw",
+        "sha256": "6e0896bda0a3fccec8684276a85b1f3d3eba69a4efa623771e1bfcd49fd24ee0"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "parity_only_1",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637230,
+      "oracle_gold_sha256": "070cdab8ee91a5e6fb1dcbea834fd5c2ac81d56978632dc4e1139390cf784b5e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6e0896bda0a3fccec8684276a85b1f3d3eba69a4efa623771e1bfcd49fd24ee0"
+      },
+      "raw_stimulus_sha256": "5d6b344813e4dacc35495af148f87c27c9bf96f7b10f4d4935bf8badc7d44058",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "adfd057fb35aef04264e010ae72df8bafc94c87fe256d3e5308f148c544f22bb",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/edge_positions_0.raw",
+        "sha256": "07b49586c2d84c60b5008962276ce1bac01b5e005112a18dfe191210de560141"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "edge_positions_0",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637374,
+      "oracle_gold_sha256": "c4ebfa9b5e3e239a8be61de725c118bdb67de8ea742240e15cd56fa4b0782d3c",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "07b49586c2d84c60b5008962276ce1bac01b5e005112a18dfe191210de560141"
+      },
+      "raw_stimulus_sha256": "247345fb227b44822edd08f60ae7c33944e39d17453447870d477789dce08f96",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "c7980106c39bfb1a706ff9cca2536778e96305ede6e4fdc6aa8f0e6bcc5f20e6",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/edge_positions_1.raw",
+        "sha256": "4653a3212b0f65f9c4e8c61cbb8787276690e009f9f34a8e818bcfff241ffbc1"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "edge_positions_1",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819518,
+      "oracle_gold_sha256": "009622704b7e32dac0e3fbebfce340a55b8c365646adb1e62b7b74aa71a2ec76",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "4653a3212b0f65f9c4e8c61cbb8787276690e009f9f34a8e818bcfff241ffbc1"
+      },
+      "raw_stimulus_sha256": "cffb6908b922a99aefd4a6283e6ab18f23a2c40a22964a5f2f5326d8ce9d9991",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "34c80ba0e5a77c77415fd364f2e720e491285c589775ff4ee96e6403e1d88503",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/burst_0.raw",
+        "sha256": "7e988604b38fafb2f0c25a29d0fd42f5181a3dd1d24d257173ad4cfeff3c9b6d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "burst_0",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637630,
+      "oracle_gold_sha256": "d97ae66bcc25019dff8194298ba19a2e4206f933a800c932a65d45ba547e2eb5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7e988604b38fafb2f0c25a29d0fd42f5181a3dd1d24d257173ad4cfeff3c9b6d"
+      },
+      "raw_stimulus_sha256": "0dfc8ff59ed7f06a4153ba7b11fe00070620c4d441372ad92b559fe2a17fe835",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "7dd1a5152de714994347f7f75f932764c26805a0728f0febfca3ee0d51db1e9a",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899819,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/burst_1.raw",
+        "sha256": "0553c7572c6d7e489340cfed064aa15ad95a71dfb8b8e0b53f40e8fa9399aa57"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7279,
+      "functional_case_id": "burst_1",
+      "gold_records": 7279,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637246,
+      "oracle_gold_sha256": "f6bea4b8b26ed7dbebd549ef7ee380dead679b99f6a7bf19bb9b3620d8418e72",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "0553c7572c6d7e489340cfed064aa15ad95a71dfb8b8e0b53f40e8fa9399aa57"
+      },
+      "raw_stimulus_sha256": "fa3a478b8faa833b3e58f9530b81ca55952b26f0bcdef36b8f35222a61a38d22",
+      "sample_events": 14558,
+      "samples": 7279
+    },
+    {
+      "canonical_stimulus_sha256": "e6fefb8dea8538aa9f95ae8700c1f754bcff8aad4b99ab2a66c8541c3f1ef6a0",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3603627,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/mixed_stream_0.raw",
+        "sha256": "7a5a45b2fb7ea089d1f783ff890736c09fe1209a1307611330875bda6882263c"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 13807,
+      "functional_case_id": "mixed_stream_0",
+      "gold_records": 13807,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1365918,
+      "oracle_gold_sha256": "0d4954af2b7ce9df876e7cf6f3af365565f6d6c009224a968f80c0db959c9b8f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7a5a45b2fb7ea089d1f783ff890736c09fe1209a1307611330875bda6882263c"
+      },
+      "raw_stimulus_sha256": "f20b5284531ce4468c5f61f25059d247e4649727fc18d2f4d55dca75b6d563ed",
+      "sample_events": 27614,
+      "samples": 13807
+    },
+    {
+      "canonical_stimulus_sha256": "f180ece2f1b0aa47d026d1dc44ea59a725cb0acf6be240d4a1e0b202814302be",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3603627,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/mixed_stream_1.raw",
+        "sha256": "98f0560a6e2164b58bbb18d81552806db086a79230bcbbdc0c8be176205e5e6f"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 13807,
+      "functional_case_id": "mixed_stream_1",
+      "gold_records": 13807,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1366078,
+      "oracle_gold_sha256": "bc3d7893f6bfd29d87d2e5402bff1bf76e6603e9e946f4ff55f103d79e7e3dd0",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "98f0560a6e2164b58bbb18d81552806db086a79230bcbbdc0c8be176205e5e6f"
+      },
+      "raw_stimulus_sha256": "383d79fe41be789e662869983e0dd468c5c781e6ba62f5b98ca8f97c8df9a0ea",
+      "sample_events": 27614,
+      "samples": 13807
+    },
+    {
+      "canonical_stimulus_sha256": "247ad5194d72c81c3ec3171d9ba7949f50e3247050127098c5ce990b0869cd28",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2485503,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_9.raw",
+        "sha256": "87b96d00c2f3effb6120dce7aab205b393707800ee412aac4f56b96cec10e28c"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 9523,
+      "functional_case_id": "spacing_9",
+      "gold_records": 9523,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 869894,
+      "oracle_gold_sha256": "c74c05e577c2974e4d5c212e70a83deec41e67ca1f4b332807903fe769bb314f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "87b96d00c2f3effb6120dce7aab205b393707800ee412aac4f56b96cec10e28c"
+      },
+      "raw_stimulus_sha256": "39ef32c6c96565ffb50fca2077c81e97722a9364ea834713800aec4a748a2e73",
+      "sample_events": 19046,
+      "samples": 9523
+    },
+    {
+      "canonical_stimulus_sha256": "e473828658d1d2a19ac70747f50ccf9f68605d02ce3f2df6299cce3b3c944681",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2964699,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_12.raw",
+        "sha256": "7f4cabf5e41c937a4b05880104e589a12a02bb5819809c3921120e1f65961dd9"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 11359,
+      "functional_case_id": "spacing_12",
+      "gold_records": 11359,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1020446,
+      "oracle_gold_sha256": "6f4f788c34c8a8f6e1ed13ce8088a6498eb49cd5a44a8e2592816a931429c186",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7f4cabf5e41c937a4b05880104e589a12a02bb5819809c3921120e1f65961dd9"
+      },
+      "raw_stimulus_sha256": "b5a7670d6f636b87afd6320efaedca57c9ba1611a211f100f337fa85bb1a983b",
+      "sample_events": 22718,
+      "samples": 11359
+    },
+    {
+      "canonical_stimulus_sha256": "dd5947e193562e5667fee1af401422f0136dcb212066b1280f538732a8a8bc56",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3603627,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_16.raw",
+        "sha256": "e09044f859a2552caecca722bb18c8638da886c088191a6034869558a3bab9e9"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 13807,
+      "functional_case_id": "spacing_16",
+      "gold_records": 13807,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1221150,
+      "oracle_gold_sha256": "06f4c55c36b9531bfb6b5eee81aaf4a5bfced4cc2e5450953df19a2f3a5a97f1",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "e09044f859a2552caecca722bb18c8638da886c088191a6034869558a3bab9e9"
+      },
+      "raw_stimulus_sha256": "efed4ff78aeb910b35084d953376512ca8235db0454800daad4f1207236dd75c",
+      "sample_events": 27614,
+      "samples": 13807
+    },
+    {
+      "canonical_stimulus_sha256": "1162293fd8056abcad2f0fe88dbde84eb557f6965280e2697455d43e883e45c9",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 5999607,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_31.raw",
+        "sha256": "2e03cff0ead9c3f97d804054fe625d65742760ff4e3bdee88d2605f12193ac3a"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 22987,
+      "functional_case_id": "spacing_31",
+      "gold_records": 22987,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1973910,
+      "oracle_gold_sha256": "ded6bed5e4c01553fa86ec8dbe8f5cb159c1132ee6223b5851f34ebe73ca4c04",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2e03cff0ead9c3f97d804054fe625d65742760ff4e3bdee88d2605f12193ac3a"
+      },
+      "raw_stimulus_sha256": "67fe829f221f6e552bba9c21b35dace6ac0b28bb565e20e8aba837e114ae13f9",
+      "sample_events": 45974,
+      "samples": 22987
+    },
+    {
+      "canonical_stimulus_sha256": "316757798cd1bb35ccc03fa59a38d62703d6336bc37a2367fdec21ec8e0d1121",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3303216,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_irregular_0.raw",
+        "sha256": "2f2e15a7c89900c6221cf9de39554a55cf23fa1a688187713bdeb232517bc2d7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 12656,
+      "functional_case_id": "spacing_irregular_0",
+      "gold_records": 12656,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1128480,
+      "oracle_gold_sha256": "399f570c9dceddde617141e29f4df17d80e8972e03fe08991f1b4d53e8bf5c31",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2f2e15a7c89900c6221cf9de39554a55cf23fa1a688187713bdeb232517bc2d7"
+      },
+      "raw_stimulus_sha256": "af25c6a8a4ae176fcc9fdfe8bd5356514027b69b49afa685c59297c7283a10bb",
+      "sample_events": 25312,
+      "samples": 12656
+    },
+    {
+      "canonical_stimulus_sha256": "967362c34263d8fdfd3aaa53d99c316743810fc5a4c956b343a925a7ed432424",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3810078,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/spacing_irregular_1.raw",
+        "sha256": "d6b018f769eef1d82ab58d16b66868884141079611e0139598aa14cc07ebfcd9"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 14598,
+      "functional_case_id": "spacing_irregular_1",
+      "gold_records": 14598,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1354876,
+      "oracle_gold_sha256": "34c47b4120971717489b90073598b44e21bd58f9d483a45876dee16725e0c9d8",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "d6b018f769eef1d82ab58d16b66868884141079611e0139598aa14cc07ebfcd9"
+      },
+      "raw_stimulus_sha256": "7a05fd9443b9df2bf26155ab48a23af0aab0a0682307309b65394bd3e6e3d293",
+      "sample_events": 29196,
+      "samples": 14598
+    },
+    {
+      "canonical_stimulus_sha256": "f109944832d140c66d112aa115d77f28f7f5dae78c46653813886247006087d4",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2325771,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/input_noise_0.raw",
+        "sha256": "d3df7bf30b39cf5a6a1490e476f3d8daeb93337d26e963e40e23ac496851c98a"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8911,
+      "functional_case_id": "input_noise_0",
+      "gold_records": 8911,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 819742,
+      "oracle_gold_sha256": "ced35a7d43db1dfe2471c92ad17961692c6d47aa2ab07567950d4d421f7f1c14",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "d3df7bf30b39cf5a6a1490e476f3d8daeb93337d26e963e40e23ac496851c98a"
+      },
+      "raw_stimulus_sha256": "78d4b8675a168b583bf2ca1d2621981deb08eca055216b140d0913723531845e",
+      "sample_events": 17822,
+      "samples": 8911
+    },
+    {
+      "canonical_stimulus_sha256": "143b36fa61272db5ffd515b081e738151811bda7b0ae0701030218b40501de8f",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2219283,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/input_noise_1.raw",
+        "sha256": "803f7a8c85718e880be35f07b1a64837fd7da45caeec0023405b4bdfbba7b18f"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8503,
+      "functional_case_id": "input_noise_1",
+      "gold_records": 8503,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 727806,
+      "oracle_gold_sha256": "8e6c329d99abc9377e29e99e2f7e565b86ed73804c849c6834d272c06bb0f17e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "803f7a8c85718e880be35f07b1a64837fd7da45caeec0023405b4bdfbba7b18f"
+      },
+      "raw_stimulus_sha256": "9efd6fece95b0ed643d3e88b03e1a280b0f6fbcafa0eeb4c45006d851cd7f923",
+      "sample_events": 17006,
+      "samples": 8503
+    },
+    {
+      "canonical_stimulus_sha256": "f30067ac32dafb91f63a0665f0aca9ab291d1d606a4c8ca57beba341825ac077",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3291471,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/idle_gap_0.raw",
+        "sha256": "2017267fae76768b9675830d70ecf562a693c165c588447cf08b7f6063fd1455"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 12611,
+      "functional_case_id": "idle_gap_0",
+      "gold_records": 12611,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1111878,
+      "oracle_gold_sha256": "7a6a1b90b9b8090533de2d1d13884cb76ed964f26c54994857c662d005d7b32d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2017267fae76768b9675830d70ecf562a693c165c588447cf08b7f6063fd1455"
+      },
+      "raw_stimulus_sha256": "b8b7965c2b311b44bda2442f8a703f068034fb43d049822f246c512f52eba610",
+      "sample_events": 25222,
+      "samples": 12611
+    },
+    {
+      "canonical_stimulus_sha256": "126ec3b9d170f416a2549dfc1993d700b60a30f75a62715706896b8f99db3f9b",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 3205080,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/idle_gap_1.raw",
+        "sha256": "9d280608f449f4e565ebad5eb81e149dabb8de03db7f488ae1a2b0ce434e95cb"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 12280,
+      "functional_case_id": "idle_gap_1",
+      "gold_records": 12280,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 967600,
+      "oracle_gold_sha256": "52401bb4cf51d2e21302b7d9faa82c50750bc200b160aa45b27921a89342860e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "9d280608f449f4e565ebad5eb81e149dabb8de03db7f488ae1a2b0ce434e95cb"
+      },
+      "raw_stimulus_sha256": "61aab3b3d1ca0229b6a1e642dd1713668191052fb3658fd61bc162e6188b0cf2",
+      "sample_events": 24560,
+      "samples": 12280
+    },
+    {
+      "canonical_stimulus_sha256": "44cb9d4c519e54c56b5db0855303a2c0ba1ef41eb0dc6b342b93ba69aa002a89",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899036,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/start_phase_0.raw",
+        "sha256": "6e869facd0ad73c4138e43fd5f177497cd3622e51a4a20fde9cd4850ee1365ae"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7276,
+      "functional_case_id": "start_phase_0",
+      "gold_records": 7276,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637368,
+      "oracle_gold_sha256": "a8dbb6d40dfde499e27edd75264bd6e720b1ec024cd3de9e07d89e6c6c03214f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6e869facd0ad73c4138e43fd5f177497cd3622e51a4a20fde9cd4850ee1365ae"
+      },
+      "raw_stimulus_sha256": "a0b0c40ffc54faf0bf8f3160cc5d35183d030177eb28aabfab1b71ac83ca41ea",
+      "sample_events": 14552,
+      "samples": 7276
+    },
+    {
+      "canonical_stimulus_sha256": "35b7d86b4555471d5c4c57f8b46ec569f2199fcbf2d213c61541e9daa22dc633",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1899297,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/start_phase_1.raw",
+        "sha256": "310261c36b72cde9b951751e3ede30253b149cac0bcb52361a99dab6a4556937"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7277,
+      "functional_case_id": "start_phase_1",
+      "gold_records": 7277,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637402,
+      "oracle_gold_sha256": "069252d52871b9a97a2eb5fede51c5885ec48b117dcd3a2a9ca6504b35332c5d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "310261c36b72cde9b951751e3ede30253b149cac0bcb52361a99dab6a4556937"
+      },
+      "raw_stimulus_sha256": "9a70b6a11e506ac7b7bd07a02c1682a3f3a3c936aabd41bb78bb9c06e4c260b9",
+      "sample_events": 14554,
+      "samples": 7277
+    },
+    {
+      "canonical_stimulus_sha256": "6de24dff51d8bf69ee2079f3779b811f255fb726c85895178f5483c3570b8b49",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1900080,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/start_phase_4.raw",
+        "sha256": "32959dcd3b5a04dafab90ac4792cc28d843ea6d3f2b07f8bbd950300a18cc585"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7280,
+      "functional_case_id": "start_phase_4",
+      "gold_records": 7280,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637664,
+      "oracle_gold_sha256": "fbb65081b98d09f6b678432b8fc22284a5084258f1b9789711725002a1cc5c94",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "32959dcd3b5a04dafab90ac4792cc28d843ea6d3f2b07f8bbd950300a18cc585"
+      },
+      "raw_stimulus_sha256": "d278818cbd48d7c20ff8b420d1f035a944a1949bfb6963a13c7c4f341e6f09d9",
+      "sample_events": 14560,
+      "samples": 7280
+    },
+    {
+      "canonical_stimulus_sha256": "4540aa26d0dee986a194f533e5deb8da83e8985987d5c95a4c7f402df9db77d8",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1900863,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/start_phase_7.raw",
+        "sha256": "998f2136106516cfeed300d8faa184372626e838224be4e79bc261b58f6b42f5"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7283,
+      "functional_case_id": "start_phase_7",
+      "gold_records": 7283,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 637830,
+      "oracle_gold_sha256": "7913a07f3521773375d32d7fb6c1263f0fb480a4f570a0622a22ba5b879f2917",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "998f2136106516cfeed300d8faa184372626e838224be4e79bc261b58f6b42f5"
+      },
+      "raw_stimulus_sha256": "d9f753c0cd59b303f22e6ee0b6bd6c0b252b2cbaa51ed2265f041e87582a7009",
+      "sample_events": 14566,
+      "samples": 7283
+    },
+    {
+      "canonical_stimulus_sha256": "3cf3bad12cb6ca6f2e14c70dfbec7c20acdfece87bf7dcb5f8e0d051085e1bae",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2145942,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_partial_0.raw",
+        "sha256": "6441551d87d05430997c5ad212b477aa28632cc419a57a711dd5cac7e0e25816"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8222,
+      "functional_case_id": "reset_partial_0",
+      "gold_records": 8222,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 699804,
+      "oracle_gold_sha256": "2d557a4c0345c388b1f60ebe434934a96d3b08431c1fdcf98ab31a4df4a04b32",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6441551d87d05430997c5ad212b477aa28632cc419a57a711dd5cac7e0e25816"
+      },
+      "raw_stimulus_sha256": "a3c4568b7a1afb4a03b1a75596febfd2779272f8e6486d803bc7b25579098d5c",
+      "sample_events": 16444,
+      "samples": 8222
+    },
+    {
+      "canonical_stimulus_sha256": "acb6a2756d03c7dfb31f932c3b3027927102a7ec24448d90d18631e3d91284e6",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 4278051,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_pending_0.raw",
+        "sha256": "33025ffc13a5247de7cbb378795fe2364ca54c37c37854e7f71504905dd3ed34"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 16391,
+      "functional_case_id": "reset_pending_0",
+      "gold_records": 16391,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1460862,
+      "oracle_gold_sha256": "0f22961fdebcf984e8abfc6bb93db9c709163075b6fcee8e69e1f3574c6b2033",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "33025ffc13a5247de7cbb378795fe2364ca54c37c37854e7f71504905dd3ed34"
+      },
+      "raw_stimulus_sha256": "dd97f299c7ce8689ad35f4121591ca78a302041aef185578ebed5d2ee65f3e2f",
+      "sample_events": 32782,
+      "samples": 16391
+    },
+    {
+      "canonical_stimulus_sha256": "fcd6931134fad60f7da88428f12b4b05e89c875232278cf23c84ea974915c0b4",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2065032,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/timing_basic_0.raw",
+        "sha256": "7ebab8543d0074bb8d7ab118e17689613e1895cd9457b2dde20754387ad87eb2"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7912,
+      "functional_case_id": "timing_basic_0",
+      "gold_records": 7912,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 721456,
+      "oracle_gold_sha256": "be0cc0574c18a6985a5a60bafd2dc44bce4c680e948d54edd83f4679357bde14",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7ebab8543d0074bb8d7ab118e17689613e1895cd9457b2dde20754387ad87eb2"
+      },
+      "raw_stimulus_sha256": "287a36b76deda41711fd4eee32ca86dbbea6b4a8c4ba4b443215936093679fcb",
+      "sample_events": 15824,
+      "samples": 7912
+    },
+    {
+      "canonical_stimulus_sha256": "3215b03459fa3404593972f8402ad5d49c6b2766e3d600c1c08553858613ba38",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1894860,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/timing_irregular_0.raw",
+        "sha256": "00ff9ecb49249dbec9cef8bd7e72e1c647754e7ca34ac89a12f40212a992f99e"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7260,
+      "functional_case_id": "timing_irregular_0",
+      "gold_records": 7260,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 611848,
+      "oracle_gold_sha256": "6196564ba49a5297207eb27fb3f00a234dde6836871f433c2a79fb8c8d319fd1",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "00ff9ecb49249dbec9cef8bd7e72e1c647754e7ca34ac89a12f40212a992f99e"
+      },
+      "raw_stimulus_sha256": "aba6246e781451515eefd6f77febacddafa02a03ec05510b11eae9855e5dd3c6",
+      "sample_events": 14520,
+      "samples": 7260
+    },
+    {
+      "canonical_stimulus_sha256": "3b090ed2561b48343baaf0067213c71da02b612370e6b0bba3feeaf047e7f8ae",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1223046,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/timing_phase_0.raw",
+        "sha256": "8431a9aa7e70fbc2475247d69cb3b5a1c2f850292813b617d09855ffab5c756e"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 4686,
+      "functional_case_id": "timing_phase_0",
+      "gold_records": 4686,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 358820,
+      "oracle_gold_sha256": "1b74ff8cab4c5197acbfaea2e88d268df3585e5caebf191bb214449c25497a65",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "8431a9aa7e70fbc2475247d69cb3b5a1c2f850292813b617d09855ffab5c756e"
+      },
+      "raw_stimulus_sha256": "cbdd9cf9336cd508d7de355e5b3f80427ecde9359b5893c894ff7a96f26a9b4f",
+      "sample_events": 9372,
+      "samples": 4686
+    },
+    {
+      "canonical_stimulus_sha256": "920e83c6278fcdab2d482124fc3139b3e9399da5ac047fcaffe1a9dbefb35dac",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2575026,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/timing_reset_output_0.raw",
+        "sha256": "e9c9867215c5616cb322631e851d62f44b43a25629bc8af9a6bb931ccfbea81d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 9866,
+      "functional_case_id": "timing_reset_output_0",
+      "gold_records": 9866,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 800732,
+      "oracle_gold_sha256": "839dda2c3703d6f08cd6e97794be0b2228c6077a9f3fa6d4f052a9b258f805dc",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "e9c9867215c5616cb322631e851d62f44b43a25629bc8af9a6bb931ccfbea81d"
+      },
+      "raw_stimulus_sha256": "3e4baeb95129442db09be2969ba7bc4a587e027a06273b78e323994e0ebfce6f",
+      "sample_events": 19732,
+      "samples": 9866
+    },
+    {
+      "canonical_stimulus_sha256": "214322eb7c1032430bf085ded3726fa974fcfef34ff538383d208a55166abb48",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 4225590,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/warm_errors8_clean_0.raw",
+        "sha256": "f4d5fa67ea2b4ba60a534a6a14faf193752c992427c88133e4b17e58ef0b1bc4"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 16190,
+      "functional_case_id": "warm_errors8_clean_0",
+      "gold_records": 16190,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1456700,
+      "oracle_gold_sha256": "980afd5d6eb283ab5693f8883592409444d5d52851126bae216a763bd9d28336",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "f4d5fa67ea2b4ba60a534a6a14faf193752c992427c88133e4b17e58ef0b1bc4"
+      },
+      "raw_stimulus_sha256": "0a8ca212ea1691a79f52cbea22502d28bfe22c58474124959dfa3964ce8a00cd",
+      "sample_events": 32380,
+      "samples": 16190
+    },
+    {
+      "canonical_stimulus_sha256": "83d89cb3c1ca24e6511be0bb41edf1bb80d192b6566a71762663ba11b36e3ae7",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_0.raw",
+        "sha256": "951de62797c71195e175b7d18fbb98890283510d1837204e43b5846dddcfd7e1"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_0",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "634a6672933c5433b80d2f22ec495f48580f27f021359207db0af74cb968473f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "951de62797c71195e175b7d18fbb98890283510d1837204e43b5846dddcfd7e1"
+      },
+      "raw_stimulus_sha256": "f6d9c12eb2589b1bc3c88987aa6aa301dc0a05e9ab871b068604f6c9a1742190",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "b21ef5108dd75b38158273392acda5058d93b34a1bb86e33da0ae31435b12d6e",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_0.raw",
+        "sha256": "2cba749134526ae627bef8a5c2afefa4726adfa19b38f7274a416d82af6caf09"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_0",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "95fa246acff0d9c3488bcebe3be0c0810ee178004f902ad86ce36e073207fdd7",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2cba749134526ae627bef8a5c2afefa4726adfa19b38f7274a416d82af6caf09"
+      },
+      "raw_stimulus_sha256": "5326b7448cf30c5a0890f4b69961940e26851d43fc80241fe08b4ae0f7d75774",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "7f5f3ba769250dbce562a4e1e079343f2462a33e82e870aae96a3acbdf7acb6b",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_1.raw",
+        "sha256": "e0fa4d50d3d9d97d1abf4d7b022a071bd5ebc578609c5cb0d4c60e592bf4ad52"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_1",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "716cf8d2b102f0b95d1e1f67affd60e47877fe569cb913656050731bf478a76e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "e0fa4d50d3d9d97d1abf4d7b022a071bd5ebc578609c5cb0d4c60e592bf4ad52"
+      },
+      "raw_stimulus_sha256": "777e6a1ae3dd8a1d225d32ffaef784d6bc5fc224cbaed30128e9e80a2885e295",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "5ec4ddd73dc608e8b7be1c4a6c14a16755fbb8722d82b353791095c116cc418f",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_1.raw",
+        "sha256": "24a89ac482f9f114bf057f1920558000d38d511a20802425e5375cc77dd8f004"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_1",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "a25ae8324975acc81b1a27b2596755606436bf4672a2bec294584e7910a0a251",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "24a89ac482f9f114bf057f1920558000d38d511a20802425e5375cc77dd8f004"
+      },
+      "raw_stimulus_sha256": "b15f3303cbd1bc29dc53c1654e4e40b0e8f1fa16a594c79afadf01edae48d8b4",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "882f66577f702003054a41878f80f50d963755063ae3aaaba2d425517c2cb65a",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_2.raw",
+        "sha256": "85c90cf22e13753795baee7a3ecaf64b2f8645e1092687ad9cb8ec8bbf6fbf8f"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_2",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "3d285d7309e65589d61b7d47df479a9f08a776155e661afe022a02baffe3ff2e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "85c90cf22e13753795baee7a3ecaf64b2f8645e1092687ad9cb8ec8bbf6fbf8f"
+      },
+      "raw_stimulus_sha256": "fc9e8a625112b4b43214590928439288f35f94c6a4ba86316c3aec86d3465273",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "85d6fad36384fc65fbaf9f7d1eb80456839b02814bf8c9d4ce836a86562e910d",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_2.raw",
+        "sha256": "fa18313da5836b77c4b03f46be710da2a86b1aa1407a3481b4f873b10b96571d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_2",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "2e1befbddbb642e765c36b5f03c94d87267fd0a66dfeb947f59763d25d4dfacc",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "fa18313da5836b77c4b03f46be710da2a86b1aa1407a3481b4f873b10b96571d"
+      },
+      "raw_stimulus_sha256": "14e4865a068a76490ef739aae53d1ad8466cfe5e5683fca88f722c5534a63dfa",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "9c03b1414b446f442567ad1d562dfe1ee3303541616e730752a4833a6cfa7eb7",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_3.raw",
+        "sha256": "c3756c60c30ff6f21939fa76ea7ce564c20252482e34ed1530183cfb3e105ef1"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_3",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "37a0ba9a8330f34d44bbc7be1cb6e94cf1ba606d51e68287202a14e06ef9ff84",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "c3756c60c30ff6f21939fa76ea7ce564c20252482e34ed1530183cfb3e105ef1"
+      },
+      "raw_stimulus_sha256": "4ad3ef110637d902ca610a80890962d1b7ea0b8070a7b7fbda4abe1e7e09e288",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "e593589e3e9e99ab44908e7139cabce54bedf32402cbaf41c1ffdfa9dbaa24f2",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_3.raw",
+        "sha256": "3f8cff06cb03d9e614f560f55e4cd85de44133c95b3a821807e476ab9533c201"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_3",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "47e03308a92917632b9eff426cf9fc608461055ac0458966d11f69b1954bb6e5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "3f8cff06cb03d9e614f560f55e4cd85de44133c95b3a821807e476ab9533c201"
+      },
+      "raw_stimulus_sha256": "8836a3da9f74182f97270b5b5a3a9f3cd7d5bd76a78ca67af890e663a4194061",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "0ead0b209d638ed84916d13e3bf2dda1828914a005d35062e55caa890c8f62cb",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_4.raw",
+        "sha256": "fca676b5fbd8c713f7c7f1b746e9c57d5a772da1decfe2f4ee75d176534f2e98"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_4",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "1aa0082b64c1b5f50f462c28b2a9963fa46f6e10d68a3128360350d944ab2f6e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "fca676b5fbd8c713f7c7f1b746e9c57d5a772da1decfe2f4ee75d176534f2e98"
+      },
+      "raw_stimulus_sha256": "3c2a70bb4fdf814b93208d88d4ce55ae815842f6fc525d4cd365197488a731f2",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "3c0a7a84080341b2551019aef44ae2efae164b25b07ea0fdc166d9c952ac2a0b",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_4.raw",
+        "sha256": "fc0e970081a75a5b0c083bee44baca64e53b0d75ef8492b51ae4813b6917e618"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_4",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "11f965f2dd8dc86db6f4d4b2723ed930b63ba7e3186f0afd27304bca5495e98d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "fc0e970081a75a5b0c083bee44baca64e53b0d75ef8492b51ae4813b6917e618"
+      },
+      "raw_stimulus_sha256": "380164c3837206488c4a2bba3547b3c241894fde11ae84e58cf888e684b80922",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "d038e584423f32e8cc5d8fac2f815e46beeb7809cb511b6529f546af35a7a9dc",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_5.raw",
+        "sha256": "094d4d36d8e25b3026c1ce749e1d4a7849c76d6da799ba2cc0b92e0f03c8c25e"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_5",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "b5ef0adc428f81b4ce370119648d0ad9c8e03c8dd9eddf13d0e9c73daae15035",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "094d4d36d8e25b3026c1ce749e1d4a7849c76d6da799ba2cc0b92e0f03c8c25e"
+      },
+      "raw_stimulus_sha256": "f4524eb1932cd45d4cf446a873c11ea7bb2e14e061d5661395b3bba79941b5ea",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "fe7b1580607d28ceb3602baf1e1da6f93f6226d5ea3f6502fa85a1f77feb443e",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_5.raw",
+        "sha256": "d8ad31a1fcc9ce1bdd3c77b5d33803a24165b0fca748837dfa978501c0609ce7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_5",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "7a8cb50be634844d8b6f12b7e6213a1035a6784b1eb104cbb8f2d469966bce0f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "d8ad31a1fcc9ce1bdd3c77b5d33803a24165b0fca748837dfa978501c0609ce7"
+      },
+      "raw_stimulus_sha256": "9fabfe4bdf6497c04de16be094c66861517adac3ef99a55562abe5d468f075b5",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "a35fd1fb8d9b3f6fd74cac1a4fd3b26b344acabee2b22e6a9c4668d09cdaeaae",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_6.raw",
+        "sha256": "712098f3a54548c34017bdff69789be9f719f118af4b249ae45e8c1db6d8113e"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_6",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "7d6e8cda5473ee90259892218cfdbfafa4f117108cdbc245afe33eeb0e18a5d5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "712098f3a54548c34017bdff69789be9f719f118af4b249ae45e8c1db6d8113e"
+      },
+      "raw_stimulus_sha256": "9686bcb0909123b012c86cef437b444c0d95b9b5fe3b09647f23f59f2f9a49e3",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "ad919d91f7ed4a41c0f333421580dec225fb15529bab5da4e5dd7482cc94db55",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_6.raw",
+        "sha256": "6cb4e43f4cffd5a80203aa13a4a0732b2ad358f24d4b2ff2e2fcb891926dfe87"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_6",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "2352bed719ca8eb9fa9d386dabfbcea6047d018d7c9bbeb56e560a8a7a762e1d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6cb4e43f4cffd5a80203aa13a4a0732b2ad358f24d4b2ff2e2fcb891926dfe87"
+      },
+      "raw_stimulus_sha256": "58d49c23ea818cb042701fd360e819b290076b3092073779ddca8ba541c76e08",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "49c729605cf36084759a1eede9c5b40acfc2072f186ff9dfd830c40d5c4c39b2",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_first_data_7.raw",
+        "sha256": "bdb63d4c218c684e9c2fcdc4d19f6780fa49e9e17a2f6a9176b2c11c1607a468"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_first_data_7",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "6f9a6911ff5678e646bbd10f9b2de8e64c19e1818d5a5eecbe35c88bb41e0b6e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "bdb63d4c218c684e9c2fcdc4d19f6780fa49e9e17a2f6a9176b2c11c1607a468"
+      },
+      "raw_stimulus_sha256": "889f9c78c80da2b8167fc563046c70a659dbf203b37d07ebd220486d2c90d244",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "e352df10f3b2b031340de264b5476ca9d5ebe32e73d4a3ec427919883854c677",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/bit_last_parity_7.raw",
+        "sha256": "f289c97dc734c228449ebdacc8dbc319aac7a98090441e1c18d37fe49aa0b511"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "bit_last_parity_7",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "4106dd2b4384134a9f3ec2f9f280c2ce8355337a4b0defda0ebb331892e47b2c",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "f289c97dc734c228449ebdacc8dbc319aac7a98090441e1c18d37fe49aa0b511"
+      },
+      "raw_stimulus_sha256": "374607b5bbcb2c678a33fd38033317b49f238431014e30c71d4dd43376e37257",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "bcd5318d4ecfd03fb2a3bfabd1fec6fe9c9d0c25e8c7e3764502a531b76d36e1",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/adjacent_first.raw",
+        "sha256": "ec64f0966b9e033e2b32963a81a307d5d326688bd58f37db6bdc809724cc2fdd"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "adjacent_first",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446022,
+      "oracle_gold_sha256": "96cafa4314cb32a6d8c4c06252798997b1fda68076abeae50536ef7832073c3e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "ec64f0966b9e033e2b32963a81a307d5d326688bd58f37db6bdc809724cc2fdd"
+      },
+      "raw_stimulus_sha256": "ad88a4964e98e90c721a02260b6a4580af15d2aa7dc2a2926bfee55f031330e4",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "ee60b2ba6c44c375a37ef5fe01c46e94d8c690c64ae32ca6109fd3f83e35932d",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/data_parity_join.raw",
+        "sha256": "8d25314a40604e34c888cc59da42822c1d8d5868a07c2c5efe9ba6b2a34f804d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "data_parity_join",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "f91a9a95bb2bd45b4b15dc4215f0b8e98732861e0f0b1b8002efe6117ba2fa7a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "8d25314a40604e34c888cc59da42822c1d8d5868a07c2c5efe9ba6b2a34f804d"
+      },
+      "raw_stimulus_sha256": "85c0c6537f111af0d45a1d4bf3b59a2a158fd071ae060e68718fd95ca6c52f90",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "4a67d5efcbf4c3730ff521c185f02050d024f58ed519cfd60d6092b0eca5e47e",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/adjacent_last.raw",
+        "sha256": "921cb40e53c724f23724a3fd64acbcbb73e572db2260bab17a830730087ba8c3"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "adjacent_last",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445958,
+      "oracle_gold_sha256": "eed52a0f7210bc79853726a9923c425bd41486330133f9719a6cbc2bfaa18c88",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "921cb40e53c724f23724a3fd64acbcbb73e572db2260bab17a830730087ba8c3"
+      },
+      "raw_stimulus_sha256": "5e1c487a67c9d8ac2317651640727a17de72dd7b1d9885bad7acdb7b7da2b266",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "4b5116d08f1d411d98fdbc489844df5db11bb031ae3dc0b97944236a4aab39a4",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/outer_pair.raw",
+        "sha256": "fd8d1865932b2930f60e9c31aa21c8b075573a03e138af6e0fc9b7a0815c3eae"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "outer_pair",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "3baedcdd302e6a5c2376b7a4b7b7baa8ae8704615ae59aec5bcadfa476973e81",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "fd8d1865932b2930f60e9c31aa21c8b075573a03e138af6e0fc9b7a0815c3eae"
+      },
+      "raw_stimulus_sha256": "b027138ddb285331038cf71f506d9c389acd6ea4cf617d15a170591a8341b8f3",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "dcd2c520b83c3e3f1b0e23787714d1e5f49588805b7db8bee918e1610daecb82",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/three_edges.raw",
+        "sha256": "b26da3aa0d47ec19803b461ee601a07c22e5823f889aaab8bacc5e6bc73443b6"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "three_edges",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446006,
+      "oracle_gold_sha256": "4ca2393e702574098d73157746b3ec273a89cfce3e01a16928822c22f1f7f88d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "b26da3aa0d47ec19803b461ee601a07c22e5823f889aaab8bacc5e6bc73443b6"
+      },
+      "raw_stimulus_sha256": "7aada62fa4d8e5f0db9536aba5e11b6dd61bc7de19a5c616f27d1ee9e1adc67a",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "e8dbb352076fec1e7fa84c24f778b75c5004390151705524d3d0989105234c48",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/cross_edge_triplet.raw",
+        "sha256": "2d1ea6408debaed4fc7d143b7e36815534c419b8efb4474f989c15ac6ec2e8b5"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "cross_edge_triplet",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445974,
+      "oracle_gold_sha256": "08048a845f1fd59ae1bedc557261033ea7ca97c65e2aa5d7903b66f5c6b9efc5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "2d1ea6408debaed4fc7d143b7e36815534c419b8efb4474f989c15ac6ec2e8b5"
+      },
+      "raw_stimulus_sha256": "f5f439fcb695d3ce5a062833ad578e1f8683d406ebfd665f0ce8688b185f0591",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "4f0a579f9b9c1614da26746f7b45fdd38dcfb64fd320ea8909cef4552c978db8",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius7_spread.raw",
+        "sha256": "d4ed4fbc32cfeb68e82648ec2f7a5a1e437d4db1c5e85f330ec53b870a3e56b7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius7_spread",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446070,
+      "oracle_gold_sha256": "359c0a80bedd0fe5e56ce63542a9e127ff2207e61d09270eaf98252afa9b5339",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "d4ed4fbc32cfeb68e82648ec2f7a5a1e437d4db1c5e85f330ec53b870a3e56b7"
+      },
+      "raw_stimulus_sha256": "e99ddc3842cadd7ac6ef59b50443140e94ed4de24244bf27ee325ec601e129fd",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "d95d2e3e7e9086ba1151962823cd5ae27cb5dbab9aa19337f6fdba5d8c6022bc",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius8_spread.raw",
+        "sha256": "da2caebad28f48642e15ccb3dcd3c794651cd9c25ec7d6bab0d6600155d801e6"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius8_spread",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446086,
+      "oracle_gold_sha256": "842e70eee2d4cd971150816aa4acbd681ccc8003aa019a48b457356ca5c45283",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "da2caebad28f48642e15ccb3dcd3c794651cd9c25ec7d6bab0d6600155d801e6"
+      },
+      "raw_stimulus_sha256": "22443e758c6d568566842374cefdf5c64a64da8e1f5c3b6b5f0e50052876cd6a",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "79dc1f1ffcb1c2c031ba3280ec571c9cdf28eae9cd4aa4ebc6f5e7d1597ed621",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius8_data.raw",
+        "sha256": "cd7715ff529b62a7cdf6b6f355149afbba52e509a1d523fe6bc5559f787d3afb"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius8_data",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446118,
+      "oracle_gold_sha256": "516f1f7384c3a6dee86abfc4ae56ba9a5af29b206087510a7d673dae358617b3",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cd7715ff529b62a7cdf6b6f355149afbba52e509a1d523fe6bc5559f787d3afb"
+      },
+      "raw_stimulus_sha256": "71d0a27a8ced2d3c639fc91e8148b240a475495d7883d9a451d8dbaac835f1db",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "4261940f72cc254fa9b7cc417ee4d98461459ea7de286ebcd93f38f8f01e8c31",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius8_parity.raw",
+        "sha256": "e7d839149d8d1dcb4fa380b162649cca7e6332e6a3daeca10a8dc4d979a68ce7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius8_parity",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445862,
+      "oracle_gold_sha256": "0ef76c220070b91ecbc6104492f3e69d310d4d388e83a6477f9fad16fbc8ac5e",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "e7d839149d8d1dcb4fa380b162649cca7e6332e6a3daeca10a8dc4d979a68ce7"
+      },
+      "raw_stimulus_sha256": "81c15e4eedabc7572c01637339e94d08699bf3570b415e1586452aafb1845c6e",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "79193db87acea837d99c7eb7348485076eb550778c92436f60420a8512d9436c",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius8_join.raw",
+        "sha256": "c16b995911556c85e03c5ce4ef02424615f80ce940568ac283dc1a9e1ac31664"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius8_join",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "40040ba54301787fdb6dfec617f658338e3b197bc76bd09a0e30ff7a0216bcdc",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "c16b995911556c85e03c5ce4ef02424615f80ce940568ac283dc1a9e1ac31664"
+      },
+      "raw_stimulus_sha256": "49b2a988c013342b5f2b1210df548a6b31f0471bba38fac57d913cf3172b89a3",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "36fda80129b970c42631aa062da2b3a7d98f11f338cda66c188238eb47d15a34",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/radius8_split_edges.raw",
+        "sha256": "3dcc329c843a897747f6dbff4666d0a2f753e58afcb64d8565b6c75fa1bf27c2"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "radius8_split_edges",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "7e8deecec3fcd6c966bd0155ab6f660e819eff077a89ca715edb99a4a578df4a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "3dcc329c843a897747f6dbff4666d0a2f753e58afcb64d8565b6c75fa1bf27c2"
+      },
+      "raw_stimulus_sha256": "48b9b8dcc3f9f2a2232af5241d7f0639ec7d674524f97a9cafb75d9e4ca98b39",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "eecdb4ac8c0b293aba238094d680d96ed6001e85929c3afbf6d25d741dc6d3ff",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/first_syndrome_cancel_pair.raw",
+        "sha256": "838dbc3fa73e4403d4fb9307b3dab74667f6299016571df60bb255363a3a79d7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "first_syndrome_cancel_pair",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446022,
+      "oracle_gold_sha256": "d33d884373db9827ebfe90dfc4229d343591e8a906ef7bdd5d6171757bd808bc",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "838dbc3fa73e4403d4fb9307b3dab74667f6299016571df60bb255363a3a79d7"
+      },
+      "raw_stimulus_sha256": "4a7133c6d6a978d160c414c465498e07938f6a2224c02b098f16ae500243ba1b",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "e94daf8fb6ba1cf6906b1a5fb69169ceb69b7669f317d460e16439dc859dbd6d",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/first_syndrome_cancel_join.raw",
+        "sha256": "620aa5ba158d859dc40cf32eafcf524ab75078f9cc73574f5ff72024d722b17d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "first_syndrome_cancel_join",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "70b0fc127868e852fbbf9fb6dfd484e75af70eb9024561668e8af28273beacce",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "620aa5ba158d859dc40cf32eafcf524ab75078f9cc73574f5ff72024d722b17d"
+      },
+      "raw_stimulus_sha256": "56549a398c1a9ff2c147b1cf29d383b63024c675415b589fe0b5f8ea854b1b62",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "abd6a94bcb88d38a46714fecf3a72326ec0a118494e5994d7328138384507562",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/first_syndrome_cancel_four.raw",
+        "sha256": "9f00331c98f32b21b751a5edc4a899e2cfbd1285e2f28ff28d825bb2bc05731c"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "first_syndrome_cancel_four",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446022,
+      "oracle_gold_sha256": "e1b32cf41c8ad4aac3a69272a6895267f58049e5a0a9cc2f6afd547a5f249be7",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "9f00331c98f32b21b751a5edc4a899e2cfbd1285e2f28ff28d825bb2bc05731c"
+      },
+      "raw_stimulus_sha256": "147f6da477be9750cb384b3cf0f85a5b2b29d0de10d1fe1552e8cccd91de4fdd",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "3192597879622b7042c7783625c968552fd12e74905eedef193a83089ae57e12",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/zero_payload_repair8.raw",
+        "sha256": "76228fdab4e340b4f240602603b0e7465700806b5aa4791fd88b114c93ff71bd"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "zero_payload_repair8",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446086,
+      "oracle_gold_sha256": "d55fc8ffb0a5ec7a8840d3d9f41f71f4b0746db151f616a41251db41d8e25e45",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "76228fdab4e340b4f240602603b0e7465700806b5aa4791fd88b114c93ff71bd"
+      },
+      "raw_stimulus_sha256": "92aa8e99208fdf7a5f2871cd88507c111004e54110053ef526fe942806eaa64d",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "61fea4143fcf451446c70250996ded146417438cbd611e5262db200a1b08b038",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/ones_payload_repair8.raw",
+        "sha256": "daa4d001ba6a0afaffcea228ccc5ab305c0f4b097172f22740f02ab7f82908a6"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "ones_payload_repair8",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446086,
+      "oracle_gold_sha256": "a372289134d724e021fa444aa588ca9d9e0976378763799353ae833a9897b175",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "daa4d001ba6a0afaffcea228ccc5ab305c0f4b097172f22740f02ab7f82908a6"
+      },
+      "raw_stimulus_sha256": "2169f8b0aab9ab960d316246c2450560b02446d981dfff94265c84b5730dcd1b",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "f48b154673f5fe932ac45a45f2e5a4f43f8fbeaaf3707c19a6cb1c4e5f44688d",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/ramp_complement_pair.raw",
+        "sha256": "425b15aa959af1fef9dab65eb08e1ad021f4f0ea622729f0e5b220d267aad1cf"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "ramp_complement_pair",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446022,
+      "oracle_gold_sha256": "267df1c0e03b6121f969a97dcb09918ffe69ebdad40d498358127adb7124b8f1",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "425b15aa959af1fef9dab65eb08e1ad021f4f0ea622729f0e5b220d267aad1cf"
+      },
+      "raw_stimulus_sha256": "4ed4e9a68e1e7d341cc6e31f392e67f357756a9ca884efd65ea2a11f3f6c665e",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "1fd9e3dcdab164101d2876871264280a96ea198039d5f18c2e1a20f48ea2d2ae",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2350827,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_clean_error_clean.raw",
+        "sha256": "9334d4008e964678a3e25af3546a1a1786a317abb96b6f3c68117393b41728eb"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 9007,
+      "functional_case_id": "stream_clean_error_clean",
+      "gold_records": 9007,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 828494,
+      "oracle_gold_sha256": "c2464d2a830a7be4e108233ce2304b8acb51f076a6531c2f48ade126c18ab674",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "9334d4008e964678a3e25af3546a1a1786a317abb96b6f3c68117393b41728eb"
+      },
+      "raw_stimulus_sha256": "a70aa912c25350fd501e7c91d83fd542ba807a8c633415defb5fe188976de7a0",
+      "sample_events": 18014,
+      "samples": 9007
+    },
+    {
+      "canonical_stimulus_sha256": "7b91b17da0b1cc4448e0f4e8dbbb884bbc6f219616bd68505314136394bd7452",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2350827,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_error_clean_error.raw",
+        "sha256": "6fc117c5647415bf14f82c2a57a5457fd147067f0e058093c2c4c31ca9ea5f87"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 9007,
+      "functional_case_id": "stream_error_clean_error",
+      "gold_records": 9007,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 828782,
+      "oracle_gold_sha256": "71b80f9ddb0123678012be9c402638a6862f5e7046a70bc904dc2088865ff9b4",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6fc117c5647415bf14f82c2a57a5457fd147067f0e058093c2c4c31ca9ea5f87"
+      },
+      "raw_stimulus_sha256": "ba22967da6d88e8a69a371c97ed18a1ccf9e52de08d16cd2e0028850ba4f3323",
+      "sample_events": 18014,
+      "samples": 9007
+    },
+    {
+      "canonical_stimulus_sha256": "618a244d827448fde85a9db07e870dcebe96da29e6df27d00e72e11f5aa98108",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2776779,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_four_repair.raw",
+        "sha256": "0f30d515cc4623ff96b3d88f6c4cdfb460abb26014aa6359a604feb66dbbb796"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 10639,
+      "functional_case_id": "stream_four_repair",
+      "gold_records": 10639,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1011150,
+      "oracle_gold_sha256": "8978dc951e39f87c36374ddb2fc98a2bdb40832cc33b6c4ceaa6114a63c627f4",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "0f30d515cc4623ff96b3d88f6c4cdfb460abb26014aa6359a604feb66dbbb796"
+      },
+      "raw_stimulus_sha256": "b7a2d861f6cc3f04ad99c5d139fbacb0800254c14f91cc915d9d6e7067ce678f",
+      "sample_events": 21278,
+      "samples": 10639
+    },
+    {
+      "canonical_stimulus_sha256": "4c1c84a676241a2f422f5847b87fae5010cc0e74f60373bd5ef5945595e3fb7b",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2776779,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_zero_ones_wrap.raw",
+        "sha256": "b83eacde37a003580a46b4e004267e8a67ef4ac2ca0ce76815139f1df347a739"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 10639,
+      "functional_case_id": "stream_zero_ones_wrap",
+      "gold_records": 10639,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1010014,
+      "oracle_gold_sha256": "b07ff46ec1a01f28495f12bfe535810ca4733360e4fca548c810e4b714277631",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "b83eacde37a003580a46b4e004267e8a67ef4ac2ca0ce76815139f1df347a739"
+      },
+      "raw_stimulus_sha256": "326973d98039f630c870aa4ba5f8274b781ff7acef00ca3446b095990b84bfc6",
+      "sample_events": 21278,
+      "samples": 10639
+    },
+    {
+      "canonical_stimulus_sha256": "5d011f3882ac520a3f1bffa9f2e8a7fd515944b593fa2d31bf29d11620f8e500",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1924875,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_error8_clean.raw",
+        "sha256": "bfcf3e3d24e9bed14ffe11f66c428d4e3c25433f7454e16f743759c7ad18e210"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7375,
+      "functional_case_id": "stream_error8_clean",
+      "gold_records": 7375,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 646622,
+      "oracle_gold_sha256": "6cbad2f64ec7bf4b7dd613871b2d46e30878348d264d324b9eb5fb6177971a53",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "bfcf3e3d24e9bed14ffe11f66c428d4e3c25433f7454e16f743759c7ad18e210"
+      },
+      "raw_stimulus_sha256": "92a4b2887c5c48cca4d2bba7fc2ac982ee4ef26eec18b4e78214a22ef2e850c1",
+      "sample_events": 14750,
+      "samples": 7375
+    },
+    {
+      "canonical_stimulus_sha256": "c6cb692697e29dd7f65e4f514b55837b782e6061f5e636fdf0cad51c2e3c6e34",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1924875,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_clean_error8.raw",
+        "sha256": "64372543f175d8310a7d66ccae851cbd2274bbeb12da9a12c748e39d310da64b"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7375,
+      "functional_case_id": "stream_clean_error8",
+      "gold_records": 7375,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 646622,
+      "oracle_gold_sha256": "0041ba8ba0cdca3742f1f5c4a4c62fda7e6652c32ff6404fe9be0ef5660c3f67",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "64372543f175d8310a7d66ccae851cbd2274bbeb12da9a12c748e39d310da64b"
+      },
+      "raw_stimulus_sha256": "7bbfca152dcbdd823f525cc7f6dec6f72f9c84056cb99ed2a1190e77276a186f",
+      "sample_events": 14750,
+      "samples": 7375
+    },
+    {
+      "canonical_stimulus_sha256": "eb8c672159fc2d77e4b9692e3742ec2dc7e4038a5003e63ba100f5111e4f611e",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1924875,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_parity_data.raw",
+        "sha256": "f1d26b0eeff2df6d6a01584b69192dea0d983607b1f0e6478046dea284529bd7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7375,
+      "functional_case_id": "stream_parity_data",
+      "gold_records": 7375,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 646782,
+      "oracle_gold_sha256": "6c41cb529a1a3e20a74ceb039146058cc35daf1279ea38ed576a4eb93b29a326",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "f1d26b0eeff2df6d6a01584b69192dea0d983607b1f0e6478046dea284529bd7"
+      },
+      "raw_stimulus_sha256": "c801525548d66df0ecfad676c564202d385604dbd9d96e918c0087511c21b5b4",
+      "sample_events": 14750,
+      "samples": 7375
+    },
+    {
+      "canonical_stimulus_sha256": "f033bea201b23636ba407ebf73ac16bfc225066fc8330844976b0f7b0614e011",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1924875,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/stream_data_parity.raw",
+        "sha256": "16c8c45a6937437b583b2a2c0a388e45a9785e9125e12e3aedf9d71e827a150c"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7375,
+      "functional_case_id": "stream_data_parity",
+      "gold_records": 7375,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 646782,
+      "oracle_gold_sha256": "7649cd53ce9a6b75214607b94cc678f9821392dd03738f8914ed7f3864d2f608",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "16c8c45a6937437b583b2a2c0a388e45a9785e9125e12e3aedf9d71e827a150c"
+      },
+      "raw_stimulus_sha256": "4613fcd3668cc772f2f7d0129af9b5cc82aacb105d35fb2389a63b10ff6ec649",
+      "sample_events": 14750,
+      "samples": 7375
+    },
+    {
+      "canonical_stimulus_sha256": "b5167aa58a16becdd65b324926025cf3820431b43ddaed4e362677094e2b8496",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1566000,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_after_first.raw",
+        "sha256": "6fc280e9a52d6292807bd7df82296b19b1f4a19161156ca44e824065c5001184"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 6000,
+      "functional_case_id": "pause_after_first",
+      "gold_records": 6000,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 462984,
+      "oracle_gold_sha256": "46eb7ff60a7122e2b8a165f41943400cb65c97242f819f270dd6929f5e9ff810",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6fc280e9a52d6292807bd7df82296b19b1f4a19161156ca44e824065c5001184"
+      },
+      "raw_stimulus_sha256": "067a357c5e1d5e62589b73c6eb9089b17b17062e3c0f69868bed5e902521b18e",
+      "sample_events": 12000,
+      "samples": 6000
+    },
+    {
+      "canonical_stimulus_sha256": "ee35458418c4b7285509e6fc6e320eab5109cc1a51c95b6cac37fada852d78b7",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1507536,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_before_last_data.raw",
+        "sha256": "7ded01be63eebc26529569f591ad7e19c3cee3fb43f34f6650a07efcd3d3ff02"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5776,
+      "functional_case_id": "pause_before_last_data",
+      "gold_records": 5776,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 448200,
+      "oracle_gold_sha256": "0846f2eab51d7c05c6adfbcda46507f636a902ae1b985e94527a0b1f8d541510",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7ded01be63eebc26529569f591ad7e19c3cee3fb43f34f6650a07efcd3d3ff02"
+      },
+      "raw_stimulus_sha256": "2014b35ef904ab56dc46709b5cd219c6945f5f7455a750820c99a3ec0bdc5cb0",
+      "sample_events": 11552,
+      "samples": 5776
+    },
+    {
+      "canonical_stimulus_sha256": "e6b57f9e996168fcf572b1861cc3c7060336e29da475eb512e4a9a695b052b50",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1566000,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_before_first_parity.raw",
+        "sha256": "ade9ef95e61dce2166d583f573b9ff3e10d4b39af5447eda577637caa634798a"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 6000,
+      "functional_case_id": "pause_before_first_parity",
+      "gold_records": 6000,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 463048,
+      "oracle_gold_sha256": "9d8e5a55488558075d8023ba214f8a00d8b85998908f928ed302c34596645a54",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "ade9ef95e61dce2166d583f573b9ff3e10d4b39af5447eda577637caa634798a"
+      },
+      "raw_stimulus_sha256": "868240cda4b1e632d0847212bc15de6cf4c7ac7ff689290b5e9a56a5dbdf6bbb",
+      "sample_events": 12000,
+      "samples": 6000
+    },
+    {
+      "canonical_stimulus_sha256": "93ce950742722e48bd717e621f10e682b08c24fef88228dd58a298fd92718544",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1507536,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_before_last_parity.raw",
+        "sha256": "b80d00f8575bbc55d04ccb442aefcedccfae9a189a6a214d8cf5354ab5595961"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5776,
+      "functional_case_id": "pause_before_last_parity",
+      "gold_records": 5776,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 448136,
+      "oracle_gold_sha256": "68e3bfbc609900002d0b027d73c1c84b60373408d551c7c63c99e2e5f3b71181",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "b80d00f8575bbc55d04ccb442aefcedccfae9a189a6a214d8cf5354ab5595961"
+      },
+      "raw_stimulus_sha256": "49099d36fffc3d410c960e18f6c32b21a9d04d9aafc20ec3f66954effa8cc000",
+      "sample_events": 11552,
+      "samples": 5776
+    },
+    {
+      "canonical_stimulus_sha256": "6e1d45ca0b3583cd9344b2ed71190f73524392e692fbb64f35d0a2c7cb90d138",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1766448,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_before_flush.raw",
+        "sha256": "ac07930c17605cd11b98a7def11d3f0a4ad75bba4ab568a83b3698d628c5ebb8"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 6768,
+      "functional_case_id": "pause_before_flush",
+      "gold_records": 6768,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 513736,
+      "oracle_gold_sha256": "6f866ac20537fa5b78327c814b74037b6fddd91a57db0907776ea77ae57cad7a",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "ac07930c17605cd11b98a7def11d3f0a4ad75bba4ab568a83b3698d628c5ebb8"
+      },
+      "raw_stimulus_sha256": "2af8b18c1725576d0eb6a22cf5e20584bbe1c1f4b7022bc4e7d5868597065167",
+      "sample_events": 13536,
+      "samples": 6768
+    },
+    {
+      "canonical_stimulus_sha256": "106d303d8fd0f5a9f668d1e644d4cb06f4c50ba1f01b78c12424b6e6514c4bb9",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2459664,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_bank_flip.raw",
+        "sha256": "6fc2772d0d386130186159526b02a87e5af19a335e344840ec57492b1aa115f1"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 9424,
+      "functional_case_id": "pause_bank_flip",
+      "gold_records": 9424,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 782016,
+      "oracle_gold_sha256": "25b23f0db2d7423233bd4efc0c2e8a8ebe834022ff4ce55b5b5e32c674ea71c5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6fc2772d0d386130186159526b02a87e5af19a335e344840ec57492b1aa115f1"
+      },
+      "raw_stimulus_sha256": "9f75f3c55f901578e24804a1c81c9e1ab7f194e223caaf24f6910502ad38c86a",
+      "sample_events": 18848,
+      "samples": 9424
+    },
+    {
+      "canonical_stimulus_sha256": "2b5cc296f34d3ceee60f08f2f63b9248c6de14855035a5cea078bf0b9d8319f7",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1991952,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_second_first.raw",
+        "sha256": "af2792f6d0873ae55b296ec2203be0f0f896ef323597ebe37b7b02264d64d675"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7632,
+      "functional_case_id": "pause_second_first",
+      "gold_records": 7632,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 667984,
+      "oracle_gold_sha256": "294c6f57972c8facbfdb16c7c0d6689aa687bce6444d06a7e6995ac5f1aeea57",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "af2792f6d0873ae55b296ec2203be0f0f896ef323597ebe37b7b02264d64d675"
+      },
+      "raw_stimulus_sha256": "f85da248402938b08530e207f22610b6a2ae53df2b65db58c16188919a689ddb",
+      "sample_events": 15264,
+      "samples": 7632
+    },
+    {
+      "canonical_stimulus_sha256": "44dda29ca52a096f48579cbc3ef7245b556d1ab208f057195b8ca87d1795a255",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2058768,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/pause_overlap_output.raw",
+        "sha256": "aa5ccb78a41e827802f9d0ae8fe1a6efb7283c11da6587ad6c2cf17173b78f56"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7888,
+      "functional_case_id": "pause_overlap_output",
+      "gold_records": 7888,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 688688,
+      "oracle_gold_sha256": "259c2a2dcd00ea8387b2cd0be8aa1ad1d65dca161ac93a9e02cafc4a36d246c6",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "aa5ccb78a41e827802f9d0ae8fe1a6efb7283c11da6587ad6c2cf17173b78f56"
+      },
+      "raw_stimulus_sha256": "c7e969033604c698d0d102ee126a80fdd5b52b74e06efbfaab2a3ca9bfea45f0",
+      "sample_events": 15776,
+      "samples": 7888
+    },
+    {
+      "canonical_stimulus_sha256": "7347a00ddf71d787ad83653aa4e6e7c6fe5e447cc912f50c83a5df811016b8e3",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1501272,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_first_latch.raw",
+        "sha256": "6bd84bd9b978581934d38464d117ac82aca7e0bdfa4d9a2f24c3b2198695a386"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5752,
+      "functional_case_id": "reset_first_latch",
+      "gold_records": 5752,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446616,
+      "oracle_gold_sha256": "84672943f16abb8f9168a5dd3cf107e08d11df13be67084528b5fa2f3b5a7737",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "6bd84bd9b978581934d38464d117ac82aca7e0bdfa4d9a2f24c3b2198695a386"
+      },
+      "raw_stimulus_sha256": "1234852bd6b676d3a2b16b9eb152bf6a1d5f97a447d3bc3bb326e01fccd070bd",
+      "sample_events": 11504,
+      "samples": 5752
+    },
+    {
+      "canonical_stimulus_sha256": "c349c7caccbf088e66f49bf57684e4b026ffe3ba3af846ff34f774dc0527c429",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1891728,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_last_data.raw",
+        "sha256": "37d40bd8a9cef5ca83ec098c1b252c7f0e12f016a26f2901a1604e28511e3181"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7248,
+      "functional_case_id": "reset_last_data",
+      "gold_records": 7248,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 545352,
+      "oracle_gold_sha256": "e1f303a97e8a966514faf8166fb961caeec93485219e82133dcfc1ae79baa287",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "37d40bd8a9cef5ca83ec098c1b252c7f0e12f016a26f2901a1604e28511e3181"
+      },
+      "raw_stimulus_sha256": "93b61626bcd161ab54ac0756f8af2206ff9f3b7615b679aa4c0ec7c2ca9e6c05",
+      "sample_events": 14496,
+      "samples": 7248
+    },
+    {
+      "canonical_stimulus_sha256": "b675417464321c3092423048d24384c4baf33c79637c867f3f296e0baebe3845",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1925136,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_last_parity.raw",
+        "sha256": "98b0dbb9fdc6706812c2716bee42d8156a6b7e3dc5e3233405a7962040caa65d"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7376,
+      "functional_case_id": "reset_last_parity",
+      "gold_records": 7376,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 553800,
+      "oracle_gold_sha256": "f85154ac81470c93941688f6cb562e3983062570f85e73fab839476d6362606f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "98b0dbb9fdc6706812c2716bee42d8156a6b7e3dc5e3233405a7962040caa65d"
+      },
+      "raw_stimulus_sha256": "fe539757c7656bdfcd40c420c56a136f8af7e4f1851e7e24b06fb552325355e7",
+      "sample_events": 14752,
+      "samples": 7376
+    },
+    {
+      "canonical_stimulus_sha256": "79e1d4ee94f08066f9b1137cdd6ac1eef07ed4389941585cee577b6f83646154",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2099223,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_decode_pending.raw",
+        "sha256": "f043f0e6a4ce4c1c40f7bb609dfe2e0295287cd6cd72a0d1f9275a6db9838d66"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8043,
+      "functional_case_id": "reset_decode_pending",
+      "gold_records": 8043,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 609886,
+      "oracle_gold_sha256": "d58ea15b03b0907ce0b058caadc25ec1c696f061f2a6cf6047cdb4d4a9ace02d",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "f043f0e6a4ce4c1c40f7bb609dfe2e0295287cd6cd72a0d1f9275a6db9838d66"
+      },
+      "raw_stimulus_sha256": "fd205dfca195c9aacec48d2068480f25ce250b933c103512c8cc9f5c4fc23115",
+      "sample_events": 16086,
+      "samples": 8043
+    },
+    {
+      "canonical_stimulus_sha256": "2a514e882ec14c1b8711920c4f7a46e3465e449d11497998c394926b74aa7397",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2308284,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_first_output.raw",
+        "sha256": "cf9d5a74a1ac8887296a2d5235eae8231b42c17fe6be220271bb4f5c02ceea91"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 8844,
+      "functional_case_id": "reset_first_output",
+      "gold_records": 8844,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 663104,
+      "oracle_gold_sha256": "46a60f5cdab8c456ef2a8c8cce3ca0895a0550f75b2ac4e017a4c50b62da355f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cf9d5a74a1ac8887296a2d5235eae8231b42c17fe6be220271bb4f5c02ceea91"
+      },
+      "raw_stimulus_sha256": "e6837612bdc2e27880c694ff9fe2521f09355e8f84b1bb980456c5457c307868",
+      "sample_events": 17688,
+      "samples": 8844
+    },
+    {
+      "canonical_stimulus_sha256": "a8aa9c34036be310c766a87daee401950469f8c6bb5dc0551320d05b37065f6a",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2696652,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/reset_penultimate_output.raw",
+        "sha256": "7e2ce6886cf560e2e9d51109e65bc218e54263ef329650f3fae79a0852b4eaa0"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 10332,
+      "functional_case_id": "reset_penultimate_output",
+      "gold_records": 10332,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 809088,
+      "oracle_gold_sha256": "cb43a8d0f79ee675916c91c198ac06d7d0310f4dbc3d649d51b0dd3440057835",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "7e2ce6886cf560e2e9d51109e65bc218e54263ef329650f3fae79a0852b4eaa0"
+      },
+      "raw_stimulus_sha256": "bc2386963fd92867980a6f25973cb5b537c5c004e858181cdd9eaa0b192919cc",
+      "sample_events": 20664,
+      "samples": 10332
+    },
+    {
+      "canonical_stimulus_sha256": "ddcad4010e9f13256190fe8c8479b24240d6838788bb8e1eb29d6c13e6c0807a",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_e9_partial.raw",
+        "sha256": "790ea1ed47a5d01729ac8abe39055f703df593440223eee535ccac7db1168d8e"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "unc_e9_partial",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 446022,
+      "oracle_gold_sha256": "e17111003225c68ae629bd2bf1147b3f639782edcc2e759b0d4f16e133bae4f5",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "790ea1ed47a5d01729ac8abe39055f703df593440223eee535ccac7db1168d8e"
+      },
+      "raw_stimulus_sha256": "5093cca9602340788c73afb62f5953a6014b63123c58e82f422c0ea618943cf7",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "96586093e8571b712d6ccf86373cb5802a87342cd30189c0a2dbbd63701c1988",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_noroot.raw",
+        "sha256": "cab03bd932521a58d8d956da2292dd7309211fa2e047867ba9f10cc2e995e9a0"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "unc_noroot",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445734,
+      "oracle_gold_sha256": "86ffeb11fdac8ea2f0e3b97c89bdebc48d1aecfc23079fb0c45476d718c2a556",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "cab03bd932521a58d8d956da2292dd7309211fa2e047867ba9f10cc2e995e9a0"
+      },
+      "raw_stimulus_sha256": "fe5c47147401e239e7f24d62311c39199beb7fbbad0ca451d2c932598b6faea1",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "62333d372301b0a6f673c4130a16c848e4c847ecc601b09882fbb076da5c0126",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_e16.raw",
+        "sha256": "df7cf1216d90285ba199ed5ac26db9372e83e3854c999ef1781c6c5e6ca447f7"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "unc_e16",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445990,
+      "oracle_gold_sha256": "b00545e690fda565b94b7f55f39144bd16d299841a2f55441028592a5c25a199",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "df7cf1216d90285ba199ed5ac26db9372e83e3854c999ef1781c6c5e6ca447f7"
+      },
+      "raw_stimulus_sha256": "b897ed0d5f8daf52b3755eff229c283a12a9ebae99024f942fef5f67cdd1ca98",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "80072c018b46d0a0f1fc5bd5b5d78f1d0c63ab41ac5745ec783792f9b3b83c54",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1498923,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_miscorrect.raw",
+        "sha256": "889e89d8575d3f82bf19cfbb118f69bb27e1b042e08354cd52330c549e866765"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 5743,
+      "functional_case_id": "unc_miscorrect",
+      "gold_records": 5743,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 445894,
+      "oracle_gold_sha256": "6a0d9239e575151ec6851d912a623778f5c09c47dc4f41c368007ed1395dd1f3",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "889e89d8575d3f82bf19cfbb118f69bb27e1b042e08354cd52330c549e866765"
+      },
+      "raw_stimulus_sha256": "4fff262de8249ace663aa6172566356b12e469cb4101dc4133d54ccb2ff486df",
+      "sample_events": 11486,
+      "samples": 5743
+    },
+    {
+      "canonical_stimulus_sha256": "b735c3f3973d53602575051c9a02cbefb0dfb60f6c8a653ddb74ee9280ceb498",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 1924875,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_then_clean.raw",
+        "sha256": "e61b961b185d64da018cfe98d96e3e3d65d1ddf8a7d99b36268a0c450f4fe1e8"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 7375,
+      "functional_case_id": "unc_then_clean",
+      "gold_records": 7375,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 646270,
+      "oracle_gold_sha256": "5703c200e9a2ae90e6f4d8a330643c18350c9165799e5f8dea1abc9a0f4ad3c4",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "e61b961b185d64da018cfe98d96e3e3d65d1ddf8a7d99b36268a0c450f4fe1e8"
+      },
+      "raw_stimulus_sha256": "43c939f3aec64de4e0ba9034532d0cdc9677322db04439b7356bb60638c02826",
+      "sample_events": 14750,
+      "samples": 7375
+    },
+    {
+      "canonical_stimulus_sha256": "ae1f64718000d62257e2a4fe834f872c480e892f4652fb4726454cf2c2cd76df",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "current_raw_producer": {
+        "bytes": 2776779,
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/gen/unc_stream_mixed.raw",
+        "sha256": "9b78c608e4ab2df7e84682c8c907d275bb7db5db182654c3fcd86a15441916dd"
+      },
+      "current_raw_qualification_proof": {
+        "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+        "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+      },
+      "cycles": 10639,
+      "functional_case_id": "unc_stream_mixed",
+      "gold_records": 10639,
+      "input_format": "rs-sram-core-seven-fields-v2",
+      "oracle_defined_bits": 1010366,
+      "oracle_gold_sha256": "4c410ff82dc09645922946f04e0d7f4f927d4d768dfc86dd4da74154eee24444",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
+        "native_sample_grid_unchanged": true,
+        "raw_gold_sha256": "9b78c608e4ab2df7e84682c8c907d275bb7db5db182654c3fcd86a15441916dd"
+      },
+      "raw_stimulus_sha256": "91f78e67ba6483a1e89696ea46565cc6f64867fc6e3d1ea7d1642f44c41c9728",
+      "sample_events": 21278,
+      "samples": 10639
+    },
+    {
+      "actual_production": {
+        "driver_sha256": "2d4ba898f0394e6ed5793c61108f6bc66ac6e31b2488db4722e1b8ecb61b8482",
+        "negative_candidate_binary_mismatches": 2,
+        "oracle_and_selected_raw_match": true
+      },
+      "canonical_stimulus_sha256": "113bd23dc4ae024733c3ce9e27b4fe021d68cd2527f7fe77d5adc48c0edbc5e1",
+      "case_kind": "original",
+      "configuration_id": "default",
+      "cycles": 6714,
+      "functional_case_id": "reset_while_valid_before_next_edge",
+      "gold_records": 6713,
+      "input_format": "real-pin-reset-with-subcycle-observation-v1",
+      "oracle_defined_bits": 455466,
+      "oracle_gold_sha256": "10ade32cc2c8e4b3e629df603c7922255b871ed83a7e8c1954701438fa93180f",
+      "qualification": {
+        "helper_sha256": "ccfcb3b00dc49399d182ff16873456ce378234ce579b39ccf2547e788daacc5b",
+        "rule": "unchanged output-valid and SRAM request predicates; first3 sampled at low phase before next edge"
+      },
+      "raw_stimulus_sha256": "a9ff05c8b649d63df7fef475222b3cfd455b7aa09f899ba4db2cb8685d0f4701",
+      "sample_events": 13426,
+      "samples": 6713
+    }
+  ],
+  "current_oracle_origin_scope": "v2 upstream-SRAM pilot. Reference core = solution/hardware/dut.v (core.v: the original-20 RTL synthesized with every DP_RAM as a black box, RAM instances turned into SRAM ports). Stimuli and gold recorded from the black box chip.v = core + sram_dp (WORDS 205/205/188/188, INIT_ZERO 1) with the v1 functional inputs; gold = qualify_trace(core-only replay), byte-identical. Round 2 (owner-approved): fields 0-2 restored to v1 gold fields 0-2 bit for bit (v1 rule: output0 x when output2 is a known 0); only change from round 1 = 4372120 defined bits -> x.",
+  "expected_case_ids": [
+    "clean_0",
+    "clean_1",
+    "clean_2",
+    "clean_3",
+    "errors_1_0",
+    "errors_1_1",
+    "errors_2_0",
+    "errors_2_1",
+    "errors_3_0",
+    "errors_3_1",
+    "errors_4_0",
+    "errors_4_1",
+    "errors_5_0",
+    "errors_5_1",
+    "errors_6_0",
+    "errors_6_1",
+    "errors_7_0",
+    "errors_7_1",
+    "errors_8_0",
+    "errors_8_1",
+    "parity_only_0",
+    "parity_only_1",
+    "edge_positions_0",
+    "edge_positions_1",
+    "burst_0",
+    "burst_1",
+    "mixed_stream_0",
+    "mixed_stream_1",
+    "spacing_9",
+    "spacing_12",
+    "spacing_16",
+    "spacing_31",
+    "spacing_irregular_0",
+    "spacing_irregular_1",
+    "input_noise_0",
+    "input_noise_1",
+    "idle_gap_0",
+    "idle_gap_1",
+    "start_phase_0",
+    "start_phase_1",
+    "start_phase_4",
+    "start_phase_7",
+    "reset_partial_0",
+    "reset_pending_0",
+    "timing_basic_0",
+    "timing_irregular_0",
+    "timing_phase_0",
+    "timing_reset_output_0",
+    "warm_errors8_clean_0",
+    "bit_first_data_0",
+    "bit_last_parity_0",
+    "bit_first_data_1",
+    "bit_last_parity_1",
+    "bit_first_data_2",
+    "bit_last_parity_2",
+    "bit_first_data_3",
+    "bit_last_parity_3",
+    "bit_first_data_4",
+    "bit_last_parity_4",
+    "bit_first_data_5",
+    "bit_last_parity_5",
+    "bit_first_data_6",
+    "bit_last_parity_6",
+    "bit_first_data_7",
+    "bit_last_parity_7",
+    "adjacent_first",
+    "data_parity_join",
+    "adjacent_last",
+    "outer_pair",
+    "three_edges",
+    "cross_edge_triplet",
+    "radius7_spread",
+    "radius8_spread",
+    "radius8_data",
+    "radius8_parity",
+    "radius8_join",
+    "radius8_split_edges",
+    "first_syndrome_cancel_pair",
+    "first_syndrome_cancel_join",
+    "first_syndrome_cancel_four",
+    "zero_payload_repair8",
+    "ones_payload_repair8",
+    "ramp_complement_pair",
+    "stream_clean_error_clean",
+    "stream_error_clean_error",
+    "stream_four_repair",
+    "stream_zero_ones_wrap",
+    "stream_error8_clean",
+    "stream_clean_error8",
+    "stream_parity_data",
+    "stream_data_parity",
+    "pause_after_first",
+    "pause_before_last_data",
+    "pause_before_first_parity",
+    "pause_before_last_parity",
+    "pause_before_flush",
+    "pause_bank_flip",
+    "pause_second_first",
+    "pause_overlap_output",
+    "reset_first_latch",
+    "reset_last_data",
+    "reset_last_parity",
+    "reset_decode_pending",
+    "reset_first_output",
+    "reset_penultimate_output",
+    "unc_e9_partial",
+    "unc_noroot",
+    "unc_e16",
+    "unc_miscorrect",
+    "unc_then_clean",
+    "unc_stream_mixed",
+    "reset_while_valid_before_next_edge"
+  ],
+  "expected_configuration_ids": [
+    "default"
+  ],
+  "format": "chip-ppa-functional-workload-evidence-v1",
+  "metadata_qualification": "v2 upstream-SRAM corpus: the 111 v1 case ids, order and row counts; functional input fields identical to v1; SRAM read data and gold recorded from the black box; masks: output0 x when output2 = 0 (v1 rule, round 2); waddr/wdata x unless we=1, raddr x unless re=1 (same sample)",
+  "oracle_comparator_locator": "judge",
+  "oracle_comparator_sha256": "255ff196091cf1e564d55ec1e7dc6948bab7bf0aa98f38565451f41c514d7645",
+  "oracle_origin": "reference_rtl",
+  "oracle_rtl_sha256": "1b29425764e29b3e742cca8aebf9acfe59dbb150be0bfa38767abe6619922bbe",
+  "oracle_rtl_sha256_meaning": "sha256 of the v2 reference core netlist solution/hardware/dut.v",
+  "retired_case_ids": [],
+  "v2_production": {
+    "chip.v": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/chip.v",
+      "sha256": "61265e7f699301d7152bb8f0a6ae236f03d9efacd29cba9f05250b2e1c43390c"
+    },
+    "core.v": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/core.v",
+      "sha256": "1b29425764e29b3e742cca8aebf9acfe59dbb150be0bfa38767abe6619922bbe"
+    },
+    "gold_check": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+      "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
+    },
+    "qualify.py": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/qualify.py",
+      "sha256": "0a4f229f69f2aeee0c1bf088bf6c17cc27139e04bc96e1841f62261147488b6d"
+    },
+    "rename.ys": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/rename.ys",
+      "sha256": "c2e4403f04b7770ed1e452b6bb02ba7410d3b08eca0cc8fb0f365757c7660f22"
+    },
+    "round1_gold_check": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK.json",
+      "sha256": "c5731e662df0b7d566324f05ff08fe52fd50c8df81244f7fa321c03957e3499f"
+    },
+    "round2_analysis": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/R2-ANALYSIS.json",
+      "sha256": "2e29d3325ca7b9b69da9aec7a41541d3b9172631a839ff00c744bc49e30d2275"
+    },
+    "sram_dp.v": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/sram_dp.v",
+      "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+    },
+    "synth_core.ys": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/synth_core.ys",
+      "sha256": "e49496530ee55f6486907058cf8ee01d4822b6a5ead81f355096b3a30284662e"
+    },
+    "tb_core.v": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/tb_core.v",
+      "sha256": "5a8da4ee0e651901bfb576813f5aafa6304409d513d0cb99eecc673aed40b379"
+    },
+    "tb_gen.v": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/tb_gen.v",
+      "sha256": "7931cf1d6fb4520c8b76df03f063a3d35ad94405202bc866ff3b390671ba0d19"
+    }
+  }
+}

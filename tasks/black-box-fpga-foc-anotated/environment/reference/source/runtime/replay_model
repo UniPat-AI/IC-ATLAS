@@ -1,0 +1,38 @@
+#!/usr/bin/python3
+from pathlib import Path
+import subprocess,sys,threading,json,os
+NUM=1980000000;DEN=146;LOCK=310000000
+cycles=int(sys.argv[1]);trace=sys.argv[7];stim=sys.argv[14]
+stop=LOCK+((2*cycles-1)*NUM+DEN//2)//DEN+1
+if stop>2**64-1:raise ValueError('time overflow')
+tracefd=int(trace.rsplit('/',1)[1])if trace.startswith('/dev/fd/')else None
+args=['/opt/ppa-cad/bin/vvp','-n',str(Path(__file__).with_name('model.vvp')),'+INPUT=/dev/stdin','+TRACE='+trace,'+CYCLES='+str(cycles)]
+if os.environ.get('PRIVATE_FULL_OUTPUT'):args+=['+OUTPUT='+os.environ['PRIVATE_FULL_OUTPUT']]
+p=subprocess.Popen(args,stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=sys.stderr,pass_fds=()if tracefd is None else(tracefd,),bufsize=65536)
+errors=[]
+def feed():
+ try:
+  with open(stim)as f:
+   header=f.readline().split();assert header==['chip-pin-stimulus-v1',str(cycles)];nxt=f.readline();nxt=tuple(map(int,nxt.split()))if nxt else None;value=2
+   def apply(phase):
+    nonlocal nxt,value
+    while nxt is not None and nxt[0]<=phase:
+     value=nxt[1];line=f.readline();nxt=tuple(map(int,line.split()))if line else None
+    return value
+   p.stdin.write(b'0 0 0 1 0 1 0\n');current=0;half=0;clock=0;released=False;next_clock=LOCK+(NUM+DEN//2)//DEN;evaluations=0
+   while current<stop:
+    t=min(next_clock,stop)
+    if not released:t=min(t,LOCK)
+    even=apply(2*evaluations)
+    if t==LOCK and not released:released=True
+    if t==next_clock:clock^=1;half+=1;next_clock=LOCK+((half+1)*NUM+DEN//2)//DEN
+    odd=apply(2*evaluations+1);p.stdin.write(f'{t} {clock} {int(released)} {(even>>1)&1} {even&1} {(odd>>1)&1} {odd&1}\n'.encode());current=t;evaluations+=1
+  p.stdin.close()
+ except BaseException as exc:errors.append(repr(exc));p.stdin.close()
+thread=threading.Thread(target=feed);thread.start();summary=None
+for line in p.stdout:
+ if line.startswith(b'{'):summary=json.loads(line)
+ else:sys.stderr.buffer.write(line)
+code=p.wait();thread.join()
+if errors or code or summary is None:raise RuntimeError('replay failed '+repr(errors))
+print(json.dumps(summary,separators=(',',':')))

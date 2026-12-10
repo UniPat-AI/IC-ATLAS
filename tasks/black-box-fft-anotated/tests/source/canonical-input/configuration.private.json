@@ -1,0 +1,867 @@
+{
+  "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
+  "configuration_context_sha256": "b79461cb27c973694add847e9a81ea849bf377e0501499f9a9ad7397f22889dc",
+  "configuration_id": "n1024_b0_d16_c18_h64",
+  "context": {
+    "columns": [
+      {
+        "encoding": "decimal",
+        "name": "rst",
+        "native_pattern": "[01]",
+        "width": 1
+      },
+      {
+        "encoding": "decimal",
+        "name": "input0",
+        "native_pattern": "[01]",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input1",
+        "native_pattern": "[0-9a-f]{4}",
+        "width": 16
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input2",
+        "native_pattern": "[0-9a-f]{4}",
+        "width": 16
+      },
+      {
+        "encoding": "decimal",
+        "name": "input3",
+        "native_pattern": "[01]",
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "name": "sram0_rdata",
+        "width": 34
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "name": "sram1_rdata",
+        "width": 36
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "name": "sram2_rdata",
+        "width": 34
+      }
+    ],
+    "configuration_id": "n1024_b0_d16_c18_h64",
+    "cycle_fs": 10000000,
+    "defined_reference_symbols": "01",
+    "defines": [],
+    "end_policy": {
+      "evaluation": "no appended delta or evaluation after the final row",
+      "operations": [
+        "final clk<=0 assignment at 10ns*row_count",
+        "detect EOF without wait",
+        "close input/output text files",
+        "$finish in the same process"
+      ],
+      "time": "10ns*row_count"
+    },
+    "external_data": "the three SRAM read-data vectors are present in every input row; they were sampled from the reference chip (core plus SRAMs) after each rising edge and are replayed open loop 1 ns after the edge; no hidden memory model or initialization in the scored DUT",
+    "gold_columns": [
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output0_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output1_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output2_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output3_post9",
+        "sample_offset_fs": 9000000,
+        "width": 16
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output4_post9",
+        "sample_offset_fs": 9000000,
+        "width": 16
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "output2_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_raddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 9
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_waddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 9
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_wdata_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 34
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_we_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_re_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_raddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 8
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_waddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 8
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_wdata_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 36
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_we_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_re_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_raddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 7
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_waddr_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 7
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_wdata_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 34
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_we_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_re_pre4",
+        "sample_offset_fs": 4000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_raddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 9
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_waddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 9
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_wdata_post9",
+        "sample_offset_fs": 9000000,
+        "width": 34
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_we_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram0_re_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_raddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 8
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_waddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 8
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_wdata_post9",
+        "sample_offset_fs": 9000000,
+        "width": 36
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_we_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram1_re_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_raddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 7
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_waddr_post9",
+        "sample_offset_fs": 9000000,
+        "width": 7
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_wdata_post9",
+        "sample_offset_fs": 9000000,
+        "width": 34
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_we_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      },
+      {
+        "allowed_native_symbols": "01x",
+        "encoding": "four-state-binary",
+        "kind": "bits",
+        "name": "sram2_re_post9",
+        "sample_offset_fs": 9000000,
+        "width": 1
+      }
+    ],
+    "gold_format": "fft-sram-port-observation-v1",
+    "gold_unknown_policy": "Verilog four-state trace of the reference core; x bits are not compared; output1, output3 and output4 are x when output0=0 (v1 valid rule); waddr/wdata are x unless we=1 and raddr is x unless re=1 in the same sample (rule chip-sram-request-enable-and-v1-valid-qualified-fields-v1)",
+    "hash_config_header": {
+      "BITREV": 0,
+      "COEFW": 18,
+      "DATAW": 16,
+      "HINT": 64,
+      "NPOINTS": 1024
+    },
+    "initial_events": [
+      {
+        "declared_values": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rst",
+            "0"
+          ],
+          [
+            "input0",
+            "0"
+          ],
+          [
+            "input1",
+            "0000000000000000"
+          ],
+          [
+            "input2",
+            "0000000000000000"
+          ],
+          [
+            "input3",
+            "0"
+          ]
+        ],
+        "evaluation": "no extra eval/delta barrier before first row assignments; testbench declarations then the replay process",
+        "op": "declaration_initial_state",
+        "time_fs": 0,
+        "uninitialized_inputs": [
+          [
+            "sram0_rdata",
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ],
+          [
+            "sram1_rdata",
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ],
+          [
+            "sram2_rdata",
+            "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          ]
+        ]
+      }
+    ],
+    "input_format": "fft-sram-rdata-response-cycles-v1",
+    "inputs": [
+      [
+        "clk",
+        1
+      ],
+      [
+        "rst",
+        1
+      ],
+      [
+        "input0",
+        1
+      ],
+      [
+        "input1",
+        16
+      ],
+      [
+        "input2",
+        16
+      ],
+      [
+        "input3",
+        1
+      ],
+      [
+        "sram0_rdata",
+        34
+      ],
+      [
+        "sram1_rdata",
+        36
+      ],
+      [
+        "sram2_rdata",
+        34
+      ]
+    ],
+    "native_header_policy": {
+      "fixed_values": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "header_not_drive_event": true,
+      "keys_in_canonical_order": [
+        "NPOINTS",
+        "BITREV",
+        "DATAW",
+        "COEFW",
+        "HINT"
+      ],
+      "required": true,
+      "strict_prevalidator": "codec.iter_native_rows; generic API intentionally skips # lines and needs this native header check"
+    },
+    "outputs": [
+      [
+        "output0",
+        1
+      ],
+      [
+        "output1",
+        1
+      ],
+      [
+        "output2",
+        1
+      ],
+      [
+        "output3",
+        16
+      ],
+      [
+        "output4",
+        16
+      ],
+      [
+        "sram0_raddr",
+        9
+      ],
+      [
+        "sram0_waddr",
+        9
+      ],
+      [
+        "sram0_wdata",
+        34
+      ],
+      [
+        "sram0_we",
+        1
+      ],
+      [
+        "sram0_re",
+        1
+      ],
+      [
+        "sram1_raddr",
+        8
+      ],
+      [
+        "sram1_waddr",
+        8
+      ],
+      [
+        "sram1_wdata",
+        36
+      ],
+      [
+        "sram1_we",
+        1
+      ],
+      [
+        "sram1_re",
+        1
+      ],
+      [
+        "sram2_raddr",
+        7
+      ],
+      [
+        "sram2_waddr",
+        7
+      ],
+      [
+        "sram2_wdata",
+        34
+      ],
+      [
+        "sram2_we",
+        1
+      ],
+      [
+        "sram2_re",
+        1
+      ]
+    ],
+    "parameters": {
+      "BITREV": 0,
+      "COEFW": 18,
+      "DATAW": 16,
+      "HINT": 64,
+      "NPOINTS": 1024
+    },
+    "physical_sample_events_per_cycle": 2,
+    "protocol_files": [
+      {
+        "path": "protocol/comparator.py",
+        "sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a"
+      },
+      {
+        "path": "protocol/cycle_replay.py",
+        "sha256": "fc74f4a0e147a7407ba973d4eb01b88110d8595b5efdcc9a59a4eb32f7ea5d1a"
+      },
+      {
+        "path": "protocol/gate_replay.sv",
+        "sha256": "13d1e602aad71b56231542e05a5d8f2ff165b15daddcd6a2b5983f6af3d76c88"
+      },
+      {
+        "path": "protocol/sram_dp.v",
+        "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+      },
+      {
+        "path": "protocol/tb_gen.v",
+        "sha256": "9651805f9304fd3368803e4ef57e43c24b52a289fb98c137c3807c7214777f9f"
+      }
+    ],
+    "reference_files": [
+      {
+        "path": "reference-source/chip.v",
+        "sha256": "a7471232b9d570c90c645ace52f4dd8f9ca2da2ba6ecdee332b24bf4032ec717"
+      },
+      {
+        "path": "reference-source/core.v",
+        "sha256": "71ab5fbc1d303b1c0bfa014930e5f759d79be153161b2cc8983988144f60c6e4"
+      },
+      {
+        "path": "reference-source/sram_dp.v",
+        "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+      }
+    ],
+    "row_actions": [
+      {
+        "assignments": [
+          [
+            "rst",
+            {
+              "column": "rst"
+            }
+          ],
+          [
+            "input0",
+            {
+              "column": "input0"
+            }
+          ],
+          [
+            "input1",
+            {
+              "column": "input1"
+            }
+          ],
+          [
+            "input2",
+            {
+              "column": "input2"
+            }
+          ],
+          [
+            "input3",
+            {
+              "column": "input3"
+            }
+          ]
+        ],
+        "offset_fs": 0,
+        "op": "drive",
+        "scheduling_group": "one $fscanf of the row; functional inputs updated in the replay process at row start"
+      },
+      {
+        "barrier": "process waits 4ns; DUT updates settle before t+4ns",
+        "offset_fs": 0,
+        "op": "evaluate"
+      },
+      {
+        "offset_fs": 4000000,
+        "op": "sample",
+        "outputs": [
+          [
+            "output2",
+            1
+          ],
+          [
+            "sram0_raddr",
+            9
+          ],
+          [
+            "sram0_waddr",
+            9
+          ],
+          [
+            "sram0_wdata",
+            34
+          ],
+          [
+            "sram0_we",
+            1
+          ],
+          [
+            "sram0_re",
+            1
+          ],
+          [
+            "sram1_raddr",
+            8
+          ],
+          [
+            "sram1_waddr",
+            8
+          ],
+          [
+            "sram1_wdata",
+            36
+          ],
+          [
+            "sram1_we",
+            1
+          ],
+          [
+            "sram1_re",
+            1
+          ],
+          [
+            "sram2_raddr",
+            7
+          ],
+          [
+            "sram2_waddr",
+            7
+          ],
+          [
+            "sram2_wdata",
+            34
+          ],
+          [
+            "sram2_we",
+            1
+          ],
+          [
+            "sram2_re",
+            1
+          ]
+        ],
+        "phase": "pre; gold columns 5..20; output2 then SRAM 0..2 raddr,waddr,wdata,we,re"
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "1"
+          ]
+        ],
+        "offset_fs": 5000000,
+        "op": "drive",
+        "scheduling_group": "clk=1 then timed wait 1ns"
+      },
+      {
+        "barrier": "DUT rising-edge closure before t+6ns; no sampling inserted",
+        "offset_fs": 5000000,
+        "op": "evaluate"
+      },
+      {
+        "assignments": [
+          [
+            "sram0_rdata",
+            {
+              "column": "sram0_rdata"
+            }
+          ],
+          [
+            "sram1_rdata",
+            {
+              "column": "sram1_rdata"
+            }
+          ],
+          [
+            "sram2_rdata",
+            {
+              "column": "sram2_rdata"
+            }
+          ]
+        ],
+        "offset_fs": 6000000,
+        "op": "drive",
+        "scheduling_group": "all three SRAM read-data vectors before timed wait 3ns"
+      },
+      {
+        "barrier": "DUT updates settle before t+9ns",
+        "offset_fs": 6000000,
+        "op": "evaluate"
+      },
+      {
+        "offset_fs": 9000000,
+        "op": "sample",
+        "outputs": [
+          [
+            "output0",
+            1
+          ],
+          [
+            "output1",
+            1
+          ],
+          [
+            "output2",
+            1
+          ],
+          [
+            "output3",
+            16
+          ],
+          [
+            "output4",
+            16
+          ],
+          [
+            "sram0_raddr",
+            9
+          ],
+          [
+            "sram0_waddr",
+            9
+          ],
+          [
+            "sram0_wdata",
+            34
+          ],
+          [
+            "sram0_we",
+            1
+          ],
+          [
+            "sram0_re",
+            1
+          ],
+          [
+            "sram1_raddr",
+            8
+          ],
+          [
+            "sram1_waddr",
+            8
+          ],
+          [
+            "sram1_wdata",
+            36
+          ],
+          [
+            "sram1_we",
+            1
+          ],
+          [
+            "sram1_re",
+            1
+          ],
+          [
+            "sram2_raddr",
+            7
+          ],
+          [
+            "sram2_waddr",
+            7
+          ],
+          [
+            "sram2_wdata",
+            34
+          ],
+          [
+            "sram2_we",
+            1
+          ],
+          [
+            "sram2_re",
+            1
+          ]
+        ],
+        "phase": "post; gold columns 0..4 and 21..35; outputs then SRAM 0..2 raddr,waddr,wdata,we,re"
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ]
+        ],
+        "offset_fs": 10000000,
+        "op": "drive",
+        "scheduling_group": "clk=0 and $fflush; no wait before the next row offset-0 input assignments"
+      }
+    ],
+    "row_join_policy": "previous row +10ns clk=0 precedes the next row +0ns input assignments at the identical absolute time; same running process, no intervening wait/evaluate",
+    "samples_per_cycle": 1,
+    "state_lifecycle": "fresh core model at time 0 for every complete open-loop case; replayed SRAM read-data columns are explicit inputs; no SRAM model in the scored DUT",
+    "task_kind": "vhdl_fft"
+  },
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "vhdl_fft"
+}

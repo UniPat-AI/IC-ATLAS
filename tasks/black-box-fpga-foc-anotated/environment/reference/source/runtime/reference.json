@@ -1,0 +1,93 @@
+{
+  "format": "official-netlist-reference-v2",
+  "logic_state_model": "four-state-native-functional-v1",
+  "model": "model",
+  "replay_model": "replay_model",
+  "compiled_model": "model.vvp",
+  "vvp_path": "/opt/ppa-cad/bin/vvp",
+  "files": {
+    "batch_replay.py": "b14d07da8d50e1e3b06c5db05352b08ba2aa56607e88cd47adf0b329bd093ebd",
+    "binary_reference_service.py": "a4e0f48bcc8b282813290686ab48b1108a025a2fecacc1a880179bf12a250ef8",
+    "interface.json": "0a31bd81b4ae845426c5e10614e906306a37110a2e273772ac49e4e6e45eb2f0",
+    "model": "c78ca25224802e653849b1f2023033b333d33aedd942f807709d52306d99c4ee",
+    "model.vvp": "2ccc6d8bf32dc0d806b88465d8cdb32ec6d50057153366fbba93128d9e167a86",
+    "oracle.v": "8329c263ab2a94c091be81702950ac789daa934dbd9161cf686b7ca2d5133c3c",
+    "pin_codec.py": "8b38a5f60f4241fd8a74694681e200a1144e1ba7e9440c1bcd0156bddc899579",
+    "pin_model.sv": "db822df41e47790fbe1957bf997c3b9fdc71ff2ee875c0cfb89b13c60542360b",
+    "pin_process.py": "ef8d88b36de49d44209891378737674bb2a4598bd5084d39e24772ab3ac9faff",
+    "pin_transport.py": "e90a8397ad61427cc521dc4cc35434c4b8714eb01bfe83d99cda43c43d96dd60",
+    "replay_model": "78826aad5a2474e9896f357898b8212369372705bec2bbe0889e123cf3c88839"
+  },
+  "native_runtime_files": [
+    {
+      "path": "/opt/ppa-cad/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/system.vpi",
+      "sha256": "fe83b84334b9aa0885fcf18e5211c7706deeb25b4e7af01cbf2634da881b87cb"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/v2005_math.vpi",
+      "sha256": "07d7a4bd4d1ecadea546ff66770f67413c06fe316410954b1b7d1325f287734a"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/v2009.vpi",
+      "sha256": "583e696e6c59583f0fc9b42ff3d218ac271842542388d988fe1f73045f0b525e"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/va_math.vpi",
+      "sha256": "98fe6a77e7f9be9c44be267af0ea1b9895be0c07d363269546c72d439cc102c0"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/vhdl_sys.vpi",
+      "sha256": "797dac47997ff022a0afcb946474b154d00fc787970d874013b84e7c22aa0d39"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/vhdl_textio.vpi",
+      "sha256": "ee63fa3b846f945469032f5254894956879bb98a5be69c245508bcd1aea07f3d"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/vpi_debug.vpi",
+      "sha256": "df96796b6675bb61c6a8ee34997286ee37f3dd14afed72c622fa487e5f54a208"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "sha256": "c20a2dc8917c755f02b94049356320fe1f62ac7d9f8994731f807d9df39302da"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4",
+      "sha256": "cc08c9f50a8009ffd6391e0116a100369b11ca9238fa52392c019e6645b122a1"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+      "sha256": "3a15d66867d83762c7f2f1e37359cb8f6c5743edb369c65285cb0b1c4f7498bf"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+      "sha256": "fce00b6f25f459cf4ae0b7fae4257909a1a8a86f9149e7c029a5d617baf1ccd0"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33",
+      "sha256": "1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11"
+    },
+    {
+      "path": "/usr/lib/x86_64-linux-gnu/libz.so.1.3",
+      "sha256": "f61677c7bdb7c2aa2a243ea781bfd16afcb361cede7b4ef76127a9d8eb9a5242"
+    }
+  ],
+  "mechanical": {
+    "time_unit": "fs",
+    "per_model_threads": 1,
+    "request_bytes": 16777216,
+    "cumulative_input_limit": null,
+    "operation_timeout_sec": null,
+    "same_DUT_archive_for_batch_and_stateful": true,
+    "batch_backend": "Icarus original official cells, physical input-event replay",
+    "stateful_backend": "same Icarus model process, explicit driven pins and time advances"
+  }
+}

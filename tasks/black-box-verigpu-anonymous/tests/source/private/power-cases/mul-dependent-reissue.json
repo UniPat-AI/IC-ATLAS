@@ -1,0 +1,17 @@
+{
+  "cycles": 2341,
+  "expected": "traces/mul-dependent-reissue.samples",
+  "expected_sha256": "d5a64462cd1333df7a8e08c688dce37617df5ee30285c974e189a5afc5c081b3",
+  "family": "integer",
+  "input": "traces/mul-dependent-reissue.cycles",
+  "input_sha256": "180bf822f6a08fd74bf86c788ad8ca62c71a0ef88f839dd6a76ec345053c7bd9",
+  "kind": "program",
+  "name": "mul-dependent-reissue",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 4682,
+  "semantic_result_count": 1,
+  "source_case_gold_sha256": "1c8441ffb41786173a266fbf87be9643300de140e73924317eca7aee3ae9e880",
+  "source_case_input_sha256": "1c6ed67c80bd90307f0c1aa1374648e4b667ab6edbd74fdb2b15a69612e735db"
+}

@@ -1,0 +1,70 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "/ctx/model/batch.vvp",
+    "/ctx/model/functional.v",
+    "/ctx/model/cells.v",
+    "/ctx/model/sram_dp.v",
+    "/ctx/model/chip.v",
+    "/ctx/model/observed_chip.v",
+    "/ctx/model/batch.sv"
+   ],
+   "cwd": "/",
+   "output": "/ctx/model/batch.vvp",
+   "inputs": {
+    "/ctx/model/functional.v": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+    "/ctx/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/ctx/model/sram_dp.v": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf",
+    "/ctx/model/chip.v": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65",
+    "/ctx/model/observed_chip.v": "5ce8594670945d215d42cbf2bd8650afdaeb990a9de8a64162f3261596d5bf53",
+    "/ctx/model/batch.sv": "89c08262fe135ac49e9f92b7da11af7c7c6b83951f386b19da872053e179de36"
+   },
+   "label_base": {
+    "heap": "555560b2ac20",
+    "mmap": "7f914e2af018"
+   },
+   "sha256": "2bac8998e72e7761ac9d23ad23434bd02f7d17862dae14854e98bc7e5bac2d18"
+  },
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "oracle_tb",
+    "-o",
+    "/ctx/model/event.vvp",
+    "/ctx/model/functional.v",
+    "/ctx/model/cells.v",
+    "/ctx/model/sram_dp.v",
+    "/ctx/model/chip.v",
+    "/ctx/model/observed_chip.v",
+    "/ctx/model/event.sv"
+   ],
+   "cwd": "/",
+   "output": "/ctx/model/event.vvp",
+   "inputs": {
+    "/ctx/model/functional.v": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+    "/ctx/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/ctx/model/sram_dp.v": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf",
+    "/ctx/model/chip.v": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65",
+    "/ctx/model/observed_chip.v": "5ce8594670945d215d42cbf2bd8650afdaeb990a9de8a64162f3261596d5bf53",
+    "/ctx/model/event.sv": "bd2d200ccf2441c84e071aebee12c4a44e7eb5b0ffa3932d0ec5600203c95635"
+   },
+   "label_base": {
+    "heap": "555584d0cc20",
+    "mmap": "7fb4adbde018"
+   },
+   "sha256": "1e51d7c5242f4a15c85731911d2615e91656f3a7fa795fa8877c2d546f24829f"
+  }
+ ]
+}

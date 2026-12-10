@@ -1,0 +1,17 @@
+{
+  "cycles": 2344,
+  "expected": "traces/memory-highest-word.samples",
+  "expected_sha256": "8c6915ef183332a775f276abe8619fd40fe15b0bcfc7fe99bcca5cd91b292a45",
+  "family": "memory",
+  "input": "traces/memory-highest-word.cycles",
+  "input_sha256": "5485f93146d7f441653bb71b3a4034cbc95d7a124e052402b5d734c5af8a2b94",
+  "kind": "program",
+  "name": "memory-highest-word",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 4688,
+  "semantic_result_count": 1,
+  "source_case_gold_sha256": "4a5f2ac951884151c4f349c19d7426175672af155628e972a576f6ca67144652",
+  "source_case_input_sha256": "1b598adaf64fac3062ff701a9f987d834c83e6b574e4614804d218308f9ec9bc"
+}

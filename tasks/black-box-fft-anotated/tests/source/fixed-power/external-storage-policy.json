@@ -1,0 +1,41 @@
+{
+  "address_widths": [
+    9,
+    8,
+    7
+  ],
+  "data_widths": [
+    34,
+    36,
+    34
+  ],
+  "format": "fft-native-sram-rdata-initial-state-policy-v1",
+  "native_response_fields": [
+    5,
+    6,
+    7
+  ],
+  "out_of_range_rule": "addresses >= words read x and ignore writes",
+  "pin_provenance": "Complete unchanged F capture. At each rising edge (row +5 ns) SRAM k reads word raddr when re=1 (old contents) and then writes wdata to waddr when we=1, using the requests sampled at row +4 ns; rdata is replayed at row +6 ns and holds when re is not 1.",
+  "rdata_holds_unless_re_is_1": true,
+  "read_before_write_same_edge": true,
+  "read_response_offsets_ns": [
+    6
+  ],
+  "replacement_scope": "Only x bits of replayed rdata that come from never-written words at known in-range addresses, or from the SRAM output register before its first read. Unknown read addresses and data from actual unknown writes remain x. Known bits and every other field/time remain unchanged.",
+  "request_pin_fields": "F trace pre-edge (4 ns) group of SRAM k: fields 6+5k..10+5k = raddr, waddr, wdata, we, re",
+  "request_sample_offset_ns": 4,
+  "reset_clears_arrays": false,
+  "rising_edge_offset_ns": 5,
+  "source_memory_model": {
+    "author_path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/fft/sram_dp.v",
+    "parameters": "WORDS 512/256/128, ABITS 9/8/7, WIDTH 34/36/34, INIT_ZERO 0",
+    "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
+  },
+  "words": [
+    512,
+    256,
+    128
+  ],
+  "write_requires_we_exactly_1": true
+}

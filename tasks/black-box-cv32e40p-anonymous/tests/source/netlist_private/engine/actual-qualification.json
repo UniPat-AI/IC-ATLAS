@@ -1,0 +1,35 @@
+{
+  "READY": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/ppa-integration-20261102/engine/netlist-intake-fixtures/revisions/20261103-r6-source-census/READY.json",
+    "sha256": "bf986ed1bdb76f45eaeacbb0100d6a4e50304ba4c52a49636c97d796581f6107"
+  },
+  "RID": "20261103T114926-1b5d7dd4",
+  "actual": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/ppa-integration-20261102/engine/netlist-intake-fixtures/revisions/20261103-r6-source-census/actual/result.json",
+    "sha256": "b0ea595c7f33b1e69e08a475d63605b302849552a7a26e98cde5ef5b7312c4be"
+  },
+  "cleanup": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/agent-testcase-expansion-20261101/dispatch/lane/20261103T114926-1b5d7dd4.cohort-cleanup.json",
+    "sha256": "dfb84da846c3402d971ed678371bb4b1d4942081857f5fec45c880c32302a7b2"
+  },
+  "failed_prior_RID": "20261103T114632-4b337ffe",
+  "failed_prior_reason": "The unbased fill literal range deliberately exposed an incorrect integer-query conversion. Its source, failed actual outputs and cleanup remain preserved. New helper uses original native range context.",
+  "fixture": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/ppa-integration-20261102/engine/netlist-intake-fixtures/revisions/20261103-r6-source-census/fixture.py",
+    "sha256": "c3cb325f3f791b6801603b93ffcfc8be1719f565b9700f9e3fc0f61e5dbde38b"
+  },
+  "format": "chip-fixedlib-source-census-reader-qualified-v1",
+  "lane": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/agent-testcase-expansion-20261101/dispatch/lane/20261103T114926-1b5d7dd4.json",
+    "sha256": "4c64d04519e8c6f662f82f2715d73c9a24f61d10bef0bb9f56175a45706c93cd"
+  },
+  "prior_dag_release": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/ppa-integration-20261102/netlist-submission/releases/20261103-engine-r3-dag/release.json",
+    "sha256": "9010fa0620776374587fb6affe189cbb4b175b98f4b5bcac4d9b43017a310f4f"
+  },
+  "registration": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/agent-testcase-expansion-20261101/dispatch/stage-delivery/netlist-source-census-reader-r6-tiny-registered.json",
+    "sha256": "c46a29d0be142a1cedb0be0ae14efe2cb3bcc3524ced6f51d33dd8844461104c"
+  },
+  "scope": "Source reader and independent CST census finite tiny only, plus real677-cell oracle fourview byteparity. No task F/P or stock completion asserted. Forward deployment only."
+}

@@ -1,0 +1,17 @@
+{
+  "cycles": 2341,
+  "expected": "traces/float-add-mul-dependency.samples",
+  "expected_sha256": "5488a8fc5c59434512f985e6cf9513afb956befe227eb563506d044c84c0a67e",
+  "family": "floating",
+  "input": "traces/float-add-mul-dependency.cycles",
+  "input_sha256": "f6799b05260f36c7e0113e8da5a7648acc3ba943546507297c7459d278358961",
+  "kind": "program",
+  "name": "float-add-mul-dependency",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 4682,
+  "semantic_result_count": 1,
+  "source_case_gold_sha256": "984821738d22753ceec53a11811d51ea55a9ac4b92db419f5123894954c74440",
+  "source_case_input_sha256": "11666f18e38a4d078260c6fecfc9bbd519c168ad6a3781ececd31a44c448def9"
+}

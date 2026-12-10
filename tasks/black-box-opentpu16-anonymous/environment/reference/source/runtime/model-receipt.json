@@ -1,0 +1,49 @@
+{
+  "argv": [
+    [
+      "/opt/ppa-cad/bin/iverilog",
+      "-B",
+      "/opt/ppa-cad/lib/ivl",
+      "-g2012",
+      "-gno-specify",
+      "-DTETRAMAX",
+      "-s",
+      "pin_replay",
+      "-o",
+      "<out>/model.vvp",
+      "/opt/chip/private/probe/chip_replay.v",
+      "/opt/oracle/chip_model.v",
+      "/opt/oracle/NangateOpenCellLibrary.v"
+    ],
+    [
+      "/opt/ppa-cad/bin/iverilog",
+      "-B",
+      "/opt/ppa-cad/lib/ivl",
+      "-g2012",
+      "-gno-specify",
+      "-DTETRAMAX",
+      "-s",
+      "pin_session",
+      "-o",
+      "<out>/session.vvp",
+      "/opt/chip/private/probe/chip_session.v",
+      "/opt/oracle/chip_model.v",
+      "/opt/oracle/NangateOpenCellLibrary.v"
+    ]
+  ],
+  "format": "chip-v2-probe-model-compile-receipt-v1",
+  "inputs": {
+    "/opt/chip/private/probe/chip_replay.v": "9ef0ee0f40f439bdb2866245229c5647aac3e3cbf60e00ef03a4fd3208b16011",
+    "/opt/chip/private/probe/chip_session.v": "e0cb381c30d1bffa15371b407217ed438a8975e770ceba709a81683c3ea02698",
+    "/opt/oracle/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/oracle/chip_model.v": "7054250c500db309a3b6c99fe717047c9aaf57fb2d7db651cbc5ae04ffc7f646",
+    "/opt/ppa-cad/bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  },
+  "nangate_model_compiled_in": true,
+  "note": "compiled once in a container with the reference image tool tree (/opt/ppa-cad from native-four-tools); the image copies these exact bytes",
+  "outputs": {
+    "model.vvp": "2c7d8bc77db721221d3835c32bbdeb2802bcca9fde3458b372a9cd9b7b4a0e62",
+    "session.vvp": "46e1cf5a9339c45ccf8b3352eb94ade6d544d9494296c52adcda604c2aa65c44"
+  },
+  "tetramax_defined": true
+}

@@ -1,0 +1,18 @@
+{
+  "format": "chip-power-startup-policy-draft-v1",
+  "excluded_tasks": [
+    "hw"
+  ],
+  "change_scope": "P-only startup before the existing replayed input sequence; preserve F/probe/core/library/functional inputs/gold/A/D and window activity",
+  "rules": [
+    "In the P-specific testbench, establish primary clock driver registers at their already-defined initial binary level using declaration initialization, before procedural stimulus. Do not infer polarity from names and do not default every clock to zero if the old driver specifies otherwise.",
+    "Promote existing deterministic initial values of external input driver registers to declaration initialization in the P-specific copy, retaining every original procedural assignment and timestamp.",
+    "For designated external-storage read responses already subject to the P-only X-to-zero rule, establish zero from time zero before the first scheduled response; later explicit binary and Z values and all original event times remain unchanged.",
+    "No internal force/deposit, no event suppression, no added clock cycles, no new reset, no global two-state simulation, no runtime replacement of internal X. Derived clocks and transparent latches retain vendor semantics.",
+    "Use the existing quiescent interval before the first scheduled edge to settle. Never silently delay, discard or reorder a real time-zero or later stimulus event. If a task has no valid interval and requires a phase shift, report a separate proposal before implementation.",
+    "Functional compile must remain byte-identical. Derive P testbench deterministically from the original plus explicit per-task driver inventory, independently regenerate it in verification, and bind source/transform/policy hashes into the power context.",
+    "A driver that already meets these conditions can retain exact prior P evidence. Any changed P semantics requires real new oracle P, symmetric candidate measurement, new context and baseline, and stock controls. Old numerical references must not be relabeled.",
+    "Public text describes deterministic P-only external initialization without revealing hidden reset sequences or internal signals. Do not claim this guarantees binary internal activity for every candidate."
+  ],
+  "approval_state": "ROOT chosen implementation scope; per-task owners must validate exact driver behavior and report exceptions"
+}

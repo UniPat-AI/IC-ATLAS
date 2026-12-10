@@ -1,0 +1,92 @@
+{
+  "compilation_steps": [
+    {
+      "argv": [
+        "/opt/ppa-cad/bin/iverilog",
+        "-g2012",
+        "-gno-specify",
+        "-DTETRAMAX",
+        "-s",
+        "cp_netlist_events",
+        "-o",
+        "/logs/verifier/full-primary/compile/submitted.vvp",
+        "/logs/verifier/full-primary/intake/functional.v",
+        "/opt/circuit_verifier/official_cells/cells.v",
+        "/logs/verifier/full-primary/compile/event-tb.sv"
+      ],
+      "compiler_uid": 1002,
+      "cwd": "/logs/verifier/full-primary/compile",
+      "inputs": [
+        {
+          "argv_path": "/logs/verifier/full-primary/intake/functional.v",
+          "path": "/logs/verifier/full-primary/intake/functional.v",
+          "sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b"
+        },
+        {
+          "argv_path": "/opt/circuit_verifier/official_cells/cells.v",
+          "path": "/opt/circuit_verifier/official_cells/cells.v",
+          "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+        },
+        {
+          "argv_path": "/logs/verifier/full-primary/compile/event-tb.sv",
+          "path": "/logs/verifier/full-primary/compile/event-tb.sv",
+          "sha256": "3b8543c3e06418fa9d1a9d508bb1eb2b6c032abe3ee5b443af9eb4ca9f4398a5"
+        }
+      ],
+      "ordinal": 0,
+      "outputs": [],
+      "runtime_dependencies": [
+        {
+          "path": "/opt/circuit_private/transport/named_settle.vpi",
+          "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+        }
+      ],
+      "tools": [
+        {
+          "path": "/opt/ppa-cad/bin/iverilog",
+          "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+        },
+        {
+          "path": "/opt/ppa-cad/bin/vvp",
+          "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+        }
+      ]
+    }
+  ],
+  "compiled_model": {
+    "argv_path": "/logs/verifier/full-primary/compile/submitted.vvp",
+    "path": "/logs/verifier/full-primary/compile/submitted.vvp",
+    "sha256": "73e976bf7c25bcd0ff0ccd5d1d1c0262c1402d7cc1a0cce611b46fe5ee377066"
+  },
+  "compiler_receipt": {
+    "path": "/logs/verifier/full-primary/compile/functional-compile-receipt.json",
+    "sha256": "88acabcf3babe8985c34a8cc013d4d6f0797d777fbda4c7fbb6c12cf03acc486"
+  },
+  "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "format": "chip-submitted-netlist-functional-binding-v1",
+  "functional_simulation": {
+    "path": "/logs/verifier/full-primary/intake/functional.v",
+    "sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b"
+  },
+  "hardware_graph": {
+    "format": "json",
+    "path": "/logs/verifier/full-primary/intake/hardware.json",
+    "sha256": "9491ef01eef7f0b85e50b8c8ff1e9ff06dd195e07b7825d2ac4ea75d7bad59f7"
+  },
+  "initial_state": {
+    "path": "/logs/verifier/full-primary/intake/initial-state.json",
+    "sha256": "18f685045a774490d6876a7af06cf1f8803880141e7fd83ac41fb46e6ec1d6c2"
+  },
+  "intake_receipt": {
+    "path": "/logs/verifier/full-primary/intake-result.json",
+    "sha256": "9fc74415f56f341210634321949dfc794b304d00e23c529b5e38b9e6cb2ca90f"
+  },
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "mapping_executed": false,
+  "physical_netlist": {
+    "path": "/logs/verifier/full-primary/intake/physical.v",
+    "sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b"
+  },
+  "scope": "Trusted structural intake and actual model compilation; functional case verdicts are separate.",
+  "submitted_netlist_sha256": "4257587b02cf1c4aabf158675426d4af7eac0ccfd313290eccf003bb61039403"
+}

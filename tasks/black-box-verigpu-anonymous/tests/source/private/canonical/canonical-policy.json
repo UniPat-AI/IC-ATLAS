@@ -1,0 +1,10 @@
+{
+  "format": "chip-ram-boundary-canonical-policy-v1",
+  "domain": "chip-ram-boundary-ordered-events-sha256-v1",
+  "time_unit": "fs",
+  "value_encoding": "exact-width-msb-first-lowercase-01xz",
+  "events": "preserve absolute time, order, duplicate drives, assignment grouping, samples, explicit evaluation barriers and EOF; never sort or coalesce",
+  "configuration": "SHA256 of exact trusted descriptor context; no case name, filename, compressed bytes, gold or result salt",
+  "transport": "plain/gzip content decoded as complete rows by trusted explicit schema; columns may be decimal, hexadecimal or exact-width four-state binary",
+  "unknowns": "x and z remain distinct and are never filled; only formats that admit them accept them"
+}

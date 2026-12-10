@@ -1,0 +1,2166 @@
+{
+  "authoring_seal_sha256": "e915bf938c5e12e99593e40bc38889d0c7c10c7ca8db8f8a0af2052627d895db",
+  "canonical_configuration": {
+    "path": "private_power/configuration-default.private.json",
+    "sha256": "ede7367d7136fff1082b10d19b44d89d1135c6afd1e9c8fc278f641b6de29ce1"
+  },
+  "canonical_context_sha256": "2d24816c411fb6c631b7a5d0f12dddd5ef27b9a07c1510dc535a0cf171abefc8",
+  "case_ids": [
+    "constant_00",
+    "constant_01",
+    "constant_02",
+    "constant_03",
+    "constant_04",
+    "constant_05",
+    "constant_06",
+    "constant_07",
+    "gradient_00",
+    "gradient_01",
+    "gradient_02",
+    "gradient_03",
+    "gradient_04",
+    "gradient_05",
+    "gradient_06",
+    "gradient_07",
+    "gradient_08",
+    "gradient_09",
+    "checker_00",
+    "checker_01",
+    "checker_02",
+    "checker_03",
+    "checker_04",
+    "checker_05",
+    "checker_06",
+    "checker_07",
+    "noise_00",
+    "noise_01",
+    "noise_02",
+    "noise_03",
+    "noise_04",
+    "noise_05",
+    "noise_06",
+    "noise_07",
+    "noise_08",
+    "noise_09",
+    "noise_10",
+    "noise_11",
+    "edges_00",
+    "edges_01",
+    "edges_02",
+    "edges_03",
+    "edges_04",
+    "edges_05",
+    "edges_06",
+    "edges_07",
+    "dimensions_00",
+    "dimensions_01",
+    "dimensions_02",
+    "dimensions_03",
+    "dimensions_04",
+    "dimensions_05",
+    "dimensions_06",
+    "dimensions_07",
+    "dimensions_08",
+    "dimensions_09",
+    "dimensions_10",
+    "dimensions_11",
+    "runs_00",
+    "runs_01",
+    "runs_02",
+    "runs_03",
+    "runs_04",
+    "runs_05",
+    "runs_06",
+    "runs_07",
+    "long_line_00",
+    "long_line_01",
+    "long_line_02",
+    "long_line_03",
+    "long_line_04",
+    "long_line_05",
+    "long_line_06",
+    "long_line_07",
+    "multiframe_00",
+    "multiframe_01",
+    "multiframe_02",
+    "multiframe_03",
+    "multiframe_04",
+    "multiframe_05",
+    "multiframe_06",
+    "multiframe_07",
+    "multiframe_08",
+    "multiframe_09",
+    "stall_00",
+    "stall_01",
+    "stall_02",
+    "stall_03",
+    "stall_04",
+    "stall_05",
+    "stall_06",
+    "stall_07",
+    "stall_08",
+    "stall_09",
+    "reset_midframe_00",
+    "reset_midframe_01",
+    "reset_midframe_02",
+    "reset_midframe_03",
+    "reset_midframe_04",
+    "reset_midframe_05",
+    "reset_midframe_06",
+    "reset_midframe_07",
+    "sof_timing_00",
+    "sof_timing_01",
+    "sof_timing_02",
+    "sof_timing_03",
+    "sof_timing_04",
+    "sof_timing_05",
+    "sample_image_00",
+    "sample_image_01",
+    "sample_image_02",
+    "sample_image_03",
+    "sample_image_04",
+    "sample_image_05",
+    "sample_image_06",
+    "sample_image_07",
+    "sample_image_08",
+    "wide_line_00",
+    "wide_line_01",
+    "wide_line_02",
+    "wide_line_03",
+    "wide_line_04",
+    "wide_line_05",
+    "tall_image_00",
+    "tall_image_01",
+    "tall_image_02",
+    "tall_image_03",
+    "tall_image_04",
+    "tall_image_05",
+    "reset_tail_00",
+    "reset_tail_01",
+    "reset_tail_02",
+    "reset_tail_03",
+    "run_index_00",
+    "run_index_01",
+    "buffer_stress_noise_07_hx2",
+    "buffer_stress_noise_05_hx3",
+    "buffer_stress_noise_09_hx2",
+    "buffer_stress_tall_image_04_hx3",
+    "buffer_stress_noise_11_hx2",
+    "buffer_stress_noise_03_hx2",
+    "buffer_stress_tall_image_05_hx3",
+    "buffer_stress_noise_03_hx1",
+    "buffer_stress_gradient_06_hx3",
+    "buffer_stress_tall_image_02_hx2",
+    "buffer_stress_tall_image_02_hx1",
+    "buffer_stress_noise_09_hx3",
+    "buffer_stress_gradient_03_hx2",
+    "buffer_stress_tall_image_00_hx3",
+    "ram-read-x-all-five-cycles"
+  ],
+  "case_index": {
+    "path": "hidden/cases.json",
+    "sha256": "c59fba245d0df96a64387b316b35a777db54fa81bcfa8ad291fdc26bc645b324"
+  },
+  "cases": [
+    {
+      "case_id": "constant_00",
+      "gold": {
+        "path": "hidden/traces/constant_00.samples",
+        "sha256": "87b1e044471ed1bbe90ef9e49b4af4f678dd7ffc29f236b86c86176a293cf97f"
+      },
+      "input": {
+        "path": "hidden/traces/constant_00.stim",
+        "sha256": "7b73db463dc03d11fade283f5f18084a420475e796cae803e05f8e0c7925e45b"
+      },
+      "known_bits": 39851,
+      "samples": 457
+    },
+    {
+      "case_id": "constant_01",
+      "gold": {
+        "path": "hidden/traces/constant_01.samples",
+        "sha256": "921585b8b9e6619a3407da19b0dcf5ed0dc5a6a366f328bbf2aaaa9e8e9cc715"
+      },
+      "input": {
+        "path": "hidden/traces/constant_01.stim",
+        "sha256": "e0309fe883c713cf548c57c5c2c0ff78d152212b9b9105a57d2e277129f1a112"
+      },
+      "known_bits": 41574,
+      "samples": 472
+    },
+    {
+      "case_id": "constant_02",
+      "gold": {
+        "path": "hidden/traces/constant_02.samples",
+        "sha256": "5cdd8ed83055a89ae256eb9a0c5106d930207ec62d5563db60de6b824c1ea5ee"
+      },
+      "input": {
+        "path": "hidden/traces/constant_02.stim",
+        "sha256": "d37db4dff042a73a56a336129ee1de6d5b4625cd230aaa1eec7fa449f9b1702f"
+      },
+      "known_bits": 45920,
+      "samples": 516
+    },
+    {
+      "case_id": "constant_03",
+      "gold": {
+        "path": "hidden/traces/constant_03.samples",
+        "sha256": "8f8d245c61161071e4010355f1e70f3270706f90fba70a08aa41bacf3a6ae04c"
+      },
+      "input": {
+        "path": "hidden/traces/constant_03.stim",
+        "sha256": "55b892f7f9722e32e72e651588dd0881f7f924c16c550c3aae9e1c749aee9ec8"
+      },
+      "known_bits": 53889,
+      "samples": 596
+    },
+    {
+      "case_id": "constant_04",
+      "gold": {
+        "path": "hidden/traces/constant_04.samples",
+        "sha256": "f1f0ec5c75d4d544582993f927051339da6fc456b508560ae6ba052675bec338"
+      },
+      "input": {
+        "path": "hidden/traces/constant_04.stim",
+        "sha256": "538a95b79eba147296669a09c3a5429ba0dae86ee7841e2c61b48075ddfd9ef5"
+      },
+      "known_bits": 56615,
+      "samples": 617
+    },
+    {
+      "case_id": "constant_05",
+      "gold": {
+        "path": "hidden/traces/constant_05.samples",
+        "sha256": "01af10cdad94742e9ae478e1cab053ed9469920fb85a12144a6bcb53a2c16d28"
+      },
+      "input": {
+        "path": "hidden/traces/constant_05.stim",
+        "sha256": "e5d190da934cf9a14452bd4b765def1b5777113e8cdca61aa05a8ed50db06f63"
+      },
+      "known_bits": 60578,
+      "samples": 644
+    },
+    {
+      "case_id": "constant_06",
+      "gold": {
+        "path": "hidden/traces/constant_06.samples",
+        "sha256": "dcb5f648829643a13a5bf004f31905c1c5571bc8d05f191de146133018bdc06c"
+      },
+      "input": {
+        "path": "hidden/traces/constant_06.stim",
+        "sha256": "01b2b0d867622d7a42f818d0ec10cc116c7b7c971f741e8fd3820408cbc56cf4"
+      },
+      "known_bits": 47776,
+      "samples": 536
+    },
+    {
+      "case_id": "constant_07",
+      "gold": {
+        "path": "hidden/traces/constant_07.samples",
+        "sha256": "b1d6b9986a757f08d3631571cbce1be917fa8f075b5dd5f4318f40dc0742539e"
+      },
+      "input": {
+        "path": "hidden/traces/constant_07.stim",
+        "sha256": "016baccaaaee54f79d0b96a7ac87f5d78222272c38e206bfa2fdb13897d19310"
+      },
+      "known_bits": 193299,
+      "samples": 2052
+    },
+    {
+      "case_id": "gradient_00",
+      "gold": {
+        "path": "hidden/traces/gradient_00.samples",
+        "sha256": "ed144269b9cc5d877cf36d23f137f374a9bda603f3d83ae475b6d233f5cf3259"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_00.stim",
+        "sha256": "d08345722edab22836afbd125293fc9e2a12302bf3804a2b4dd5d2e412ef9504"
+      },
+      "known_bits": 57311,
+      "samples": 580
+    },
+    {
+      "case_id": "gradient_01",
+      "gold": {
+        "path": "hidden/traces/gradient_01.samples",
+        "sha256": "15869a92f22ecf19f0184afbcea56743e823f30724cdba91acf6bb4615be4b82"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_01.stim",
+        "sha256": "31c0aaa38ba10aaa039a6407dfc711beb4f313dec0fdffbaa8a6ba280d87cb4d"
+      },
+      "known_bits": 57338,
+      "samples": 580
+    },
+    {
+      "case_id": "gradient_02",
+      "gold": {
+        "path": "hidden/traces/gradient_02.samples",
+        "sha256": "4e640cc7bd0552c1958db52cb0f34c0ac7ea71541a6cf82daaf46d09cb75349c"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_02.stim",
+        "sha256": "de488ca021f2835e704e45f03fa9e591329874802d1d7d8e2dc732c7e7203edb"
+      },
+      "known_bits": 79755,
+      "samples": 740
+    },
+    {
+      "case_id": "gradient_03",
+      "gold": {
+        "path": "hidden/traces/gradient_03.samples",
+        "sha256": "75dda38c9e267a9291ba50e96b0d82ae2beacfeaac370a09b3ebb6ce8ac28124"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_03.stim",
+        "sha256": "1f41da94997abe16bd1b31d8f9c591a079dde317d4abb7d3681ac2d242bf8174"
+      },
+      "known_bits": 66336,
+      "samples": 644
+    },
+    {
+      "case_id": "gradient_04",
+      "gold": {
+        "path": "hidden/traces/gradient_04.samples",
+        "sha256": "5854ce978b7dde44526727efd5fe9aac8feb8e1c28e33c27967fd35b8be3df21"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_04.stim",
+        "sha256": "1728a4836d78e79dcbfbce63ee2de8f027d6f49d5772bb80ebaa35f6fbb50a09"
+      },
+      "known_bits": 50761,
+      "samples": 533
+    },
+    {
+      "case_id": "gradient_05",
+      "gold": {
+        "path": "hidden/traces/gradient_05.samples",
+        "sha256": "ec85bc16dbf7f3604d254c3509c772b7fa35bc438ef992a40b96df1b9252314b"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_05.stim",
+        "sha256": "030183d62afcc838e44321fae2892c6217e0c97941d2035274e993edb55ee27c"
+      },
+      "known_bits": 66421,
+      "samples": 644
+    },
+    {
+      "case_id": "gradient_06",
+      "gold": {
+        "path": "hidden/traces/gradient_06.samples",
+        "sha256": "2182565367f6c1dc9f92ef979ed1616766c00f83a84d548fbaf2bce18912fcd5"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_06.stim",
+        "sha256": "5bccc8eb1e16e1aad9c0d2eccd17c88c6684e4ff048be15bb4b49470732629c6"
+      },
+      "known_bits": 72565,
+      "samples": 692
+    },
+    {
+      "case_id": "gradient_07",
+      "gold": {
+        "path": "hidden/traces/gradient_07.samples",
+        "sha256": "22cc3152ef179e9e1a80f0bc1fa49792d4c0a53e8ef36a8e1c0dc933e9d8f231"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_07.stim",
+        "sha256": "7b70608535dbcabe525a6a92a0dfc5152a8f573eba783aa1fb2752b82def66bc"
+      },
+      "known_bits": 67584,
+      "samples": 652
+    },
+    {
+      "case_id": "gradient_08",
+      "gold": {
+        "path": "hidden/traces/gradient_08.samples",
+        "sha256": "f8a84df37c5173c7e101f7c4eb663f5fe4a9ae80888c80266874037c85e92365"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_08.stim",
+        "sha256": "f82e4b8d0f7f85e7a228a112c7377903d5e62a2113a5035a75c54d3bbfd9dd20"
+      },
+      "known_bits": 57362,
+      "samples": 580
+    },
+    {
+      "case_id": "gradient_09",
+      "gold": {
+        "path": "hidden/traces/gradient_09.samples",
+        "sha256": "cd6fdac0f24beaed5afb86d8154f0d9f35be141b619c56b4e53986ae6d8e97d9"
+      },
+      "input": {
+        "path": "hidden/traces/gradient_09.stim",
+        "sha256": "b0e715e7f6fd5215953bca6f6d9ffbfb9a9cc8b1adeb65630d92bad09fc12abe"
+      },
+      "known_bits": 102521,
+      "samples": 902
+    },
+    {
+      "case_id": "checker_00",
+      "gold": {
+        "path": "hidden/traces/checker_00.samples",
+        "sha256": "305811c7c5a114dc1f94f1ac9c41d2b3c6e19819cfcc3ed13b74ff4b13f1db61"
+      },
+      "input": {
+        "path": "hidden/traces/checker_00.stim",
+        "sha256": "189ecefd49d5f30954ff1a6347f30f0cebcb029a38de3f5626968c3adf104b51"
+      },
+      "known_bits": 75375,
+      "samples": 708
+    },
+    {
+      "case_id": "checker_01",
+      "gold": {
+        "path": "hidden/traces/checker_01.samples",
+        "sha256": "b1bf7cc8973cc5f6d003ae6fbe9da243cba7077cb712f00db0e4c7fd037084be"
+      },
+      "input": {
+        "path": "hidden/traces/checker_01.stim",
+        "sha256": "619a9ad11c6f69c4a828f99c9bcb17f7993f542d509677c4d5c71298e3196453"
+      },
+      "known_bits": 74742,
+      "samples": 708
+    },
+    {
+      "case_id": "checker_02",
+      "gold": {
+        "path": "hidden/traces/checker_02.samples",
+        "sha256": "aa2fafdf6fa7a01294aa7734b29dfa588351c9e4fe68944b2803acc18ba3d1f8"
+      },
+      "input": {
+        "path": "hidden/traces/checker_02.stim",
+        "sha256": "0d81477bd3ee03335aaca04925e5882e9b485b7e14bff73c48fdcd41411f30d3"
+      },
+      "known_bits": 62975,
+      "samples": 652
+    },
+    {
+      "case_id": "checker_03",
+      "gold": {
+        "path": "hidden/traces/checker_03.samples",
+        "sha256": "1d459f0dd503ec28974d9b6310d82bca81f9e2134c2ee98b3b29ab19f983d0b6"
+      },
+      "input": {
+        "path": "hidden/traces/checker_03.stim",
+        "sha256": "f6965dc687cdd44bdfd573513777988ad809205b452c31b42fe39dc98206f449"
+      },
+      "known_bits": 50788,
+      "samples": 533
+    },
+    {
+      "case_id": "checker_04",
+      "gold": {
+        "path": "hidden/traces/checker_04.samples",
+        "sha256": "7bfe364e220ce1772e7daf7dd463140c56954755908f2e4c64419f230a3d505a"
+      },
+      "input": {
+        "path": "hidden/traces/checker_04.stim",
+        "sha256": "64d370ef048c79cd64923cac182661bb81e9bd20008a8955bfcfa7a65fe8ccff"
+      },
+      "known_bits": 70564,
+      "samples": 708
+    },
+    {
+      "case_id": "checker_05",
+      "gold": {
+        "path": "hidden/traces/checker_05.samples",
+        "sha256": "69d27bb5e586b4aeba7568999685c2a9b955f1de5b8705d471f509db985606c9"
+      },
+      "input": {
+        "path": "hidden/traces/checker_05.stim",
+        "sha256": "5e33398a440feb1c39733760fca6895cde57a4957cdd29c7143ad137addf5680"
+      },
+      "known_bits": 52246,
+      "samples": 543
+    },
+    {
+      "case_id": "checker_06",
+      "gold": {
+        "path": "hidden/traces/checker_06.samples",
+        "sha256": "2bd5e5dc19ab5ab10d11fbc6cf8bb245673e9d44328f272fd5d2c9c61301f449"
+      },
+      "input": {
+        "path": "hidden/traces/checker_06.stim",
+        "sha256": "a8d42a64b0383060d572746bb918920fabdfb0afe2449fc123c74ae4097233ed"
+      },
+      "known_bits": 100009,
+      "samples": 1028
+    },
+    {
+      "case_id": "checker_07",
+      "gold": {
+        "path": "hidden/traces/checker_07.samples",
+        "sha256": "7084523c8c1bb8bd79c0b5d800fc5498d495ae34ae9540a2311c7f7bf534606e"
+      },
+      "input": {
+        "path": "hidden/traces/checker_07.stim",
+        "sha256": "5f870552d3c36fc6a2a9dd30cd992bad6005c56b3eff45ed10d797ff456a282c"
+      },
+      "known_bits": 44573,
+      "samples": 502
+    },
+    {
+      "case_id": "noise_00",
+      "gold": {
+        "path": "hidden/traces/noise_00.samples",
+        "sha256": "21da9cc13228d280cf62880ff6a9a2cd9af330bc56310bd0bc5e749643054abe"
+      },
+      "input": {
+        "path": "hidden/traces/noise_00.stim",
+        "sha256": "75e45bd42ef7fad0273cd30a01e57b8358b938a0854ed08c3d2afe443e5805c5"
+      },
+      "known_bits": 40156,
+      "samples": 457
+    },
+    {
+      "case_id": "noise_01",
+      "gold": {
+        "path": "hidden/traces/noise_01.samples",
+        "sha256": "b04b0eff4b367fd628072920c701a290ce7d0debc96ad4b3e3deb35070f29101"
+      },
+      "input": {
+        "path": "hidden/traces/noise_01.stim",
+        "sha256": "a675cce2b86d0c035d319670adc26b20fe03a745f3699ab3cc730929f455e050"
+      },
+      "known_bits": 42987,
+      "samples": 477
+    },
+    {
+      "case_id": "noise_02",
+      "gold": {
+        "path": "hidden/traces/noise_02.samples",
+        "sha256": "cf1c4dff0d3983f1c5a335fbd48f058a58ee5b0b87b7f782c5ab025a86d86abf"
+      },
+      "input": {
+        "path": "hidden/traces/noise_02.stim",
+        "sha256": "14a7e1a4874ebbaf97ad752347097dac6ad4267ea4270aef204be6ccdca6ea75"
+      },
+      "known_bits": 49394,
+      "samples": 516
+    },
+    {
+      "case_id": "noise_03",
+      "gold": {
+        "path": "hidden/traces/noise_03.samples",
+        "sha256": "77f9a41809342dddb67c1fb3f3ad2b02e717fbc2aab91fb73b59a4a1107d2ee9"
+      },
+      "input": {
+        "path": "hidden/traces/noise_03.stim",
+        "sha256": "3aacd9d87b4a89cbf0d028cd70ea81703f4e6c1cd6a1743b8fb76aa130de3740"
+      },
+      "known_bits": 76473,
+      "samples": 708
+    },
+    {
+      "case_id": "noise_04",
+      "gold": {
+        "path": "hidden/traces/noise_04.samples",
+        "sha256": "9b37dab648852ca62d39b83222c18fa0ca0b30a5350d4f21dbb9fe1615afbf94"
+      },
+      "input": {
+        "path": "hidden/traces/noise_04.stim",
+        "sha256": "ff1bca7f26625464a4d4c0b04178e7a80a7c22ba56b6244da1a9d8307f93f06e"
+      },
+      "known_bits": 72327,
+      "samples": 669
+    },
+    {
+      "case_id": "noise_05",
+      "gold": {
+        "path": "hidden/traces/noise_05.samples",
+        "sha256": "b6809fde750014ccf2116b11161a5950e6edf878ad142b5056e3251fdd61f5ba"
+      },
+      "input": {
+        "path": "hidden/traces/noise_05.stim",
+        "sha256": "f2b025b47dceb69127ded29f7410ce61cc10ab3f8c7c1da7439bd71cf9685f04"
+      },
+      "known_bits": 96292,
+      "samples": 852
+    },
+    {
+      "case_id": "noise_06",
+      "gold": {
+        "path": "hidden/traces/noise_06.samples",
+        "sha256": "6701865483e4c4b113f3eb4888ce711c44e881ab80840802cd4ce0238300b425"
+      },
+      "input": {
+        "path": "hidden/traces/noise_06.stim",
+        "sha256": "f3e8b793a908aa2ef181aa913bb16f6a206870507ac223da8ad7421f806e9b3d"
+      },
+      "known_bits": 78122,
+      "samples": 708
+    },
+    {
+      "case_id": "noise_07",
+      "gold": {
+        "path": "hidden/traces/noise_07.samples",
+        "sha256": "8704674ba344362f78e208f55864ba1ead6ea9e818b648cb5f053db5a9e275d7"
+      },
+      "input": {
+        "path": "hidden/traces/noise_07.stim",
+        "sha256": "518fee9006d2e52020affcf8d9516704f6eeba6ad2e47cc3c4e4532f8867ba20"
+      },
+      "known_bits": 59899,
+      "samples": 595
+    },
+    {
+      "case_id": "noise_08",
+      "gold": {
+        "path": "hidden/traces/noise_08.samples",
+        "sha256": "35baac2cc61353b396bf2804a3be60c3abce37e4de1568422cc62d84b57a9b45"
+      },
+      "input": {
+        "path": "hidden/traces/noise_08.stim",
+        "sha256": "36ea723e9fb9697341951642b23e211ea5c31b7529234d95e4129a3c96395f17"
+      },
+      "known_bits": 99804,
+      "samples": 852
+    },
+    {
+      "case_id": "noise_09",
+      "gold": {
+        "path": "hidden/traces/noise_09.samples",
+        "sha256": "2dc78ea568a58bf9ae800f0462408481b715ef4cd698c59c511d54264e72c311"
+      },
+      "input": {
+        "path": "hidden/traces/noise_09.stim",
+        "sha256": "847968d5def439d7a613a6dcba74d47b899e0833e3b623f255a9476cd844f10e"
+      },
+      "known_bits": 82385,
+      "samples": 752
+    },
+    {
+      "case_id": "noise_10",
+      "gold": {
+        "path": "hidden/traces/noise_10.samples",
+        "sha256": "a2b1b3d72ea5ffe8189cca6d4900b0942d64e235819a0f771986be144d2167bb"
+      },
+      "input": {
+        "path": "hidden/traces/noise_10.stim",
+        "sha256": "2f038a243d7c382f3b6c2c93740d19a40e1c771fc954ccc55b6174b659fe2916"
+      },
+      "known_bits": 83185,
+      "samples": 741
+    },
+    {
+      "case_id": "noise_11",
+      "gold": {
+        "path": "hidden/traces/noise_11.samples",
+        "sha256": "4d351e8e8f67748b6a00e238eb0ddc5e86bb24f7ce9f1c7d091083f1521444f2"
+      },
+      "input": {
+        "path": "hidden/traces/noise_11.stim",
+        "sha256": "dd1f63fc8518c3f05a6fea6a010843d120a1377952c1a3dcad6f38ac2f5da5ce"
+      },
+      "known_bits": 65015,
+      "samples": 632
+    },
+    {
+      "case_id": "edges_00",
+      "gold": {
+        "path": "hidden/traces/edges_00.samples",
+        "sha256": "ee276f80ae3190ea7088086690ae2fec611fd71d306c689071520748ad5c212d"
+      },
+      "input": {
+        "path": "hidden/traces/edges_00.stim",
+        "sha256": "ba79a262f01e20b74138fcaf460f374e0f42fe6f31d1d5408a819063f9f141d6"
+      },
+      "known_bits": 65308,
+      "samples": 708
+    },
+    {
+      "case_id": "edges_01",
+      "gold": {
+        "path": "hidden/traces/edges_01.samples",
+        "sha256": "70b2e30e3409e032ca0d2b9218ec6fe76faf2e1a10bb7edf6b62b09aaebd6aa8"
+      },
+      "input": {
+        "path": "hidden/traces/edges_01.stim",
+        "sha256": "d8c5a798596c8247eb587b17f302bf440bf5cab3d815fd88b23eb0a2e93d01d1"
+      },
+      "known_bits": 65294,
+      "samples": 708
+    },
+    {
+      "case_id": "edges_02",
+      "gold": {
+        "path": "hidden/traces/edges_02.samples",
+        "sha256": "ae4c301a7c7bf5a68a6df1ec8390841f277154024f40e462d3fa8581af94a775"
+      },
+      "input": {
+        "path": "hidden/traces/edges_02.stim",
+        "sha256": "51519598006a2b452c9a52cb43a4a64fd4606129b40a3960cf0f9b3364b3907e"
+      },
+      "known_bits": 59894,
+      "samples": 641
+    },
+    {
+      "case_id": "edges_03",
+      "gold": {
+        "path": "hidden/traces/edges_03.samples",
+        "sha256": "8271ed427e4ab5d266222f32c758dfd6c4eb6a82a6fc58bf1c1ac1d55227838e"
+      },
+      "input": {
+        "path": "hidden/traces/edges_03.stim",
+        "sha256": "08db0d9539733d444c3f7942506b7e01eb3558a87a0e269867c09fe219945315"
+      },
+      "known_bits": 58229,
+      "samples": 596
+    },
+    {
+      "case_id": "edges_04",
+      "gold": {
+        "path": "hidden/traces/edges_04.samples",
+        "sha256": "fcaea2ec90e62d1d15a8bfea1ebea1e1527555568da7453c91dc08fe304d8601"
+      },
+      "input": {
+        "path": "hidden/traces/edges_04.stim",
+        "sha256": "6937a05b36eff7e41cb0af6612df0b03e9c287b4cce21fa3ea610a5365e720a2"
+      },
+      "known_bits": 72622,
+      "samples": 749
+    },
+    {
+      "case_id": "edges_05",
+      "gold": {
+        "path": "hidden/traces/edges_05.samples",
+        "sha256": "d13905ae92608d4c507f133f69954bcc61ed48d266f724273b2969f852f5da5c"
+      },
+      "input": {
+        "path": "hidden/traces/edges_05.stim",
+        "sha256": "9e34808f77451ae2a0b3095a172b0cfb21bf447a4fce07741b4e73fa6601802c"
+      },
+      "known_bits": 55584,
+      "samples": 592
+    },
+    {
+      "case_id": "edges_06",
+      "gold": {
+        "path": "hidden/traces/edges_06.samples",
+        "sha256": "9c2732932ae3f0c25e14897cca2ef86ed48ca8f70373f6428813dcb0342eb0f4"
+      },
+      "input": {
+        "path": "hidden/traces/edges_06.stim",
+        "sha256": "7258016a4c13731944d705af6c4b97e78957aad60086e9d5fb5ed0441918bc38"
+      },
+      "known_bits": 71623,
+      "samples": 752
+    },
+    {
+      "case_id": "edges_07",
+      "gold": {
+        "path": "hidden/traces/edges_07.samples",
+        "sha256": "a17ac88911da84b68bb73ff5ea302c4e4730d34d4d3a8f1a1d4eb30ebdb23f8d"
+      },
+      "input": {
+        "path": "hidden/traces/edges_07.stim",
+        "sha256": "51b46c3e352be6b1bfd6a1f4ffe4427284ebb66dce0d7594270c554053a8c4c0"
+      },
+      "known_bits": 67982,
+      "samples": 652
+    },
+    {
+      "case_id": "dimensions_00",
+      "gold": {
+        "path": "hidden/traces/dimensions_00.samples",
+        "sha256": "3dc4b890c99dc876d365e99e1b55b0a5039b3117bbab6d57a07cccdf18e5d9b6"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_00.stim",
+        "sha256": "6ac54536806240fea5b20edc85af0c9022a5dfc595e959600e4ad8e96d77ec5d"
+      },
+      "known_bits": 40122,
+      "samples": 457
+    },
+    {
+      "case_id": "dimensions_01",
+      "gold": {
+        "path": "hidden/traces/dimensions_01.samples",
+        "sha256": "7199bd45f985f4ddfbea589293d99b45472de3725dbdd46f6e0f6b7f3925542f"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_01.stim",
+        "sha256": "ccd172fb5cd691b9cfb7e7115ad3cc0f1c3e7ef306707e757be26cf9a93cbdf1"
+      },
+      "known_bits": 40851,
+      "samples": 462
+    },
+    {
+      "case_id": "dimensions_02",
+      "gold": {
+        "path": "hidden/traces/dimensions_02.samples",
+        "sha256": "64a30eabf5c11ef07e034852e5770c2eaed0cd41148c43382276a22cd5d74118"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_02.stim",
+        "sha256": "1392c232113c2b7116e718e154bbbe09075910d17268c51c66816761d8885226"
+      },
+      "known_bits": 40295,
+      "samples": 458
+    },
+    {
+      "case_id": "dimensions_03",
+      "gold": {
+        "path": "hidden/traces/dimensions_03.samples",
+        "sha256": "eeb3c0dbd17ec5409767b11a0d282538688dd2d866b281efb5bd4617d534d542"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_03.stim",
+        "sha256": "b9c42db5cfe9fe58308ca20570d0569508da1495b79de014be3a4162a468af50"
+      },
+      "known_bits": 41631,
+      "samples": 467
+    },
+    {
+      "case_id": "dimensions_04",
+      "gold": {
+        "path": "hidden/traces/dimensions_04.samples",
+        "sha256": "3a3b2f197952998fee20b57709f7837c283121b059103cbb1994616b2f44b936"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_04.stim",
+        "sha256": "62a1fe948f2287e2f2298a2fdf48cbf9be1a84c811ef0f4483504e92087577eb"
+      },
+      "known_bits": 40417,
+      "samples": 459
+    },
+    {
+      "case_id": "dimensions_05",
+      "gold": {
+        "path": "hidden/traces/dimensions_05.samples",
+        "sha256": "16b0ecf4be95a96c156e43683567260b22b08ef418122ef5cf491e4e29a7336a"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_05.stim",
+        "sha256": "2fa5aa730f46b511dd582462535656680e81f6fbfebfe23b33cb9c999fd45a75"
+      },
+      "known_bits": 57927,
+      "samples": 578
+    },
+    {
+      "case_id": "dimensions_06",
+      "gold": {
+        "path": "hidden/traces/dimensions_06.samples",
+        "sha256": "c5fadda5053406e6b407355c4abd5e3d3d73124da868ac1bd4a91ca24f550d14"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_06.stim",
+        "sha256": "6c9fbbce7d37bad9735ee4f7ed49be62aeb42e0904d44d15b2999572084bb147"
+      },
+      "known_bits": 58222,
+      "samples": 580
+    },
+    {
+      "case_id": "dimensions_07",
+      "gold": {
+        "path": "hidden/traces/dimensions_07.samples",
+        "sha256": "ef2e309a9657e64e18447657ed39be4aaabef4340cf52ee4f90a0e4cb371efc7"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_07.stim",
+        "sha256": "15b437f45619861791c6cb657746599265c3300f8e11519bb3b7435f0ec997a6"
+      },
+      "known_bits": 58602,
+      "samples": 582
+    },
+    {
+      "case_id": "dimensions_08",
+      "gold": {
+        "path": "hidden/traces/dimensions_08.samples",
+        "sha256": "2d0713b05aca96beb6ef784f1282b3fd20a6a0722fb1fc17eb207d695ab37b66"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_08.stim",
+        "sha256": "94be731ad18689ac45b0a72a1faa129f4133e40c577f5c192f838e53e1e809ce"
+      },
+      "known_bits": 57757,
+      "samples": 579
+    },
+    {
+      "case_id": "dimensions_09",
+      "gold": {
+        "path": "hidden/traces/dimensions_09.samples",
+        "sha256": "022f51b6237340d6f041a93325786d52805b21d8174e191b78d53e062092e841"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_09.stim",
+        "sha256": "8252a7b4c1ff7b823c48b55ca05518c5b99488f45c456786de4c36d3d3b1f0f8"
+      },
+      "known_bits": 58130,
+      "samples": 581
+    },
+    {
+      "case_id": "dimensions_10",
+      "gold": {
+        "path": "hidden/traces/dimensions_10.samples",
+        "sha256": "ea2329f85f73f8cd7b3a7cb5b8f971a73cee8fa247ca520716808eab83831079"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_10.stim",
+        "sha256": "0a4139d1546bb5f72620ca2d3dd70ad6dc01be1f04e7320e6264f1a79753847c"
+      },
+      "known_bits": 68808,
+      "samples": 652
+    },
+    {
+      "case_id": "dimensions_11",
+      "gold": {
+        "path": "hidden/traces/dimensions_11.samples",
+        "sha256": "bfc4d9a551f92dc288176e66eadba8328a657d35e51dac285422b867cc7dd8dc"
+      },
+      "input": {
+        "path": "hidden/traces/dimensions_11.stim",
+        "sha256": "06c3f38f6fc59f1c42f575a9eec5da393ef98646d9d06d6cfa0e1bc3083cd8e9"
+      },
+      "known_bits": 76470,
+      "samples": 707
+    },
+    {
+      "case_id": "runs_00",
+      "gold": {
+        "path": "hidden/traces/runs_00.samples",
+        "sha256": "14128ec2558c2f51f2392f07dabb264ccb9495368085965f37667671df0ae89a"
+      },
+      "input": {
+        "path": "hidden/traces/runs_00.stim",
+        "sha256": "c5ad26b201a0b85ecf8424919407378a38017fb724745651177b5af3f0aaa884"
+      },
+      "known_bits": 69858,
+      "samples": 708
+    },
+    {
+      "case_id": "runs_01",
+      "gold": {
+        "path": "hidden/traces/runs_01.samples",
+        "sha256": "7a42e34c755737477c15befbb1fde5e36d11f0bafff557efd596c11292e6b80d"
+      },
+      "input": {
+        "path": "hidden/traces/runs_01.stim",
+        "sha256": "66e369d510f37262b45ca1637d250de80d9d30f7ed0682828edf020d134c5bba"
+      },
+      "known_bits": 75963,
+      "samples": 708
+    },
+    {
+      "case_id": "runs_02",
+      "gold": {
+        "path": "hidden/traces/runs_02.samples",
+        "sha256": "d1eae23b0e6fe55608ec08dc88b5a7aa7e9707dce77fd6a030f940d1a8a8e28c"
+      },
+      "input": {
+        "path": "hidden/traces/runs_02.stim",
+        "sha256": "fd1c39aab8b1eadbe41eb743ae4e78d7bdca6e449f9f2a334a8f304419cb6ded"
+      },
+      "known_bits": 68285,
+      "samples": 708
+    },
+    {
+      "case_id": "runs_03",
+      "gold": {
+        "path": "hidden/traces/runs_03.samples",
+        "sha256": "767c9224814afda41976bf871db008f69419792747573ec5e72e41246375ea04"
+      },
+      "input": {
+        "path": "hidden/traces/runs_03.stim",
+        "sha256": "96010776555a0e471bd102374e6aa8a2760f76cb28adfede84951ecde58bc564"
+      },
+      "known_bits": 71611,
+      "samples": 702
+    },
+    {
+      "case_id": "runs_04",
+      "gold": {
+        "path": "hidden/traces/runs_04.samples",
+        "sha256": "df70735503471f03351d26b19908e83de2ad5ce9e641f10f012e36f7aed826b9"
+      },
+      "input": {
+        "path": "hidden/traces/runs_04.stim",
+        "sha256": "1cd526570810a0d3d24eff25167f10bd2415e465a5dc27240bca91502f09eb73"
+      },
+      "known_bits": 95996,
+      "samples": 852
+    },
+    {
+      "case_id": "runs_05",
+      "gold": {
+        "path": "hidden/traces/runs_05.samples",
+        "sha256": "ce900d6c326a819d19f1aa78fe147e1f6df360637a4cda1a640c7c77a8b38543"
+      },
+      "input": {
+        "path": "hidden/traces/runs_05.stim",
+        "sha256": "9033d4b87f9784030bfeab399703717f8b6b3439aa83d8682fabff089e78168f"
+      },
+      "known_bits": 59593,
+      "samples": 621
+    },
+    {
+      "case_id": "runs_06",
+      "gold": {
+        "path": "hidden/traces/runs_06.samples",
+        "sha256": "a0ca1b9b4c43989f8cc02041c010345bc04be1914168de95ae3fef220e894322"
+      },
+      "input": {
+        "path": "hidden/traces/runs_06.stim",
+        "sha256": "b15a88c850d9f702a6db038604f0bcc5f55ca72a251b40e062e8f9aca9563fb2"
+      },
+      "known_bits": 72571,
+      "samples": 692
+    },
+    {
+      "case_id": "runs_07",
+      "gold": {
+        "path": "hidden/traces/runs_07.samples",
+        "sha256": "cb38a59402b520b10738f73daa0f2122ef04b7fcedea2153aaec195a377e3004"
+      },
+      "input": {
+        "path": "hidden/traces/runs_07.stim",
+        "sha256": "faa5ecb4654948da9e871a8da99a6ef3e3d864f7c27a625f5a8564a4cac621f6"
+      },
+      "known_bits": 77181,
+      "samples": 722
+    },
+    {
+      "case_id": "long_line_00",
+      "gold": {
+        "path": "hidden/traces/long_line_00.samples",
+        "sha256": "52139a307561e3866d4a27e64788a748dccf205fba7a0692af6bc2f738ad39ff"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_00.stim",
+        "sha256": "a4e4fff5508ce75a55cccf26e32a523762fc7108426f9a952111b26e0cb178d6"
+      },
+      "known_bits": 191079,
+      "samples": 1476
+    },
+    {
+      "case_id": "long_line_01",
+      "gold": {
+        "path": "hidden/traces/long_line_01.samples",
+        "sha256": "db2ca450ad72131bc29b3d4f2054c6737a4a5e652ea87f1ffcafeb9e10d90c5a"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_01.stim",
+        "sha256": "81de324a4282b5138f22d191341ee5bec49e59d235549d6e441c4882f7a85f80"
+      },
+      "known_bits": 344811,
+      "samples": 2502
+    },
+    {
+      "case_id": "long_line_02",
+      "gold": {
+        "path": "hidden/traces/long_line_02.samples",
+        "sha256": "2f23dfed0ecbd4311bd4c105690028e1f9c2e4bb025964c3238b13e0ed1a8d9a"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_02.stim",
+        "sha256": "b1f244f969181d9eca67a66cbff89925bb35c497cd0f2a671d838721452bb398"
+      },
+      "known_bits": 329690,
+      "samples": 2500
+    },
+    {
+      "case_id": "long_line_03",
+      "gold": {
+        "path": "hidden/traces/long_line_03.samples",
+        "sha256": "e7ac05e86e21b8cac26e05d3fba3c91cb1adc3ae65f085d9ff7d919f9e780550"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_03.stim",
+        "sha256": "a054afa5297c1612da9d10026eefdef4619660f6cf09a2490528d2834303cced"
+      },
+      "known_bits": 631603,
+      "samples": 4452
+    },
+    {
+      "case_id": "long_line_04",
+      "gold": {
+        "path": "hidden/traces/long_line_04.samples",
+        "sha256": "e76821a8b1932a4248b50a57cf2cbcf7f20fbfd015cc0212582b3478b312872c"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_04.stim",
+        "sha256": "3587cf941891a937e4ebf16d54df4ae785009152c4793db46acbd9ab6fa6d5b0"
+      },
+      "known_bits": 2335350,
+      "samples": 16836
+    },
+    {
+      "case_id": "long_line_05",
+      "gold": {
+        "path": "hidden/traces/long_line_05.samples",
+        "sha256": "c80c5014cd1be69616acfc781da3a7e06f37471e61c70fe7645739065e063d41"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_05.stim",
+        "sha256": "c5d40c957deab9222299a9f8ad2c429d10282bbfa73d0e4a6fd31cfdc80756f5"
+      },
+      "known_bits": 670204,
+      "samples": 4952
+    },
+    {
+      "case_id": "long_line_06",
+      "gold": {
+        "path": "hidden/traces/long_line_06.samples",
+        "sha256": "74a146838d9d46f38398e54df97707188fe67b74ce0d88d543aad9b0ac206cc9"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_06.stim",
+        "sha256": "b68113778a8305bb9ef60291e42ebf8d629a55c505813934b3bc2e349420408a"
+      },
+      "known_bits": 708107,
+      "samples": 4952
+    },
+    {
+      "case_id": "long_line_07",
+      "gold": {
+        "path": "hidden/traces/long_line_07.samples",
+        "sha256": "02effbc7e4c7886f40dda5751b02ed81b7082df66dcb92c65c2c706594583906"
+      },
+      "input": {
+        "path": "hidden/traces/long_line_07.stim",
+        "sha256": "4a179b782b02d94a1fed43d14cf4493126fe45186f59368f43eb88e6d542d29a"
+      },
+      "known_bits": 610714,
+      "samples": 4452
+    },
+    {
+      "case_id": "multiframe_00",
+      "gold": {
+        "path": "hidden/traces/multiframe_00.samples",
+        "sha256": "51a3ce7ba452117a9b9b07a2e7735a4d113906569d98fa157be7bfe1ae1777e1"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_00.stim",
+        "sha256": "063bedef06ced895becc28d873eb1320211a81c1f10b5cc0bb7523955c34424d"
+      },
+      "known_bits": 111855,
+      "samples": 1231
+    },
+    {
+      "case_id": "multiframe_01",
+      "gold": {
+        "path": "hidden/traces/multiframe_01.samples",
+        "sha256": "94d702c8e15394b3a301f906145c0c6233d419a9fe84bac3a767924804808af8"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_01.stim",
+        "sha256": "78dd729cbaee250d1cc5af245b6d4746bc72d6a35b575e58b5886e3fdd6fb23c"
+      },
+      "known_bits": 165850,
+      "samples": 1754
+    },
+    {
+      "case_id": "multiframe_02",
+      "gold": {
+        "path": "hidden/traces/multiframe_02.samples",
+        "sha256": "2c9216d7352dd3aacd4eda8aa46da5e5a440b32a90fa983bba5f6e9af6979fee"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_02.stim",
+        "sha256": "4c8cc36f20a0b60f2a6f99b3ffe9ebea97428025194eaf366801a25b277c3301"
+      },
+      "known_bits": 95681,
+      "samples": 990
+    },
+    {
+      "case_id": "multiframe_03",
+      "gold": {
+        "path": "hidden/traces/multiframe_03.samples",
+        "sha256": "54e1bed9a0c132a3aa5d75f4ea5a1767e45b7e71477fa9bbdfb89fbbdbd4cac1"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_03.stim",
+        "sha256": "2b540acb4f12732b3e7acec0fc08b1fb8e06153ef1360b065f3cca06cdba0cf4"
+      },
+      "known_bits": 163839,
+      "samples": 1668
+    },
+    {
+      "case_id": "multiframe_04",
+      "gold": {
+        "path": "hidden/traces/multiframe_04.samples",
+        "sha256": "d3438920fb0319ff5fef9b0187aa694cc2a1ff110929746f6e6716a7a86c278f"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_04.stim",
+        "sha256": "4de987d03e0f293366274f1e49e28c4f1a0499730b8d8b3cf209b5c336e8ae40"
+      },
+      "known_bits": 134869,
+      "samples": 1267
+    },
+    {
+      "case_id": "multiframe_05",
+      "gold": {
+        "path": "hidden/traces/multiframe_05.samples",
+        "sha256": "c4284a9a6e51ebcd75ecb7649a21c378cdbb1f0a5647c0813c52a87918876648"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_05.stim",
+        "sha256": "f6875f916c70c0869c01a13f71fa064b0fffdc239df0d39dc10821ca73c58a16"
+      },
+      "known_bits": 206060,
+      "samples": 1912
+    },
+    {
+      "case_id": "multiframe_06",
+      "gold": {
+        "path": "hidden/traces/multiframe_06.samples",
+        "sha256": "2783bfebd1b5f52865f2873a1301a0f1005de6139468effd1b789bd21d37745e"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_06.stim",
+        "sha256": "aff45fdb10ca3b24f90a92957f6cf2e4467a1ce04d595ce0ea17edacb07e396e"
+      },
+      "known_bits": 98631,
+      "samples": 1015
+    },
+    {
+      "case_id": "multiframe_07",
+      "gold": {
+        "path": "hidden/traces/multiframe_07.samples",
+        "sha256": "4b79e7f76a8aae6d5c722e48090a2259e9a25b54408375145258fe993aa9093c"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_07.stim",
+        "sha256": "59bd39235459b2a5ae0c7f1ac7651a0c2b05c0ad4fcb9189cd4e923403c09afc"
+      },
+      "known_bits": 143972,
+      "samples": 1474
+    },
+    {
+      "case_id": "multiframe_08",
+      "gold": {
+        "path": "hidden/traces/multiframe_08.samples",
+        "sha256": "07e1d828061b2c7aa6048f10dfb1118d605b7b6c6f1256afb42df371d7c9c436"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_08.stim",
+        "sha256": "03167ad8c1dbe02242f225e1a21651d8614cb6668255c28f483537a88826fd54"
+      },
+      "known_bits": 157318,
+      "samples": 1615
+    },
+    {
+      "case_id": "multiframe_09",
+      "gold": {
+        "path": "hidden/traces/multiframe_09.samples",
+        "sha256": "a962cf3a6dc586be98f0fd3bebe52094d4b21a3fa5fa16441fa20150e8562d43"
+      },
+      "input": {
+        "path": "hidden/traces/multiframe_09.stim",
+        "sha256": "78ecc5df539ee702c3b169da7388ea9a259f3b366e4560118bec600981a6d968"
+      },
+      "known_bits": 211907,
+      "samples": 2137
+    },
+    {
+      "case_id": "stall_00",
+      "gold": {
+        "path": "hidden/traces/stall_00.samples",
+        "sha256": "11a5a9a620306eb692a48cfc33f84c42d1df28dde2b37d6e9a0509ffbc75db26"
+      },
+      "input": {
+        "path": "hidden/traces/stall_00.stim",
+        "sha256": "0e3854e905cb714838ab07c2c6cfaa83ccd442f81fb9965877f38af0007e163c"
+      },
+      "known_bits": 47065,
+      "samples": 515
+    },
+    {
+      "case_id": "stall_01",
+      "gold": {
+        "path": "hidden/traces/stall_01.samples",
+        "sha256": "2c2579d51cc681efe02ee7287fbe341c81216dcb1292f982cba33ded646e6484"
+      },
+      "input": {
+        "path": "hidden/traces/stall_01.stim",
+        "sha256": "cf28314c823b58a39abfcef30f689e88656597e28d3dfb78db00c3b18581ef7d"
+      },
+      "known_bits": 50210,
+      "samples": 574
+    },
+    {
+      "case_id": "stall_02",
+      "gold": {
+        "path": "hidden/traces/stall_02.samples",
+        "sha256": "377097d4aafcac1a11630a5b93da7f9bef7e7e1d05566201cf666c97068715a0"
+      },
+      "input": {
+        "path": "hidden/traces/stall_02.stim",
+        "sha256": "cbd4fe35717660b4dd6fd88a9cdf839d2e90702f9a170519f4f83e62c1604385"
+      },
+      "known_bits": 61079,
+      "samples": 642
+    },
+    {
+      "case_id": "stall_03",
+      "gold": {
+        "path": "hidden/traces/stall_03.samples",
+        "sha256": "cd22f5b6e69864cac9cb9d2952e162d74ff200ad24b27b5578a2788975ab3e1a"
+      },
+      "input": {
+        "path": "hidden/traces/stall_03.stim",
+        "sha256": "f9c5edade2ac2292de2c988ec9fa433fb2458d0e3db40f0a682b9670afa149cf"
+      },
+      "known_bits": 54490,
+      "samples": 660
+    },
+    {
+      "case_id": "stall_04",
+      "gold": {
+        "path": "hidden/traces/stall_04.samples",
+        "sha256": "902629882451dbc34168e85716d09cb90e4e5164072d0b6513d5c9daf6c884fa"
+      },
+      "input": {
+        "path": "hidden/traces/stall_04.stim",
+        "sha256": "49db152eb7950aabb25a5402d34313286b242307090841a779d13e1076702b87"
+      },
+      "known_bits": 44356,
+      "samples": 519
+    },
+    {
+      "case_id": "stall_05",
+      "gold": {
+        "path": "hidden/traces/stall_05.samples",
+        "sha256": "b8df28ae9b504c37941a8acbb6b3d4ba83d5463accb545f7d8709f8ddbfb4257"
+      },
+      "input": {
+        "path": "hidden/traces/stall_05.stim",
+        "sha256": "0c9773b45b9ca4a8294c76cbff475c10192b20559957345c29d52830b8744f11"
+      },
+      "known_bits": 61033,
+      "samples": 716
+    },
+    {
+      "case_id": "stall_06",
+      "gold": {
+        "path": "hidden/traces/stall_06.samples",
+        "sha256": "c2de8f24bb5579b8622f09acd9efa1b1b8e2dbbffbaa7e6047a3d8665f6351f2"
+      },
+      "input": {
+        "path": "hidden/traces/stall_06.stim",
+        "sha256": "c5155f0de0ba8ab88d12a595b18d8aed69fea80c1039d84be37d86b5f30388f9"
+      },
+      "known_bits": 87285,
+      "samples": 1130
+    },
+    {
+      "case_id": "stall_07",
+      "gold": {
+        "path": "hidden/traces/stall_07.samples",
+        "sha256": "8774cb796f2b47190a01cbbe7b15bdfea71758896c428ef8a38f112e93eea18f"
+      },
+      "input": {
+        "path": "hidden/traces/stall_07.stim",
+        "sha256": "e707e574d25fec88ed3384724105237fee5320d4f978409ef6935314d6190928"
+      },
+      "known_bits": 54619,
+      "samples": 693
+    },
+    {
+      "case_id": "stall_08",
+      "gold": {
+        "path": "hidden/traces/stall_08.samples",
+        "sha256": "66391d4e6c2f1f1b345d81f0d9e84d418c0dbe3980f56c6135ed1401ca2f2d44"
+      },
+      "input": {
+        "path": "hidden/traces/stall_08.stim",
+        "sha256": "c6c947e5f7f7b108c15b3ad7033b0f32f3a9efe84602f98f86a58186db556be7"
+      },
+      "known_bits": 46197,
+      "samples": 527
+    },
+    {
+      "case_id": "stall_09",
+      "gold": {
+        "path": "hidden/traces/stall_09.samples",
+        "sha256": "26a6a9764ebcf6e40f2ac59d5765d4e7470ee18ef8b2be8757f239eb18fd4495"
+      },
+      "input": {
+        "path": "hidden/traces/stall_09.stim",
+        "sha256": "fe9fb65ac7c13776d65efa8953071493233cf7a7b588fde26acf7d34a5b9d82b"
+      },
+      "known_bits": 48999,
+      "samples": 583
+    },
+    {
+      "case_id": "reset_midframe_00",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_00.samples",
+        "sha256": "d6a8e8b89af95c83c94643892bbeecdd47c6f440fb57e9d3b83f7057fc654cf6"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_00.stim",
+        "sha256": "8ec4e1e514e0fb038f99af7badc36e27d8ede7615136b0b4ff15f956c442e255"
+      },
+      "known_bits": 83795,
+      "samples": 885
+    },
+    {
+      "case_id": "reset_midframe_01",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_01.samples",
+        "sha256": "048546b1517feb502a663bb59ee6dc29759dd30498ab60670cd9e1e460cf11c4"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_01.stim",
+        "sha256": "eed33cc9c82f93b4f44bfa3e6d468f67ca6866f8402bae8ce42fd1a1a95f67ce"
+      },
+      "known_bits": 87590,
+      "samples": 910
+    },
+    {
+      "case_id": "reset_midframe_02",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_02.samples",
+        "sha256": "1740388891249cecb4b36e74d07505eb4c47d2aff645b120481ff06a81b2baec"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_02.stim",
+        "sha256": "650e7a8eeb2a2a7c3c40ea76ed3a575e0d7b851a7870d3e092b7d0bffab0d988"
+      },
+      "known_bits": 105716,
+      "samples": 1037
+    },
+    {
+      "case_id": "reset_midframe_03",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_03.samples",
+        "sha256": "b8a9abbdef0087de9d59bf7a335b57d9f838aca55c8f1f4af9dc4f4408ec9a47"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_03.stim",
+        "sha256": "bc1c37afdf5d6ed990e5121d98c1cd9732cae17123b5033c84510f415ffc2442"
+      },
+      "known_bits": 86310,
+      "samples": 902
+    },
+    {
+      "case_id": "reset_midframe_04",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_04.samples",
+        "sha256": "6c398c384f2a53ee5895aa08c92d563d6a647490e1e517ac1955e3f6386bfc3c"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_04.stim",
+        "sha256": "eedd99fe2bd3adb2cb5d7740bf76d0def32866295374333e3176c704c06e521f"
+      },
+      "known_bits": 87939,
+      "samples": 913
+    },
+    {
+      "case_id": "reset_midframe_05",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_05.samples",
+        "sha256": "4a4b1b0a4f6259b58a3f571adf48daad56e283ae2c5106562ecf335d43a8cd74"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_05.stim",
+        "sha256": "0529182ae8e6eb292d55339ab8b7b548be82c1a2eede3f361250f116719c6874"
+      },
+      "known_bits": 88410,
+      "samples": 918
+    },
+    {
+      "case_id": "reset_midframe_06",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_06.samples",
+        "sha256": "998f6d1949715459fe9893882b54b6223fffd6c6d6e6272d29ec48d653fecff5"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_06.stim",
+        "sha256": "9f98e08b62a42b1b1fe4fead22fc6ebda7bd5ac47da2f519e19852cf614a0176"
+      },
+      "known_bits": 79114,
+      "samples": 856
+    },
+    {
+      "case_id": "reset_midframe_07",
+      "gold": {
+        "path": "hidden/traces/reset_midframe_07.samples",
+        "sha256": "6f272944111fa2a49e5945c7db74b3c60b6bb29178f5e803e7349176550f983d"
+      },
+      "input": {
+        "path": "hidden/traces/reset_midframe_07.stim",
+        "sha256": "46bb3f388bd8277fb32ca7659be90af2307417f6d55023bc53d93e023716c9ae"
+      },
+      "known_bits": 79112,
+      "samples": 855
+    },
+    {
+      "case_id": "sof_timing_00",
+      "gold": {
+        "path": "hidden/traces/sof_timing_00.samples",
+        "sha256": "da0c60e59e8ca7153c46594e03fc8341136a11c382af3d56b6812437178447a5"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_00.stim",
+        "sha256": "a09e765fc4cbad2d6e0f8bd143ea045a0108c8d82cd5ab3972731f9ce8f4726c"
+      },
+      "known_bits": 40607,
+      "samples": 460
+    },
+    {
+      "case_id": "sof_timing_01",
+      "gold": {
+        "path": "hidden/traces/sof_timing_01.samples",
+        "sha256": "723e7eda3aa2d5b544d2002ee9111bfe52829c0bde24a55099ad865865f1921e"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_01.stim",
+        "sha256": "b4f4f54bd16aecb2446dd21b3a5870c08a426d29a4fd9469cb19c2dee45a53f1"
+      },
+      "known_bits": 45399,
+      "samples": 491
+    },
+    {
+      "case_id": "sof_timing_02",
+      "gold": {
+        "path": "hidden/traces/sof_timing_02.samples",
+        "sha256": "36b19ebb689a4545fe564f75314b9622097c707ff4d2ba0585c80960987966d4"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_02.stim",
+        "sha256": "34f47eec1014deb65c6fd2b74ed597a7dd34a92973e1ed01dd5fc2fd952ca902"
+      },
+      "known_bits": 48225,
+      "samples": 522
+    },
+    {
+      "case_id": "sof_timing_03",
+      "gold": {
+        "path": "hidden/traces/sof_timing_03.samples",
+        "sha256": "f3bc79c48ec0deb857499a6753903c7c8befa6dfdb0f2b0cd7dc5d27f8b872fe"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_03.stim",
+        "sha256": "219bcdc98508f4612a419dfd3760df228694ac6b8bf405e026fe89e96eb303c2"
+      },
+      "known_bits": 111533,
+      "samples": 1162
+    },
+    {
+      "case_id": "sof_timing_04",
+      "gold": {
+        "path": "hidden/traces/sof_timing_04.samples",
+        "sha256": "d020d6e61cc723579c17f2e0c1af7540ec3b80b0558c93af0775b98bcb31c5c1"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_04.stim",
+        "sha256": "f67f68bb9f2f58694afc2013955b5cdb394f7cfa65631c2003d74807fdc98198"
+      },
+      "known_bits": 49360,
+      "samples": 516
+    },
+    {
+      "case_id": "sof_timing_05",
+      "gold": {
+        "path": "hidden/traces/sof_timing_05.samples",
+        "sha256": "0951f079198833c1873b791569284a16ef24bb7ae55016fd385475acec93df96"
+      },
+      "input": {
+        "path": "hidden/traces/sof_timing_05.stim",
+        "sha256": "53906b69b4ab33f50d4bb132e97819a541e4afbe19f75b49ad0c7f607641e4f2"
+      },
+      "known_bits": 63114,
+      "samples": 656
+    },
+    {
+      "case_id": "sample_image_00",
+      "gold": {
+        "path": "hidden/traces/sample_image_00.samples",
+        "sha256": "e4210c7a74c6e39eb883701023b67ca60a09573d0984e6227afc929f547075fa"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_00.stim",
+        "sha256": "d32cd1e47b023c4f3b8ad4631d3f0231160693362256bb37c72fa22c185e62f6"
+      },
+      "known_bits": 40122,
+      "samples": 457
+    },
+    {
+      "case_id": "sample_image_01",
+      "gold": {
+        "path": "hidden/traces/sample_image_01.samples",
+        "sha256": "4eef92b269fd9a2b85549f5f203c0d46cc68f8461e8c8298b61b2f8dcd794691"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_01.stim",
+        "sha256": "7d4521a1a87acf8e1b6637cc2a82b903b30341253238b87493ad971a9b81a1c9"
+      },
+      "known_bits": 41052,
+      "samples": 467
+    },
+    {
+      "case_id": "sample_image_02",
+      "gold": {
+        "path": "hidden/traces/sample_image_02.samples",
+        "sha256": "6ee00b4bb231b723ff84827580e1298c5520aa9b59bf93ebce74daff8e428304"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_02.stim",
+        "sha256": "c64cd0ae1c4bf4052ac8ad48ef40fa429427d6cacd985dd5876e36a3156e026e"
+      },
+      "known_bits": 41563,
+      "samples": 467
+    },
+    {
+      "case_id": "sample_image_03",
+      "gold": {
+        "path": "hidden/traces/sample_image_03.samples",
+        "sha256": "1f881142008a174d3c72d8c488178459fd92b13b7268653862bb80705c191212"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_03.stim",
+        "sha256": "047d4ae8dca5dfa76b9789941565527fbf8320a037ab1393243c284c1787dc6c"
+      },
+      "known_bits": 40549,
+      "samples": 463
+    },
+    {
+      "case_id": "sample_image_04",
+      "gold": {
+        "path": "hidden/traces/sample_image_04.samples",
+        "sha256": "9b44ac0af041310c3b7227d53684910b30121d08e49c72e279cd021348758b7f"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_04.stim",
+        "sha256": "99b54d0f9593371214ecb97847dcd883a0cfb5fdd59e0f0ffe5c0d656ec89a0f"
+      },
+      "known_bits": 41441,
+      "samples": 466
+    },
+    {
+      "case_id": "sample_image_05",
+      "gold": {
+        "path": "hidden/traces/sample_image_05.samples",
+        "sha256": "de0e6b03066f8ae0e7f81f17b96ca9e5adbe81bf48b55fcf542807c92e9345f4"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_05.stim",
+        "sha256": "f9dd975c824f212856ed0787e1a929abe7b3d5ac35d617e37063cf7fb3486d8c"
+      },
+      "known_bits": 42972,
+      "samples": 484
+    },
+    {
+      "case_id": "sample_image_06",
+      "gold": {
+        "path": "hidden/traces/sample_image_06.samples",
+        "sha256": "2a0e7dcc76d0e2879da6677b7d4f5caefbdd33f42198c3ea04100bc5f741df44"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_06.stim",
+        "sha256": "be099268cc46f55a7d05a38c3222a593a9c70727d6f0f908a3472b3f1e3a786b"
+      },
+      "known_bits": 183524,
+      "samples": 1451
+    },
+    {
+      "case_id": "sample_image_07",
+      "gold": {
+        "path": "hidden/traces/sample_image_07.samples",
+        "sha256": "7dabd5d22285fa79ab7736aa6b867fedb3ee85a192197ecbcbe2863b2d8f181e"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_07.stim",
+        "sha256": "e171e9aee45bf02f648fa4aba891ac1f0d508b584100998e7b07b79b9b4742cc"
+      },
+      "known_bits": 6836428,
+      "samples": 59163
+    },
+    {
+      "case_id": "sample_image_08",
+      "gold": {
+        "path": "hidden/traces/sample_image_08.samples",
+        "sha256": "b1f12d7ee7731410970d54d50b159547452de8d9707a04aedc2b9db7845f4ff2"
+      },
+      "input": {
+        "path": "hidden/traces/sample_image_08.stim",
+        "sha256": "015e9a94edafe7932ed47f769aa7eddb17dbdf5e2a65ea7314c920d2ce7714ec"
+      },
+      "known_bits": 2361640,
+      "samples": 16836
+    },
+    {
+      "case_id": "wide_line_00",
+      "gold": {
+        "path": "hidden/traces/wide_line_00.samples",
+        "sha256": "361b36b879009e0b81f2168a9bd5d55d894e9d0e30e1193af2c34850a84d1272"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_00.stim",
+        "sha256": "61209fb67da088543fbce5ebe2a4665e93cd31d3906cd99494c09f4909323a17"
+      },
+      "known_bits": 648285,
+      "samples": 4550
+    },
+    {
+      "case_id": "wide_line_01",
+      "gold": {
+        "path": "hidden/traces/wide_line_01.samples",
+        "sha256": "59fe01dac7110288f4d7e8344530a7f234d0f748c52a2db710c68842a67d6f95"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_01.stim",
+        "sha256": "69b4733ab570bcce248e03744d9160620c4f1510dcbbb9d85e56edc5ec8f8f2f"
+      },
+      "known_bits": 1781111,
+      "samples": 12743
+    },
+    {
+      "case_id": "wide_line_02",
+      "gold": {
+        "path": "hidden/traces/wide_line_02.samples",
+        "sha256": "882006f07526ddd367cbf7d58d5c3b132b076e893551603f17ffae16a2bd0cff"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_02.stim",
+        "sha256": "5f8f0aa1a889b4f720c8a464cdad66a7c7671a12df44ddbf233e4c3364862771"
+      },
+      "known_bits": 2376051,
+      "samples": 16838
+    },
+    {
+      "case_id": "wide_line_03",
+      "gold": {
+        "path": "hidden/traces/wide_line_03.samples",
+        "sha256": "bd70a3d9a18337463779d123f131c566f24b350547062f2c6c49701482c2c280"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_03.stim",
+        "sha256": "a8838d43fefb122fbc9942640dcc307360a1ab763835deb6470078470e5e0c17"
+      },
+      "known_bits": 4894076,
+      "samples": 33220
+    },
+    {
+      "case_id": "wide_line_04",
+      "gold": {
+        "path": "hidden/traces/wide_line_04.samples",
+        "sha256": "f97f4101e1b13bc80975d2f2c33602924341dbbd6a241cca269516da6e66c294"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_04.stim",
+        "sha256": "c71bac06dc5f7a0539d095e904090bbf77db16d08daa6ae598187c0461e8d873"
+      },
+      "known_bits": 5212900,
+      "samples": 36452
+    },
+    {
+      "case_id": "wide_line_05",
+      "gold": {
+        "path": "hidden/traces/wide_line_05.samples",
+        "sha256": "be655411adb55555f5fb0f2413f8523b5ef7f66b51254bbb3fae07aca1683e8a"
+      },
+      "input": {
+        "path": "hidden/traces/wide_line_05.stim",
+        "sha256": "37ec396adc4b8d1f7fcc5a955ebaf12678fc27bc0ccbb6fec1f3ea432d0c484c"
+      },
+      "known_bits": 4686268,
+      "samples": 33220
+    },
+    {
+      "case_id": "tall_image_00",
+      "gold": {
+        "path": "hidden/traces/tall_image_00.samples",
+        "sha256": "916ae04903065af022c80d33f2f18a7b5ca43faffaa1ccdbfcc3750aa8273b0a"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_00.stim",
+        "sha256": "541da967be0676caf8065a1e1fee47fe579d1d5f2d1fb12af1320088153f2ed9"
+      },
+      "known_bits": 85605,
+      "samples": 777
+    },
+    {
+      "case_id": "tall_image_01",
+      "gold": {
+        "path": "hidden/traces/tall_image_01.samples",
+        "sha256": "321858f0003632c9d3d8d32fc279dc5daaf60c6c2b2243b1670a2451b7d4945c"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_01.stim",
+        "sha256": "811c15938b38e40f7d5f932062f6ce2a42df0d4edbb96fb48de39daf7f8830c0"
+      },
+      "known_bits": 231608,
+      "samples": 1737
+    },
+    {
+      "case_id": "tall_image_02",
+      "gold": {
+        "path": "hidden/traces/tall_image_02.samples",
+        "sha256": "7920c112f4b2dea448402a78c87cf82c95309560c0c641f20131e1b086511508"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_02.stim",
+        "sha256": "a67a5dd2a36074793112687e632403a9200a549bd5ce755e70499165cc9bb7a6"
+      },
+      "known_bits": 916708,
+      "samples": 6602
+    },
+    {
+      "case_id": "tall_image_03",
+      "gold": {
+        "path": "hidden/traces/tall_image_03.samples",
+        "sha256": "be0c217b35921ed6939f8c06cb2bfa181e940d0381195ac78dc38b9098e61eae"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_03.stim",
+        "sha256": "7b20069c562f742a6b1541d7393d19b442db49b2267b16be6bfe046ae12936a3"
+      },
+      "known_bits": 11670412,
+      "samples": 82367
+    },
+    {
+      "case_id": "tall_image_04",
+      "gold": {
+        "path": "hidden/traces/tall_image_04.samples",
+        "sha256": "3434210c5cb7dac4c6842d77afd738fce310b195c7ff3762058c0e26d0fe85f1"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_04.stim",
+        "sha256": "1522fc8a6e03a0c9d429e6532b076b1cbaedf6cfcd06da9dc698515d53c7d496"
+      },
+      "known_bits": 1582803,
+      "samples": 14795
+    },
+    {
+      "case_id": "tall_image_05",
+      "gold": {
+        "path": "hidden/traces/tall_image_05.samples",
+        "sha256": "1a868932072cf22f1c90b811a930ae59c96010d5d737bdb23e53ee5e6fe41954"
+      },
+      "input": {
+        "path": "hidden/traces/tall_image_05.stim",
+        "sha256": "d26cc206d6b03bb056bb4eb376c45a459d5ecc8556a1d6500e89eb81ef2c15a2"
+      },
+      "known_bits": 507936,
+      "samples": 3898
+    },
+    {
+      "case_id": "reset_tail_00",
+      "gold": {
+        "path": "hidden/traces/reset_tail_00.samples",
+        "sha256": "a7b22f2082a92b176a975098be70ed7b1d56d81b1325e7ad19283f06440208e0"
+      },
+      "input": {
+        "path": "hidden/traces/reset_tail_00.stim",
+        "sha256": "0239dc9484371eff8816b2708c1744dc101e8951590c43a563c61d6b62763e34"
+      },
+      "known_bits": 96636,
+      "samples": 995
+    },
+    {
+      "case_id": "reset_tail_01",
+      "gold": {
+        "path": "hidden/traces/reset_tail_01.samples",
+        "sha256": "1857338f257a2e39f7e8e5f6afa0bbf2c329873c6e678c0d9524a166b49f087c"
+      },
+      "input": {
+        "path": "hidden/traces/reset_tail_01.stim",
+        "sha256": "806b3ab80a8c3e7713d94f2f982ec4872f44d9a5fbb59b577ce14dcc74ecb01a"
+      },
+      "known_bits": 105858,
+      "samples": 1060
+    },
+    {
+      "case_id": "reset_tail_02",
+      "gold": {
+        "path": "hidden/traces/reset_tail_02.samples",
+        "sha256": "523abe7df82d8b9c23ab873ad6b77f2fe51049391b74b496f798ec6a42f57009"
+      },
+      "input": {
+        "path": "hidden/traces/reset_tail_02.stim",
+        "sha256": "7fee6d9a04668605efe826b0e7d643f81b0da253851f00b39cf7dfbf41a3d869"
+      },
+      "known_bits": 97725,
+      "samples": 1006
+    },
+    {
+      "case_id": "reset_tail_03",
+      "gold": {
+        "path": "hidden/traces/reset_tail_03.samples",
+        "sha256": "5bf4328a59b43cbb2e9caae469f9ee39c0771c4de0b009a906d07d9e7bf9a066"
+      },
+      "input": {
+        "path": "hidden/traces/reset_tail_03.stim",
+        "sha256": "15e10dc82db1e06f0e9090ea5b590ae6bf8c0f03737d61ae55eaa73eb1b8ae1d"
+      },
+      "known_bits": 95409,
+      "samples": 996
+    },
+    {
+      "case_id": "run_index_00",
+      "gold": {
+        "path": "hidden/traces/run_index_00.samples",
+        "sha256": "e70df5bb480dacd29b2c8b948b2e77d0ceefea0486f87a10a0f1e125d7b84595"
+      },
+      "input": {
+        "path": "hidden/traces/run_index_00.stim",
+        "sha256": "78c8962b4a3b5fca6f6db6a49a5452ebb9fbaad9b0acaf33b45809d53347899f"
+      },
+      "known_bits": 6265330,
+      "samples": 65988
+    },
+    {
+      "case_id": "run_index_01",
+      "gold": {
+        "path": "hidden/traces/run_index_01.samples",
+        "sha256": "84df20b29a36772e1e5d3a2269ea142572955c62df01125ee542bec461cbafb2"
+      },
+      "input": {
+        "path": "hidden/traces/run_index_01.stim",
+        "sha256": "6628ea462c59d7859c549d1fecce051dce5602d5dfe2fd90d2f4d2f6517c9c02"
+      },
+      "known_bits": 6265608,
+      "samples": 65988
+    },
+    {
+      "case_id": "buffer_stress_noise_07_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_07_hx2.samples",
+        "sha256": "4b4ecdd27663e921f870dad6c4e1218cb5470463409cee838d2a93c3dd82c97a"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_07_hx2.stim",
+        "sha256": "4f74fc483db5fa40ae630cdc6ae94f71813aa9b795c51c508288e755d3e8f0bc"
+      },
+      "known_bits": 61599,
+      "samples": 595
+    },
+    {
+      "case_id": "buffer_stress_noise_05_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_05_hx3.samples",
+        "sha256": "7efc6a28c31d4ad8fbb9d25feb5aad1a4142a6a2533c8d6ccddd26ffb5cd0081"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_05_hx3.stim",
+        "sha256": "b33be8faa1a896c6bc42cebcfd31c6b1b73e8709444d89eb07587f930f3ab2e2"
+      },
+      "known_bits": 100229,
+      "samples": 852
+    },
+    {
+      "case_id": "buffer_stress_noise_09_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_09_hx2.samples",
+        "sha256": "88106d9796b83ce4ee1bf6d877fd07cc6fbebbd9ea8b260d5b6b2b663d9332f4"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_09_hx2.stim",
+        "sha256": "2426e28aa4e08e4c8149fef43b833416602ea971f9c6b08b597c57c62152e5bc"
+      },
+      "known_bits": 84918,
+      "samples": 752
+    },
+    {
+      "case_id": "buffer_stress_tall_image_04_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_tall_image_04_hx3.samples",
+        "sha256": "332698be12af2820e732a4439733758549e23c838b9fe7a5ebc59c997e000401"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_tall_image_04_hx3.stim",
+        "sha256": "e3d85f25bcd41c5c7edd9d302d56a4fff534b2a17daddbbe7ac1a276f91e58df"
+      },
+      "known_bits": 2166742,
+      "samples": 14795
+    },
+    {
+      "case_id": "buffer_stress_noise_11_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_11_hx2.samples",
+        "sha256": "61aa3b17e1180585393e2ef7b4001b3ab4d5dc0a3ce6854a452db5fb23928afb"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_11_hx2.stim",
+        "sha256": "2381659f8a578c91e3136b33b526fee5cc4afd0271dc5d36c8d0064992bba17c"
+      },
+      "known_bits": 67082,
+      "samples": 632
+    },
+    {
+      "case_id": "buffer_stress_noise_03_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_03_hx2.samples",
+        "sha256": "8bf7e144799c6e7f8caf3bfcd04925ac88991ecc1d7f2c7158e9a3cb0cefcc05"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_03_hx2.stim",
+        "sha256": "07ff62882f3336f9133affa739a3920a5d72e495276aef502234c6e221357beb"
+      },
+      "known_bits": 78649,
+      "samples": 708
+    },
+    {
+      "case_id": "buffer_stress_tall_image_05_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_tall_image_05_hx3.samples",
+        "sha256": "f3bb6e4ca696a4493dfc048e8ea7eec68c217d7df61651832c5294127ec0042c"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_tall_image_05_hx3.stim",
+        "sha256": "858ea02dee3f87b1f4193e56ebdbc79d6aaf32cca7b06a79707cf402bb2235ea"
+      },
+      "known_bits": 529101,
+      "samples": 3898
+    },
+    {
+      "case_id": "buffer_stress_noise_03_hx1",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_03_hx1.samples",
+        "sha256": "f952cbf3cd54220014a28cc2eefda63381d010afa185711478cda712437fba95"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_03_hx1.stim",
+        "sha256": "76b8325c79d22f423412033cf0bb44142301a96e9b32362c750f29653713e626"
+      },
+      "known_bits": 78428,
+      "samples": 708
+    },
+    {
+      "case_id": "buffer_stress_gradient_06_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_gradient_06_hx3.samples",
+        "sha256": "aa4d1f2a4a4bb93e954ab944ecbcdfa5089bc68110329c7c4d7c72f0b71aee7a"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_gradient_06_hx3.stim",
+        "sha256": "c1d355e70ac226fd5dc69cfc6aad36efd943f31d23b96d978ab5d9ff7797156f"
+      },
+      "known_bits": 75885,
+      "samples": 692
+    },
+    {
+      "case_id": "buffer_stress_tall_image_02_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_tall_image_02_hx2.samples",
+        "sha256": "d45bc3bef470989abeaf53611547e929610be258928f290028f49a975355a0d8"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_tall_image_02_hx2.stim",
+        "sha256": "4ec7931d5b60e2a812520857f9ffeb0f6939282098e9630c74b3e50e37439fc4"
+      },
+      "known_bits": 953376,
+      "samples": 6602
+    },
+    {
+      "case_id": "buffer_stress_tall_image_02_hx1",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_tall_image_02_hx1.samples",
+        "sha256": "6e5161f7c720207fcd29f8d83612909533aebbc705009e2e2fdc4bd9699d239d"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_tall_image_02_hx1.stim",
+        "sha256": "84ec979e91694ae742eed43ec1d29dd93dfebbcafcf7d1425918c9ca848e4df6"
+      },
+      "known_bits": 949626,
+      "samples": 6602
+    },
+    {
+      "case_id": "buffer_stress_noise_09_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_noise_09_hx3.samples",
+        "sha256": "e6325af3a679ec28e8b625073f7b3b9facadb089a2b9a181e8f9a92ef0a3f7a1"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_noise_09_hx3.stim",
+        "sha256": "45c843b401cba7d647a830d57abfac1f2810c37bfaa7421bb82ccd8248d89e1f"
+      },
+      "known_bits": 84782,
+      "samples": 752
+    },
+    {
+      "case_id": "buffer_stress_gradient_03_hx2",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_gradient_03_hx2.samples",
+        "sha256": "e56a1580f4f250ff4c344d5669416380b39b7d2621cadc7274be9346f80063c6"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_gradient_03_hx2.stim",
+        "sha256": "959f109d3bb3f2b2264e9f04ecab52ec3c447d9cc0f2125c804420789361f7b4"
+      },
+      "known_bits": 68614,
+      "samples": 644
+    },
+    {
+      "case_id": "buffer_stress_tall_image_00_hx3",
+      "gold": {
+        "path": "hidden/traces/buffer_stress_tall_image_00_hx3.samples",
+        "sha256": "464a6a8b561db1220377580890049f9fc9e9f8c7d233a25b85ecc5e45f5da734"
+      },
+      "input": {
+        "path": "hidden/traces/buffer_stress_tall_image_00_hx3.stim",
+        "sha256": "c330320b5cbf5d7530e90a914d70c7bfaf4bae1e88eae164ce82acd9a8bc2634"
+      },
+      "known_bits": 88733,
+      "samples": 777
+    },
+    {
+      "case_id": "ram-read-x-all-five-cycles",
+      "gold": {
+        "path": "hidden/traces/ram-read-x-all-five-cycles.samples",
+        "sha256": "900900f83a67c0b63e41fa3be947c812bf7b4fd2e02b703b642f4bef4c8e93b2"
+      },
+      "input": {
+        "path": "hidden/traces/ram-read-x-all-five-cycles.stim",
+        "sha256": "b24bf365e9794e1d9a313e7ce1e9d2869d3fb9eac7630d5966361fe7c92f8732"
+      },
+      "known_bits": 51695,
+      "samples": 576
+    }
+  ],
+  "compiled_protocol_sha256": "ebf9c4784c6135811c84de09bfb85cb36e1090a9e762decf4bf066d42bdf01df",
+  "format": "chip-official-nangate-scoring-release-v1",
+  "functional_registry": {
+    "path": "private_power/registry-qualified-v1/functional-workload-evidence.json",
+    "sha256": "3932fa14920a8b153474d91f90728469130b629e32b63be0cda0d1355bbb7f21"
+  },
+  "interface": {
+    "path": "interface.json",
+    "sha256": "d663e7c8001d396a3e7fb033d8e5d4bdb41f3bd24f3d5ab17ab5bd809506cb05"
+  },
+  "known_bits": 75853769,
+  "official_cell_profile": {
+    "NTC": false,
+    "RECREM": false,
+    "SDF": false,
+    "flags": [
+      "-g2012",
+      "-gno-specify",
+      "-DTETRAMAX"
+    ],
+    "functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+    "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "oracle_execution_model_sha256": "6113907f45ebe018cad59908bc9d08841c81f9904ea20eb5604e97fab89b11c2",
+  "qualification_engine": {
+    "path": "netlist_runtime/output_qualification.py",
+    "sha256": "30235f14366bf4d89e3ff087e1a2ddbcef5f3d6cf058c3306e525fcb431bfe05"
+  },
+  "qualification_spec": {
+    "path": "netlist_runtime/qualification.json",
+    "sha256": "8a77a5f7f9dc99e5e8d621ec12a44f9b3af8c168dffc7aad6d161e71198b6da8"
+  },
+  "samples": 621349,
+  "simulation_profile": {
+    "path": "cell-models/simulation.json",
+    "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+  },
+  "state_contract": {
+    "path": "cell-models/private-catalog.json",
+    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+  },
+  "stored_state_initialization": "unknown-until-actual-public-pin-transactions-v1",
+  "stored_state_model": {
+    "path": "cell-models/cells.v",
+    "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "transport_profile": {
+    "path": "private_inputs/transport-profile.json",
+    "sha256": "e6ac17c1c465b4303629635cf65d176abf71cb7b60f1e1f1b5f8796b9fcc7032"
+  }
+}

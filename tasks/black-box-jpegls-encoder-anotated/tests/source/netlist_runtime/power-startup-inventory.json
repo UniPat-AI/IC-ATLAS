@@ -1,0 +1,28 @@
+{
+  "clock_initial_level": {
+    "clk": 0
+  },
+  "declaration_edits": [
+    {
+      "original": "reg [7:0] sram0_rdata;",
+      "port": "sram0_rdata",
+      "power": "reg [7:0] sram0_rdata = 0;",
+      "width": 8
+    },
+    {
+      "original": "reg [12:0] sram1_rdata;",
+      "port": "sram1_rdata",
+      "power": "reg [12:0] sram1_rdata = 0;",
+      "width": 13
+    }
+  ],
+  "existing_storage_estimate": "x/X to 0 only in designated SRAM response fields; Z and binary values unchanged",
+  "first_root_fall_fs": 10000000,
+  "first_root_rise_fs": 5000000,
+  "first_sram_response_drive_fs": 6000000,
+  "format": "chip-power-startup-driver-inventory-v1",
+  "original_testbench_sha256": "ebf9c4784c6135811c84de09bfb85cb36e1090a9e762decf4bf066d42bdf01df",
+  "policy_sha256": "e80fbff03c01e125362d72d923f9b3701fb4a4937294b4bbb67a1b7f73025bd8",
+  "task": "jpegls_encoder",
+  "unchanged_host_driver_initial_values": "0 in original static declarations"
+}

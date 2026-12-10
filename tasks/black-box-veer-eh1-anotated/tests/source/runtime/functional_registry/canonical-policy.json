@@ -1,0 +1,15 @@
+{
+  "alphabet": "01xz",
+  "canonical_stimulus_digest": "SHA256 of complete already canonical byte stream",
+  "configuration": "fixed largest configuration: high_perf target (512-entry BTB, 2048-entry BHT, 32 KiB 4-way I-cache) with 512 KiB ICCM, 64 KiB DCCM, 8-source PIC, AHB-Lite buses, JTAG debug",
+  "driver_sha256": "38c638db1bb4ace0b6cfb2b168658cfa7b36f54f3201ac07dd96f086ded373f0",
+  "external_memory": "36 SRAMs (model sram_sp) outside the submitted core; each SRAM read-data word is a replayed stimulus input driven 1 ns after the row start",
+  "format": "chip-canonical-whole-pin-policy-v1",
+  "initial_inputs": "all0",
+  "initial_settle_ns": 1,
+  "interface_sha256": "3aaf2857b3b2cc509ded36ee82f915fdcdb5a4961489697e9b8f5f6368a908d7",
+  "lifecycle": "fresh native model process from t0 per case",
+  "row_encoding": "ASCII complete packed row and LF; functional inputs at 1+25k ns, sram rdata at 2+25k ns",
+  "row_step_ns": 25,
+  "width": 1683
+}

@@ -1,0 +1,226 @@
+{
+  "format": "chip-private-boundary-alpha-projection-v1",
+  "top": "dut",
+  "old_to_public": {
+    "clk": "clk",
+    "rst": "rst",
+    "input0": "input0",
+    "input1": "input1",
+    "sram0_rdata": "sram0_rdata",
+    "sram1_rdata": "sram1_rdata",
+    "sram2_rdata": "sram2_rdata",
+    "sram3_rdata": "sram3_rdata",
+    "output0": "output0",
+    "output1": "output1",
+    "output2": "output2",
+    "sram0_we": "sram0_we",
+    "sram0_waddr": "sram0_waddr",
+    "sram0_wdata": "sram0_wdata",
+    "sram0_re": "sram0_re",
+    "sram0_raddr": "sram0_raddr",
+    "sram1_we": "sram1_we",
+    "sram1_waddr": "sram1_waddr",
+    "sram1_wdata": "sram1_wdata",
+    "sram1_re": "sram1_re",
+    "sram1_raddr": "sram1_raddr",
+    "sram2_we": "sram2_we",
+    "sram2_waddr": "sram2_waddr",
+    "sram2_wdata": "sram2_wdata",
+    "sram2_re": "sram2_re",
+    "sram2_raddr": "sram2_raddr",
+    "sram3_we": "sram3_we",
+    "sram3_waddr": "sram3_waddr",
+    "sram3_wdata": "sram3_wdata",
+    "sram3_re": "sram3_re",
+    "sram3_raddr": "sram3_raddr"
+  },
+  "ports": [
+    {
+      "name": "clk",
+      "dir": "input",
+      "width": 1,
+      "public": "clk"
+    },
+    {
+      "name": "input0",
+      "dir": "input",
+      "width": 8,
+      "public": "input0"
+    },
+    {
+      "name": "input1",
+      "dir": "input",
+      "width": 1,
+      "public": "input1"
+    },
+    {
+      "name": "rst",
+      "dir": "input",
+      "width": 1,
+      "public": "rst"
+    },
+    {
+      "name": "sram0_rdata",
+      "dir": "input",
+      "width": 8,
+      "public": "sram0_rdata"
+    },
+    {
+      "name": "sram1_rdata",
+      "dir": "input",
+      "width": 8,
+      "public": "sram1_rdata"
+    },
+    {
+      "name": "sram2_rdata",
+      "dir": "input",
+      "width": 8,
+      "public": "sram2_rdata"
+    },
+    {
+      "name": "sram3_rdata",
+      "dir": "input",
+      "width": 8,
+      "public": "sram3_rdata"
+    },
+    {
+      "name": "output0",
+      "dir": "output",
+      "width": 8,
+      "public": "output0"
+    },
+    {
+      "name": "output1",
+      "dir": "output",
+      "width": 1,
+      "public": "output1"
+    },
+    {
+      "name": "output2",
+      "dir": "output",
+      "width": 1,
+      "public": "output2"
+    },
+    {
+      "name": "sram0_raddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram0_raddr"
+    },
+    {
+      "name": "sram0_re",
+      "dir": "output",
+      "width": 1,
+      "public": "sram0_re"
+    },
+    {
+      "name": "sram0_waddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram0_waddr"
+    },
+    {
+      "name": "sram0_wdata",
+      "dir": "output",
+      "width": 8,
+      "public": "sram0_wdata"
+    },
+    {
+      "name": "sram0_we",
+      "dir": "output",
+      "width": 1,
+      "public": "sram0_we"
+    },
+    {
+      "name": "sram1_raddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram1_raddr"
+    },
+    {
+      "name": "sram1_re",
+      "dir": "output",
+      "width": 1,
+      "public": "sram1_re"
+    },
+    {
+      "name": "sram1_waddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram1_waddr"
+    },
+    {
+      "name": "sram1_wdata",
+      "dir": "output",
+      "width": 8,
+      "public": "sram1_wdata"
+    },
+    {
+      "name": "sram1_we",
+      "dir": "output",
+      "width": 1,
+      "public": "sram1_we"
+    },
+    {
+      "name": "sram2_raddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram2_raddr"
+    },
+    {
+      "name": "sram2_re",
+      "dir": "output",
+      "width": 1,
+      "public": "sram2_re"
+    },
+    {
+      "name": "sram2_waddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram2_waddr"
+    },
+    {
+      "name": "sram2_wdata",
+      "dir": "output",
+      "width": 8,
+      "public": "sram2_wdata"
+    },
+    {
+      "name": "sram2_we",
+      "dir": "output",
+      "width": 1,
+      "public": "sram2_we"
+    },
+    {
+      "name": "sram3_raddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram3_raddr"
+    },
+    {
+      "name": "sram3_re",
+      "dir": "output",
+      "width": 1,
+      "public": "sram3_re"
+    },
+    {
+      "name": "sram3_waddr",
+      "dir": "output",
+      "width": 8,
+      "public": "sram3_waddr"
+    },
+    {
+      "name": "sram3_wdata",
+      "dir": "output",
+      "width": 8,
+      "public": "sram3_wdata"
+    },
+    {
+      "name": "sram3_we",
+      "dir": "output",
+      "width": 1,
+      "public": "sram3_we"
+    }
+  ],
+  "policy": "v2 upstream-SRAM core: the private runtime uses the public port labels (identity map). Direction, width, declaration indexing and bit IDs are preserved."
+}

@@ -1,0 +1,54 @@
+{
+  "alignment": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/alignment.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "execution": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/case-execution.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "format": "chip-direct-netlist-event-power-case-v1",
+  "functional_case_id": "div_rem_04",
+  "input_provenance": {
+    "comparator": {
+      "path": "/opt/circuit_verifier/binary_trace.py",
+      "sha256": "5c31e4ecf413683f55dda7146ce6d81c54b213e0ee4de9d0da50e3f18008ee86"
+    },
+    "dependency_sha256": {
+      "iverilog_binary_sim.py": "b047e80d54b94c4b782efcd7368716996f34785a92ade554a93a93a12d35a08d"
+    },
+    "event_alignment": {
+      "path": "/opt/chip/netlist_private/event_runtime/recorded_event_alignment.py",
+      "sha256": "3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906"
+    },
+    "event_runtime": {
+      "path": "/opt/chip/netlist_private/event_runtime/event_replay.py",
+      "sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab"
+    },
+    "gold": {
+      "path": "/opt/circuit_cases/traces/div_rem_04.events.gz",
+      "sha256": "1248eec40b1f283094183c5fb6506f9f292357b6cf333ce66bda9b0d40c1853c"
+    },
+    "interface": {
+      "path": "/opt/circuit_private/interface.json",
+      "sha256": "f4cdcc383c0bf1f8ae6c0a8c9985275b2c7b874dae7b788c3bbb2a1a559228f9"
+    },
+    "original_case": {
+      "path": "/opt/chip/netlist_private/original-cases/div_rem_04.json",
+      "sha256": "c8f5a2ac9d45e2c369132aeeca6c9d577866d15b78c017a1a752720c1f8cf28d"
+    }
+  },
+  "original_stimulus": {
+    "path": "/opt/chip/netlist_private/power-stimuli/div_rem_04.stim",
+    "sha256": "b2ab18d4d189744521e5a1b5ba1c9ee71ed98dc9062dab276c0fd9f62a519d81"
+  },
+  "power_case_id": "div_rem_04",
+  "replay_driver_sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab",
+  "scope": "cp_netlist_events/dut_inst",
+  "testcase_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "window_exact": {
+    "start_tick": 75000000,
+    "end_tick": 1510000000,
+    "time_unit_s": 1e-15
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "diagnostics": "/var/lib/reference-sessions/diagnostics.log",
+  "files": {
+    "black_box": {
+      "path": "/opt/oracle/chip.v",
+      "sha256": "7f7a471e01151903a205c79c460c3bed7a4c7c92b00b04359d7c5de9cf6988c3"
+    },
+    "cells": {
+      "path": "/opt/library/NangateOpenCellLibrary.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    "compiler_receipt": {
+      "path": "/opt/chip/private/probe/compile-receipt.json",
+      "sha256": "8773ae5a1aeb83c7e733b86b4bf5f8aa649bc04114f1fe89faba0fa2d57b1395"
+    },
+    "driver": {
+      "path": "/opt/chip/private/probe/chip_replay.v",
+      "sha256": "34e37413b2d838ee17a5f3ceb49abf8de512bb33e384e101cd232eb630f90a81"
+    },
+    "interface": {
+      "path": "/opt/chip/private/probe/ports.json",
+      "sha256": "abbbc545d2f8165b966b974bd9b233298003609b4a01a40268fc1b5a8423d57e"
+    },
+    "model": {
+      "path": "/opt/chip/private/probe/model.vvp",
+      "sha256": "2b242eb21973378953c85c8fb548d1f5ffa0d4d1bff91b8b3ef49c58f58f927f"
+    },
+    "oracle": {
+      "path": "/opt/oracle/oracle.v",
+      "sha256": "47c57dc83b891864e9dfa0033d2a47a93e20a80cc127a1cc34c0b5d936c25f9b"
+    },
+    "public_profile": {
+      "path": "/opt/library/simulation.json",
+      "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+    },
+    "qualification": {
+      "path": "/opt/chip/private/probe/output-qualify.json",
+      "sha256": "5b4cbcb89da803f4bd664ce7268a56ed9fa2c195bba3c53023ef2b5d78fe59ab"
+    },
+    "qualifier": {
+      "path": "/opt/chip/private/probe/output_qualify.py",
+      "sha256": "7779cfefb9c348aef5df2eb684722621ddf59685700ad9759fbb18321388551b"
+    },
+    "sram_model": {
+      "path": "/opt/oracle/sram_sp.v",
+      "sha256": "340baf331d4be0c4a2b0b7e1e02bb3f740d47dd5d16df3a16dafcb7424c508b5"
+    },
+    "vvp": {
+      "path": "/opt/ppa-cad/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    }
+  },
+  "format": "chip-native-row-reference-v2",
+  "idle_timeout_sec": null,
+  "io_timeout_sec": null,
+  "lifetime_sec": null,
+  "max_calls": null,
+  "max_control_bytes": 16777216,
+  "max_input_bytes": null,
+  "max_live_instances": 1,
+  "max_output_bytes": null,
+  "max_rows": null,
+  "operation_timeout_sec": null,
+  "socket_path": "/run/oracle/probe.sock",
+  "upload_timeout_sec": null,
+  "work_root": "/var/lib/reference-sessions"
+}

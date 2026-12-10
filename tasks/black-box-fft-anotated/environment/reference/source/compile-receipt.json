@@ -1,0 +1,72 @@
+{
+  "argv": [
+    "/opt/cad/bin/iverilog",
+    "-B",
+    "t/runtime/icarus-target-profile",
+    "-g2012",
+    "-DTETRAMAX",
+    "-gno-specify",
+    "-s",
+    "tb",
+    "-o",
+    "/opt/oracle/model/functional.vvp",
+    "/opt/oracle/model/dut.v",
+    "/opt/oracle/model/chip.v",
+    "/opt/oracle/model/sram_dp.v",
+    "/opt/oracle/model/cells.v",
+    "/opt/oracle/model/chip_replay.sv"
+  ],
+  "compiler_profile": {
+    "format": "chip-icarus-mapped-target-profile-v1",
+    "helper_sha256": "8d4ba9f17be92ae326130458f68c0aa244cd98456ddb2f287be80251dc7c9826",
+    "profile_id": "preserve-events-no-nodangle-existing-runtime-v1",
+    "profile_sha256": "d50dc2c42e67edfe0ceb6ca3065c56f658e0043233ef98af667ffa12e46c7eb6",
+    "qualified_runtime_relative_files": {
+      "bin/iverilog": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+      "bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+      "lib/ivl/ivl": "888a4f5a9d0f381b72ba755cefa4b1dc036044428cab9e1f6ef4be9854b055fd",
+      "lib/ivl/ivlpp": "903113d60f198b8a072273a78c555124975e0ce12dd720b391f7964dbef8f784",
+      "lib/ivl/vvp.conf": "010640622bb192ad3d7b3d405e27b5c226955685b217b4f5c27cabf60ef99d6e",
+      "lib/ivl/vvp.tgt": "186be3daca593a5f5bc8102d3d40d5086f05b9dd9174fa6ed3887b01840f0325",
+      "libexec/iverilog": "b724bfe0218a8ef20d200a3f0678c8858f6c23154a71a081b20ba01349eaf0e3",
+      "libexec/ivl": "9820104c841a10cd194c46aac8ca4054125f462593e449765b377e3cfe077acc",
+      "libexec/ivlpp": "69fd2f4dbe89d426ef6ee4f94c65f7295b830b5d749a32537325944a40677b75",
+      "libexec/vvp": "e40cc5bee397df4a78dae248a08e637e0cf265ed74d71bec3b690fe66a6c6c4a"
+    },
+    "target_config_sha256": "49a7b5510d9f9439386662ac6dd87bb8020232a8606c548f8b3c1eb97511b73f"
+  },
+  "exit_code": 0,
+  "format": "cpb-v2-coreopt-fft-reference-compile-v1",
+  "inputs": [
+    {
+      "path": "/opt/oracle/model/dut.v",
+      "sha256": "45c2c98b682f4eb225f30e2c0360d5d88210bd554cbb37caa5760fe28d5895af",
+      "unchanged": true
+    },
+    {
+      "path": "/opt/oracle/model/chip.v",
+      "sha256": "a7471232b9d570c90c645ace52f4dd8f9ca2da2ba6ecdee332b24bf4032ec717",
+      "unchanged": true
+    },
+    {
+      "path": "/opt/oracle/model/sram_dp.v",
+      "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62",
+      "unchanged": true
+    },
+    {
+      "path": "/opt/oracle/model/cells.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "unchanged": true
+    },
+    {
+      "path": "/opt/oracle/model/chip_replay.sv",
+      "sha256": "f258f48b0b9d7b59e61555d20439113351404e9fd9e493c914fa2732e2be252a",
+      "unchanged": true
+    }
+  ],
+  "model": {
+    "path": "/opt/oracle/model/functional.vvp",
+    "sha256": "789af8a24d6cdf5b666f8a64379860c9fb329d821caa4d7f1d281a4431853cd1"
+  },
+  "seconds": 1.3648864477872849
+}

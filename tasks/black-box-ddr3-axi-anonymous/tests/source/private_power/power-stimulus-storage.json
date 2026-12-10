@@ -1,0 +1,13 @@
+{
+  "format": "chip-power-stimulus-storage-responses-v1",
+  "note": "Only P replay would estimate X bits in declared storage read-response fields. In v2 every storage array is inside the core, so no field is declared and the P stimulus equals the prepared stimulus; unknown array state is covered by the P-only UDP initial-value rule like every other sequential cell. F/probe/gold bytes are never changed.",
+  "row_field_count": 20,
+  "row_layout": "tests/runtime/driver.v $fscanf order: 20 hex fields (rst and the 19 functional inputs); no storage response field remains",
+  "rule": "chip-power-only-declared-storage-X-estimate-v1",
+  "source_boundary": {
+    "external_arrays": 0,
+    "format": "ddr3-digital-boundary-v2",
+    "v2_core": "74d3e8037dfd73f61398d9ac360dfc678c57e5421ee479d404c99d374b30eb2a"
+  },
+  "storage_response_fields": []
+}

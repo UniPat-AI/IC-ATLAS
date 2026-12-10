@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "8b8a9532b2158789d4dab60c539816ebf5feefd6555c564a4d78387306fccf0f",
+      "functional_case_id": "ppa_startup_dense_mono_noise_stalled",
+      "id": "ppa_startup_dense_mono_noise_stalled",
+      "oracle_gold_sha256": "51cc100fbeff99f1c609eeb3424927820fc1dfdece08963b7b5ef3acec6f1e19",
+      "stimulus_sha256": "1449fe8d69e618bdb6546d24427e73791cd5249a3c4c330fc68b8f76e1f3857d",
+      "window": {
+        "end_tick": 265030000,
+        "start_tick": 244190000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "48ab93827c55bc3f5d186cfe993e8c03564cac3c4f26f5445053702e5764a06e",
+      "functional_case_id": "ppa_startup_dense_444_noise_stalled",
+      "id": "ppa_startup_dense_444_noise_stalled",
+      "oracle_gold_sha256": "5a78ea6056ca04bc7cd9bbf04ad42cfe1bb4d4188352168e5bdc0e6932995124",
+      "stimulus_sha256": "61668446c2c788bc5d39ddcffd0a2c00bd2b9abd9404febb87b3f1418b60c3f3",
+      "window": {
+        "end_tick": 326190000,
+        "start_tick": 259640000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "83d1e6fa1cc5c48cba99a0253994e81f1af878228e14a5515ec4248e72e1abbb",
+      "functional_case_id": "ppa_startup_dense_420_noise_stalled",
+      "id": "ppa_startup_dense_420_noise_stalled",
+      "oracle_gold_sha256": "17ce6e078bf1fc27d37dbc39b4ad2f647ee3afb0aa2aeb9d958a36cab9423251",
+      "stimulus_sha256": "3ee2dd51e25bf26b40ea63b706d5b7a7969e582d2a36655f689e26eaf7f6d69d",
+      "window": {
+        "end_tick": 274770000,
+        "start_tick": 246790000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "fe63a66bdfdc86bab91a5fecf89f9eb1ed6b22d818f4b104ee7132ddae79fc9c",
+      "functional_case_id": "ppa_startup_dense_444_checker_continuous",
+      "id": "ppa_startup_dense_444_checker_continuous",
+      "oracle_gold_sha256": "070eafedef5832449fbcfd14c8356f8d5ddbccb5a2a86863653f880f4a88fefe",
+      "stimulus_sha256": "811f133262a4dd17dbb7292b465f5600d31f7ae9245a44d92195aa2980c914b7",
+      "window": {
+        "end_tick": 269380000,
+        "start_tick": 245440000,
+        "time_unit_s": 1e-12
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "1c0db9098b0cd805935849a278a019d01ab4301ac742d43f8d6e808ccf311158",
+  "expected_case_ids": [
+    "ppa_startup_dense_mono_noise_stalled",
+    "ppa_startup_dense_444_noise_stalled",
+    "ppa_startup_dense_420_noise_stalled",
+    "ppa_startup_dense_444_checker_continuous"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "7c626f1cf64874b90f2c758f19ba7a123daf49da6a2382cc2cc5a07349ecca99",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "6564860a201178fe984afa91d3fa00671ead14982b1fbdd561d1ace3e5d8a7a7"
+}

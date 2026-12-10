@@ -1,0 +1,30 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "/work/reference-compile/compiled/submitted.vvp",
+    "/work/Task/environment/reference/oracle/model.v",
+    "/work/Task/environment/reference/oracle/cells.v",
+    "/work/reference-compile/compiled/cycle-tb.sv"
+   ],
+   "cwd": "/work/reference-compile/compiled",
+   "output": "/work/reference-compile/compiled/submitted.vvp",
+   "inputs": {
+    "/work/Task/environment/reference/oracle/model.v": "963bea0ec71ec275c8d3d54aeaca54a7b6a04b09dfcfe0ce91f22c017dfe0b88",
+    "/work/Task/environment/reference/oracle/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/work/reference-compile/compiled/cycle-tb.sv": "abf19f168a13364a7029e05967e96815f462f5ccf3ee19f3eac3b9060e2090b7"
+   },
+   "label_base": {
+    "heap": "55557476bc20"
+   },
+   "sha256": "9ac68e64162171c13a34d98be936d09e9f97a72214038c5fd37d9f2eda421870"
+  }
+ ]
+}

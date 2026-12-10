@@ -1,0 +1,58 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "replay.vvp",
+    "functional.v",
+    "cells.v",
+    "batch-driver.sv"
+   ],
+   "cwd": "/opt/chip_reference/model",
+   "output": "/opt/chip_reference/model/replay.vvp",
+   "inputs": {
+    "/opt/chip_reference/model/batch-driver.sv": "22f6e74a1e861c72325e71119aaeed177cd6e14ce4ab7a60772e1f849b2427f0",
+    "/opt/chip_reference/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip_reference/model/functional.v": "56a375f8ba75b77f62228f4e4f2b957fcca1cb823b9a99a64c006bf98cda0fab"
+   },
+   "label_base": {
+    "heap": "55557d090c20",
+    "mmap": "7f888837b018"
+   },
+   "sha256": "37bf48e2c8edc3fbfc98c77398d82324979cd0a10233ebc4b19fd993b65e7bfc"
+  },
+  {
+   "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "public_pin_model",
+    "-o",
+    "/opt/chip_reference/session/pins.vvp",
+    "/opt/chip_reference/model/functional.v",
+    "/opt/chip_reference/model/cells.v",
+    "/opt/chip_reference/session/pins.sv"
+   ],
+   "cwd": "/opt/chip_reference/session",
+   "output": "/opt/chip_reference/session/pins.vvp",
+   "inputs": {
+    "/opt/chip_reference/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/chip_reference/model/functional.v": "56a375f8ba75b77f62228f4e4f2b957fcca1cb823b9a99a64c006bf98cda0fab",
+    "/opt/chip_reference/session/pins.sv": "71fabb43120bbeea1734fcb2af9d100f18b2e07d8f133e7be36edb1dea04830e"
+   },
+   "label_base": {
+    "heap": "5555826ebc20",
+    "mmap": "7fb4c0be9018"
+   },
+   "sha256": "38feec92f22e04d15f08c3e74d32ede6ee13f65c2e1252c78ad7366c860e3315"
+  }
+ ]
+}

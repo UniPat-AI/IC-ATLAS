@@ -1,0 +1,15 @@
+{
+  "alphabet": "01xz",
+  "canonical_stimulus_digest": "SHA256 of complete already canonical byte stream",
+  "configuration": "fixed single configuration: 16384-byte blocks, 4096-entry hash table, dynamic codes for blocks of at least 4097 entries; ten pure storage arrays outside the DUT",
+  "driver_sha256": "7e3f0567f5d51e6823c77480a616d590f92df6b773bf37bd04225ae926784ec3",
+  "external_memory": "storage read data are frozen physical input rows replayed verbatim; the ten storage arrays are outside the DUT",
+  "format": "chip-canonical-whole-pin-policy-v1",
+  "initial_inputs": "all0",
+  "initial_settle_ns": 1,
+  "interface_sha256": "b3e9660760b3b1fe56ecb3af939598c63318d4ddfd15fb36827d4cf422c4738b",
+  "lifecycle": "fresh native model process from t0 per case",
+  "row_encoding": "ASCII complete packed row and LF",
+  "row_step_ns": 25,
+  "width": 222
+}

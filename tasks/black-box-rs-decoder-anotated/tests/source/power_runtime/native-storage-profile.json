@@ -1,0 +1,61 @@
+{
+  "active_input_transform": "chip-power-only-boundary-storage-x-to-0-v1",
+  "actual_storage_response_X_estimates": "per actual power-stimulus receipt, never assumed zero",
+  "allowed_x_estimate_columns": [
+    {
+      "field": "sram0_rdata",
+      "index": 3,
+      "role": "SRAM 0 read data (replayed SRAM response) only",
+      "width": 8
+    },
+    {
+      "field": "sram1_rdata",
+      "index": 4,
+      "role": "SRAM 1 read data (replayed SRAM response) only",
+      "width": 8
+    },
+    {
+      "field": "sram2_rdata",
+      "index": 5,
+      "role": "SRAM 2 read data (replayed SRAM response) only",
+      "width": 8
+    },
+    {
+      "field": "sram3_rdata",
+      "index": 6,
+      "role": "SRAM 3 read data (replayed SRAM response) only",
+      "width": 8
+    }
+  ],
+  "allows_arbitrary_pin_X_Z_or_posthoc_VCD_changes": false,
+  "forbidden_columns": [
+    0,
+    1,
+    2
+  ],
+  "format": "chip-rs-native-power-storage-response-profile-v2",
+  "functional_transform": false,
+  "implicit_clock_events_must_remain_exact": true,
+  "input_file_columns": 7,
+  "input_format": "LF ASCII two binary scalars, one hexadecimal byte, four four-state 8-bit SRAM read-data fields",
+  "known_bits_preserved": true,
+  "native_row_events_ns": {
+    "clk_high": 5,
+    "drive_pre": 0,
+    "drive_read_data": 6,
+    "nextrow_or_exact_EOF": 10,
+    "sample_post": 9,
+    "sample_pre": 4
+  },
+  "production_fill": "0",
+  "qualified_output_fields": 43,
+  "row_order_timing_and_complete_case_preserved": true,
+  "sensitivity_input_transform": "same designated SRAM read-data X-to-0 stream for all initial-state fills; Z preserved; only DUT initial scalar state differs",
+  "sensitivity_only_fills": [
+    "1",
+    "random"
+  ],
+  "sensitivity_relative_power_limit_per_window": 0.01,
+  "source_provenance": "all SRAM read data explicitly authored as input events (recorded from the black box with its upstream SRAMs); no implicit replay RAM or internal candidate storage access",
+  "z_bits_preserved": true
+}

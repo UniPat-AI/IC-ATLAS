@@ -1,0 +1,82 @@
+{
+  "format": "chip-verified-oracle-reference-v2",
+  "top": "chip_view",
+  "core_top": "dut",
+  "ordered_sources": [
+    "mapped.v",
+    "sram_1rw.v",
+    "sram_1w1r.v",
+    "chip.v",
+    "chip_view.v",
+    "cells.v"
+  ],
+  "source_sha256": {
+    "mapped.v": "b89f317abfc75fe2413a65a7bbbb1af46efe57397aa8f630231f27aeb9ba64c3",
+    "sram_1rw.v": "14ee7a3c0a3656f715425d56edc8121f9801ed865c7c223ef3127f73e9b008c1",
+    "sram_1w1r.v": "dff2742fa7309b3296e8e26cef01c9bf6329ee8cd6676e228909fb86966001a4",
+    "chip.v": "53c2e52fb9c901f0259dfef006f93b2b432bace77eed8dd961f5e02c70ae8747",
+    "chip_view.v": "8db7872525b1d17c6710864e85d0c1eac3f3816b49964d183523a2a019935b64",
+    "cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "batch_driver_sha256": "b6287d7298baa8e681e18fda5fc853dad93bcdb2722e2ef1458e294866fb87e0",
+  "batch_model_sha256": "199739ccd16b36bf34fdcfd8759983f694399f31d9fab179a62c3c7a3e18b047",
+  "functional_iverilog_flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ],
+  "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "oracle_core_submitted_netlist_sha256": "4a19f685fba3601478a96b12c4212753402356c1b2d9c6f74894952fbdae2371",
+  "oracle_core_functional_netlist_sha256": "b89f317abfc75fe2413a65a7bbbb1af46efe57397aa8f630231f27aeb9ba64c3",
+  "srams": [
+    {
+      "name": "sram0",
+      "model": "sram_1rw",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 8,
+        "INIT_ZERO": 0
+      }
+    },
+    {
+      "name": "sram1",
+      "model": "sram_1w1r",
+      "parameters": {
+        "WORDS": 512,
+        "ABITS": 9,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      }
+    },
+    {
+      "name": "sram2",
+      "model": "sram_1w1r",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      }
+    },
+    {
+      "name": "sram3",
+      "model": "sram_1w1r",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      }
+    }
+  ],
+  "phase_profile": {
+    "host_ns": 0,
+    "L_sample_ns": 4,
+    "rise_ns": 5,
+    "H_sample_ns": 7,
+    "fall_ns": 10
+  },
+  "initial_state_policy": "Unedited official Nangate four-state UDP state; SRAM contents and read registers start unknown (INIT_ZERO=0); caller-driven input events only",
+  "runtime_scope": "Standalone black-box simulator (core netlist + SRAM models); no hidden input, gold, case selector or grader"
+}

@@ -1,0 +1,1476 @@
+{
+  "ad_config": {
+    "path": "/opt/chip/compute/ad-config.json",
+    "sha256": "6b5ec6b2ab1184ba9ad6c28218b6013b1d289c57005d81c898f1cdadb8c8e606"
+  },
+  "case_timeout_sec": 2400,
+  "cases": [
+    {
+      "cycles": 1,
+      "gold": {
+        "path": "/opt/compute-cases/power-on/gold.bits.gz",
+        "sha256": "6d5d351067a0ae23035fb6654b62514187b17cc035b4cf26edfaab37c3740387"
+      },
+      "id": "power-on",
+      "samples": 4,
+      "stimulus": {
+        "path": "/opt/compute-cases/power-on/stimulus.bits",
+        "sha256": "df7596a7b24e96e344c3c3b0e28cc2e3c17b1d02e8c5ef149a6a6c8be857912d"
+      }
+    },
+    {
+      "cycles": 50,
+      "gold": {
+        "path": "/opt/compute-cases/first-adc-command/gold.bits.gz",
+        "sha256": "a292c9dbf494cac6ae2cb7292620a0d85d7c373e270bdf2f846eda014ae814da"
+      },
+      "id": "first-adc-command",
+      "samples": 102,
+      "stimulus": {
+        "path": "/opt/compute-cases/first-adc-command/stimulus.bits",
+        "sha256": "c151d2160d1e24e05434263bc173725088bbc36a65e7d44dc346ee5630445608"
+      }
+    },
+    {
+      "cycles": 400,
+      "gold": {
+        "path": "/opt/compute-cases/adc-warmup/gold.bits.gz",
+        "sha256": "b212a7955443bb426152c0f1220dacd1f737e830de78ad7568122204ed6f9b80"
+      },
+      "id": "adc-warmup",
+      "samples": 802,
+      "stimulus": {
+        "path": "/opt/compute-cases/adc-warmup/stimulus.bits",
+        "sha256": "de41a4fc47d5a9f7483ef41fa1c349a65b51cc7ccb66aa29e33ca6e7e3b227db"
+      }
+    },
+    {
+      "cycles": 5000,
+      "gold": {
+        "path": "/opt/compute-cases/encoder-read/gold.bits.gz",
+        "sha256": "c30037e1d0a4c13088a16ccce2e5be975d349861eac9782681b22f22e1eec201"
+      },
+      "id": "encoder-read",
+      "samples": 10002,
+      "stimulus": {
+        "path": "/opt/compute-cases/encoder-read/stimulus.bits",
+        "sha256": "d447976a8f68ea466f6289d03066f67cf5d48fd5c53f9c6622d71404fdef5ef5"
+      }
+    },
+    {
+      "cycles": 15360,
+      "gold": {
+        "path": "/opt/compute-cases/alignment-pwm/gold.bits.gz",
+        "sha256": "7f0fb0224571d918b101b595a9eb3e88935d87548cc2a2d7fa143ec54dbf5144"
+      },
+      "id": "alignment-pwm",
+      "samples": 30722,
+      "stimulus": {
+        "path": "/opt/compute-cases/alignment-pwm/stimulus.bits",
+        "sha256": "42c63dafea60b729e155ffb88bab0b86fb9649243f10ed94956308e87401ced6"
+      }
+    },
+    {
+      "cycles": 15360,
+      "gold": {
+        "path": "/opt/compute-cases/alignment-encoder-boundary/gold.bits.gz",
+        "sha256": "635648654f042a405c89734f4fe990b8fe736d0033a24f047d20f4837767dc15"
+      },
+      "id": "alignment-encoder-boundary",
+      "samples": 30722,
+      "stimulus": {
+        "path": "/opt/compute-cases/alignment-encoder-boundary/stimulus.bits",
+        "sha256": "c8dca472139458a229521d98b72c0c2d9d6331b7603f0dad8d5316423b494879"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/full-init-zero-current/gold.bits.gz",
+        "sha256": "eabf46b5ddfa686e2bed7594908abdeb58ea14af660f2a98118f6308bd8da96f"
+      },
+      "id": "full-init-zero-current",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/full-init-zero-current/stimulus.bits",
+        "sha256": "8e4af7dcc4595d7239ecdda56e75d801e8c899daeeb88f2d94b7c26162098362"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/full-init-common-mode-low/gold.bits.gz",
+        "sha256": "bda2abe118af360621b0abdeef4719ab7962629fd58c69a72d41242d90954cd7"
+      },
+      "id": "full-init-common-mode-low",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/full-init-common-mode-low/stimulus.bits",
+        "sha256": "c89d652450745e4efb16edebdf07b60c59f205fed21775ca06fd8b86bd1e12a2"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/full-init-common-mode-high/gold.bits.gz",
+        "sha256": "5bcc0d80b4cc581fac50ba3ae3ff48448b6ac3f37dd5643d46920138c5711091"
+      },
+      "id": "full-init-common-mode-high",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/full-init-common-mode-high/stimulus.bits",
+        "sha256": "e69e2767f2b3a2701be264a32f204d5303a6bccb01041e9f0065f0f3b10881e7"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/positive-alpha/gold.bits.gz",
+        "sha256": "e7d59e26c3a8ecdd73bfcfc76baea56c85664f526a05ef7eef286ae41fdaef9d"
+      },
+      "id": "positive-alpha",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/positive-alpha/stimulus.bits",
+        "sha256": "44163d10ff9a42ad42e59444dae3ca651d7b2b24e4f774a3a3c17bbe57d196d0"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/negative-alpha/gold.bits.gz",
+        "sha256": "b2e594748e454d722875d84d37cdfa2da9a8b5650d4adfcb94b80d55d8162373"
+      },
+      "id": "negative-alpha",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/negative-alpha/stimulus.bits",
+        "sha256": "dcfac5f47e12f19787e46b5eac25b090e50af0f94addb91bb23895cfe903ff41"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/positive-beta/gold.bits.gz",
+        "sha256": "9a693eeb5f4230bdf28f6bc1809fb6b894e6016a226dcc2b1682b2cf41845987"
+      },
+      "id": "positive-beta",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/positive-beta/stimulus.bits",
+        "sha256": "1a7446ddbc5aeba976079459d1cd3ae56dc7c997cbc7ef1781bdfb7a1a0b2b64"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/negative-beta/gold.bits.gz",
+        "sha256": "6431dcbca0318fde7069e00db2c7b6ea1ffc4beb41e6231563953aeb94180271"
+      },
+      "id": "negative-beta",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/negative-beta/stimulus.bits",
+        "sha256": "0a756c386ed19b1ae476727fc344ddca904747b447c3f11867505099b53abaff"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/large-current-positive/gold.bits.gz",
+        "sha256": "a2e77f291e4e1f438c03ac8d078b0af2314a5756a80ebb9125f9f97f48316e16"
+      },
+      "id": "large-current-positive",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/large-current-positive/stimulus.bits",
+        "sha256": "9d23d8d2e5e49a598ecabb062746b8adab172cf5b832cef68cffa398054a3a48"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/large-current-negative/gold.bits.gz",
+        "sha256": "218d847ce7d2a499793161419aabddabbbd3e5fee936da67a6da78ec16058acd"
+      },
+      "id": "large-current-negative",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/large-current-negative/stimulus.bits",
+        "sha256": "3fe2a02eeaeb2a16686798d957adad5792b404c7369db478ec42f2d5897f97a3"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-motion-quadrants/gold.bits.gz",
+        "sha256": "a039789513c2b9d15f5998ce4975740bc1c25883d343a4cdfdc0fd3c8f6d560a"
+      },
+      "id": "rotor-motion-quadrants",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-motion-quadrants/stimulus.bits",
+        "sha256": "7e16c3fe2f6c342e06ae1ebbbe9b2c622e15ccfea16eeb7f77e58fd458ff97e2"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-wrap/gold.bits.gz",
+        "sha256": "4915b6d25e7b89588d992cfd099a310a3217dd948d64bf28d7dccbbf0f541640"
+      },
+      "id": "rotor-wrap",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-wrap/stimulus.bits",
+        "sha256": "b90271bcd6f61005fff270e214cf06362cdba392c4d07ba6e90f25a0178f1049"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-current-inversion/gold.bits.gz",
+        "sha256": "1157748b7e17e35cbf41735111cf61eeb6b8f97546633b208cb6a509f59e8f69"
+      },
+      "id": "rotor-step-current-inversion",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-current-inversion/stimulus.bits",
+        "sha256": "ccf0544b9edc66d0005417f8ef7cf53376eb362fccb5fd9f1d6dff6da8f19064"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/adc-extreme-step/gold.bits.gz",
+        "sha256": "138f2830982a674a5001d8f101c0352cb184e532ebb9e755079d6b8d7dc4fa94"
+      },
+      "id": "adc-extreme-step",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/adc-extreme-step/stimulus.bits",
+        "sha256": "9e8a356c1ba807ec8dd8c7119e523eb26eb2b5037e01097aff4c4b7e798b8470"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/native-torque-reversal/gold.bits.gz",
+        "sha256": "6e686f1684d4241d033108bf25c0354261100a296908eb26fe3af8b677018df3"
+      },
+      "id": "native-torque-reversal",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/native-torque-reversal/stimulus.bits",
+        "sha256": "f2b6ea56a27a025f1a0ad4d7151a2c53842c4f81390991aedeca90bcc54895c7"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/native-reversal-with-current/gold.bits.gz",
+        "sha256": "df9b64dafa9fdd5d0cb7a45ae774b91b22b03b07b600d6621d1b702e0f26a1e8"
+      },
+      "id": "native-reversal-with-current",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/native-reversal-with-current/stimulus.bits",
+        "sha256": "9d1cd193777d312127a6e7763087acfae6c68b438d692615639abf9de22e7736"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/native-reversal-moving-rotor/gold.bits.gz",
+        "sha256": "e8a2bfd5620ac2ab7e6a44de2ffafc96afe8e8a604b48c3394b0849c4cf632c8"
+      },
+      "id": "native-reversal-moving-rotor",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/native-reversal-moving-rotor/stimulus.bits",
+        "sha256": "49f2f14a51cfd26cc160fafa3279737e5ca41f08887b09d452f5c4d3df1a3017"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-0-lsb-minus2/gold.bits.gz",
+        "sha256": "8ae08a79aacee45314c94b6248e7907b811242ab7a614a0a98f8b252787a5fb6"
+      },
+      "id": "phase-0-lsb-minus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-0-lsb-minus2/stimulus.bits",
+        "sha256": "95e273b2c63d3cfdb4f30c3f36c2ba0d7f210e935c304b673362ae7f58345539"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-0-lsb-minus1/gold.bits.gz",
+        "sha256": "791fa8022320c02c46f37b4fd2c884abe17f10007848b6fb83138a1f1da4e7f7"
+      },
+      "id": "phase-0-lsb-minus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-0-lsb-minus1/stimulus.bits",
+        "sha256": "9c0c6c485178a9b6b64a567a8f65afc6325c2a0e0bb42a3334ab33d21d02862e"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-0-lsb-plus1/gold.bits.gz",
+        "sha256": "ba539cf4e0b7e2191f9fd59c53352a25632b7f3fef5828a7dc3e26a456c256df"
+      },
+      "id": "phase-0-lsb-plus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-0-lsb-plus1/stimulus.bits",
+        "sha256": "a6d8353bbf8e791b94104e4b04ed2c1ab57931cb3db6aac3af637e34951d9ce5"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-0-lsb-plus2/gold.bits.gz",
+        "sha256": "6ebf9c5ebc4b09bf26826ec58f3893dcc9177053f9c0ed5c2bd0ab7b334dd572"
+      },
+      "id": "phase-0-lsb-plus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-0-lsb-plus2/stimulus.bits",
+        "sha256": "3ff8d1feb0048cd43b690f88ecba4aeda775ee28dd22c6775f63dc00be0f482e"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-1-lsb-minus2/gold.bits.gz",
+        "sha256": "33eb763957db1c4cd4d31b9e16051a1e4e0c6687d975504944d20548a4eb14b6"
+      },
+      "id": "phase-1-lsb-minus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-1-lsb-minus2/stimulus.bits",
+        "sha256": "6fa7d2b9df5d64a943179ede099dfaf4c96864ebdcba5c74b6228de4e98a0294"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-1-lsb-minus1/gold.bits.gz",
+        "sha256": "faca70a12c71e31ac089b30616c0cab8c5484461336ef3ae66ce19db2e241705"
+      },
+      "id": "phase-1-lsb-minus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-1-lsb-minus1/stimulus.bits",
+        "sha256": "f81fc5b81124a0f0119fad6e9d8defb398f8e864ae4d94f24a1dad826e20f96e"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-1-lsb-plus1/gold.bits.gz",
+        "sha256": "7f8f77e63462127cf32e223cdfac42607394ae431b4832847c32b649dbf9bdbd"
+      },
+      "id": "phase-1-lsb-plus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-1-lsb-plus1/stimulus.bits",
+        "sha256": "7e8fe8bd177da7eb4438898bb2a1454ef9ac19947db9b98bb8a149cf2d78644b"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-1-lsb-plus2/gold.bits.gz",
+        "sha256": "fea9c917604c2a3b4e294a30291d7bf8f2b292bcf61fb19b5ec05c6961cbdf9b"
+      },
+      "id": "phase-1-lsb-plus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-1-lsb-plus2/stimulus.bits",
+        "sha256": "3fba64ba0b16a41130a5b2f3ca5bf997e69720460944154be5ad448bbb226667"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-2-lsb-minus2/gold.bits.gz",
+        "sha256": "9893d05bef07d902c49ff35a0b0b530456c651a804659357b0378500d4df215a"
+      },
+      "id": "phase-2-lsb-minus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-2-lsb-minus2/stimulus.bits",
+        "sha256": "24b42eca7d0d221161e1e472561895be8ba48469ec3c5dd6bd313737a83e0821"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-2-lsb-minus1/gold.bits.gz",
+        "sha256": "dab3e5fe99a1557c580a4d3a4fca2b50450bfb5128cf3eabd1a4d3b9237bb9a3"
+      },
+      "id": "phase-2-lsb-minus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-2-lsb-minus1/stimulus.bits",
+        "sha256": "795bf6a3acd0388deaa102bcd50ee36baab51f31362eb92b220fa4c48a783536"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-2-lsb-plus1/gold.bits.gz",
+        "sha256": "9864038990b26800eaa30bd38a7551da4d89ead6ad0982a7ae37e91d9fdad5ba"
+      },
+      "id": "phase-2-lsb-plus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-2-lsb-plus1/stimulus.bits",
+        "sha256": "febbc9733462f6b51099ce52cfe12d608317f6009998538f377189321d2c018d"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/phase-2-lsb-plus2/gold.bits.gz",
+        "sha256": "9799a563a5556cada10bcab82c3cd5e697cd26d7403d1a535940c92ae01c1dcd"
+      },
+      "id": "phase-2-lsb-plus2",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/phase-2-lsb-plus2/stimulus.bits",
+        "sha256": "acacd28e079930ab6d30f3c2de7c1568facb4fc2786df5f408f61ebb0895d4a6"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-15/gold.bits.gz",
+        "sha256": "c1c4e6e4d0cfc2ab793ed7b695b54580392a70b18ae50ec4f36960db05a67be8"
+      },
+      "id": "alpha-negative-15",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-15/stimulus.bits",
+        "sha256": "41992c35aa9c82bbb15a6996e5200d54b4a8f6cfc8fff72834750853543e4062"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-15/gold.bits.gz",
+        "sha256": "f871d65afdd2ae5728009c5b207b586dc92fb573a6a86bb18a8d9efc267b845e"
+      },
+      "id": "alpha-positive-15",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-15/stimulus.bits",
+        "sha256": "92dc6ce4f6af33186313cefac82217df8898e8c9ac0fd7fb1680726aeef7836d"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-16/gold.bits.gz",
+        "sha256": "1e96c9b087b6d2a773a8c7b1d2657bc3061fdf1bdeb15b07a4e972221d310a1a"
+      },
+      "id": "alpha-negative-16",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-16/stimulus.bits",
+        "sha256": "651661e6db896469e495f3e522829645102b76a9e5421cc1d85d4b65ef12bdd6"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-16/gold.bits.gz",
+        "sha256": "3941b9951884f6c4e298a396df985bb419a919eea25c5f53eb7f5efbf7c9314f"
+      },
+      "id": "alpha-positive-16",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-16/stimulus.bits",
+        "sha256": "46b25f838e5d3861e94d168f9bf85846b8dfaca581b513666688d986a2b840f5"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-255/gold.bits.gz",
+        "sha256": "6e834ad67be7fce7259167a878dff749aa0dd8adfb5e11b51bdbdea8224d52a9"
+      },
+      "id": "alpha-negative-255",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-255/stimulus.bits",
+        "sha256": "c0f8a9f2b495dd253e1e73b5ae14176ae023e27ebfcdfc5a5b98fe7534c7d20f"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-255/gold.bits.gz",
+        "sha256": "5e9e7174e152a760297d44d97b6842661e7af9bec4056ec07972e8005fc07c8d"
+      },
+      "id": "alpha-positive-255",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-255/stimulus.bits",
+        "sha256": "f90af1098b8842035e9aa9a1e0fc77046a2284ec2419b6d920ecc39627512a4d"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-256/gold.bits.gz",
+        "sha256": "b84d324e077bd44c65ce2f3ca249b1e77609cdebb4f70d825050ec16b0ed6d2e"
+      },
+      "id": "alpha-negative-256",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-256/stimulus.bits",
+        "sha256": "c2efc52cc62f4650faab403930378ca2c218f067bd735c010cb2b57a0641f961"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-256/gold.bits.gz",
+        "sha256": "8e389c277285b2d123623a5614a3c3a9a58f44df490faa71d73d1692b441b9e1"
+      },
+      "id": "alpha-positive-256",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-256/stimulus.bits",
+        "sha256": "acecae1591ca2585a0a7c8eca6bce475b850b182a148c923f869580d8d47d04c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-1023/gold.bits.gz",
+        "sha256": "cd5c362750af07bc0db42b571d33597c957883d10f6cd42f3e23205a47fa23f3"
+      },
+      "id": "alpha-negative-1023",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-1023/stimulus.bits",
+        "sha256": "aa2eb0c1dbfacaefad2cf109a2a25925ec4ae7ffc534ad936455f42ba6f7cf5c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-1023/gold.bits.gz",
+        "sha256": "d9f2b9529f15dd8749d0c626d7504c4e10abcf983494d970bfe629265f342bff"
+      },
+      "id": "alpha-positive-1023",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-1023/stimulus.bits",
+        "sha256": "bc9eb4ccc453a78e6c48d5ee923e44ec4b4e6c38c58d5574a126d391bc43359f"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-negative-2047/gold.bits.gz",
+        "sha256": "abe33028c0fb2b89918132ab592ca1d2693ce4ba5bf8d81d386685aff2927d63"
+      },
+      "id": "alpha-negative-2047",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-negative-2047/stimulus.bits",
+        "sha256": "a44a829d293a168d1728c02aeb8251e32e2e52fd55485fbc518bfed3dd7eac44"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/alpha-positive-2047/gold.bits.gz",
+        "sha256": "866a7ba49d674e923c60e110228af98958b9b13c0af4e05b0601c5ce500af6b0"
+      },
+      "id": "alpha-positive-2047",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/alpha-positive-2047/stimulus.bits",
+        "sha256": "9b6b1b2cf998503bebdc435688e49acb4484b4981be109c3b1cffb0090ad8063"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-15/gold.bits.gz",
+        "sha256": "5039e43a8381a8c4cf7bd7d1d77d6fddbe5c036ccf826210debfe5255c7cf541"
+      },
+      "id": "beta-negative-15",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-15/stimulus.bits",
+        "sha256": "1811ae65a734134fa0c275caa6e8d6d0706901b8a1c32eff80e9f24fe79a0800"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-15/gold.bits.gz",
+        "sha256": "cf0ef8e0f9eaf3db10040ef83ac320dc899a58bdf5ea2f5771561a16a5aede31"
+      },
+      "id": "beta-positive-15",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-15/stimulus.bits",
+        "sha256": "aa2aea356ba7e22497b6690d6fd31cb25e5af2a5c396e22f24ed59ae567f756f"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-16/gold.bits.gz",
+        "sha256": "de2fbabe57a1f2f16dc1809f0703d351ba7b1c26de5530aeaeccf8494f1b8cf4"
+      },
+      "id": "beta-negative-16",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-16/stimulus.bits",
+        "sha256": "9fb999cc18e0f0019d42d41ceec9c873bc35dfe2f0e35c41845cd5e7042b3dfc"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-16/gold.bits.gz",
+        "sha256": "f877b3a852bc0896c6eb4b192395d7fba16536e064033b128973a16076212233"
+      },
+      "id": "beta-positive-16",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-16/stimulus.bits",
+        "sha256": "11af2c3245f0f9f6ad109d6aa4e0517ca707f1570d0a52f06a6e6aca8dcdcbaf"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-255/gold.bits.gz",
+        "sha256": "dd4fcf5666d9c9c2915332eb98246e2e967f796856f7a100cf538a5b4a0f0488"
+      },
+      "id": "beta-negative-255",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-255/stimulus.bits",
+        "sha256": "7cc680d8f346a9deb409b357f1b2b6cef0e45af53ecad158913a2d48e409f578"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-255/gold.bits.gz",
+        "sha256": "eda90687695fdb49ef9d6c14da796434fa31bb362b490cfc0269e9a4a65b01e6"
+      },
+      "id": "beta-positive-255",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-255/stimulus.bits",
+        "sha256": "608102f6711ebfa2030ec5900335518ec01be3845b12e2b51148f9e9eae65c31"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-256/gold.bits.gz",
+        "sha256": "57f049467fc95eebdaacb23d3d6d01d19200d496cc8db40f068df2f44bd2d21a"
+      },
+      "id": "beta-negative-256",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-256/stimulus.bits",
+        "sha256": "22f3180d6ec8214cfcfe9c24fbeb009581cf0ed8c763fcc3d544708c79362f1c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-256/gold.bits.gz",
+        "sha256": "e91956bcac7227cf49c6a581ee6f0adab460471016c7386b34c2085d60db61b9"
+      },
+      "id": "beta-positive-256",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-256/stimulus.bits",
+        "sha256": "61b198cb8f587c797986a52204c54752fb38703297ff1a76d2b3a95a2e6f394c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-1023/gold.bits.gz",
+        "sha256": "a353762267bdf5e576a1e31621f98941ceb56d136019712127760003e947c9ab"
+      },
+      "id": "beta-negative-1023",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-1023/stimulus.bits",
+        "sha256": "45bfab1cb6cbfd99b8e8bbb394b07e7ff5cd941a99879a202078932408f77553"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-1023/gold.bits.gz",
+        "sha256": "0a4588a0b2bbd8fa833bf66dfcef7eb7dca57e33ff60deee8801ee327fb1a2ad"
+      },
+      "id": "beta-positive-1023",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-1023/stimulus.bits",
+        "sha256": "758eaf6edbcdb45efff839f87f1fe8b4db1558cee33f5ad350f97e15a480dbb2"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-negative-2047/gold.bits.gz",
+        "sha256": "4ecfb09b50adf7b4f9a6141c8bc522019c87b03f2837cf00923f3f0edd83a6f8"
+      },
+      "id": "beta-negative-2047",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-negative-2047/stimulus.bits",
+        "sha256": "3f7c2252d629d32d24f26f56a1a477b22cb619e77e8b1573607aef8723ca3c73"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/beta-positive-2047/gold.bits.gz",
+        "sha256": "b112a2f4145d4371caad46e7774758b26c3d49030dcb37841edc89516359ebaa"
+      },
+      "id": "beta-positive-2047",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/beta-positive-2047/stimulus.bits",
+        "sha256": "c93f8ddf41a73753c60c0516076592fd7cb2be94fa2b369f04578bb366578f3a"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus585/gold.bits.gz",
+        "sha256": "7401b6b8ff745b462068e58f68f2e1fc5a7f6e990b5d9a817c8d94bc8deec04a"
+      },
+      "id": "rotor-step-minus585",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus585/stimulus.bits",
+        "sha256": "aad296d27de6ac3b83085785b27bd3b826ea9b69844f321c040643cb1b99f049"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus512/gold.bits.gz",
+        "sha256": "8211772354a6402511bcfbf601518348f16897950f73cc64840b0a40da1f5e07"
+      },
+      "id": "rotor-step-minus512",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus512/stimulus.bits",
+        "sha256": "884a20bcea1026caf04676bb42f0c783e7688cbecb47011eea8382f8c806fe62"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus439/gold.bits.gz",
+        "sha256": "0a13c066010d2f47a6ce623182aafaf783e370d6ebd8cef2165bff752dbdd6f8"
+      },
+      "id": "rotor-step-minus439",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus439/stimulus.bits",
+        "sha256": "cc1524a8d4f70fc6078ba80941d7c9f8e0ef5556757211193dfc33e09ae0d238"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus366/gold.bits.gz",
+        "sha256": "1a87d472296e4a73229a2d18d548f5b65b8e8e1e3f4520df9de0ff6121983c00"
+      },
+      "id": "rotor-step-minus366",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus366/stimulus.bits",
+        "sha256": "253faeb28980f2e4a4dd5955fe406abcf8b59ff9b459f3c2f0004e2f1a20633f"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus293/gold.bits.gz",
+        "sha256": "aba3079212bb24c749a5eca9f9d6af3ca5c1aa658f7b649427654594bc405975"
+      },
+      "id": "rotor-step-minus293",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus293/stimulus.bits",
+        "sha256": "34701ce799f1fdf08599f4150206a5ddcf2712d78d7855b06fcd98182a8e6f63"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus220/gold.bits.gz",
+        "sha256": "5b1c1774085e015e8fc7b0cc81dcea0b553fe1397819f859887f00636d6a5ec6"
+      },
+      "id": "rotor-step-minus220",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus220/stimulus.bits",
+        "sha256": "93bc3934c4aa3a22542d6230663b9679a6325a1a6699895f4f87a62b8b411a61"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus147/gold.bits.gz",
+        "sha256": "7d9fa9075831b1a855b2cf9f15e5af0380201c972037e28da736b36d19624a9a"
+      },
+      "id": "rotor-step-minus147",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus147/stimulus.bits",
+        "sha256": "73a657c364e400f9cf4ccf5b08e3eefd6787a9ba56e24618c5a17ef4338144ff"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus74/gold.bits.gz",
+        "sha256": "92de6c542a986165329ba69ac0cd2fba27341f6a4caef6ffcfbc7a72340c9aaf"
+      },
+      "id": "rotor-step-minus74",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus74/stimulus.bits",
+        "sha256": "df83cb55f328422a062b1252265ad71e599bbc276bb3c7dedd3a354487b20bf0"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-minus1/gold.bits.gz",
+        "sha256": "f8d83369dd9240412af81207b6c4e9941d554669ae28ce0e8e2cba1dd0ee72f8"
+      },
+      "id": "rotor-step-minus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-minus1/stimulus.bits",
+        "sha256": "5c7d180e8f20ef7d0959e264186a269c8b1f4815a7f3f598861d19f3c0d8abc8"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus1/gold.bits.gz",
+        "sha256": "6fecfde2b030ebc768ecdc2c64013dd1f13962ad1056031894e5f966b6c2ab5b"
+      },
+      "id": "rotor-step-plus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus1/stimulus.bits",
+        "sha256": "71710ffc61822d7bf54e486d3ec42728f58ee1f4a7c7890668e1dd990df4f236"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus73/gold.bits.gz",
+        "sha256": "59db590e6423db35171234b377a4e7ee8941b80ad3e99b2710320696932d28d4"
+      },
+      "id": "rotor-step-plus73",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus73/stimulus.bits",
+        "sha256": "3eb4f842218e876b94f42e50e39f278de6881d772e2b664c8374429926364a86"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus146/gold.bits.gz",
+        "sha256": "798d3bee578163af245db6eb0411414e75b6f6ead4b3d350e6a635edcd5760e4"
+      },
+      "id": "rotor-step-plus146",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus146/stimulus.bits",
+        "sha256": "7ab0e668e2b5f7f0d80f46ae4fff1836275f27bb13657611cf400a66aa0b1b05"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus219/gold.bits.gz",
+        "sha256": "36225e79c0652889f9f7462dec670be44b7dd1face972705ea38840b36d801b8"
+      },
+      "id": "rotor-step-plus219",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus219/stimulus.bits",
+        "sha256": "434b31c7fe3109b3c0a375629c3932640004f32d0b79c3c1d95b4f806b42fe5a"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus292/gold.bits.gz",
+        "sha256": "5e7c64aaec77f102a8f0dd33e5fc62a1b2a1ed41b78c01e437a374c465897156"
+      },
+      "id": "rotor-step-plus292",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus292/stimulus.bits",
+        "sha256": "e21910a080e381128ab6caebb2c5eb9c16cf1b9373ef0e5c22cf5455eb0534e7"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus365/gold.bits.gz",
+        "sha256": "ce881b6b9a8920e3bc39d3de549c52c270ded5664ab7d9bd49fd90dfca22ab0a"
+      },
+      "id": "rotor-step-plus365",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus365/stimulus.bits",
+        "sha256": "4fdaa4aaf5af322d3b616e9735d560b37648c8f8b56c037aa873c69be63d4e69"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus438/gold.bits.gz",
+        "sha256": "461ebecfe6b6208095e147ad83f01a595af9c760d8b9d35a7252738173a97a5c"
+      },
+      "id": "rotor-step-plus438",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus438/stimulus.bits",
+        "sha256": "e8302d9540cf46858a0524ab82387137ae19ad0ded39720cf1d73b1e3d1cc2a4"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus511/gold.bits.gz",
+        "sha256": "bc4035a68c23d8abd51058e7f7bef710228154bc1f563842982f664eab39e1d8"
+      },
+      "id": "rotor-step-plus511",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus511/stimulus.bits",
+        "sha256": "45dbb2be457c3de41bd0e22bb5b058a1c37f2776104b7d4d01ee0233dc3e64e7"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-step-plus585/gold.bits.gz",
+        "sha256": "31022f7224a257b8fa2ac825696696d75cdbceec4ce8e3b68f61147d91f03bdb"
+      },
+      "id": "rotor-step-plus585",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-step-plus585/stimulus.bits",
+        "sha256": "395fd68c4b92dd0ec24ca655dc76a28cb25fab24a0e63cb18197507525d7bcb9"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-a-positive/gold.bits.gz",
+        "sha256": "d1d529c0086b00136902d473d3e2eee7601f0337a4cc2a3805ec180d20b3e5fb"
+      },
+      "id": "current-step-a-positive",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-a-positive/stimulus.bits",
+        "sha256": "18560ab351544feee5f18278a6b2a6a6bdddb1db7965a7d6e9e7df9eae8c83b0"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-a-negative/gold.bits.gz",
+        "sha256": "5b9d427555b9658d3a7f4db597d92e8dbd0fe5b4175250f76cf04e4398b6d764"
+      },
+      "id": "current-step-a-negative",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-a-negative/stimulus.bits",
+        "sha256": "4865adf078d8303ae4b92a2a928a8ec74cbae665a0ab4f8116ae42b964845b5b"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-b-positive/gold.bits.gz",
+        "sha256": "37a730e833aec95265abd0d7050b3bdd5d54fce1e7708ce8c5107fed37dfd1f5"
+      },
+      "id": "current-step-b-positive",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-b-positive/stimulus.bits",
+        "sha256": "69a528af5af5cfc597994cd60ba252af390c26edf8d0cf05814c1018f039a7bc"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-b-negative/gold.bits.gz",
+        "sha256": "1087730227addc94c54c9802fa30ec646036eb1dfd23719ae0a65fb615b604f4"
+      },
+      "id": "current-step-b-negative",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-b-negative/stimulus.bits",
+        "sha256": "d437d38ae67fcddcbd44bd369a7fa80ac8403795ee996de971d0dadd81adb14c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-c-positive/gold.bits.gz",
+        "sha256": "63240f14c4403edad46353d2ba455977286f3ce4c0f370f685fd2b73fcb34d81"
+      },
+      "id": "current-step-c-positive",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-c-positive/stimulus.bits",
+        "sha256": "e7d24e12e60253c89e7cb0eeb3e6a882c3e4304c5a1fd15d26b0de031ad8c820"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-c-negative/gold.bits.gz",
+        "sha256": "d84530997df0ba8c95e4d59af13314f1dd220a5b7271cba8a4c1acc4cfc98c73"
+      },
+      "id": "current-step-c-negative",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-c-negative/stimulus.bits",
+        "sha256": "a44b16d06506d78fd568360d6187ff7bf513c6b38e04f2b706b322ce4bc63826"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-alpha-polarity/gold.bits.gz",
+        "sha256": "bce824af0b9bf555609a4a0cb6e350f231628dc26608704c289b0d6252e845fa"
+      },
+      "id": "current-step-alpha-polarity",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-alpha-polarity/stimulus.bits",
+        "sha256": "23993f813dd64a470df69742636fbadb246eee910f44816e3f83cb7530b0aa1e"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-beta-polarity/gold.bits.gz",
+        "sha256": "646e6b25c6471e3d2de0c7441428d06dc0c52202e71ca8583a2c95debcc3e32c"
+      },
+      "id": "current-step-beta-polarity",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-beta-polarity/stimulus.bits",
+        "sha256": "792325a5503396c77c110ac0b477ff6f91a14bbe9599abaea92318c13162d118"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-rail-a/gold.bits.gz",
+        "sha256": "e1fbf2af444732aa886f7d0cae77758f894d842730c6d078c0f571eb290f877e"
+      },
+      "id": "current-step-rail-a",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-rail-a/stimulus.bits",
+        "sha256": "457ec349fdaf2237da0701a25152c409b6509576e1e0ea08a3a6ca7694092d24"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-rail-b/gold.bits.gz",
+        "sha256": "4cf33a60ff9f7441d4d24ee47e28c3f0d7057297ad9a80ef01d21194145a586f"
+      },
+      "id": "current-step-rail-b",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-rail-b/stimulus.bits",
+        "sha256": "7726475e6c0ce57c7ce81f602987f8e2dd160d631b2476db3faa5676b1c64206"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-rail-c/gold.bits.gz",
+        "sha256": "c64a293ec8cdee212eb1446fe0325cf534fbff25a2c41a5a99b7f9cda1aa97b8"
+      },
+      "id": "current-step-rail-c",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-rail-c/stimulus.bits",
+        "sha256": "954740e61c864c049b5f8fc7cfb60514274ecf42a0926e9b563259a98efc5c69"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/current-step-common-mode-rail/gold.bits.gz",
+        "sha256": "6d9c92bf23041182a602e36f71c9b88e03403d12594bf9a13ce9b9b7b3407875"
+      },
+      "id": "current-step-common-mode-rail",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/current-step-common-mode-rail/stimulus.bits",
+        "sha256": "f87038899462fbc94043a2feb8c3f7291e07c4f4d75f7c974dcda36b57d0293e"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-minus31/gold.bits.gz",
+        "sha256": "dbf51442ffc361c777883c8bcc570a8cd05679311de71a1bd196c94147525d83"
+      },
+      "id": "rotor-triangle-minus31",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-minus31/stimulus.bits",
+        "sha256": "51027eb620a82661f499a021024f02938a505bf7d0a70c89173688f34cee0849"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-minus7/gold.bits.gz",
+        "sha256": "a309b8c0d7200d2ba37373a923c5902d05ebf79c425e9a1e380d278a1e8a5218"
+      },
+      "id": "rotor-triangle-minus7",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-minus7/stimulus.bits",
+        "sha256": "c505364293b93200f93bac8c44b8f972a1112e5bdeb95a4f467be218e6b5a97b"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-minus1/gold.bits.gz",
+        "sha256": "42e59d4db215ae82fe581b3741595f6ef9d6b63c2d287baa46f3c2312afd2528"
+      },
+      "id": "rotor-triangle-minus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-minus1/stimulus.bits",
+        "sha256": "d2dd1858b336b0be76d2548b68045551ebd0f8b55058b9d2bc2962ccb1b47bcd"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus1/gold.bits.gz",
+        "sha256": "028cf4705a47d92224357f155bf7cd5c268b18dd292497867f6abdb4de667076"
+      },
+      "id": "rotor-triangle-plus1",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus1/stimulus.bits",
+        "sha256": "34000bcc0d4895c0ebb21c2305f135ef84abb6173138f6249b40d9c58d72b06a"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus7/gold.bits.gz",
+        "sha256": "f9527cb6f93be8159e40012a52c2f08fd6c8b438131bd7e45a6a3b0c8fb99966"
+      },
+      "id": "rotor-triangle-plus7",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus7/stimulus.bits",
+        "sha256": "5fb340d2bea05c1969b16af1404f5842471553a1b40b499e821a7159b694eb02"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus31/gold.bits.gz",
+        "sha256": "ccda045b775d435b3c8e35525b4690ba34d5f523d01d0ee1bacf104da73fe664"
+      },
+      "id": "rotor-triangle-plus31",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus31/stimulus.bits",
+        "sha256": "0d7910955fd694a010e67f13531a4532e057cba16958d4a640c654e9355f9b03"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus73/gold.bits.gz",
+        "sha256": "77fe433cfcda334fa2abbc4a25d7c9cbfcfc27ca19e7d3040608651021ffac93"
+      },
+      "id": "rotor-triangle-plus73",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus73/stimulus.bits",
+        "sha256": "d6af80d72637cd0d6f403f3510e55b74732f398aeaade0b9c43be9ae75bd5b0c"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus147/gold.bits.gz",
+        "sha256": "d1a092cca0ffe8473b56555227880aa9c090b653854ed35103a4c694ba8bebde"
+      },
+      "id": "rotor-triangle-plus147",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus147/stimulus.bits",
+        "sha256": "7251b460c3ea94d6aff0b698f43f27f19c845f2548539eb60b351aefee36c5dd"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus293/gold.bits.gz",
+        "sha256": "7570224bc282d5353784a4cb099ea4a1e08b04016b788fae27ee43b2b2ea0161"
+      },
+      "id": "rotor-triangle-plus293",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus293/stimulus.bits",
+        "sha256": "21077bc87fa78ed56f6436d80af6580f1afb12ffaeaddfad1295fa585f54a751"
+      }
+    },
+    {
+      "cycles": 147456,
+      "gold": {
+        "path": "/opt/compute-cases/rotor-triangle-plus585/gold.bits.gz",
+        "sha256": "c9686191413dd3a4f832fb135f83dbb994a73f7073d120c44d3a70bc0ab200e0"
+      },
+      "id": "rotor-triangle-plus585",
+      "samples": 294914,
+      "stimulus": {
+        "path": "/opt/compute-cases/rotor-triangle-plus585/stimulus.bits",
+        "sha256": "feb4033a654a843b1266a63e9e08e2c9c8f435bfdf3d7804b712210b83a71c99"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-alpha-positive/gold.bits.gz",
+        "sha256": "f8a73b5d0cf7617bb72e2e952e4243b720a3338229ced21f7d506147f56b3c4e"
+      },
+      "id": "torque-reversal-alpha-positive",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-alpha-positive/stimulus.bits",
+        "sha256": "16ecd5c51e6838554d4d4e76f9fcdd8d89a71bf5d6841bd738d817e013ed1d60"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-alpha-negative/gold.bits.gz",
+        "sha256": "e060ab09f92ccdf01b64d6f90a4d0a1a83c9a42a33d78efb80fae8f0cda8e66d"
+      },
+      "id": "torque-reversal-alpha-negative",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-alpha-negative/stimulus.bits",
+        "sha256": "dfc3ca030a02d58c80b18ec31bd7eb7446dee71d867a04cfcf07aeec4993077f"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-beta-positive/gold.bits.gz",
+        "sha256": "f84401297351976435638de9e8f7939dcbea5bf9124baa50a2a45355d5c1d1d3"
+      },
+      "id": "torque-reversal-beta-positive",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-beta-positive/stimulus.bits",
+        "sha256": "fde86dac6e63d7bda2c6cba85734ca3b9697c11ff3115eca759fe313a56ceba8"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-beta-negative/gold.bits.gz",
+        "sha256": "57c9ed8518469d55be21a377ca99b451835b6ebd23680ff64be06531573ff428"
+      },
+      "id": "torque-reversal-beta-negative",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-beta-negative/stimulus.bits",
+        "sha256": "7e15590b28c8ccae7f65f3ab11e4dfe5375408e92c7cd33d51fabf24e81db184"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-rail-a/gold.bits.gz",
+        "sha256": "6febebe18f1efc642adfe950d990fa7cb994d8134bc1e52c93c2236cece29c78"
+      },
+      "id": "torque-reversal-rail-a",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-rail-a/stimulus.bits",
+        "sha256": "f78b205c2425c541814057b60cb647f9cc66160aeae216acc4ca7f6793b77346"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-rail-b/gold.bits.gz",
+        "sha256": "08e7ac011baae4a029fb3abe05d44206a5e8d9033fe8a059bbe2d96d5e75a17a"
+      },
+      "id": "torque-reversal-rail-b",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-rail-b/stimulus.bits",
+        "sha256": "93bd2b142ec10a7d712dba3bd9840b5463e1511c9cd39f7f1afd03d0ddc8bd4e"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-rail-c/gold.bits.gz",
+        "sha256": "a328ba31f6cffeecf7717d4ef999abf56016bf7ffdfb536fbaca4370234d6fc9"
+      },
+      "id": "torque-reversal-rail-c",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-rail-c/stimulus.bits",
+        "sha256": "49f4c9666b35dc22ccf6eed91508a749f5395dfa7545c4762f86c98b3610c8e0"
+      }
+    },
+    {
+      "cycles": 425984,
+      "gold": {
+        "path": "/opt/compute-cases/torque-reversal-near-zero-odd/gold.bits.gz",
+        "sha256": "dd176c2e71d66bae9e90fd03d3a090b520b3cea189fbc530b65b5afcd0ca867e"
+      },
+      "id": "torque-reversal-near-zero-odd",
+      "samples": 851970,
+      "stimulus": {
+        "path": "/opt/compute-cases/torque-reversal-near-zero-odd/stimulus.bits",
+        "sha256": "928e3f891646112353d6df29b5a3c4a9536d6fe9aa3b74a80ffb4258fbeec524"
+      }
+    }
+  ],
+  "driver": {
+    "path": "/opt/chip/compute/pin_replay.v",
+    "sha256": "a1d76463b8c94e649d5de839d4f3d77166dba466729fbc8347d432f40b6d9389"
+  },
+  "format": "chip-short-startup-physical-pin-verifier-v1",
+  "functional_workers": 32,
+  "interface": {
+    "path": "/opt/chip/compute/interface.json",
+    "sha256": "aa53c5737846a7e0508d6cad9756008e7443b47e42c1d1048bd2f459e1539bda"
+  },
+  "oracle_sha256": "e541268c60b015dfaf41a4779602ac59d581c903037f0249979d7153cd5eeca6",
+  "pinned_files": [
+    {
+      "path": "/opt/chip/compute/compute_verify.py",
+      "sha256": "c9822849e7967706e9d40899bbcf2c4410473b80d990d216e8b1fb70c0c02f96"
+    },
+    {
+      "path": "/opt/chip/compute/pin_replay.v",
+      "sha256": "a1d76463b8c94e649d5de839d4f3d77166dba466729fbc8347d432f40b6d9389"
+    },
+    {
+      "path": "/opt/chip/compute/interface.json",
+      "sha256": "aa53c5737846a7e0508d6cad9756008e7443b47e42c1d1048bd2f459e1539bda"
+    },
+    {
+      "path": "/opt/chip/compute/ad-config.json",
+      "sha256": "6b5ec6b2ab1184ba9ad6c28218b6013b1d289c57005d81c898f1cdadb8c8e606"
+    },
+    {
+      "path": "/opt/chip/compute/power-config.json",
+      "sha256": "737410e358792f55d4a9ab38b1226e7fc6fe9bf15df1969a3df5efb22f213c5e"
+    },
+    {
+      "path": "/opt/chip/compute/reference-metrics.json",
+      "sha256": "15c3ab81a9549a9a116c5ac2bcd282a327891544d2172b96b4294808ccb7fc89"
+    }
+  ],
+  "power_capture_prefix": true,
+  "power_config": {
+    "path": "/opt/chip/compute/power-config.json",
+    "sha256": "737410e358792f55d4a9ab38b1226e7fc6fe9bf15df1969a3df5efb22f213c5e"
+  },
+  "power_windows": [
+    {
+      "id": "positive-alpha",
+      "prefix_samples": 47909,
+      "window_ns": [
+        600000,
+        650000
+      ]
+    },
+    {
+      "id": "negative-beta",
+      "prefix_samples": 47909,
+      "window_ns": [
+        600000,
+        650000
+      ]
+    },
+    {
+      "id": "rotor-step-current-inversion",
+      "prefix_samples": 92151,
+      "window_ns": [
+        1200000,
+        1250000
+      ]
+    },
+    {
+      "id": "adc-extreme-step",
+      "prefix_samples": 92151,
+      "window_ns": [
+        1200000,
+        1250000
+      ]
+    },
+    {
+      "id": "native-reversal-with-current",
+      "prefix_samples": 269121,
+      "window_ns": [
+        3600000,
+        3650000
+      ]
+    }
+  ],
+  "power_workers": 5,
+  "reference_metrics": {
+    "path": "/opt/chip/compute/reference-metrics.json",
+    "sha256": "15c3ab81a9549a9a116c5ac2bcd282a327891544d2172b96b4294808ccb7fc89"
+  }
+}

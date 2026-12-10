@@ -1,0 +1,63 @@
+{
+  "ad_config": {
+    "path": "/run/pilot/direct-ad-config.json",
+    "sha256": "9ac31807edf4d4f42936b9356ce6c13f6d0c4bb2f0422b8dd03bf8e48b3a5877"
+  },
+  "ad_engine": {
+    "path": "/run/pilot/engine/direct_ad.py",
+    "sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16"
+  },
+  "binding_validator": {
+    "path": "/run/pilot/binding/functional_binding.py",
+    "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+  },
+  "composer": {
+    "path": "/run/pilot/scoring/event_scoring.py",
+    "sha256": "af0c7d26773a11e0af773dcf8e79c595482ccbe8b3215c94adcf3b2c8027cba5"
+  },
+  "format": "chip-direct-netlist-event-production-ppa-job-v1",
+  "input_validator": {
+    "path": "/run/pilot/power-startup/event_input_binding.py",
+    "sha256": "565cf9c72d740cd3af06003e2d7ca5bc31d31733fc2bf7aff7abd656500286b3"
+  },
+  "plan_sealer": {
+    "path": "/run/pilot/direct_plan.py",
+    "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
+  },
+  "policy": {
+    "cost_metrics": [
+      "power",
+      "area",
+      "delay"
+    ],
+    "cost_normalization": "product",
+    "format": "chip-ppa-policy-v4",
+    "functional_weight": 0.5,
+    "optimization_mapping": "unbounded_reciprocal_cost",
+    "optimization_weight": 0.5
+  },
+  "power_adapter": {
+    "path": "/run/pilot/power-startup/direct_power.py",
+    "sha256": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0"
+  },
+  "power_config": {
+    "path": "/run/pilot/power-config.json",
+    "sha256": "8df9512719fd2c57cc29da2125109973b20dd2775ba60e407c92e91a6905ef31"
+  },
+  "power_core": {
+    "path": "/run/pilot/power-core/power_core.py",
+    "sha256": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54"
+  },
+  "power_plan": {
+    "path": "/run/pilot/direct-fixed-plan.json",
+    "sha256": "1e1eb1cb0344cd06b727751f033f1bc839e31e9411ce1932b13300907873733e"
+  },
+  "scorer": {
+    "path": "/tests/ppa_scoring.py",
+    "sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+  },
+  "source_power_plan": {
+    "path": "/run/pilot/source-fixed-plan.json",
+    "sha256": "3c1466ef2f163a676156a5d4276f5cae539cab77edebd2d5928cc131c743b772"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format": "chip-c017-existing-whole-case-power-warmup-v1",
+  "prefix_case_id": "stream_full_rate_dec_256",
+  "prefix_duration_ns": 4050,
+  "prefix_gold": {
+    "path": "/opt/grader/cases/stream_full_rate_dec_256/gold.bits",
+    "sha256": "a864d7f8848d77ddc8155d43e22a7b384921d4ad3a079397bb351a177a3a6561"
+  },
+  "prefix_known_bits": 10402,
+  "prefix_rows": 162,
+  "prefix_stimulus": {
+    "path": "/opt/grader/cases/stream_full_rate_dec_256/stimulus.bits",
+    "sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732"
+  },
+  "real_start_requests": 40,
+  "row_period_ns": 25,
+  "rule": "same_fixed_true_pin_prefix_then_unchanged_target",
+  "scope": "P-only real external pin transactions; same for every candidate/initialstate. No F/probe change, stateforce, new hiddenF case, data/window selection, or VCD rewrite."
+}

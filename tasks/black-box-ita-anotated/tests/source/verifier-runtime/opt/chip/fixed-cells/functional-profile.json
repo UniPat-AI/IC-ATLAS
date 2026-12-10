@@ -1,0 +1,22 @@
+{
+  "format": "chip-official-nangate-functional-profile-v1",
+  "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "defines": [
+    "TETRAMAX"
+  ],
+  "must_be_undefined": [
+    "NTC",
+    "RECREM"
+  ],
+  "specify_enabled": false,
+  "sdf_annotation": false,
+  "model_source_edited": false,
+  "icarus_flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ],
+  "delay_metric": "Existing physical Liberty/STA metric; official 0.1 specify placeholders are unused.",
+  "model_file": "cells.v"
+}

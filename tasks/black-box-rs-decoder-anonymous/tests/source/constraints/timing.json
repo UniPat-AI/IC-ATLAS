@@ -1,0 +1,104 @@
+{
+  "asynchronous_clock_groups": [],
+  "clock_transition_ns": 0.05,
+  "clocks": [
+    {
+      "name": "clk",
+      "period_ns": 10.0,
+      "port": "clk",
+      "waveform_ns": [
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "name": "stimulus",
+      "period_ns": 10.0,
+      "waveform_ns": [
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "name": "sample",
+      "period_ns": 10.0,
+      "waveform_ns": [
+        9.0,
+        4.0
+      ]
+    }
+  ],
+  "default_io_clock": "stimulus",
+  "gating_policy": "propagate_characterized_cells",
+  "generated_clocks": [],
+  "input_delays": [
+    {
+      "delay_ns": 1.0,
+      "launch_clocks": [
+        "clk"
+      ],
+      "ports": [
+        "sram0_rdata",
+        "sram1_rdata",
+        "sram2_rdata",
+        "sram3_rdata"
+      ]
+    }
+  ],
+  "input_transition_ns": 0.05,
+  "output_delays": [
+    {
+      "clock": "sample",
+      "delay_ns": 0.0,
+      "ports": [
+        "output0",
+        "output1",
+        "output2"
+      ]
+    },
+    {
+      "capture_clocks": [
+        "clk"
+      ],
+      "delay_ns": 0.0,
+      "ports": [
+        "sram0_raddr",
+        "sram0_re",
+        "sram0_waddr",
+        "sram0_wdata",
+        "sram0_we",
+        "sram1_raddr",
+        "sram1_re",
+        "sram1_waddr",
+        "sram1_wdata",
+        "sram1_we",
+        "sram2_raddr",
+        "sram2_re",
+        "sram2_waddr",
+        "sram2_wdata",
+        "sram2_we",
+        "sram3_raddr",
+        "sram3_re",
+        "sram3_waddr",
+        "sram3_wdata",
+        "sram3_we"
+      ]
+    }
+  ],
+  "output_load_pf": 0.01,
+  "reference_period_ns": 10.0,
+  "related_clock_pairs": [
+    [
+      "clk",
+      "stimulus"
+    ],
+    [
+      "clk",
+      "sample"
+    ],
+    [
+      "stimulus",
+      "sample"
+    ]
+  ]
+}

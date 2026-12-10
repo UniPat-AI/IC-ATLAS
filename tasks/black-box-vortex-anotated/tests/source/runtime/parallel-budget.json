@@ -1,0 +1,17 @@
+{
+  "format": "chip-verifier-power-budget-v1",
+  "declared_cpus": 32,
+  "declared_memory_mb": 102400,
+  "reserve_mb": 6144,
+  "emergency_headroom_mb": 2048,
+  "stages": {
+    "capture": {
+      "per_window_envelope_mb": 4096,
+      "basis": "Conservative planning envelope including VVP and Python transport; fresh parent baseline and real cgroup margin are separate."
+    },
+    "numeric": {
+      "per_window_envelope_mb": 24576,
+      "basis": "Initial conservative planning envelope including fresh Python graph/activity parsing and native STA; not a claim of a measured single-window peak. Rebind only after actual R5 telemetry."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "format": "chip-power-driver-input-inventory-v1",
+  "source_sha256": "952c27a159528af321b13ab72d2f0ce31072109759975abb53c944b939d2ff5f",
+  "primary_clocks": [
+    "clk"
+  ],
+  "designated_storage_responses": [
+    "sram0_rdata"
+  ],
+  "inputs": [
+    {
+      "name": "clk",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "rst",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input0",
+      "width": 384,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input1",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input2",
+      "width": 381,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input3",
+      "width": 128,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input4",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input5",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input6",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input7",
+      "width": 128,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram0_rdata",
+      "width": 416,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_tb",
+    "-o",
+    "/work/reference-compile/compiled/submitted.vvp",
+    "/work/Task/environment/reference/oracle/model.v",
+    "/work/Task/environment/reference/oracle/cells.v",
+    "/work/reference-compile/compiled/cycle-tb.sv"
+  ],
+  "cleanup_errors": [],
+  "cleanup_scope": "owned process group; isolated descendant supervisor qualification is separate",
+  "compiler_uid": 0,
+  "cwd": "/work/reference-compile/compiled",
+  "elapsed_seconds": 2.115723131224513,
+  "exit_code": 0,
+  "format": "chip-direct-netlist-functional-compile-v1",
+  "inputs": [
+    {
+      "argv_path": "/work/Task/environment/reference/oracle/model.v",
+      "path": "/work/Task/environment/reference/oracle/model.v",
+      "sha256_after": "963bea0ec71ec275c8d3d54aeaca54a7b6a04b09dfcfe0ce91f22c017dfe0b88",
+      "sha256_before": "963bea0ec71ec275c8d3d54aeaca54a7b6a04b09dfcfe0ce91f22c017dfe0b88"
+    },
+    {
+      "argv_path": "/work/Task/environment/reference/oracle/cells.v",
+      "path": "/work/Task/environment/reference/oracle/cells.v",
+      "sha256_after": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_before": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    {
+      "argv_path": "/work/reference-compile/compiled/cycle-tb.sv",
+      "path": "/work/reference-compile/compiled/cycle-tb.sv",
+      "sha256_after": "abf19f168a13364a7029e05967e96815f462f5ccf3ee19f3eac3b9060e2090b7",
+      "sha256_before": "abf19f168a13364a7029e05967e96815f462f5ccf3ee19f3eac3b9060e2090b7"
+    }
+  ],
+  "inputs_unchanged": true,
+  "model": {
+    "argv_path": "/work/reference-compile/compiled/submitted.vvp",
+    "path": "/work/reference-compile/compiled/submitted.vvp",
+    "sha256": "9ac68e64162171c13a34d98be936d09e9f97a72214038c5fd37d9f2eda421870"
+  },
+  "runtime_dependencies": [
+    {
+      "path": "/work/reference-compile/named_settle.vpi",
+      "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+    }
+  ],
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false,
+  "tools": [
+    {
+      "path": "/opt/ppa-cad/bin/iverilog",
+      "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+    },
+    {
+      "path": "/opt/ppa-cad/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    }
+  ]
+}

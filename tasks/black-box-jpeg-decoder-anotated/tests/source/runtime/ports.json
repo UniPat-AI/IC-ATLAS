@@ -1,0 +1,218 @@
+{
+  "interface": {
+    "inputs": {
+      "clk": 1,
+      "rst": 1,
+      "input0": 1,
+      "input1": 32,
+      "input2": 1,
+      "input3": 1,
+      "input4": 4,
+      "sram0_rdata": 8,
+      "sram1_rdata": 32,
+      "sram2_rdata": 32,
+      "sram3_rdata": 32
+    },
+    "outputs": {
+      "output0": 8,
+      "output1": 16,
+      "output2": 16,
+      "output3": 1,
+      "output4": 16,
+      "output5": 1,
+      "output6": 8,
+      "output7": 8,
+      "output8": 1,
+      "output9": 16,
+      "sram0_we": 1,
+      "sram0_addr": 8,
+      "sram0_wdata": 8,
+      "sram1_we": 1,
+      "sram1_waddr": 9,
+      "sram1_raddr": 9,
+      "sram1_wdata": 32,
+      "sram2_we": 1,
+      "sram2_waddr": 8,
+      "sram2_raddr": 8,
+      "sram2_wdata": 32,
+      "sram3_we": 1,
+      "sram3_waddr": 8,
+      "sram3_raddr": 8,
+      "sram3_wdata": 32
+    }
+  },
+  "host_order": [
+    "rst",
+    "input0",
+    "input1",
+    "input4",
+    "input3",
+    "input2"
+  ],
+  "response_order": [
+    "sram0_rdata",
+    "sram1_rdata",
+    "sram2_rdata",
+    "sram3_rdata"
+  ],
+  "output_order": [
+    "output0",
+    "output1",
+    "output2",
+    "output3",
+    "output4",
+    "output5",
+    "output6",
+    "output7",
+    "output8",
+    "output9",
+    "sram0_we",
+    "sram0_addr",
+    "sram0_wdata",
+    "sram1_we",
+    "sram1_waddr",
+    "sram1_raddr",
+    "sram1_wdata",
+    "sram2_we",
+    "sram2_waddr",
+    "sram2_raddr",
+    "sram2_wdata",
+    "sram3_we",
+    "sram3_waddr",
+    "sram3_raddr",
+    "sram3_wdata"
+  ],
+  "phase": {
+    "host_ns": 0,
+    "L_sample_ns": 4,
+    "rise_ns": 5,
+    "sram_rdata_ns": 6,
+    "H_sample_ns": 7,
+    "fall_ns": 10
+  },
+  "host_constructor": "static0",
+  "sram_read_data_constructor": "X",
+  "sram_bits": 34816,
+  "srams": [
+    {
+      "index": 0,
+      "name": "sram0",
+      "model": "sram_1rw",
+      "model_file": "sram_1rw.v",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 8,
+        "INIT_ZERO": 0
+      },
+      "bits": 2048,
+      "pins": {
+        "clk": "clk",
+        "we": "sram0_we",
+        "addr": "sram0_addr",
+        "wdata": "sram0_wdata",
+        "rdata": "sram0_rdata"
+      },
+      "core_port_direction": {
+        "sram0_we": "output",
+        "sram0_addr": "output",
+        "sram0_wdata": "output",
+        "sram0_rdata": "input"
+      },
+      "rdata_bits_unused_by_core": [],
+      "gold_request_mask": "wdata is x unless we = 1; addr always compared"
+    },
+    {
+      "index": 1,
+      "name": "sram1",
+      "model": "sram_1w1r",
+      "model_file": "sram_1w1r.v",
+      "parameters": {
+        "WORDS": 512,
+        "ABITS": 9,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      },
+      "bits": 16384,
+      "pins": {
+        "clk": "clk",
+        "we": "sram1_we",
+        "waddr": "sram1_waddr",
+        "raddr": "sram1_raddr",
+        "wdata": "sram1_wdata",
+        "rdata": "sram1_rdata"
+      },
+      "core_port_direction": {
+        "sram1_we": "output",
+        "sram1_waddr": "output",
+        "sram1_raddr": "output",
+        "sram1_wdata": "output",
+        "sram1_rdata": "input"
+      },
+      "rdata_bits_unused_by_core": [],
+      "gold_request_mask": "waddr and wdata are x unless we = 1; raddr always compared"
+    },
+    {
+      "index": 2,
+      "name": "sram2",
+      "model": "sram_1w1r",
+      "model_file": "sram_1w1r.v",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      },
+      "bits": 8192,
+      "pins": {
+        "clk": "clk",
+        "we": "sram2_we",
+        "waddr": "sram2_waddr",
+        "raddr": "sram2_raddr",
+        "wdata": "sram2_wdata",
+        "rdata": "sram2_rdata"
+      },
+      "core_port_direction": {
+        "sram2_we": "output",
+        "sram2_waddr": "output",
+        "sram2_raddr": "output",
+        "sram2_wdata": "output",
+        "sram2_rdata": "input"
+      },
+      "rdata_bits_unused_by_core": [
+        31
+      ],
+      "gold_request_mask": "waddr and wdata are x unless we = 1; raddr always compared"
+    },
+    {
+      "index": 3,
+      "name": "sram3",
+      "model": "sram_1w1r",
+      "model_file": "sram_1w1r.v",
+      "parameters": {
+        "WORDS": 256,
+        "ABITS": 8,
+        "WIDTH": 32,
+        "INIT_ZERO": 0
+      },
+      "bits": 8192,
+      "pins": {
+        "clk": "clk",
+        "we": "sram3_we",
+        "waddr": "sram3_waddr",
+        "raddr": "sram3_raddr",
+        "wdata": "sram3_wdata",
+        "rdata": "sram3_rdata"
+      },
+      "core_port_direction": {
+        "sram3_we": "output",
+        "sram3_waddr": "output",
+        "sram3_raddr": "output",
+        "sram3_wdata": "output",
+        "sram3_rdata": "input"
+      },
+      "rdata_bits_unused_by_core": [],
+      "gold_request_mask": "waddr and wdata are x unless we = 1; raddr always compared"
+    }
+  ]
+}

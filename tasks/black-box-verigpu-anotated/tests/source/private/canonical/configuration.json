@@ -1,0 +1,511 @@
+{
+  "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
+  "configuration_context_sha256": "869e2528eb27a0ac0038963b3c2ca2818168d7af58db7b5af0d3e6ac2a52b516",
+  "configuration_id": "default",
+  "context": {
+    "boundary": "raw payload RAM outside DUT; public response input events included, no implicit memory in scored replay",
+    "columns": [
+      {
+        "encoding": "decimal",
+        "name": "rst",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input0",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input1",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input2_L",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input3_L",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input2_H",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "name": "input3_H",
+        "width": 32
+      }
+    ],
+    "configuration_id": "default",
+    "cycle_fs": 10000000,
+    "defined_reference_symbols": "01",
+    "end_policy": "after-final-fall-eval-native-final; no extra sample",
+    "gold_columns": [
+      {
+        "kind": "cycle"
+      },
+      {
+        "kind": "phase",
+        "values": [
+          "L",
+          "H"
+        ]
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "decimal",
+        "kind": "output",
+        "width": 1
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      },
+      {
+        "encoding": "hexadecimal",
+        "kind": "output",
+        "width": 32
+      }
+    ],
+    "initial_events": [
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rst",
+            "0"
+          ],
+          [
+            "input0",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input1",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input2",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input3",
+            "00000000000000000000000000000000"
+          ]
+        ],
+        "evaluation": "same original first D before initial processes; no synthetic drive or storage change",
+        "op": "static-first-complete-public-pin-installation",
+        "time_fs": 0
+      }
+    ],
+    "input_format": "verigpu-external-memory-seven-fields-v1",
+    "inputs": [
+      [
+        "clk",
+        1
+      ],
+      [
+        "rst",
+        1
+      ],
+      [
+        "input0",
+        32
+      ],
+      [
+        "input1",
+        32
+      ],
+      [
+        "input2",
+        32
+      ],
+      [
+        "input3",
+        32
+      ]
+    ],
+    "outputs": [
+      [
+        "output0",
+        1
+      ],
+      [
+        "output1",
+        32
+      ],
+      [
+        "output2",
+        1
+      ],
+      [
+        "output3",
+        32
+      ],
+      [
+        "output4",
+        32
+      ],
+      [
+        "output5",
+        1
+      ],
+      [
+        "output6",
+        1
+      ],
+      [
+        "output7",
+        32
+      ],
+      [
+        "output8",
+        32
+      ],
+      [
+        "output9",
+        32
+      ],
+      [
+        "output10",
+        1
+      ],
+      [
+        "output11",
+        1
+      ],
+      [
+        "output12",
+        32
+      ],
+      [
+        "output13",
+        32
+      ]
+    ],
+    "parameters": {},
+    "protocol_files": [
+      {
+        "path": "environment/reference/runtime/gate_replay_tb.sv",
+        "sha256": "3087e327659da5cd3811bcd61adeda45b07efaf51d5201527e10178bba5dcef3"
+      },
+      {
+        "path": "environment/reference/runtime/gate_transport.py",
+        "sha256": "85856d788370ed1cff5f660496f2715829cf8dc8bf09cb3b99f8d16e88639117"
+      }
+    ],
+    "reference_files": [
+      {
+        "path": "environment/reference/hardware/oracle.v",
+        "sha256": "f269d59a28f18efb9ce1228c19e14875494c77b37037352f7e836d11d05546f7"
+      },
+      {
+        "path": "environment/reference/hardware/cells.v",
+        "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+      }
+    ],
+    "row_actions": [
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rst",
+            {
+              "column": "rst"
+            }
+          ],
+          [
+            "input0",
+            {
+              "column": "input0"
+            }
+          ],
+          [
+            "input1",
+            {
+              "column": "input1"
+            }
+          ],
+          [
+            "input2",
+            {
+              "column": "input2_L"
+            }
+          ],
+          [
+            "input3",
+            {
+              "column": "input3_L"
+            }
+          ]
+        ],
+        "offset_fs": 0,
+        "op": "drive"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 0,
+        "op": "evaluate"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 4000000,
+        "op": "evaluate"
+      },
+      {
+        "offset_fs": 4000000,
+        "op": "sample",
+        "outputs": [
+          [
+            "output0",
+            1
+          ],
+          [
+            "output1",
+            32
+          ],
+          [
+            "output2",
+            1
+          ],
+          [
+            "output3",
+            32
+          ],
+          [
+            "output4",
+            32
+          ],
+          [
+            "output5",
+            1
+          ],
+          [
+            "output6",
+            1
+          ],
+          [
+            "output7",
+            32
+          ],
+          [
+            "output8",
+            32
+          ],
+          [
+            "output9",
+            32
+          ],
+          [
+            "output10",
+            1
+          ],
+          [
+            "output11",
+            1
+          ],
+          [
+            "output12",
+            32
+          ],
+          [
+            "output13",
+            32
+          ]
+        ],
+        "phase": "L"
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "1"
+          ]
+        ],
+        "offset_fs": 5000000,
+        "op": "drive"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 5000000,
+        "op": "evaluate"
+      },
+      {
+        "assignments": [
+          [
+            "input2",
+            {
+              "column": "input2_H"
+            }
+          ],
+          [
+            "input3",
+            {
+              "column": "input3_H"
+            }
+          ]
+        ],
+        "offset_fs": 6000000,
+        "op": "drive"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 6000000,
+        "op": "evaluate"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 7000000,
+        "op": "evaluate"
+      },
+      {
+        "offset_fs": 7000000,
+        "op": "sample",
+        "outputs": [
+          [
+            "output0",
+            1
+          ],
+          [
+            "output1",
+            32
+          ],
+          [
+            "output2",
+            1
+          ],
+          [
+            "output3",
+            32
+          ],
+          [
+            "output4",
+            32
+          ],
+          [
+            "output5",
+            1
+          ],
+          [
+            "output6",
+            1
+          ],
+          [
+            "output7",
+            32
+          ],
+          [
+            "output8",
+            32
+          ],
+          [
+            "output9",
+            32
+          ],
+          [
+            "output10",
+            1
+          ],
+          [
+            "output11",
+            1
+          ],
+          [
+            "output12",
+            32
+          ],
+          [
+            "output13",
+            32
+          ]
+        ],
+        "phase": "H"
+      },
+      {
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ]
+        ],
+        "offset_fs": 10000000,
+        "op": "drive"
+      },
+      {
+        "barrier": "original-native-eval-call",
+        "offset_fs": 10000000,
+        "op": "evaluate"
+      }
+    ],
+    "samples_per_cycle": 2,
+    "state_lifecycle": "Fresh immutable official Nangate TETRAMAX/noNTC/noSpecify four-state model with unspecified storage; complete explicit245-cycle real pin reset/write prefix, no state overrides, no per-request reset.",
+    "task_kind": "verigpu"
+  },
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "verigpu"
+}

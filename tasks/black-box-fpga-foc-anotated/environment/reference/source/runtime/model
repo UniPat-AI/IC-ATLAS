@@ -1,0 +1,5 @@
+#!/usr/bin/python3
+import os,sys
+from pathlib import Path
+if len(sys.argv)!=2 or not sys.argv[1].isdigit():raise SystemExit(2)
+os.execv('/opt/ppa-cad/bin/vvp',['/opt/ppa-cad/bin/vvp','-n',str(Path(__file__).with_name('model.vvp')),'+REPLY=/dev/fd/'+sys.argv[1]])

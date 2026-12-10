@@ -1,0 +1,435 @@
+{
+  "first_input_policy": "first_original_D_installed_at_model_time_zero_then_original_events_unchanged",
+  "format": "chip-private-named-event-stream-v1",
+  "input_port_order": [
+    "clk",
+    "rst",
+    "input1",
+    "input5",
+    "input3",
+    "input21",
+    "input2",
+    "input20",
+    "input22",
+    "input12",
+    "input9",
+    "input18",
+    "input10",
+    "input7",
+    "input13",
+    "input19",
+    "input4",
+    "input6",
+    "input8",
+    "input23",
+    "input11",
+    "input16",
+    "input17",
+    "input14",
+    "input15",
+    "input0",
+    "input24"
+  ],
+  "interface": {
+    "inputs": {
+      "clk": 1,
+      "input0": 1,
+      "input1": 1,
+      "input10": 1,
+      "input11": 256,
+      "input12": 1,
+      "input13": 32,
+      "input14": 256,
+      "input15": 32,
+      "input16": 32,
+      "input17": 1,
+      "input18": 1,
+      "input19": 1,
+      "input2": 1,
+      "input20": 1,
+      "input21": 288,
+      "input22": 8,
+      "input23": 1,
+      "input24": 1,
+      "input3": 1,
+      "input4": 4,
+      "input5": 1,
+      "input6": 32,
+      "input7": 1,
+      "input8": 4,
+      "input9": 1,
+      "rst": 1
+    },
+    "outputs": {
+      "output0": 1,
+      "output1": 32,
+      "output10": 1,
+      "output11": 1,
+      "output12": 32,
+      "output13": 4,
+      "output14": 1,
+      "output15": 1,
+      "output16": 256,
+      "output17": 1,
+      "output18": 1,
+      "output19": 288,
+      "output2": 1,
+      "output20": 1,
+      "output21": 1,
+      "output22": 36,
+      "output23": 1,
+      "output24": 1,
+      "output25": 1,
+      "output3": 1,
+      "output4": 32,
+      "output5": 256,
+      "output6": 1,
+      "output7": 8,
+      "output8": 32,
+      "output9": 1
+    }
+  },
+  "model": {
+    "path": "model.vvp",
+    "sha256": "0278d83d0f6c3a4135e5a607f42784fa31cb13c6f440462f9fd9b2fc87e77c4f"
+  },
+  "official_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+  "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "output_fields": [
+    {
+      "format": "b",
+      "pins": [
+        "output20"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output25"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output15"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output6"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output8"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output21"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output19"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output22"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output23"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output7"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output18"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output3"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output14"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output2"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output0"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output12"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output11"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output13"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output24"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output10"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output17"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output5"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output1"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output9"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output16"
+      ]
+    },
+    {
+      "format": "b",
+      "pins": [
+        "output4"
+      ]
+    }
+  ],
+  "output_port_order": [
+    "output20",
+    "output25",
+    "output15",
+    "output6",
+    "output8",
+    "output21",
+    "output19",
+    "output22",
+    "output23",
+    "output7",
+    "output18",
+    "output3",
+    "output14",
+    "output2",
+    "output0",
+    "output12",
+    "output11",
+    "output13",
+    "output24",
+    "output10",
+    "output17",
+    "output5",
+    "output1",
+    "output9",
+    "output16",
+    "output4"
+  ],
+  "output_qualification": [
+    {
+      "data": [
+        "output8",
+        "output21",
+        "output19",
+        "output22",
+        "output23",
+        "output7",
+        "output3"
+      ],
+      "qualifier": "output6"
+    },
+    {
+      "data": [
+        "output12",
+        "output13"
+      ],
+      "qualifier": "output11"
+    },
+    {
+      "data": [
+        "output5",
+        "output1"
+      ],
+      "qualifier": "output17"
+    },
+    {
+      "data": [
+        "output16",
+        "output4"
+      ],
+      "qualifier": "output9"
+    }
+  ],
+  "plugin": {
+    "path": "named_settle.vpi",
+    "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+  },
+  "runtime_dependencies": [
+    {
+      "path": "/opt/chip/reference/named_settle.vpi",
+      "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+    },
+    {
+      "path": "/opt/native_tools/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/system.vpi",
+      "sha256": "d0ba0e20b6e8a27219a04d31aeba209c79112b969e86c8742834945c6a9727f9"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/v2005_math.vpi",
+      "sha256": "07d7a4bd4d1ecadea546ff66770f67413c06fe316410954b1b7d1325f287734a"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/v2009.vpi",
+      "sha256": "064e389292d23a96ab4dd690a1d12ef8c8102604c86444a3630a61d19f7fe114"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/va_math.vpi",
+      "sha256": "98fe6a77e7f9be9c44be267af0ea1b9895be0c07d363269546c72d439cc102c0"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/vhdl_sys.vpi",
+      "sha256": "797dac47997ff022a0afcb946474b154d00fc787970d874013b84e7c22aa0d39"
+    },
+    {
+      "path": "/opt/native_tools/lib/ivl/vhdl_textio.vpi",
+      "sha256": "ee63fa3b846f945469032f5254894956879bb98a5be69c245508bcd1aea07f3d"
+    },
+    {
+      "path": "/opt/native_tools/lib/ld-linux-x86-64.so.2",
+      "sha256": "c5e80a563850d6ab5c2f2482e4202d9c1b71fbf44854b8c399e63527202c64e1"
+    },
+    {
+      "path": "/opt/native_tools/lib/libbz2.so.1.0",
+      "sha256": "4427719530606773e846e443d0288b32ee7fbdcf0a6f80638c5eda4c810e92eb"
+    },
+    {
+      "path": "/opt/native_tools/lib/libc.so.6",
+      "sha256": "a3947513a02831ec692ebf13053c07614882ab54a2101fb91a1b15724062ed0c"
+    },
+    {
+      "path": "/opt/native_tools/lib/libgcc_s.so.1",
+      "sha256": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee"
+    },
+    {
+      "path": "/opt/native_tools/lib/libm.so.6",
+      "sha256": "beea4eeacfcfa2cd96011b959a826c97cf4a774017e214f6a34d7eea3d49cd88"
+    },
+    {
+      "path": "/opt/native_tools/lib/libreadline.so.8",
+      "sha256": "d2e865b97bc4631f9eec46a202d69f5407695734a3bbaeb8c838a93d1bfe5902"
+    },
+    {
+      "path": "/opt/native_tools/lib/libstdc++.so.6",
+      "sha256": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3"
+    },
+    {
+      "path": "/opt/native_tools/lib/libtinfo.so.6",
+      "sha256": "085dbbe5dc38619276bdd0af37ae588969b1308baded09a2990ce8824a602912"
+    },
+    {
+      "path": "/opt/native_tools/lib/libvvp.so.1",
+      "sha256": "7913e77bb0099967cad504fd5f24dc05acab69810f31e07eb81f1f26e671d35c"
+    },
+    {
+      "path": "/opt/native_tools/lib/libz.so.1",
+      "sha256": "fbf56b0e59287033b6579bbbeae2f9de2fe86ad5bf2bd44d44aad67a15109318"
+    },
+    {
+      "path": "/opt/native_tools/libexec/vvp",
+      "sha256": "e40cc5bee397df4a78dae248a08e637e0cf265ed74d71bec3b690fe66a6c6c4a"
+    },
+    {
+      "path": "/opt/chip/reference/binary_reference_service.py",
+      "sha256": "35d762d185182df4cebf7dec5cdc9251402d73d92e483f12f1790cd0a5dd8d05"
+    },
+    {
+      "path": "/opt/chip/reference/chipprobe.py",
+      "sha256": "312fbb33d940c3061e74f7ff40c4d65d49b900dd33b6b01b7bc24f85fd1919a9"
+    },
+    {
+      "path": "/opt/chip/reference/netlist_event_sim.py",
+      "sha256": "9fbba143d9c56f3daad7e96adae497d3b5ef245bbc00a61910cc23af69ab6267"
+    },
+    {
+      "path": "/opt/chip/reference/interface.json",
+      "sha256": "9da12841ec802ee1534e04bc4bc14c3b11b442533deb2e12f8d7e7311399c96d"
+    },
+    {
+      "path": "library/LICENSE",
+      "sha256": "361e9d7d8c20713015e441b6d22193b134e06cdc7f407be9625d243f68d5ae8e"
+    },
+    {
+      "path": "library/NangateOpenCellLibrary.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    {
+      "path": "library/simulation.json",
+      "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+    }
+  ],
+  "storage_policy": "Four-state storage unspecified until caller-applied reset/write inputs establish it; no INIT_Q, internal override, hidden reset or backend zero",
+  "transport": "absolute-event-rows-private-reply-fflush-v1",
+  "vvp": {
+    "path": "/opt/native_tools/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  }
+}

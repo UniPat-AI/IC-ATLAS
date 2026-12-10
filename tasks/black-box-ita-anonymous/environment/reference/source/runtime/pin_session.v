@@ -1,0 +1,40 @@
+`timescale 1ns/1ps
+module pin_session;
+reg clk;
+reg rst;
+reg [383:0] input0;
+reg input1;
+reg [380:0] input2;
+reg [127:0] input3;
+reg input4;
+reg input5;
+reg input6;
+reg [127:0] input7;
+wire [127:0] output0;
+wire output1;
+wire output2;
+wire output3;
+wire output4;
+wire output5;
+wire sram0_we;
+wire sram0_re;
+wire [3:0] sram0_waddr;
+wire [3:0] sram0_raddr;
+wire [415:0] sram0_wdata;
+wire [415:0] sram0_rdata;
+chip model(.clk(clk),.rst(rst),.input0(input0),.input1(input1),.input2(input2),.input3(input3),.input4(input4),.input5(input5),.input6(input6),.input7(input7),.output0(output0),.output1(output1),.output2(output2),.output3(output3),.output4(output4),.output5(output5),.sram0_we(sram0_we),.sram0_re(sram0_re),.sram0_waddr(sram0_waddr),.sram0_raddr(sram0_raddr),.sram0_wdata(sram0_wdata),.sram0_rdata(sram0_rdata));
+reg[1026:0] bits;
+integer n;initial begin
+clk=0;
+rst=0;
+input0=0;
+input1=0;
+input2=0;
+input3=0;
+input4=0;
+input5=0;
+input6=0;
+input7=0;
+#1;forever begin n=$fscanf(32'h80000000,"%b",bits);if(n!=1)$finish;
+{clk,rst,input0,input1,input2,input3,input4,input5,input6,input7}=bits;
+#25;$display("%b",{output0,output1,output2,output3,output4,output5,sram0_we,sram0_re,sram0_waddr,sram0_raddr,sram0_wdata,sram0_rdata});$fflush;end end endmodule

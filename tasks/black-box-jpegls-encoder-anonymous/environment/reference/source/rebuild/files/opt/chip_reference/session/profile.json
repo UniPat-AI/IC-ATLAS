@@ -1,0 +1,107 @@
+{
+  "batch_model": {
+    "path": "/opt/chip_reference/model/replay.vvp",
+    "sha256": "37bf48e2c8edc3fbfc98c77398d82324979cd0a10233ebc4b19fd993b65e7bfc"
+  },
+  "cell_model": {
+    "path": "/opt/chip_reference/model/cells.v",
+    "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "compiler": {
+    "path": "/opt/ppa-cad/bin/iverilog",
+    "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+  },
+  "format": "chip-private-four-state-pin-model-v1",
+  "functional_netlist": {
+    "path": "/opt/chip_reference/model/functional.v",
+    "sha256": "56a375f8ba75b77f62228f4e4f2b957fcca1cb823b9a99a64c006bf98cda0fab"
+  },
+  "initialization": "complete-public-input-static-declarations-before-initial-processes",
+  "input_order": [
+    "clk",
+    "rst",
+    "input4",
+    "input1",
+    "input3",
+    "input0",
+    "input2"
+  ],
+  "interface": {
+    "inputs": {
+      "clk": 1,
+      "input0": 1,
+      "input1": 14,
+      "input2": 8,
+      "input3": 14,
+      "input4": 1,
+      "rst": 1
+    },
+    "outputs": {
+      "output0": 1,
+      "output1": 1,
+      "output2": 16,
+      "sram0_raddr": 14,
+      "sram0_rdata": 8,
+      "sram0_waddr": 14,
+      "sram0_wdata": 8,
+      "sram0_we": 1,
+      "sram1_raddr": 9,
+      "sram1_rdata": 13,
+      "sram1_waddr": 9,
+      "sram1_wdata": 13,
+      "sram1_we": 1
+    }
+  },
+  "max_time_fs": 18446744073709551615,
+  "model": {
+    "path": "/opt/chip_reference/session/pins.vvp",
+    "sha256": "38feec92f22e04d15f08c3e74d32ede6ee13f65c2e1252c78ad7366c860e3315"
+  },
+  "official_cell_profile": {
+    "NTC": false,
+    "RECREM": false,
+    "SDF": false,
+    "flags": [
+      "-g2012",
+      "-gno-specify",
+      "-DTETRAMAX"
+    ],
+    "functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+    "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "output_order": [
+    "output0",
+    "output1",
+    "output2",
+    "sram0_we",
+    "sram0_waddr",
+    "sram0_wdata",
+    "sram0_raddr",
+    "sram0_rdata",
+    "sram1_we",
+    "sram1_waddr",
+    "sram1_wdata",
+    "sram1_raddr",
+    "sram1_rdata"
+  ],
+  "output_qualification": {
+    "path": "/opt/chip_reference/output_qualification.py",
+    "sha256": "30235f14366bf4d89e3ff087e1a2ddbcef5f3d6cf058c3306e525fcb431bfe05"
+  },
+  "plugin": {
+    "path": "/opt/chip_reference/model/named_settle.vpi",
+    "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
+  },
+  "qualification_spec": {
+    "path": "/opt/chip_reference/qualification.json",
+    "sha256": "8a77a5f7f9dc99e5e8d621ec12a44f9b3af8c168dffc7aad6d161e71198b6da8"
+  },
+  "testbench": {
+    "path": "/opt/chip_reference/session/pins.sv",
+    "sha256": "71fabb43120bbeea1734fcb2af9d100f18b2e07d8f133e7be36edb1dea04830e"
+  },
+  "vvp": {
+    "path": "/opt/ppa-cad/bin/vvp",
+    "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+  }
+}

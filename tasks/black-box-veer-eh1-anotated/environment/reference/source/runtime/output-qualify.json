@@ -1,0 +1,1069 @@
+{
+  "format": "clx-output-qualify-spec-v1",
+  "groups": [
+    {
+      "data": [
+        "output7[31:0]",
+        "output20[31:0]"
+      ],
+      "id": "trace_slot0",
+      "kind": "valid-pair",
+      "qualifier": "output42[0]"
+    },
+    {
+      "data": [
+        "output7[63:32]",
+        "output20[63:32]"
+      ],
+      "id": "trace_slot1",
+      "kind": "valid-pair",
+      "qualifier": "output42[1]"
+    },
+    {
+      "data": [
+        "sram0_wdata"
+      ],
+      "id": "sram0_write",
+      "kind": "mem-write",
+      "qualifier": "sram0_we"
+    },
+    {
+      "data": [
+        "sram1_wdata"
+      ],
+      "id": "sram1_write",
+      "kind": "mem-write",
+      "qualifier": "sram1_we"
+    },
+    {
+      "data": [
+        "sram2_wdata"
+      ],
+      "id": "sram2_write",
+      "kind": "mem-write",
+      "qualifier": "sram2_we"
+    },
+    {
+      "data": [
+        "sram3_wdata"
+      ],
+      "id": "sram3_write",
+      "kind": "mem-write",
+      "qualifier": "sram3_we"
+    },
+    {
+      "data": [
+        "sram4_wdata"
+      ],
+      "id": "sram4_write",
+      "kind": "mem-write",
+      "qualifier": "sram4_we"
+    },
+    {
+      "data": [
+        "sram5_wdata"
+      ],
+      "id": "sram5_write",
+      "kind": "mem-write",
+      "qualifier": "sram5_we"
+    },
+    {
+      "data": [
+        "sram6_wdata"
+      ],
+      "id": "sram6_write",
+      "kind": "mem-write",
+      "qualifier": "sram6_we"
+    },
+    {
+      "data": [
+        "sram7_wdata"
+      ],
+      "id": "sram7_write",
+      "kind": "mem-write",
+      "qualifier": "sram7_we"
+    },
+    {
+      "data": [
+        "sram8_wdata"
+      ],
+      "id": "sram8_write",
+      "kind": "mem-write",
+      "qualifier": "sram8_we"
+    },
+    {
+      "data": [
+        "sram9_wdata"
+      ],
+      "id": "sram9_write",
+      "kind": "mem-write",
+      "qualifier": "sram9_we"
+    },
+    {
+      "data": [
+        "sram10_wdata"
+      ],
+      "id": "sram10_write",
+      "kind": "mem-write",
+      "qualifier": "sram10_we"
+    },
+    {
+      "data": [
+        "sram11_wdata"
+      ],
+      "id": "sram11_write",
+      "kind": "mem-write",
+      "qualifier": "sram11_we"
+    },
+    {
+      "data": [
+        "sram12_wdata"
+      ],
+      "id": "sram12_write",
+      "kind": "mem-write",
+      "qualifier": "sram12_we"
+    },
+    {
+      "data": [
+        "sram13_wdata"
+      ],
+      "id": "sram13_write",
+      "kind": "mem-write",
+      "qualifier": "sram13_we"
+    },
+    {
+      "data": [
+        "sram14_wdata"
+      ],
+      "id": "sram14_write",
+      "kind": "mem-write",
+      "qualifier": "sram14_we"
+    },
+    {
+      "data": [
+        "sram15_wdata"
+      ],
+      "id": "sram15_write",
+      "kind": "mem-write",
+      "qualifier": "sram15_we"
+    },
+    {
+      "data": [
+        "sram16_wdata"
+      ],
+      "id": "sram16_write",
+      "kind": "mem-write",
+      "qualifier": "sram16_we"
+    },
+    {
+      "data": [
+        "sram17_wdata"
+      ],
+      "id": "sram17_write",
+      "kind": "mem-write",
+      "qualifier": "sram17_we"
+    },
+    {
+      "data": [
+        "sram18_wdata"
+      ],
+      "id": "sram18_write",
+      "kind": "mem-write",
+      "qualifier": "sram18_we"
+    },
+    {
+      "data": [
+        "sram19_wdata"
+      ],
+      "id": "sram19_write",
+      "kind": "mem-write",
+      "qualifier": "sram19_we"
+    },
+    {
+      "data": [
+        "sram20_wdata"
+      ],
+      "id": "sram20_write",
+      "kind": "mem-write",
+      "qualifier": "sram20_we"
+    },
+    {
+      "data": [
+        "sram21_wdata"
+      ],
+      "id": "sram21_write",
+      "kind": "mem-write",
+      "qualifier": "sram21_we"
+    },
+    {
+      "data": [
+        "sram22_wdata"
+      ],
+      "id": "sram22_write",
+      "kind": "mem-write",
+      "qualifier": "sram22_we"
+    },
+    {
+      "data": [
+        "sram23_wdata"
+      ],
+      "id": "sram23_write",
+      "kind": "mem-write",
+      "qualifier": "sram23_we"
+    },
+    {
+      "data": [
+        "sram24_wdata"
+      ],
+      "id": "sram24_write",
+      "kind": "mem-write",
+      "qualifier": "sram24_we"
+    },
+    {
+      "data": [
+        "sram25_wdata"
+      ],
+      "id": "sram25_write",
+      "kind": "mem-write",
+      "qualifier": "sram25_we"
+    },
+    {
+      "data": [
+        "sram26_wdata"
+      ],
+      "id": "sram26_write",
+      "kind": "mem-write",
+      "qualifier": "sram26_we"
+    },
+    {
+      "data": [
+        "sram27_wdata"
+      ],
+      "id": "sram27_write",
+      "kind": "mem-write",
+      "qualifier": "sram27_we"
+    },
+    {
+      "data": [
+        "sram28_wdata"
+      ],
+      "id": "sram28_write",
+      "kind": "mem-write",
+      "qualifier": "sram28_we"
+    },
+    {
+      "data": [
+        "sram29_wdata"
+      ],
+      "id": "sram29_write",
+      "kind": "mem-write",
+      "qualifier": "sram29_we"
+    },
+    {
+      "data": [
+        "sram30_wdata"
+      ],
+      "id": "sram30_write",
+      "kind": "mem-write",
+      "qualifier": "sram30_we"
+    },
+    {
+      "data": [
+        "sram31_wdata"
+      ],
+      "id": "sram31_write",
+      "kind": "mem-write",
+      "qualifier": "sram31_we"
+    },
+    {
+      "data": [
+        "sram32_wdata"
+      ],
+      "id": "sram32_write",
+      "kind": "mem-write",
+      "qualifier": "sram32_we"
+    },
+    {
+      "data": [
+        "sram33_wdata"
+      ],
+      "id": "sram33_write",
+      "kind": "mem-write",
+      "qualifier": "sram33_we"
+    },
+    {
+      "data": [
+        "sram34_wdata"
+      ],
+      "id": "sram34_write",
+      "kind": "mem-write",
+      "qualifier": "sram34_we"
+    },
+    {
+      "data": [
+        "sram35_wdata"
+      ],
+      "id": "sram35_write",
+      "kind": "mem-write",
+      "qualifier": "sram35_we"
+    }
+  ],
+  "outputs": [
+    [
+      "output0",
+      1
+    ],
+    [
+      "output1",
+      1
+    ],
+    [
+      "output2",
+      1
+    ],
+    [
+      "output3",
+      5
+    ],
+    [
+      "output4",
+      1
+    ],
+    [
+      "output5",
+      2
+    ],
+    [
+      "output6",
+      32
+    ],
+    [
+      "output7",
+      64
+    ],
+    [
+      "output8",
+      1
+    ],
+    [
+      "output9",
+      3
+    ],
+    [
+      "output10",
+      1
+    ],
+    [
+      "output11",
+      2
+    ],
+    [
+      "output12",
+      4
+    ],
+    [
+      "output13",
+      1
+    ],
+    [
+      "output14",
+      32
+    ],
+    [
+      "output15",
+      2
+    ],
+    [
+      "output16",
+      3
+    ],
+    [
+      "output17",
+      4
+    ],
+    [
+      "output18",
+      2
+    ],
+    [
+      "output19",
+      3
+    ],
+    [
+      "output20",
+      64
+    ],
+    [
+      "output21",
+      1
+    ],
+    [
+      "output22",
+      64
+    ],
+    [
+      "output23",
+      1
+    ],
+    [
+      "output24",
+      64
+    ],
+    [
+      "output25",
+      1
+    ],
+    [
+      "output26",
+      1
+    ],
+    [
+      "output27",
+      64
+    ],
+    [
+      "output28",
+      4
+    ],
+    [
+      "output29",
+      3
+    ],
+    [
+      "output30",
+      2
+    ],
+    [
+      "output31",
+      2
+    ],
+    [
+      "output32",
+      3
+    ],
+    [
+      "output33",
+      3
+    ],
+    [
+      "output34",
+      3
+    ],
+    [
+      "output35",
+      1
+    ],
+    [
+      "output36",
+      1
+    ],
+    [
+      "output37",
+      2
+    ],
+    [
+      "output38",
+      3
+    ],
+    [
+      "output39",
+      1
+    ],
+    [
+      "output40",
+      1
+    ],
+    [
+      "output41",
+      32
+    ],
+    [
+      "output42",
+      3
+    ],
+    [
+      "output43",
+      32
+    ],
+    [
+      "output44",
+      1
+    ],
+    [
+      "sram0_we",
+      1
+    ],
+    [
+      "sram0_addr",
+      14
+    ],
+    [
+      "sram0_wdata",
+      39
+    ],
+    [
+      "sram1_we",
+      1
+    ],
+    [
+      "sram1_addr",
+      14
+    ],
+    [
+      "sram1_wdata",
+      39
+    ],
+    [
+      "sram2_we",
+      1
+    ],
+    [
+      "sram2_addr",
+      14
+    ],
+    [
+      "sram2_wdata",
+      39
+    ],
+    [
+      "sram3_we",
+      1
+    ],
+    [
+      "sram3_addr",
+      14
+    ],
+    [
+      "sram3_wdata",
+      39
+    ],
+    [
+      "sram4_we",
+      1
+    ],
+    [
+      "sram4_addr",
+      14
+    ],
+    [
+      "sram4_wdata",
+      39
+    ],
+    [
+      "sram5_we",
+      1
+    ],
+    [
+      "sram5_addr",
+      14
+    ],
+    [
+      "sram5_wdata",
+      39
+    ],
+    [
+      "sram6_we",
+      1
+    ],
+    [
+      "sram6_addr",
+      14
+    ],
+    [
+      "sram6_wdata",
+      39
+    ],
+    [
+      "sram7_we",
+      1
+    ],
+    [
+      "sram7_addr",
+      14
+    ],
+    [
+      "sram7_wdata",
+      39
+    ],
+    [
+      "sram8_we",
+      1
+    ],
+    [
+      "sram8_addr",
+      11
+    ],
+    [
+      "sram8_wdata",
+      39
+    ],
+    [
+      "sram9_we",
+      1
+    ],
+    [
+      "sram9_addr",
+      11
+    ],
+    [
+      "sram9_wdata",
+      39
+    ],
+    [
+      "sram10_we",
+      1
+    ],
+    [
+      "sram10_addr",
+      11
+    ],
+    [
+      "sram10_wdata",
+      39
+    ],
+    [
+      "sram11_we",
+      1
+    ],
+    [
+      "sram11_addr",
+      11
+    ],
+    [
+      "sram11_wdata",
+      39
+    ],
+    [
+      "sram12_we",
+      1
+    ],
+    [
+      "sram12_addr",
+      11
+    ],
+    [
+      "sram12_wdata",
+      39
+    ],
+    [
+      "sram13_we",
+      1
+    ],
+    [
+      "sram13_addr",
+      11
+    ],
+    [
+      "sram13_wdata",
+      39
+    ],
+    [
+      "sram14_we",
+      1
+    ],
+    [
+      "sram14_addr",
+      11
+    ],
+    [
+      "sram14_wdata",
+      39
+    ],
+    [
+      "sram15_we",
+      1
+    ],
+    [
+      "sram15_addr",
+      11
+    ],
+    [
+      "sram15_wdata",
+      39
+    ],
+    [
+      "sram16_we",
+      1
+    ],
+    [
+      "sram16_addr",
+      9
+    ],
+    [
+      "sram16_wdata",
+      34
+    ],
+    [
+      "sram17_we",
+      1
+    ],
+    [
+      "sram17_addr",
+      9
+    ],
+    [
+      "sram17_wdata",
+      34
+    ],
+    [
+      "sram18_we",
+      1
+    ],
+    [
+      "sram18_addr",
+      9
+    ],
+    [
+      "sram18_wdata",
+      34
+    ],
+    [
+      "sram19_we",
+      1
+    ],
+    [
+      "sram19_addr",
+      9
+    ],
+    [
+      "sram19_wdata",
+      34
+    ],
+    [
+      "sram20_we",
+      1
+    ],
+    [
+      "sram20_addr",
+      9
+    ],
+    [
+      "sram20_wdata",
+      34
+    ],
+    [
+      "sram21_we",
+      1
+    ],
+    [
+      "sram21_addr",
+      9
+    ],
+    [
+      "sram21_wdata",
+      34
+    ],
+    [
+      "sram22_we",
+      1
+    ],
+    [
+      "sram22_addr",
+      9
+    ],
+    [
+      "sram22_wdata",
+      34
+    ],
+    [
+      "sram23_we",
+      1
+    ],
+    [
+      "sram23_addr",
+      9
+    ],
+    [
+      "sram23_wdata",
+      34
+    ],
+    [
+      "sram24_we",
+      1
+    ],
+    [
+      "sram24_addr",
+      9
+    ],
+    [
+      "sram24_wdata",
+      34
+    ],
+    [
+      "sram25_we",
+      1
+    ],
+    [
+      "sram25_addr",
+      9
+    ],
+    [
+      "sram25_wdata",
+      34
+    ],
+    [
+      "sram26_we",
+      1
+    ],
+    [
+      "sram26_addr",
+      9
+    ],
+    [
+      "sram26_wdata",
+      34
+    ],
+    [
+      "sram27_we",
+      1
+    ],
+    [
+      "sram27_addr",
+      9
+    ],
+    [
+      "sram27_wdata",
+      34
+    ],
+    [
+      "sram28_we",
+      1
+    ],
+    [
+      "sram28_addr",
+      9
+    ],
+    [
+      "sram28_wdata",
+      34
+    ],
+    [
+      "sram29_we",
+      1
+    ],
+    [
+      "sram29_addr",
+      9
+    ],
+    [
+      "sram29_wdata",
+      34
+    ],
+    [
+      "sram30_we",
+      1
+    ],
+    [
+      "sram30_addr",
+      9
+    ],
+    [
+      "sram30_wdata",
+      34
+    ],
+    [
+      "sram31_we",
+      1
+    ],
+    [
+      "sram31_addr",
+      9
+    ],
+    [
+      "sram31_wdata",
+      34
+    ],
+    [
+      "sram32_we",
+      1
+    ],
+    [
+      "sram32_addr",
+      7
+    ],
+    [
+      "sram32_wdata",
+      21
+    ],
+    [
+      "sram33_we",
+      1
+    ],
+    [
+      "sram33_addr",
+      7
+    ],
+    [
+      "sram33_wdata",
+      21
+    ],
+    [
+      "sram34_we",
+      1
+    ],
+    [
+      "sram34_addr",
+      7
+    ],
+    [
+      "sram34_wdata",
+      21
+    ],
+    [
+      "sram35_we",
+      1
+    ],
+    [
+      "sram35_addr",
+      7
+    ],
+    [
+      "sram35_wdata",
+      21
+    ],
+    [
+      "sram0_rdata",
+      39
+    ],
+    [
+      "sram1_rdata",
+      39
+    ],
+    [
+      "sram2_rdata",
+      39
+    ],
+    [
+      "sram3_rdata",
+      39
+    ],
+    [
+      "sram4_rdata",
+      39
+    ],
+    [
+      "sram5_rdata",
+      39
+    ],
+    [
+      "sram6_rdata",
+      39
+    ],
+    [
+      "sram7_rdata",
+      39
+    ],
+    [
+      "sram8_rdata",
+      39
+    ],
+    [
+      "sram9_rdata",
+      39
+    ],
+    [
+      "sram10_rdata",
+      39
+    ],
+    [
+      "sram11_rdata",
+      39
+    ],
+    [
+      "sram12_rdata",
+      39
+    ],
+    [
+      "sram13_rdata",
+      39
+    ],
+    [
+      "sram14_rdata",
+      39
+    ],
+    [
+      "sram15_rdata",
+      39
+    ],
+    [
+      "sram16_rdata",
+      34
+    ],
+    [
+      "sram17_rdata",
+      34
+    ],
+    [
+      "sram18_rdata",
+      34
+    ],
+    [
+      "sram19_rdata",
+      34
+    ],
+    [
+      "sram20_rdata",
+      34
+    ],
+    [
+      "sram21_rdata",
+      34
+    ],
+    [
+      "sram22_rdata",
+      34
+    ],
+    [
+      "sram23_rdata",
+      34
+    ],
+    [
+      "sram24_rdata",
+      34
+    ],
+    [
+      "sram25_rdata",
+      34
+    ],
+    [
+      "sram26_rdata",
+      34
+    ],
+    [
+      "sram27_rdata",
+      34
+    ],
+    [
+      "sram28_rdata",
+      34
+    ],
+    [
+      "sram29_rdata",
+      34
+    ],
+    [
+      "sram30_rdata",
+      34
+    ],
+    [
+      "sram31_rdata",
+      34
+    ],
+    [
+      "sram32_rdata",
+      21
+    ],
+    [
+      "sram33_rdata",
+      21
+    ],
+    [
+      "sram34_rdata",
+      21
+    ],
+    [
+      "sram35_rdata",
+      21
+    ]
+  ]
+}

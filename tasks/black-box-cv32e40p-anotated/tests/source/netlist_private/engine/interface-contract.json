@@ -1,0 +1,90 @@
+{
+  "allowed_syntax": [
+    "Explicit modules and hierarchy, named/positional instance ports and instance arrays",
+    "input/output/inout/wire declarations; constant parameter/localparam and constant dimensions",
+    "assign and wire initialization only for wire aliases, constant expressions, constant bit/part selects, concatenation/repetition",
+    "Fixed-library cells only at leaves; no primitive behavioral gate operators or candidate library redefinitions",
+    "INIT_Q on fixed library stateful instances only; effective single bit0/1/x, omitted meansx"
+  ],
+  "classification": {
+    "candidate_rejected": "syntax outside explicit grammar, missing/extra ports or widths, unknown/redefined/blackbox leaf, invalid instance parameters, incomplete structural driver graph",
+    "infrastructure_error": "trusted pin/config mismatch, tool/runtime/transport failure, missing fixed assets; not candidate functional0"
+  },
+  "direct_AD_API": "measure_direct(config_path, intake_result_path, work:NEWdir, result_path)->rc",
+  "empty_output_connections": "Allowed; omitted in canonical structural projection. Empty fixed-cell input rejected.",
+  "excluded_syntax": [
+    "Behavioral processes/initial/procedural declarations, dynamic logic operators in assign/port expressions",
+    "generate/behavioral functions/tasks/defparam/specify, preprocessing directives/includes, external system IO",
+    "Unknown or blackbox user modules, recursive hierarchy, redefinition of a fixed library cell",
+    "Any synthesis/proc/opt/techmap/ABC on the submitted hardware"
+  ],
+  "format": "chip-direct-fixedlib-netlist-contract-v1",
+  "initialization": {
+    "accepted_values": [
+      "0",
+      "1",
+      "x"
+    ],
+    "actual_model_asset": "model-assets/20261103-pilot-v1",
+    "default": "x",
+    "meaning": "Logical simulation startup state Q=INIT_Q, QN=~INIT_Q; not a physical guaranteed power-on property.",
+    "oracle_agent_same": true,
+    "oracle_hidden_init_sidecar": false,
+    "parameter": "INIT_Q",
+    "supported_INIT_Q_types": [
+      "DFF_X1",
+      "DFFR_X1",
+      "DFFS_X1",
+      "DLH_X1",
+      "DLH_X2",
+      "DLL_X1",
+      "DLL_X2"
+    ]
+  },
+  "input": {
+    "files": "trusted snapshot of one or more UTF-8 structural .v/.sv files, relative member names retained in source bundle digest",
+    "source_format": "chip-fixedlib-netlist-input-v1"
+  },
+  "intake_API": "intake(config_path, files:list[Path], work:NEWdir, result_path:Path, source_root=trusted_snapshot_root)->rc",
+  "intake_CLI": "python3 -B netlist_intake.py --config TRUSTED_JSON --work NEW --result JSON --file SNAPSHOT1.v [--file SNAPSHOT2.v ...]",
+  "known_scope_limits": [
+    "This first release flattens small first-pilot hierarchies. A preserve-hierarchy DAG revision is required before large hierarchical task production.",
+    "No new full task F/P/Harbor result is implied. Old generic F remains distinct.",
+    "INIT model source hash is different from the actual compiled model hash. Use ROOT functional_binding fields for actual model evidence."
+  ],
+  "model_source_fields": [
+    "fixed_cell_model_sha256",
+    "functional_model_source_sha256"
+  ],
+  "planned_result_fields": [
+    "format",
+    "status",
+    "submitted_netlist_sha256",
+    "source_files",
+    "hardware_graph_sha256",
+    "functional_netlist_sha256",
+    "physical_netlist_sha256",
+    "initial_state_sha256",
+    "library_sha256",
+    "functional_model_sha256",
+    "ports",
+    "cell_counts",
+    "cell_count",
+    "mapping_executed",
+    "artifacts"
+  ],
+  "public_delivery": "Only instruction.md/OBSERVE.md mechanical submission rules, native EDA/model/Liberty/SDC/ports. No public automatic submission checker, measure wrapper, extra public contract MD or private harness.",
+  "safe_snapshot_API": "snapshot_netlist(package,NEW_destination,reader_uid=1000,timeout_sec=120,limits=None)->{source_root,files,package_sha256,actual_reader_uid,...}",
+  "source_identity": "Original source bytes including CRLF; source_root must be supplied by caller to preserve package-relative member names. No entry filename required.",
+  "status": "shared_actual_tiny_qualified_r2",
+  "top": "dut",
+  "trusted_flow": [
+    "positive grammar parse",
+    "read fixed trusted library stubs + submitted files",
+    "Yosys hierarchy/check, structural flatten, export only",
+    "fixed cell/pin/port/driver/type/width audit and hierarchy multiplicity check",
+    "normalize only exact INIT_Q metadata into per-cell record; physical graph retains cell types/pins/connectivity",
+    "emit functional.v with the same explicit INIT_Q and physical.v for direct STA, same graph binding",
+    "full original F from functional.v + fixed models; direct AD from physical.v/JSON; P from same physicalgraph+same INIT state and own mapped waveform"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "authorization_policy_sha256": "e80fbff03c01e125362d72d923f9b3701fb4a4937294b4bbb67a1b7f73025bd8",
+  "authorized_rules": [
+    "In the P-specific testbench, establish primary clock driver registers at their already-defined initial binary level using declaration initialization, before procedural stimulus. Do not infer polarity from names and do not default every clock to zero if the old driver specifies otherwise.",
+    "Promote existing deterministic initial values of external input driver registers to declaration initialization in the P-specific copy, retaining every original procedural assignment and timestamp.",
+    "For designated external-storage read responses already subject to the P-only X-to-zero rule, establish zero from time zero before the first scheduled response; later explicit binary and Z values and all original event times remain unchanged.",
+    "No internal force/deposit, no event suppression, no added clock cycles, no new reset, no global two-state simulation, no runtime replacement of internal X. Derived clocks and transparent latches retain vendor semantics.",
+    "Use the existing quiescent interval before the first scheduled edge to settle. Never silently delay, discard or reorder a real time-zero or later stimulus event. If a task has no valid interval and requires a phase shift, report a separate proposal before implementation.",
+    "Functional compile must remain byte-identical. Derive P testbench deterministically from the original plus explicit per-task driver inventory, independently regenerate it in verification, and bind source/transform/policy hashes into the power context.",
+    "A driver that already meets these conditions can retain exact prior P evidence. Any changed P semantics requires real new oracle P, symmetric candidate measurement, new context and baseline, and stock controls. Old numerical references must not be relabeled.",
+    "Public text describes deterministic P-only external initialization without revealing hidden reset sequences or internal signals. Do not claim this guarantees binary internal activity for every candidate."
+  ],
+  "declaration_changes": [
+    {
+      "after": "reg [33:0] sram0_rdata=34'b0;",
+      "before": "reg [33:0] sram0_rdata;"
+    },
+    {
+      "after": "reg [35:0] sram1_rdata=36'b0;",
+      "before": "reg [35:0] sram1_rdata;"
+    },
+    {
+      "after": "reg [33:0] sram2_rdata=34'b0;",
+      "before": "reg [33:0] sram2_rdata;"
+    }
+  ],
+  "external_driver_inventory": [
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "clk"
+    },
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "rst"
+    },
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "input0"
+    },
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "input1"
+    },
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "input2"
+    },
+    {
+      "action": "already declaration initialized; retain all procedural writes",
+      "initial_value": 0,
+      "name": "input3"
+    },
+    {
+      "action": "P-only declaration initialization of designated external storage response; all scheduled writes unchanged",
+      "initial_value": 0,
+      "name": "sram0_rdata",
+      "width": 34
+    },
+    {
+      "action": "P-only declaration initialization of designated external storage response; all scheduled writes unchanged",
+      "initial_value": 0,
+      "name": "sram1_rdata",
+      "width": 36
+    },
+    {
+      "action": "P-only declaration initialization of designated external storage response; all scheduled writes unchanged",
+      "initial_value": 0,
+      "name": "sram2_rdata",
+      "width": 34
+    }
+  ],
+  "format": "chip-power-only-stable-external-startup-v1",
+  "functional_testbench_sha256": "13d1e602aad71b56231542e05a5d8f2ff165b15daddcd6a2b5983f6af3d76c88",
+  "initial_storage_rule": "already-authorized P-only external SRAM response X-to-zero; apply zero before first scheduled response",
+  "limits": "No added cycles/reset, no phase shift, no internal force/deposit, no runtime internal X replacement.",
+  "task": "fft",
+  "timing_ns": {
+    "first_clock_rising_edge": 5,
+    "first_scheduled_storage_response": 6
+  },
+  "unchanged_declaration_groups": [
+    "reg clk=0,rst=0,input0=0,input3=0;",
+    "reg [15:0] input1=0,input2=0;"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "backend": "icarus",
+  "defines": [
+    "TETRAMAX"
+  ],
+  "include_dirs": [],
+  "max_time_fs": 18446744073709551615,
+  "ordered_sources": [
+    "submit.v",
+    "cells.v"
+  ],
+  "original_files": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "448327452d611334699ac1a5253c6e0a5fc72d5e979bcafde444b0f9d00a1fe6",
+    "cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "manifest.json": "f1fa257c8440db8dc59f4656a62720f72169bec13d6754808d2eec073551d00c",
+    "submit.v": "0476e3455c8880448959b09b067a15ba69410729b0e7888fc63b48c48f732ccd"
+  },
+  "reference_directory": "/opt/oracle",
+  "runtime_files": {
+    "interface.json": "18f772b78ec63b3032982b7a253a9ff95951e94d5ea3097e4a690051ec2e1f90",
+    "native_backend_runtime.py": "82da0421cf5486e1c6f6b773d16b8e9844806f0bfd345e0911cc77c68f463c84",
+    "native_pin_protocol.py": "41f3f6354429beb03dd6ffa74b04dd8d741b1ff21a10cd4665e85b37f98ebf54",
+    "native_sim.py": "256f73078acffe582aa87f71a7661f15683bde596c6c24600419d42e6e26c2ec",
+    "output_qualification.py": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
+    "reference_event.vpi": "63f9a326c96ef98a366b71a808dfbf57a704adb1e2cef9a9d43feefb0b4ce68b",
+    "simulation.json": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+  },
+  "tool_files": {
+    "/opt/cad/bin/iverilog": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+    "/opt/cad/bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+    "/opt/cad/libexec/ivl": "9820104c841a10cd194c46aac8ca4054125f462593e449765b377e3cfe077acc",
+    "/opt/cad/libexec/ivlpp": "69fd2f4dbe89d426ef6ee4f94c65f7295b830b5d749a32537325944a40677b75"
+  }
+}

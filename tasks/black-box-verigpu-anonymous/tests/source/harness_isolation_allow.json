@@ -1,0 +1,11 @@
+{
+  "allow": [
+    {
+      "path": "/opt/chip/fixed-cells/NangateOpenCellLibrary.v",
+      "purpose": "standard_cells",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "why": "Released official fixed-library standard-cell model; no task source, hidden stimulus, grading driver, private initialization or measurement wrapper."
+    }
+  ],
+  "format": "chip-harness-isolation-allow-v2"
+}

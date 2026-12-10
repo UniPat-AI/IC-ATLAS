@@ -1,0 +1,95 @@
+{
+  "output_bits": 10,
+  "packed_output_order": [
+    "inout0",
+    "output8",
+    "output7",
+    "output6",
+    "output5",
+    "output4",
+    "output3",
+    "output2",
+    "output1",
+    "output0"
+  ],
+  "ports": {
+    "clk": {
+      "direction": "input",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "inout0": {
+      "direction": "inout",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "input0": {
+      "direction": "input",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output0": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output1": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output2": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output3": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output4": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output5": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output6": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output7": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "output8": {
+      "direction": "output",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    },
+    "rst": {
+      "direction": "input",
+      "width": 1,
+      "offset": 0,
+      "upto": 0
+    }
+  }
+}

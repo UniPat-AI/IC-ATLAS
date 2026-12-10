@@ -1,0 +1,825 @@
+{
+  "format": "chip-cycle-weighted-functional-v1",
+  "task": "fft",
+  "source_entry_sha256": "bc9332efc9db6f6aad8a1c96c11bbcf85e669020253831e05ea094db7a020d1e",
+  "source_registry": {
+    "path": "/data/chiprogrambench/tasks/anonymous-v2-pilot/fft/tests/canonical-input/functional-workload-evidence.json",
+    "sha256": "3efcca0ae2b2afe898c501197d7452160fe33fcabcb7a02dbf378b1f1f2b5358"
+  },
+  "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
+  "functional_weight": 0.5,
+  "optimization_weight": 0.5,
+  "optimization_requires": "every_case_passed",
+  "zero_edge_rule": "A nonempty subcycle/reset-only case occupies one minimum test cycle.",
+  "cases": [
+    {
+      "id": "max_reset_receive_first",
+      "cycles": 8290,
+      "canonical_stimulus_sha256": "8e9ed898bdf9e764c8c768dc5c095c4447b36a7698469b12c0d3d18b0cd4d5d1",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_receive_half",
+      "cycles": 8801,
+      "canonical_stimulus_sha256": "8dbe2bb04fc5ebcbe96926fadea69f9a2a70762acefb2c1ecbe093a5204043bf",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_receive_last",
+      "cycles": 9312,
+      "canonical_stimulus_sha256": "3f7a9997b1e19dd75b8d25d9ca5c7e47415b52884f727ec97b57231648f92602",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_emit_first",
+      "cycles": 9354,
+      "canonical_stimulus_sha256": "3677b526a7d23500465cf0391de89ade4af52ea946776745db40fe57a56da308",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_emit_middle",
+      "cycles": 9866,
+      "canonical_stimulus_sha256": "910924ab6ebe5b397b4497e2ecb93249ab7501c59a8d50cc72666646395a80ef",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_emit_last",
+      "cycles": 10377,
+      "canonical_stimulus_sha256": "d2c2569e9b8e079dda3686c42b68d35240b066046a943c85cfe0135a5bb11e0f",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_partial_short_recover",
+      "cycles": 8290,
+      "canonical_stimulus_sha256": "fccebb084ca69cb8917621d11daebb1a47ec7e333858512636994797e38f081c",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_partial_half_minus_one_recover",
+      "cycles": 8800,
+      "canonical_stimulus_sha256": "0469aba6e5dc0a90cdcc7d85402d5abf70cea0b7b629f0a6f6faf4e948b9935b",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_partial_half_recover",
+      "cycles": 8801,
+      "canonical_stimulus_sha256": "8898931e10959fb1149ecd600ac21431d74c636c310ae9521aaa0ed1f69af657",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_partial_last_recover",
+      "cycles": 9312,
+      "canonical_stimulus_sha256": "c9323bb0d9eddd9c4f134f7bb20d62e3ac940538edf88ccb6d99d768971786f9",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_partial_repeat_then_reset",
+      "cycles": 9826,
+      "canonical_stimulus_sha256": "76a67449d296860033f8b981816070ad02dc99fbc1ca524c920bfd270efff6f0",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_reset_held_valid_collision",
+      "cycles": 8803,
+      "canonical_stimulus_sha256": "9649e4d48327a898a577764cf448d91c9e18d8f1e489bacc3643224f5465c784",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_zero_late_reset_old_domain",
+      "cycles": 9312,
+      "canonical_stimulus_sha256": "bc47bef03844c0f2879af3f1304ce5c6f78d5818aa15389967cc5651c1a1019a",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_forward_numeric",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "d5b6bdfa70d273b7921ed60308ba784517abc660320b99d1066bed4137cf8432",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_inverse_numeric",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "9def5c932a647244bb998549bef572b8f993ed1255ce1c295c845ef32f248837",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_direction_switch",
+      "cycles": 5237,
+      "canonical_stimulus_sha256": "51fedf3f0efeb809f64a56f1d5ebfde5c769485d58ccf5c3b32f1707b9746482",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_extremes_forward",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "a7d3338fb35196ca927255831c44a205dbb5bac3e74f558d522cf0f818122cb6",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_inverse_overflow",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "3d0846b880fe7ba15b31b92c0c9aebebdbbf365695fda6e6f6f983bf0f8ac652",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_rounding_small_forward",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "abfd9493c721c03533c6ddf4f65713935ae88bdc71660f99a3bac9808ccb30d3",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_rounding_small_inverse",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "faa3b961e17c8e1dde9d4741a0d4cb053f0a1599f180635bf7f571ea8adff6cf",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_first_sample_direction_only",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "28c44f07ecc291e942779af27d9bfcfcdcaa089a41c462659f99b4711e43b6de",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_quarter_complex",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "c04def634e7b60fe316015725a7844b545a08a85a8deaa7a91f402e032106751",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_impulse_final",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "a1b2b79e8b7867ae2ea8a773f4b96be05d8956d5b6833f60c09fc7743f3ae813",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_impulse_mid",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "90f505087e84793cc86188fafc94cbc960d83dcce1af6b0ae27124faec281889",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_conjugate_pair",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "128932902517d590c3ec5198424ff6db7be457907e3f8b6655db0ed5841e89e8",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_inverse_imag_impulse",
+      "cycles": 3189,
+      "canonical_stimulus_sha256": "8756460133526e87b0f6ffc113ce4138f0bcc2f49728a02a38b7b8b3fa3a85f0",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_invalid_payload_poison",
+      "cycles": 4220,
+      "canonical_stimulus_sha256": "7d6203161bc6503bba0cd370c48ddf09ba4f8830080f92b0a177ac9a33283fff",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_contiguous_impulse_overlap",
+      "cycles": 5237,
+      "canonical_stimulus_sha256": "2026dc9d48cd31f92adec8056fc6f6d2848d368bde418999f07a4b1efb90c65a",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "max_single_valid_holes",
+      "cycles": 4214,
+      "canonical_stimulus_sha256": "2de05d918e57b20b85b6f0e6f8c4ac3af2c489f54aedb1f4022798a9a3093188",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "long_natural_n1024",
+      "cycles": 4203,
+      "canonical_stimulus_sha256": "1a66df8063f689f482d690ba12a28b79a70fd5e459e09273c577632987dc471e",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_two",
+      "cycles": 7341,
+      "canonical_stimulus_sha256": "d770db1eb95b374ca4c6a8e95001cc8787baf498727059d57448ae0fdafb8cbd",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_quarter_before",
+      "cycles": 7594,
+      "canonical_stimulus_sha256": "e1d1489194a78e9dcdfc2ba44dd79d5ee4a9c2d2e55802d36eadbe0b92a7c1c5",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_quarter",
+      "cycles": 7595,
+      "canonical_stimulus_sha256": "c569e5417f05eb8b178cbaf0a7347df10c056ac93355716713e574b071f37182",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_quarter_after",
+      "cycles": 7596,
+      "canonical_stimulus_sha256": "36f128984e3fc8e1b1a0fe6090b3c5abdb5b29bdbfbc4f8fbf9deb839529dc75",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_half_after",
+      "cycles": 7852,
+      "canonical_stimulus_sha256": "e7db685d117e188a21ed0a74bddad6b04a73e46175b692f6856857611693efac",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_three_quarters",
+      "cycles": 8107,
+      "canonical_stimulus_sha256": "04a04d0e3a1736ffac5fc367599a42bbd041cdf996c5be33a3f2fb6ce52a73d3",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_receive_reset_penultimate",
+      "cycles": 8361,
+      "canonical_stimulus_sha256": "d4641ee1caea9eadf01d63946f95da0e2296e2db97ffc48df5b71c2df9448dbb",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_second",
+      "cycles": 8405,
+      "canonical_stimulus_sha256": "9ffbff759c3dc4a69105ff44f5cd801e8001d15fcfc1751127849d2458cdeefa",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_quarter_before",
+      "cycles": 8659,
+      "canonical_stimulus_sha256": "16b7cef9f60590931b0bd7d73ae64b415da1e2bc6bd753c4e116463978dbdff1",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_quarter",
+      "cycles": 8660,
+      "canonical_stimulus_sha256": "8a09c7bbb80225bd64cc23c5d5ae214457c19ed54109474444a2e0a32f359bee",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_half_after",
+      "cycles": 8917,
+      "canonical_stimulus_sha256": "f64d869e1c34e6382893e4b32ba421c285a644ab08b5883c39ac6692dc65a721",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_three_quarters",
+      "cycles": 9172,
+      "canonical_stimulus_sha256": "ecde8c3254fac70d0ed6f869bbdf0ca7f68d452e303dd0687d2f85bd4bad468b",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_penultimate",
+      "cycles": 9426,
+      "canonical_stimulus_sha256": "1da7d95ddf4da5ee3cb58a7a52558a8490a32a6f54aabd4ea1494be35aba2a45",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_emit_reset_just_completed",
+      "cycles": 9428,
+      "canonical_stimulus_sha256": "d2ff7cf89bc1a7032bb778796766cf9e6122606659725685daf25d2ccb22a2f1",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_held_valid_reset_receive_quarter",
+      "cycles": 7597,
+      "canonical_stimulus_sha256": "8a9beba24d132f46878640c7e3ac08a1113941baad9201c65882f26be6c0e662",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_held_valid_reset_receive_tail",
+      "cycles": 8363,
+      "canonical_stimulus_sha256": "e295e96873fdad66a5873a64549bca76c40e92ca37b0d3e2bc46d9b697a738a8",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_held_valid_reset_emit_quarter",
+      "cycles": 8662,
+      "canonical_stimulus_sha256": "a1d078834d31fccf5ea5d8138c91e9fd0cff277e5977f1de984c2daf2362753b",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_held_valid_reset_emit_tail",
+      "cycles": 9428,
+      "canonical_stimulus_sha256": "ce850c41f7ffc25994690c853214204e2f385f925b1af0811826260b54331c6c",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_repeated_reset_recovery_17",
+      "cycles": 7614,
+      "canonical_stimulus_sha256": "8f654d0a8881f49b6bb94c75c6783c00189d0dbee2f3dac51502d54700cf5b41",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_repeated_reset_recovery_256",
+      "cycles": 7853,
+      "canonical_stimulus_sha256": "de5bf52eb6b0777b4ec676af57deb2b7384ff276c1826f4d64065c7cec450f42",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_last_sample_reset_direction_0",
+      "cycles": 8362,
+      "canonical_stimulus_sha256": "948d423e7409560b98d2be57fd1094df3a190e599d12ca0bd66b2861251f1222",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_last_sample_reset_direction_1",
+      "cycles": 8362,
+      "canonical_stimulus_sha256": "c43d726dc0c9cebb7a3ef24e02f74da00c7ded1c843dc20083bad90a7d319520",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_64",
+      "cycles": 7403,
+      "canonical_stimulus_sha256": "af2cfa4e912ca6232cddb469a459265b8ec584786910442e4adeceafac782144",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_80",
+      "cycles": 7419,
+      "canonical_stimulus_sha256": "d44b94cd29240c57fe8e673a319665d9f4fa67b6ca0789320359de4eb2f236f9",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_400",
+      "cycles": 7739,
+      "canonical_stimulus_sha256": "df0cb568a3241dcf28eaee88a2b96f90e937eca4c819dab88a488eccb6536054",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_255",
+      "cycles": 7594,
+      "canonical_stimulus_sha256": "566ebc0bc37e13387e66e2f254a40f1e34e89a4807e2514319701e6d873dc19e",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_256",
+      "cycles": 7595,
+      "canonical_stimulus_sha256": "3edd3061f111f6bddd603a7874831f43b147547aa6680dc31cb9b1fc9e4f4c3e",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_257",
+      "cycles": 7596,
+      "canonical_stimulus_sha256": "c639c83d7d6b1f1ac205ab228fbcc7fdb566c210ca4e62d78cf2de70f54b0689",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_partial_length_768",
+      "cycles": 8107,
+      "canonical_stimulus_sha256": "0b3727bde0eff50cfe45a1e9f7e550271d5b848946872227e490c788f14ffc77",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_contiguous_directions_101",
+      "cycles": 5233,
+      "canonical_stimulus_sha256": "db78a15d05a0b69de6abb189ecb3cc82cb8c4b251b4412c73e38c0f14d7daf32",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_contiguous_directions_001",
+      "cycles": 5233,
+      "canonical_stimulus_sha256": "6cc78ea8d500d220f31951924fa3a7a00f0b9cef6e1896166b5f1abfddfc236b",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_contiguous_directions_110",
+      "cycles": 5233,
+      "canonical_stimulus_sha256": "20e6c507a1753ca308dafcf484b11091a514d66d6174dbdee151e74c0551d752",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_contiguous_directions_111",
+      "cycles": 5233,
+      "canonical_stimulus_sha256": "a5b4e39e3019061c2c17e7fd78f464b2500e0ec0abee520fbc8e647bcc669387",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_internal_invalid_gap_1",
+      "cycles": 8365,
+      "canonical_stimulus_sha256": "b17d34ba3bc25a1b660e912e20d19ccc74b7f7a022758c27a2b5b2647da740ea",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_internal_invalid_gap_256",
+      "cycles": 8365,
+      "canonical_stimulus_sha256": "59597ead8c88e9c04fb2e802840ff16ced7fd39114ffba116bc1480e27368dea",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_internal_invalid_gap_512",
+      "cycles": 8365,
+      "canonical_stimulus_sha256": "0ab1c93ac75e6a261ba2ff598a19151bd1b3eab2f07861707532eb781df8beae",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_internal_invalid_gap_1023",
+      "cycles": 8365,
+      "canonical_stimulus_sha256": "aeee9e27d6130ff8a48c0949294aa5c020614f9333809eb3539835cad0cd8902",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_31",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "1d1610770d0733a2f2e082ba52c22af06836aca3848aef9b82c21d6e57a7ef7c",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_32",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "1e7f106129831d228c15a3c6afaf39dbca1a053bd0951a6606b388e87191ff73",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_33",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "ef9311e76a83d7f82ec384244ad14143391553046901ca383cc92f1466a363f4",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_63",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "24a2ad992181a9bf4710c0c4b3512761aecf5bd15c976d16f14762bedb60d7c9",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_64",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "2ee1c9a826fbedcbcf7726493ad94404652a6a99ea3af2185748351e5f8a0ce8",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_65",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "716332fc2b4bb603f202a1a0fbfa2fd1a28a5a32e07b38335a1581d6ef9f6ee0",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_127",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "ef2557ec48ad4eacce8076cc2f0805de22becdbd365149d929d2c34fd0fe5f66",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_128",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "61d6b822301e71676b27664366156bf6134b4ac1e8d70ce2ea84079076b87827",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_129",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "d6ca69ced235bab6a433e8eb2c668b7d65a4a3d5c919bbe2dc91f58bd40232c9",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_255",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "766cb57d21eb098a1234a56da0405c10dda1e14313845aafabf55d86bbb8e5ad",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_256",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "7c05bef5d385dcc3db43de267cdc76956435f77cd379ffa3ae7110902cb9b119",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_257",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "70728e50b665429754ceefc60935d766e02237a51169f5b0bcb384095cfa4bb5",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_511",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "d0f375d189b1e36335752b72030f932f37185c7dc9fa43362e7624ba6c1636da",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_bank_boundary_impulse_513",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "a7a7a758e0e578f6f84668e7c490f1506ef82d50eca1001519c03ca359a0f1ea",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_dc_real_max",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "5c68a1bc9721e926314349afd8c91e54b147e27eb8a4b5356fee0568314c8883",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_dc_real_min",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "f1bc5da966a7a414cb394b9313129846bd23f7bb011650f4948ddfd2d7756eaf",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_dc_imag_max",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "28906b39e5382b9021076d58ab410e70530f91cdef883bef936a643e80fc7eb2",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_dc_imag_min",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "838413fe5784397a97efec0eeba97fc312a0e9fd7f0c2bb6fa8f314cda5ae97d",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_nyquist_real",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "87fb62bf3ce355aa15860760b56e85a281207abbaa228354fdf9654c7340e282",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_nyquist_imag",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "62fe65299a55b6153ca2401816a3e6ed2bf7db6879da61e3c73804a47fc7475c",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quarter_rotate_positive",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "062344c638f613306fc6c773091d1ee4f9b0b0392992cbbadb0ac45de95a87da",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quarter_rotate_negative",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "98612c52a5923aa0de27e9a0095d0f1701fde1e3bf9b4e439599cbbefb2f8617",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_conjugate_cancel_extreme",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "6c3dc35777bced21f88f47617bd20175d97fe330238f861c902c12a6f6c8a3ad",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_dc_complex_opposite",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "876f705bf724e13367cb696cf23fd10fbd3eb59cd46c24a4cab2701bc8e745ed",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_inverse_dc_real_max",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "5fd9a07860fb709671800b05e89f4c896ae6e1bf2138122416dae3c039de5724",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_inverse_dc_real_min",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "e593f689a56625d39af2627578ca5f620be4e54d5805803ec063291d4b7fd5d1",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_inverse_dc_complex_min",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "d088012c1aa2093fd81e8d5580fbfd182f0581b532bf5c4f64f9e33f337b8b80",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_small_signed_cancellation",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "ff20fc3315b4e1e62097db9ccca6a46d7db7d78cf994bbd3a35b342a8cf5d67e",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_255",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "7296536585833ecf2cf8893b535db0de4ddd676fc14d3cd4e96a860fb3c66971",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_257",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "4252b73a7ce09a905449655ab713710ea7d1e9383275125b69a772eee3b00d8b",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_511",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "d168d844ae0cd922491d9180f323027d98f10f62519fab9e3ff185311c67c92d",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_513",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "2103494d22179d88d805a440cc6eb670bbad058d184e2e09e215ebe73a07daf3",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_767",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "9221ebadd0a20066a878540f45eb911dbc34439dbc13a5c605dd790a9e8f10ce",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    },
+    {
+      "id": "cov_quadrant_adjacent_tone_769",
+      "cycles": 3185,
+      "canonical_stimulus_sha256": "ff5b718a10a9c9c2dd420d87c11b79b4b2d7b3be7d0ceb411746166575fd2603",
+      "evidence": {
+        "method": "registry.cycles"
+      }
+    }
+  ],
+  "total_cycles": 580012
+}

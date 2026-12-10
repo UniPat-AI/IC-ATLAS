@@ -1,0 +1,34 @@
+{
+  "format": "chip-official-nangate-functional-profile-v1",
+  "status": "pinned_cell_fixture_qualified_task_qualification_pending",
+  "model_path": "/data/chiprogrambench/work/official-nangate-20261107/vendor-original/NangateOpenCellLibrary.v",
+  "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "defines": [
+    "TETRAMAX"
+  ],
+  "must_be_undefined": [
+    "NTC",
+    "RECREM"
+  ],
+  "specify_enabled": false,
+  "sdf_annotation": false,
+  "model_source_edited": false,
+  "functional_initialization": "Unknown until actual public reset/clock/write; no injected state.",
+  "icarus_flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ],
+  "verilator_requirement": "Same immutable source/macros; task-specific actual cell/event qualification. Do not blackbox or ignore unsupported constructs. MIAOW mixed latch/FF fixture has BLKANDNBLK errors, while FOC simple FF/TBUF fixture compiles; no general backend equivalence claim.",
+  "delay_metric": "Existing physical Liberty/STA metric; official 0.1 specify placeholders are unused.",
+  "evidence": [
+    "source-audit/MODEL-LIBERTY-MATCH.json",
+    "miaow-cell-fixture-r1/RESULT.json",
+    "miaow-cell-fixture-r2-tetramax/RESULT.json",
+    "redmule/units-r1/RESULT.json",
+    "hw/official-latch-r2-tetramax/result.json"
+  ],
+  "agent_distribution": "Provide identical original model and functional-profile data beside fixed Liberty as ordinary library assets, without project measurement/submission wrappers or the old custom model-contract.",
+  "whole_task_qualified": false
+}

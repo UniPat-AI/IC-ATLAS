@@ -1,0 +1,45 @@
+// v2 black box: the core plus its four SRAMs. Ports are the functional ports only. The SRAM interface signals are the
+// internal nets sram<k>_* of this module: requests driven by the core, sram<k>_rdata driven by SRAM k.
+module chip(clk, rst, input0, input1, input2, input3, input4, output0, output1, output2, output3, output4, output5, output6, output7, output8, output9);
+  input clk;
+  input rst;
+  input input0;
+  input [31:0] input1;
+  input input2;
+  input input3;
+  input [3:0] input4;
+  output [7:0] output0;
+  output [15:0] output1;
+  output [15:0] output2;
+  output output3;
+  output [15:0] output4;
+  output output5;
+  output [7:0] output6;
+  output [7:0] output7;
+  output output8;
+  output [15:0] output9;
+  wire sram0_we;
+  wire [7:0] sram0_addr;
+  wire [7:0] sram0_wdata;
+  wire sram1_we;
+  wire [8:0] sram1_waddr;
+  wire [8:0] sram1_raddr;
+  wire [31:0] sram1_wdata;
+  wire sram2_we;
+  wire [7:0] sram2_waddr;
+  wire [7:0] sram2_raddr;
+  wire [31:0] sram2_wdata;
+  wire sram3_we;
+  wire [7:0] sram3_waddr;
+  wire [7:0] sram3_raddr;
+  wire [31:0] sram3_wdata;
+  wire [7:0] sram0_rdata;
+  wire [31:0] sram1_rdata;
+  wire [31:0] sram2_rdata;
+  wire [31:0] sram3_rdata;
+  dut core (.clk(clk), .rst(rst), .input0(input0), .input1(input1), .input2(input2), .input3(input3), .input4(input4), .output0(output0), .output1(output1), .output2(output2), .output3(output3), .output4(output4), .output5(output5), .output6(output6), .output7(output7), .output8(output8), .output9(output9), .sram0_we(sram0_we), .sram0_addr(sram0_addr), .sram0_wdata(sram0_wdata), .sram0_rdata(sram0_rdata), .sram1_we(sram1_we), .sram1_waddr(sram1_waddr), .sram1_raddr(sram1_raddr), .sram1_wdata(sram1_wdata), .sram1_rdata(sram1_rdata), .sram2_we(sram2_we), .sram2_waddr(sram2_waddr), .sram2_raddr(sram2_raddr), .sram2_wdata(sram2_wdata), .sram2_rdata(sram2_rdata), .sram3_we(sram3_we), .sram3_waddr(sram3_waddr), .sram3_raddr(sram3_raddr), .sram3_wdata(sram3_wdata), .sram3_rdata(sram3_rdata));
+  sram_1rw #(.WORDS(256), .ABITS(8), .WIDTH(8), .INIT_ZERO(0)) ram0 (.clk(clk), .we(sram0_we), .addr(sram0_addr), .wdata(sram0_wdata), .rdata(sram0_rdata));
+  sram_1w1r #(.WORDS(512), .ABITS(9), .WIDTH(32), .INIT_ZERO(0)) ram1 (.clk(clk), .we(sram1_we), .waddr(sram1_waddr), .raddr(sram1_raddr), .wdata(sram1_wdata), .rdata(sram1_rdata));
+  sram_1w1r #(.WORDS(256), .ABITS(8), .WIDTH(32), .INIT_ZERO(0)) ram2 (.clk(clk), .we(sram2_we), .waddr(sram2_waddr), .raddr(sram2_raddr), .wdata(sram2_wdata), .rdata(sram2_rdata));
+  sram_1w1r #(.WORDS(256), .ABITS(8), .WIDTH(32), .INIT_ZERO(0)) ram3 (.clk(clk), .we(sram3_we), .waddr(sram3_waddr), .raddr(sram3_raddr), .wdata(sram3_wdata), .rdata(sram3_rdata));
+endmodule

@@ -1,0 +1,279 @@
+{
+  "top": "dut",
+  "ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 0
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 1
+    },
+    {
+      "name": "input0",
+      "direction": "input",
+      "width": 384,
+      "row_offset": 2
+    },
+    {
+      "name": "input1",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 386
+    },
+    {
+      "name": "input2",
+      "direction": "input",
+      "width": 381,
+      "row_offset": 387
+    },
+    {
+      "name": "input3",
+      "direction": "input",
+      "width": 128,
+      "row_offset": 768
+    },
+    {
+      "name": "input4",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 896
+    },
+    {
+      "name": "input5",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 897
+    },
+    {
+      "name": "input6",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 898
+    },
+    {
+      "name": "input7",
+      "direction": "input",
+      "width": 128,
+      "row_offset": 899
+    },
+    {
+      "name": "output0",
+      "direction": "output",
+      "width": 128,
+      "row_offset": 0
+    },
+    {
+      "name": "output1",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 128
+    },
+    {
+      "name": "output2",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 129
+    },
+    {
+      "name": "output3",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 130
+    },
+    {
+      "name": "output4",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 131
+    },
+    {
+      "name": "output5",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 132
+    },
+    {
+      "name": "sram0_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 133
+    },
+    {
+      "name": "sram0_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 134
+    },
+    {
+      "name": "sram0_waddr",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 135
+    },
+    {
+      "name": "sram0_raddr",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 139
+    },
+    {
+      "name": "sram0_wdata",
+      "direction": "output",
+      "width": 416,
+      "row_offset": 143
+    },
+    {
+      "name": "sram0_rdata",
+      "direction": "output",
+      "width": 416,
+      "row_offset": 559
+    }
+  ],
+  "input_bits": 1027,
+  "output_bits": 975,
+  "submission_ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "input0",
+      "direction": "input",
+      "width": 384
+    },
+    {
+      "name": "input1",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "input2",
+      "direction": "input",
+      "width": 381
+    },
+    {
+      "name": "input3",
+      "direction": "input",
+      "width": 128
+    },
+    {
+      "name": "input4",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "input5",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "input6",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "input7",
+      "direction": "input",
+      "width": 128
+    },
+    {
+      "name": "output0",
+      "direction": "output",
+      "width": 128
+    },
+    {
+      "name": "output1",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "output2",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "output3",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "output4",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "output5",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "sram0_we",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "sram0_re",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "sram0_waddr",
+      "direction": "output",
+      "width": 4
+    },
+    {
+      "name": "sram0_raddr",
+      "direction": "output",
+      "width": 4
+    },
+    {
+      "name": "sram0_wdata",
+      "direction": "output",
+      "width": 416
+    },
+    {
+      "name": "sram0_rdata",
+      "direction": "input",
+      "width": 416
+    }
+  ],
+  "srams": [
+    {
+      "index": 0,
+      "model": "sram_1r1w",
+      "file": "/app/sram/sram_1r1w.v",
+      "instance": "sram0",
+      "parameters": {
+        "WORDS": 16,
+        "ABITS": 4,
+        "WIDTH": 416,
+        "BYTE": 8,
+        "MBITS": 52,
+        "INIT_ZERO": 0,
+        "RDATA_RST": 0
+      },
+      "pins": {
+        "clk": "clk",
+        "rst_n": "rst",
+        "we": "sram0_we",
+        "re": "sram0_re",
+        "waddr": "sram0_waddr",
+        "raddr": "sram0_raddr",
+        "wdata": "sram0_wdata",
+        "wmask": "all ones (52'hFFFFFFFFFFFFF), not a core port",
+        "rdata": "sram0_rdata"
+      }
+    }
+  ]
+}

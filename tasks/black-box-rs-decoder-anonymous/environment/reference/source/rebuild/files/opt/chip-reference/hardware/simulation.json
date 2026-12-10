@@ -1,0 +1,22 @@
+{
+  "format": "standard-cell-functional-profile-v1",
+  "model_file": "NangateOpenCellLibrary.v",
+  "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+  "liberty_file": "cells.lib",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "defines": [
+    "TETRAMAX"
+  ],
+  "undefined_macros": [
+    "NTC",
+    "RECREM"
+  ],
+  "specify_enabled": false,
+  "sdf_annotation": false,
+  "initial_state": "Uninitialized sequential state is unknown; state is established by actual input events.",
+  "icarus_flags": [
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/native/bin/iverilog",
+    "-B",
+    "/opt/native/lib/ivl",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_events",
+    "-o",
+    "/output/gate_replay.vvp",
+    "/input/runtime/gate_replay_tb.sv",
+    "/candidate/oracle.v",
+    "/input/hardware/cells.v"
+   ],
+   "cwd": "/scratch",
+   "output": "/output/gate_replay.vvp",
+   "inputs": {
+    "/input/runtime/gate_replay_tb.sv": "3087e327659da5cd3811bcd61adeda45b07efaf51d5201527e10178bba5dcef3",
+    "/candidate/oracle.v": "65fb6b929906e5d86022627adbac323d7991ad3c95fa9ca46f382858b6d17629",
+    "/input/hardware/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+   },
+   "label_base": {
+    "heap": "55558bde0c20",
+    "mmap": "7fc7e8d7d018"
+   },
+   "sha256": "172bbd0c15b7ad79a332f9326ca678265e6258975dd6c8f1f202936a6c4584c4"
+  },
+  {
+   "argv": [
+    "/opt/native/bin/iverilog",
+    "-B",
+    "/opt/native/lib/ivl",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "cp_netlist_session",
+    "-o",
+    "/output/gate_session.vvp",
+    "/input/runtime/gate_session_tb.sv",
+    "/candidate/oracle.v",
+    "/input/hardware/cells.v"
+   ],
+   "cwd": "/scratch",
+   "output": "/output/gate_session.vvp",
+   "inputs": {
+    "/input/runtime/gate_session_tb.sv": "4b6ae472e324befeb1f81708f89f7360c2f9e494ea305a45a9af3893de4bf3be",
+    "/candidate/oracle.v": "65fb6b929906e5d86022627adbac323d7991ad3c95fa9ca46f382858b6d17629",
+    "/input/hardware/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+   },
+   "label_base": {
+    "heap": "555594892c20",
+    "mmap": "7f5c6c186018"
+   },
+   "sha256": "a74fa394f6d1530054b3887e8470d928b3f4ce211af0022c60056da34949ac43"
+  }
+ ]
+}

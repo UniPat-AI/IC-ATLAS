@@ -1,0 +1,30 @@
+{
+  "actual_large_task_P_claimed": false,
+  "actual_qualification_sha256": "43615f3ea14fbb377863d6dc98f944a894652e3ca08d5764320c80980432bbbc",
+  "change": "Remove exactly functor:nodangle; retain cprop and unchanged vvp.tgt.",
+  "default_config_sha256": "010640622bb192ad3d7b3d405e27b5c226955685b217b4f5c27cabf60ef99d6e",
+  "format": "chip-icarus-mapped-target-profile-v1",
+  "id": "preserve-events-no-nodangle-existing-runtime-v1",
+  "power_algorithm_or_cell_model_changed": false,
+  "qualification_evidence": {
+    "actual_full_graph_compile_sha256": "18fbf66c546c16b0f67d68006e07b22e7ca5e54b5d7e89d2edcadd77e89f00e1",
+    "configuration_only_r5_receipt_sha256": "43615f3ea14fbb377863d6dc98f944a894652e3ca08d5764320c80980432bbbc",
+    "default_four_state_receipt_sha256": "d3ac7b322d903a928f6253374d9cc0b05b933f27f177773bc17d89a48da2a536",
+    "runtime_copy_closure_sha256": "9ee4a3e7e7115eaf43939af72ee887d3b35c021bfe87d74f46076be5ec8a8c9e",
+    "same_runtime_candidate_tiny_reexecuted": false
+  },
+  "qualification_scope": "Existing native four-state runtime default control passed; exact supported configuration deletion transferred from r5; actual full496047cell compile passed. Original-oracle full replay/fullphysical coverage and native power remain mandatory; no claim of an unrun same-runtime candidate tiny.",
+  "qualified_runtime_relative_files": {
+    "bin/iverilog": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+    "bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+    "lib/ivl/ivl": "888a4f5a9d0f381b72ba755cefa4b1dc036044428cab9e1f6ef4be9854b055fd",
+    "lib/ivl/ivlpp": "903113d60f198b8a072273a78c555124975e0ce12dd720b391f7964dbef8f784",
+    "lib/ivl/vvp.conf": "010640622bb192ad3d7b3d405e27b5c226955685b217b4f5c27cabf60ef99d6e",
+    "lib/ivl/vvp.tgt": "186be3daca593a5f5bc8102d3d40d5086f05b9dd9174fa6ed3887b01840f0325",
+    "libexec/iverilog": "b724bfe0218a8ef20d200a3f0678c8858f6c23154a71a081b20ba01349eaf0e3",
+    "libexec/ivl": "9820104c841a10cd194c46aac8ca4054125f462593e449765b377e3cfe077acc",
+    "libexec/ivlpp": "69fd2f4dbe89d426ef6ee4f94c65f7295b830b5d749a32537325944a40677b75",
+    "libexec/vvp": "e40cc5bee397df4a78dae248a08e637e0cf265ed74d71bec3b690fe66a6c6c4a"
+  },
+  "target_config_sha256": "49a7b5510d9f9439386662ac6dd87bb8020232a8606c548f8b3c1eb97511b73f"
+}

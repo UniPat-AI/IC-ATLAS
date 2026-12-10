@@ -1,0 +1,16 @@
+{
+  "alphabet": "01xz",
+  "canonical_stimulus_digest": "SHA256 of complete setup bytes followed by body bytes, original drive stream unchanged",
+  "configuration": "fixed 16x16 core; 17 SRAMs at their address/write-request and read-data ports; one read-only program memory port",
+  "driver_sha256": "8d8089f9b5ad56d4cd09188a51917954177ed4a773848bff377fbe764b1b14a0",
+  "external_memory": "34 SRAM read-data inputs replay the closed-loop black-box SRAM read data, driven 1 ns after each row start; the read-only program memory response input replays the original responses verbatim at the row start",
+  "format": "chip-canonical-whole-pin-policy-v1",
+  "initial_inputs": "all0",
+  "initial_settle_ns": 1,
+  "interface_sha256": "ce5c0e141ba2ada033bee5f3a8f1d6a1d05cb5620c7d793b26254886a48c6443",
+  "lifecycle": "fresh native model per functional case; explicit setup phase on same simulation before observed body",
+  "observation_phase": "first original vector is real clk0/rst1 setup at1ns; body begins26ns with actual clk1/rst1; first observation51ns",
+  "row_encoding": "ASCII complete packed row and LF",
+  "row_step_ns": 25,
+  "width": 2035
+}

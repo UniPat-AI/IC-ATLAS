@@ -1,0 +1,39 @@
+{
+  "constraints": {
+    "path": "/opt/chip/native/constraints.json",
+    "sha256": "401eed873c8ec217986926ee21b4b193bb0b7e9e9dd2d9faf164b03b93e77725"
+  },
+  "format": "chip-native-fixedlib-assets-v1",
+  "interface": "/app/interface.json",
+  "liberty": {
+    "path": "/opt/chip/native/cells.lib",
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "library_contract": {
+    "path": "/opt/chip/native/library.json",
+    "sha256": "bdaf789d26f9a36296c8539b8f6c3771a9e993c6ff70a6487534785c8014df7e"
+  },
+  "native_sta_payload": {
+    "path": "/opt/chip/technology-power-v34/install/bin/sta",
+    "sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
+  },
+  "native_tool_directories": [
+    "/opt/ppa-cad/bin",
+    "/opt/cad/bin",
+    "/opt/chip/technology-power-v34/bin"
+  ],
+  "reference_baseline": {
+    "path": "/opt/chip/native/reference-ppa.json",
+    "sha256": "f586d8118088d6afb665096e611b21a6f10582f5243b7a4f845602097bdbd449"
+  },
+  "sdc": {
+    "path": "/opt/chip/native/constraints.sdc",
+    "sha256": "84425d87797ae6c3d3e88159d02c7dbf66a382874ac88d37bf50d41c98e62ebd"
+  },
+  "simulation_model": {
+    "path": "/opt/chip/native/cells.v",
+    "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+  },
+  "submission_format": "structural fixed-library Verilog netlist",
+  "top": "dut"
+}

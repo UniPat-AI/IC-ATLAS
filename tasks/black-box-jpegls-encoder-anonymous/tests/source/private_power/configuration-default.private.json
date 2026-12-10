@@ -1,0 +1,490 @@
+{
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "jpegls_encoder",
+  "configuration_id": "default",
+  "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
+  "context": {
+    "task_kind": "jpegls_encoder",
+    "configuration_id": "default",
+    "parameters": {},
+    "boundary": "v2: core without its two SRAMs; every SRAM read-data input is replayed explicitly 1 ns after the edge; no implicit memory in scored replay",
+    "input_format": "jls-v2-sram-mixed8-v1",
+    "inputs": [
+      [
+        "clk",
+        1
+      ],
+      [
+        "rstn",
+        1
+      ],
+      [
+        "frame_start",
+        1
+      ],
+      [
+        "width_m1",
+        14
+      ],
+      [
+        "height_m1",
+        14
+      ],
+      [
+        "pixel_valid",
+        1
+      ],
+      [
+        "pixel",
+        8
+      ],
+      [
+        "sram0_rdata",
+        8
+      ],
+      [
+        "sram1_rdata",
+        13
+      ]
+    ],
+    "outputs": [
+      [
+        "out_valid",
+        1
+      ],
+      [
+        "out_last",
+        1
+      ],
+      [
+        "out_data",
+        16
+      ],
+      [
+        "sram0_we",
+        1
+      ],
+      [
+        "sram0_waddr",
+        14
+      ],
+      [
+        "sram0_wdata",
+        8
+      ],
+      [
+        "sram0_raddr",
+        14
+      ],
+      [
+        "sram1_we",
+        1
+      ],
+      [
+        "sram1_waddr",
+        9
+      ],
+      [
+        "sram1_wdata",
+        13
+      ],
+      [
+        "sram1_raddr",
+        9
+      ]
+    ],
+    "columns": [
+      {
+        "name": "rstn",
+        "width": 1,
+        "encoding": "decimal"
+      },
+      {
+        "name": "frame_start",
+        "width": 1,
+        "encoding": "decimal"
+      },
+      {
+        "name": "width_m1",
+        "width": 14,
+        "encoding": "decimal"
+      },
+      {
+        "name": "height_m1",
+        "width": 14,
+        "encoding": "decimal"
+      },
+      {
+        "name": "pixel_valid",
+        "width": 1,
+        "encoding": "decimal"
+      },
+      {
+        "name": "pixel",
+        "width": 8,
+        "encoding": "decimal"
+      },
+      {
+        "name": "sram0_rdata",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "name": "sram1_rdata",
+        "width": 13,
+        "encoding": "four-state-binary"
+      }
+    ],
+    "cycle_fs": 10000000,
+    "row_actions": [
+      {
+        "op": "drive",
+        "offset_fs": 0,
+        "assignments": [
+          [
+            "rstn",
+            {
+              "column": "rstn"
+            }
+          ],
+          [
+            "frame_start",
+            {
+              "column": "frame_start"
+            }
+          ],
+          [
+            "width_m1",
+            {
+              "column": "width_m1"
+            }
+          ],
+          [
+            "height_m1",
+            {
+              "column": "height_m1"
+            }
+          ],
+          [
+            "pixel_valid",
+            {
+              "column": "pixel_valid"
+            }
+          ],
+          [
+            "pixel",
+            {
+              "column": "pixel"
+            }
+          ]
+        ],
+        "scheduling_group": "fall-and-next-fscanf-active-group"
+      },
+      {
+        "op": "sample",
+        "offset_fs": 4000000,
+        "outputs": [
+          [
+            "out_valid",
+            1
+          ],
+          [
+            "out_last",
+            1
+          ],
+          [
+            "out_data",
+            16
+          ],
+          [
+            "sram0_we",
+            1
+          ],
+          [
+            "sram0_waddr",
+            14
+          ],
+          [
+            "sram0_wdata",
+            8
+          ],
+          [
+            "sram0_raddr",
+            14
+          ],
+          [
+            "sram1_we",
+            1
+          ],
+          [
+            "sram1_waddr",
+            9
+          ],
+          [
+            "sram1_wdata",
+            13
+          ],
+          [
+            "sram1_raddr",
+            9
+          ]
+        ],
+        "phase": "pre"
+      },
+      {
+        "op": "drive",
+        "offset_fs": 5000000,
+        "assignments": [
+          [
+            "clk",
+            "1"
+          ]
+        ]
+      },
+      {
+        "op": "drive",
+        "offset_fs": 6000000,
+        "assignments": [
+          [
+            "sram0_rdata",
+            {
+              "column": "sram0_rdata"
+            }
+          ],
+          [
+            "sram1_rdata",
+            {
+              "column": "sram1_rdata"
+            }
+          ]
+        ]
+      },
+      {
+        "op": "sample",
+        "offset_fs": 9000000,
+        "outputs": [
+          [
+            "sram0_we",
+            1
+          ],
+          [
+            "sram0_waddr",
+            14
+          ],
+          [
+            "sram0_wdata",
+            8
+          ],
+          [
+            "sram0_raddr",
+            14
+          ],
+          [
+            "sram1_we",
+            1
+          ],
+          [
+            "sram1_waddr",
+            9
+          ],
+          [
+            "sram1_wdata",
+            13
+          ],
+          [
+            "sram1_raddr",
+            9
+          ]
+        ],
+        "phase": "post"
+      },
+      {
+        "op": "drive",
+        "offset_fs": 10000000,
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ]
+        ],
+        "scheduling_group": "fall-and-next-fscanf-active-group"
+      }
+    ],
+    "initial_events": [
+      {
+        "op": "static-declarations-before-initial-processes",
+        "time_fs": 0,
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rstn",
+            "0"
+          ],
+          [
+            "frame_start",
+            "0"
+          ],
+          [
+            "width_m1",
+            "00000000000000"
+          ],
+          [
+            "height_m1",
+            "00000000000000"
+          ],
+          [
+            "pixel_valid",
+            "0"
+          ],
+          [
+            "pixel",
+            "00000000"
+          ],
+          [
+            "sram0_rdata",
+            "xxxxxxxx"
+          ],
+          [
+            "sram1_rdata",
+            "xxxxxxxxxxxxx"
+          ]
+        ]
+      }
+    ],
+    "end_policy": "last-fall then EOF fscanf and finish in same active group; no additional delta barrier/sample",
+    "state_lifecycle": "fresh four-state Icarus process; SRAM read data starts unknown and is replayed explicitly from the closed-loop reference; no implicit RAM in DUT/replay",
+    "reference_files": [
+      {
+        "path": "core.v",
+        "sha256": "b6484a998293f17f704e4d0c25264beb299bf48ae2e51b38054ca93a4cf580ae"
+      },
+      {
+        "path": "chip.v",
+        "sha256": "e22b01cb63df4a1c6daf17ea71c5353512d48c39e58f37dd29ab4530e1426493"
+      },
+      {
+        "path": "sram_1r1w.v",
+        "sha256": "89f7c81b576573783c6e32a0b0d36d3a7a0d51f41e8e24294c44721e5cc6d1d4"
+      }
+    ],
+    "protocol_files": [
+      {
+        "path": "tb_core.v",
+        "sha256": "670d757486a3792b8f39827f03c4bb4fb71592552005413609c6459be9ada871"
+      },
+      {
+        "path": "tb_gen.v",
+        "sha256": "03ee1377b06f2986be55e3cb45c4b8cd5cf4571013ceda842fb41882c5d34374"
+      }
+    ],
+    "gold_columns": [
+      {
+        "kind": "literal",
+        "value": "C"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 14,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 14,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 9,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 13,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 9,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 14,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 14,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 9,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 13,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 9,
+        "encoding": "four-state-binary"
+      }
+    ],
+    "samples_per_cycle": 1,
+    "defined_reference_symbols": "01",
+    "stored_state_startup": "unspecified until established by actual public pin transactions; no INIT parameters or private state assignments"
+  },
+  "source_revision": "v2-sram-transport-r1",
+  "configuration_context_sha256": "2d24816c411fb6c631b7a5d0f12dddd5ef27b9a07c1510dc535a0cf171abefc8"
+}

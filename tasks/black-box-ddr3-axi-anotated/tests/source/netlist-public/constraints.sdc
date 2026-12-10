@@ -1,0 +1,7 @@
+create_clock -name clk -period 10 -waveform {5 10} [get_ports clk]
+set_propagated_clock [all_clocks]
+set_clock_transition 0.05 [all_clocks]
+set_input_transition 0.05 [all_inputs]
+set_load 0.01 [all_outputs]
+set_input_delay 0 -clock clk [remove_from_collection [all_inputs] [get_ports clk]]
+set_output_delay 0 -clock clk [all_outputs]

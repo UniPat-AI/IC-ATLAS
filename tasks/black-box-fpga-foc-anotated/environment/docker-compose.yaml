@@ -20,8 +20,8 @@ services:
       timeout: 3s
       retries: 12
     network_mode: none
-    image: ic-atlas-local/fpga-foc-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
   main:
     user: 1000:1000
     depends_on:

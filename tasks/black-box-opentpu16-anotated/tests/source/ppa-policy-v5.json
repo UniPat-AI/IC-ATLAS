@@ -1,0 +1,12 @@
+{
+  "format": "chip-ppa-policy-v4",
+  "cost_metrics": [
+    "power",
+    "area",
+    "delay"
+  ],
+  "cost_normalization": "product",
+  "optimization_mapping": "unbounded_reciprocal_cost",
+  "functional_weight": 0.5,
+  "optimization_weight": 0.5
+}

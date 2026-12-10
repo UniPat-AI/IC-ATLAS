@@ -1,0 +1,1832 @@
+{
+  "cases": [
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_receive_first.expected",
+      "expected_sha256": "11697ad0a2a860b4471c48af4ce92d1f3acd86af0d3405ca10b3cbd5f89be5e4",
+      "id": "max_reset_receive_first",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8290,
+      "stimulus": "corpus/max_reset_receive_first.stim",
+      "stimulus_sha256": "9c19712f6ce95dd9306471c85bd128c091d510779f11ee63c11234dee5a06bc0",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_receive_half.expected",
+      "expected_sha256": "2f7b9efefb27db47f4a4140951e39bc38126d7c9d12846fe2421f01f078aa811",
+      "id": "max_reset_receive_half",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8801,
+      "stimulus": "corpus/max_reset_receive_half.stim",
+      "stimulus_sha256": "62faac1f1e17c8ae334f343391192c099356ba4858550c7192c1809d2b991c9d",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_receive_last.expected",
+      "expected_sha256": "bd9a2e8d4b274107c595b3dde12ec7f12fd18280ab3fd062ee0bcbcb1c3c7e80",
+      "id": "max_reset_receive_last",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9312,
+      "stimulus": "corpus/max_reset_receive_last.stim",
+      "stimulus_sha256": "a4ca35de5e84aac9ce33cd889ef45a91916c81dd9013986446055063da081891",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_emit_first.expected",
+      "expected_sha256": "838e00bfad9b69c9219488d11248569b9b69212885e02d1ee500efd9eb5086f6",
+      "id": "max_reset_emit_first",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9354,
+      "stimulus": "corpus/max_reset_emit_first.stim",
+      "stimulus_sha256": "1bb56960baa68d0449bd55f5c61b7025e3ecb838c0f137f9c93a6af093232461",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_emit_middle.expected",
+      "expected_sha256": "a0106599dc3cb90c49b7835c2621ef4e096166382311bb6565d112d2c8741ead",
+      "id": "max_reset_emit_middle",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9866,
+      "stimulus": "corpus/max_reset_emit_middle.stim",
+      "stimulus_sha256": "860f73c8dc3a93e2d15f2579f1687650eb0b454eb799b7f2f1dda1e395ba8589",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_emit_last.expected",
+      "expected_sha256": "ea4638d36fd5e8ab95709566996f7877a2754d69b531300f69a70bbb05798ead",
+      "id": "max_reset_emit_last",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 10377,
+      "stimulus": "corpus/max_reset_emit_last.stim",
+      "stimulus_sha256": "51166d5f1af2b0840513fedd81aab50892cdd6c46b7c23222db12d9da9190247",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_partial_short_recover.expected",
+      "expected_sha256": "f5472d190536408cefd3c5861b53aae172e1491396df1892aa107ebd5d69a40f",
+      "id": "max_partial_short_recover",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8290,
+      "stimulus": "corpus/max_partial_short_recover.stim",
+      "stimulus_sha256": "020c3bd6126963131d6b775c2a229d866ccdf57116a349a6bc01260c468315d5",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_partial_half_minus_one_recover.expected",
+      "expected_sha256": "8ada04c48a2405d71b5894b9714a214b2494fe97d7f0db29e2c8803c0c513a05",
+      "id": "max_partial_half_minus_one_recover",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8800,
+      "stimulus": "corpus/max_partial_half_minus_one_recover.stim",
+      "stimulus_sha256": "ff8e4c9cd0c584a7095e4b4eab538acf2e53747e5c1f659ae1345b174901de6b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_partial_half_recover.expected",
+      "expected_sha256": "f8b4cc6b8dda9d38a98cd8cdba4aa93e972114cdc389dee13f0936e5363396c4",
+      "id": "max_partial_half_recover",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8801,
+      "stimulus": "corpus/max_partial_half_recover.stim",
+      "stimulus_sha256": "57dee63d284dc0af2b4992690d0c038db7a6be7ea1751c1ac531166fafef51e6",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_partial_last_recover.expected",
+      "expected_sha256": "631cf9bae6cfec585510678b328a436b5a770d2a5080e04f72af25ba8b7ecd45",
+      "id": "max_partial_last_recover",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9312,
+      "stimulus": "corpus/max_partial_last_recover.stim",
+      "stimulus_sha256": "f05840d329b34645ea98d51e73a8bc972a784bcc8f968e909d6a3377ce516812",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_partial_repeat_then_reset.expected",
+      "expected_sha256": "91b98cb7cf10221608147d9aaa65f52973d101227ca19b921db96c5693b7c10e",
+      "id": "max_partial_repeat_then_reset",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9826,
+      "stimulus": "corpus/max_partial_repeat_then_reset.stim",
+      "stimulus_sha256": "1b8e7adb61d697756fa7beb261c5049a99f05e27cd1e84e53d1cedd8413e2ccb",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_reset_held_valid_collision.expected",
+      "expected_sha256": "3f5a1597e6457ac9eb29bbc686e51049b3baa336e787aac614395e25a47fd4ce",
+      "id": "max_reset_held_valid_collision",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8803,
+      "stimulus": "corpus/max_reset_held_valid_collision.stim",
+      "stimulus_sha256": "65c92d5dc8d94ad5a12d6637d99b7f2ce9d41799a8b76080345cc9862898cd02",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_zero_late_reset_old_domain.expected",
+      "expected_sha256": "840c6c81becdccb127ff936ae6716ca33633663073a996f1cf239e957e2301a6",
+      "id": "max_zero_late_reset_old_domain",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9312,
+      "stimulus": "corpus/max_zero_late_reset_old_domain.stim",
+      "stimulus_sha256": "0963c282e542eb771677f5821a2de869c3fc5b9a202bc07f765eb62baf2cc54c",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_forward_numeric.expected",
+      "expected_sha256": "43ab7ea33351e8592bfd84c2a88d9357b3fcd3070659852845bff7ec16d0e2d7",
+      "id": "max_forward_numeric",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_forward_numeric.stim",
+      "stimulus_sha256": "1926c3f9f35fa48b86e403221e68c1eda442f202a6e4a7181b9a5b230b854062",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_inverse_numeric.expected",
+      "expected_sha256": "5334342d3ec89c449c95c0e0cf0ebba0c2a233659833695eca7f2af997e4421f",
+      "id": "max_inverse_numeric",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_inverse_numeric.stim",
+      "stimulus_sha256": "9b91c2446ac936a69dc467793e988e4d1690f427fdef6d77fa663510df76ec79",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_direction_switch.expected",
+      "expected_sha256": "0fd7473eba009a8103d223ea84fc1fb9064f4595199df02e98cb3a6b05ce10da",
+      "id": "max_direction_switch",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5237,
+      "stimulus": "corpus/max_direction_switch.stim",
+      "stimulus_sha256": "0026e42dd2700d234c2d891d3d2bf8376faa80028f891b7e9c4d5edd1d012c73",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_extremes_forward.expected",
+      "expected_sha256": "b9f81992359ca00eb65380dac4ef31dcd7cfc1b3d1c23cea3a12f8cebe84a209",
+      "id": "max_extremes_forward",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_extremes_forward.stim",
+      "stimulus_sha256": "a0ee7b24b9b34b7dd310dc6caabe8f6c20d41f8f7a4a377fdf451668b42df83a",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_inverse_overflow.expected",
+      "expected_sha256": "88a7fd6a712ebaf35721f7f6dc78421ff1d923c260f02372a67b59f3128b237c",
+      "id": "max_inverse_overflow",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_inverse_overflow.stim",
+      "stimulus_sha256": "0206c1a454fdae99aac436c35ca25e415874fdc06b2f9a0865a6c2544fa22c8d",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_rounding_small_forward.expected",
+      "expected_sha256": "a3bde1ba0aa2b8c3ffd7194078c38192e161db0dd0ec690c0668e03a97bdf4c7",
+      "id": "max_rounding_small_forward",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_rounding_small_forward.stim",
+      "stimulus_sha256": "00e34dd82f7a7cec158600dd5054579f863ab2f3fdbe4d034dd8a64ab4658993",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_rounding_small_inverse.expected",
+      "expected_sha256": "bbf69befb19e78a2f58d28c6d8a872660eb3d978f2240bb09c5a1c31a6d6dc3f",
+      "id": "max_rounding_small_inverse",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_rounding_small_inverse.stim",
+      "stimulus_sha256": "53b443e07b3507eab46effdee1e72eecf5fc14cb3c19b9960917674b457f4730",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_first_sample_direction_only.expected",
+      "expected_sha256": "5334342d3ec89c449c95c0e0cf0ebba0c2a233659833695eca7f2af997e4421f",
+      "id": "max_first_sample_direction_only",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_first_sample_direction_only.stim",
+      "stimulus_sha256": "c2f33bb5460bd9826929782efb14b9c854683b3071b4842f5b9ee9cb19e9314e",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_quarter_complex.expected",
+      "expected_sha256": "7ddd0367ba55334cc1959214c668c89293450250499bd47c6dbe11ffcd9da8f8",
+      "id": "max_quarter_complex",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_quarter_complex.stim",
+      "stimulus_sha256": "c502373e5b8bb951fdcf48a747fe2762231c40878be74b210b6c04dee69607a7",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_impulse_final.expected",
+      "expected_sha256": "25d2f7b47deb0df1491fa6ef38d787345597733d6ea839933a2b1b9899d8a391",
+      "id": "max_impulse_final",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_impulse_final.stim",
+      "stimulus_sha256": "27ab8f95d7dde79bef29e6f15690acbbe58ce577982b86d39e83879ea5df67e2",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_impulse_mid.expected",
+      "expected_sha256": "7066c53fe9f3f625becba3f7b4a54f408033d5cf6fd08c1bf80d274a0e4cb565",
+      "id": "max_impulse_mid",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_impulse_mid.stim",
+      "stimulus_sha256": "70e1f5f98b86ccd4ad42caad34a05e57ae963c3505a206a3c1dcb6a21b987540",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_conjugate_pair.expected",
+      "expected_sha256": "d78cc4ae4607eac12056b66a019acb9e00ec09f2c51f051dc7462ae65dfd09c0",
+      "id": "max_conjugate_pair",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_conjugate_pair.stim",
+      "stimulus_sha256": "a787d7de0f6689a74769e5920720141b70dd67a2d99a3f7e2a6d91c53816ac7d",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_inverse_imag_impulse.expected",
+      "expected_sha256": "2c7a3a1426b57bd085f1d94391072affd5a8ddf58e5c035d2c583b638dde89af",
+      "id": "max_inverse_imag_impulse",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3189,
+      "stimulus": "corpus/max_inverse_imag_impulse.stim",
+      "stimulus_sha256": "f32e3eaccb9fcd0ee008efe4d10c11dba8ad58dd5648c3d4ee93289b01eabfcc",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_invalid_payload_poison.expected",
+      "expected_sha256": "ef87468994d1dcbb0e6f402e950d97f17f79c5822f502c5548889d609f46d867",
+      "id": "max_invalid_payload_poison",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 4220,
+      "stimulus": "corpus/max_invalid_payload_poison.stim",
+      "stimulus_sha256": "fec8414cb1d9a5bc2b215c9edfd2be9723a5f9c533ca38705cb25649722ab798",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_contiguous_impulse_overlap.expected",
+      "expected_sha256": "14b31af2eac7b28e057977ed8c4a07944d78e2c0f57d7dd1c1fc2ac449ceeb31",
+      "id": "max_contiguous_impulse_overlap",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5237,
+      "stimulus": "corpus/max_contiguous_impulse_overlap.stim",
+      "stimulus_sha256": "d75903baaf7be9963e317b7f19cfa609f8d6faffc478a0f2d7afeced16a4f7e9",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/max_single_valid_holes.expected",
+      "expected_sha256": "009ca3ea37a7491e7fcefe34d3b3fcac20929f0dca119dcc5ef3349a3160e477",
+      "id": "max_single_valid_holes",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 4214,
+      "stimulus": "corpus/max_single_valid_holes.stim",
+      "stimulus_sha256": "d995926609e8358e55f31d0e3481e28170ed0d8f863cf13fd89a45eca5ce9ed8",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/long_natural_n1024.expected",
+      "expected_sha256": "3528143de164ece9b419b92788e071da78069f190ab96c844f7f9ce128f705c5",
+      "id": "long_natural_n1024",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 4203,
+      "stimulus": "corpus/long_natural_n1024.stim",
+      "stimulus_sha256": "6694abf4acb5b65226fd9c9ce8993c7cbae32ef99b35840ef87bbcc46fecb0e0",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_two.expected",
+      "expected_sha256": "e47524e0b6bb8eecfad9b0d1a2b880c06bbad4506ff91d853f3134829e939cf3",
+      "id": "cov_receive_reset_two",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7341,
+      "stimulus": "corpus/cov_receive_reset_two.stim",
+      "stimulus_sha256": "3aa1aa828f595bd14d782a14606f7ab432647bbc1306688ff953304183562346",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_quarter_before.expected",
+      "expected_sha256": "25e5f8f4af298dd6e32e3d41fcfb44a20ca40318778e2aed408f985989c14acc",
+      "id": "cov_receive_reset_quarter_before",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7594,
+      "stimulus": "corpus/cov_receive_reset_quarter_before.stim",
+      "stimulus_sha256": "3e48730d67eb6fe7370998bfb19ca7605ac93c46f54a6e5b32745487b0f1970d",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_quarter.expected",
+      "expected_sha256": "f2addcb4231a8529fffc1ae63ef37252857be67c82a36e41ab2e9288d2d2ff78",
+      "id": "cov_receive_reset_quarter",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7595,
+      "stimulus": "corpus/cov_receive_reset_quarter.stim",
+      "stimulus_sha256": "0102a298b68b15dba5a0631a19ac71a81af0a8d327a111dc52d7f99c75984962",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_quarter_after.expected",
+      "expected_sha256": "f909f7c537bb927a24ad24d098adda7cc175133f2dd8f4d2ecca0e78d2fe59f1",
+      "id": "cov_receive_reset_quarter_after",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7596,
+      "stimulus": "corpus/cov_receive_reset_quarter_after.stim",
+      "stimulus_sha256": "91f1306999a1de27d518b8d9de86ab310f67990e61dcfe3d29db1693e921ea1e",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_half_after.expected",
+      "expected_sha256": "5b6e231fbb39bc908312e7f6f1c5e7c5e3ffe8826ed7dd03f33d62a174479aa0",
+      "id": "cov_receive_reset_half_after",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7852,
+      "stimulus": "corpus/cov_receive_reset_half_after.stim",
+      "stimulus_sha256": "5463929f9ed9c4632de7d24147523d587a24118d136804eb996bd95f46fce362",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_three_quarters.expected",
+      "expected_sha256": "2e737041a31af7b37854c667a03e89fc713ae168486c3110ef793d67990d0ade",
+      "id": "cov_receive_reset_three_quarters",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8107,
+      "stimulus": "corpus/cov_receive_reset_three_quarters.stim",
+      "stimulus_sha256": "6ec4678362dcadd5109edbb9fc6196f182e7cbe8e206cddd3b5c329ddc2b08c0",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_receive_reset_penultimate.expected",
+      "expected_sha256": "dc2b74f9c99e8a8d1f53a693d55f1d914b14f4fa7dbb156545dbb4556494e93b",
+      "id": "cov_receive_reset_penultimate",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8361,
+      "stimulus": "corpus/cov_receive_reset_penultimate.stim",
+      "stimulus_sha256": "0ddcb88ac7200a6edfde10e4f54dd40a813b57b4fbb82b4645dd747a57a5caa7",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_second.expected",
+      "expected_sha256": "8cf19010841f784c79a660949273f885d7b3eeb9d29516b742b99769ef84e021",
+      "id": "cov_emit_reset_second",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8405,
+      "stimulus": "corpus/cov_emit_reset_second.stim",
+      "stimulus_sha256": "5ce5708bcbd2f4575f644eebcc62d4db0567a94ef23da361f3298ae32b240223",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_quarter_before.expected",
+      "expected_sha256": "de865ed2516b512491bc7a7ecbe8fc4f43ad1244559519ec455b120cbf2c8754",
+      "id": "cov_emit_reset_quarter_before",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8659,
+      "stimulus": "corpus/cov_emit_reset_quarter_before.stim",
+      "stimulus_sha256": "4d1db5a784e95254dbe0a5b70cbedd5edbb773d2b8e3b8a53a32d59bd78ef998",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_quarter.expected",
+      "expected_sha256": "ac110c1fbf8d35f0a050272c9e170983d66d77697ce02ae98a5bd546bb908e6f",
+      "id": "cov_emit_reset_quarter",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8660,
+      "stimulus": "corpus/cov_emit_reset_quarter.stim",
+      "stimulus_sha256": "dc1c27074238183b6e59b6edce64efd9ad471ddb6ac493102c7319416b1757d0",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_half_after.expected",
+      "expected_sha256": "83ada53a076cf4beae6949bbe416544664700bab35f6168bc7247ac2afee7bb0",
+      "id": "cov_emit_reset_half_after",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8917,
+      "stimulus": "corpus/cov_emit_reset_half_after.stim",
+      "stimulus_sha256": "79093bea5763bde888d57e686bf2fba2184a55f8dcaf6d4f862313be43ac001f",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_three_quarters.expected",
+      "expected_sha256": "95ea16cea6ab800696fae67b0e325544ae0b5a9b6ea8f5375433a2ec9e9b2c33",
+      "id": "cov_emit_reset_three_quarters",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9172,
+      "stimulus": "corpus/cov_emit_reset_three_quarters.stim",
+      "stimulus_sha256": "796673cf717800eabbfffd58394e2f2e30ada92b1b5ce0625d96598965baac64",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_penultimate.expected",
+      "expected_sha256": "98874119cde313a88bc2f2784aec36557ec7e7b5171c4136a9432479ed0ffeae",
+      "id": "cov_emit_reset_penultimate",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9426,
+      "stimulus": "corpus/cov_emit_reset_penultimate.stim",
+      "stimulus_sha256": "d9c6fcaf47fa60ed2e249ae03ea37f0f047dbf5e5695caa92c619546a66f7838",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_emit_reset_just_completed.expected",
+      "expected_sha256": "ec2a12d3c38d803d72929b6611416896d43578974fbef92fcc50169c7f898bda",
+      "id": "cov_emit_reset_just_completed",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9428,
+      "stimulus": "corpus/cov_emit_reset_just_completed.stim",
+      "stimulus_sha256": "e30641bf4aad8a7921d1c28ecfe3b3dede2f486b52710334ec74179853122c70",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_held_valid_reset_receive_quarter.expected",
+      "expected_sha256": "aea8f5df8fc4c085a89b8ec9155d1c07098101fd78649c1a2cfc0dd73da47905",
+      "id": "cov_held_valid_reset_receive_quarter",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7597,
+      "stimulus": "corpus/cov_held_valid_reset_receive_quarter.stim",
+      "stimulus_sha256": "56b8b4956b00b97880bfae1d52230dd7c7c8cfec46923c547094e7c7360d0485",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_held_valid_reset_receive_tail.expected",
+      "expected_sha256": "01f2f2f3cf65191c6d545754ecb5dd00bcd33b936112bdce2704d8cb2c23600f",
+      "id": "cov_held_valid_reset_receive_tail",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8363,
+      "stimulus": "corpus/cov_held_valid_reset_receive_tail.stim",
+      "stimulus_sha256": "7a6115608d56cf60980de6d72fb76a0e86f2d92dd63a8a8551009161419222df",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_held_valid_reset_emit_quarter.expected",
+      "expected_sha256": "2c62f8e96a30c16afa842f0f1022d4a04cffd8b9b04843c0781700fa11090f53",
+      "id": "cov_held_valid_reset_emit_quarter",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8662,
+      "stimulus": "corpus/cov_held_valid_reset_emit_quarter.stim",
+      "stimulus_sha256": "5a00fd29837f4a9f1795a3444494c33491f9c9e1dfa13cca4b4b6176aea4755a",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_held_valid_reset_emit_tail.expected",
+      "expected_sha256": "a32f450681d5e9a340c88722ca1b8c018e6c1d00920c5fae9294825a4a5afe56",
+      "id": "cov_held_valid_reset_emit_tail",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 9428,
+      "stimulus": "corpus/cov_held_valid_reset_emit_tail.stim",
+      "stimulus_sha256": "fb75a8ea5ca5e5fffa7ad6e9748cacf58b0591808fb726ccefa99feafe6b6d60",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_repeated_reset_recovery_17.expected",
+      "expected_sha256": "a5c15b9b699dffb179988202bbfd0661432a83beac3d2a2d8c18857506ce5971",
+      "id": "cov_repeated_reset_recovery_17",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7614,
+      "stimulus": "corpus/cov_repeated_reset_recovery_17.stim",
+      "stimulus_sha256": "f9cec441a157db7dc12399f7cc6b0bc9478133b1f15d50fb551bd939b6143190",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_repeated_reset_recovery_256.expected",
+      "expected_sha256": "0cdbfce89d402a4229e3ca259e92a78f97f2de74c003dc01f556c4e43da8f9c7",
+      "id": "cov_repeated_reset_recovery_256",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7853,
+      "stimulus": "corpus/cov_repeated_reset_recovery_256.stim",
+      "stimulus_sha256": "772a45ee91bc86ab65329c9830cbb759636d6ffd515a3db1373b5a99228a74ab",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_last_sample_reset_direction_0.expected",
+      "expected_sha256": "af07a4f6ec0ff4af6d4fbde1d6c7246ae8e2923221660ade096e0a56200f7900",
+      "id": "cov_last_sample_reset_direction_0",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8362,
+      "stimulus": "corpus/cov_last_sample_reset_direction_0.stim",
+      "stimulus_sha256": "0545505d555e8bdde9fccba27cf9029ff2e62b628ab91432050bd9514cdf321b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_last_sample_reset_direction_1.expected",
+      "expected_sha256": "e57e1dcb265a64d7b5d4a96e98247cd02a378ab96c91243a5722e6a69cace6a8",
+      "id": "cov_last_sample_reset_direction_1",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8362,
+      "stimulus": "corpus/cov_last_sample_reset_direction_1.stim",
+      "stimulus_sha256": "dfec57bd705369fd3e66cc9be5f92c6246c41d1a6c5a1dc542a74c24d42525b8",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_64.expected",
+      "expected_sha256": "f0061a9c3e4ddc872e7105371f611915cf70755fb4ffbbd496b6dd2bf1685198",
+      "id": "cov_partial_length_64",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7403,
+      "stimulus": "corpus/cov_partial_length_64.stim",
+      "stimulus_sha256": "feaec99d4de520bfc84321421adf8a76470be088fd90423370a815b0ac258e21",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_80.expected",
+      "expected_sha256": "fe624f44e279d9a937d5906811da5a05737790f08862fbd5987af8d7250259f0",
+      "id": "cov_partial_length_80",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7419,
+      "stimulus": "corpus/cov_partial_length_80.stim",
+      "stimulus_sha256": "1a2fcd5086a226370f4b1bfd4278088778a62c24d5425fc3f32470c41b1f3933",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_400.expected",
+      "expected_sha256": "419248352ca69d19e45cd293886026e49063542b2c0a322c978caab9d1b592d1",
+      "id": "cov_partial_length_400",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7739,
+      "stimulus": "corpus/cov_partial_length_400.stim",
+      "stimulus_sha256": "607557174c6e48780b3909be3b1bd0d74b473faac8165a1abcb5c7cace792542",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_255.expected",
+      "expected_sha256": "ed831e8d0c7377294aed4f967d9a307516a014853b7896469ac0fde55556c822",
+      "id": "cov_partial_length_255",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7594,
+      "stimulus": "corpus/cov_partial_length_255.stim",
+      "stimulus_sha256": "625c335eaf3a5b976138d256f38f123e5f66c4ccf85d5124f55bd8bf793f7836",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_256.expected",
+      "expected_sha256": "688528569f87dfc147ff4ba1f5bc79baddeb20534e3f3fd56670c914cb3ea1e5",
+      "id": "cov_partial_length_256",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7595,
+      "stimulus": "corpus/cov_partial_length_256.stim",
+      "stimulus_sha256": "c73e6d7f77bc0678d7cde8410ffdcd312eb20dd7e6add807aa61ae76d8d6ad1e",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_257.expected",
+      "expected_sha256": "93708575c68a2403c327a22731519660397666c49563448720fff786b8bd5c07",
+      "id": "cov_partial_length_257",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 7596,
+      "stimulus": "corpus/cov_partial_length_257.stim",
+      "stimulus_sha256": "c285e37d16d07dbcf76c82f335ab511ca7eee260501016d2438fd95ef5a85f7b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_partial_length_768.expected",
+      "expected_sha256": "b3bf4e5283feb0d3ab543014ec5ca3c7fd18633a9bb9fb77c1711f4ec2559b69",
+      "id": "cov_partial_length_768",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8107,
+      "stimulus": "corpus/cov_partial_length_768.stim",
+      "stimulus_sha256": "b3cb911bd7127e791e5b30a63cb732ccaa3ea5a67807ef30b923668ae6342902",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_contiguous_directions_101.expected",
+      "expected_sha256": "a2c7e547f4c2d205eb834d4d4d45dd721e7b161ddc116d7aa48825d66341aafe",
+      "id": "cov_contiguous_directions_101",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5233,
+      "stimulus": "corpus/cov_contiguous_directions_101.stim",
+      "stimulus_sha256": "013e1e142310d7a9f8254988832197ccc68274a04597e45d3bc7c6265052a4a2",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_contiguous_directions_001.expected",
+      "expected_sha256": "592df5c21a9b78c893cc118b4f703f37802e7b497cce16366d14f59967f4d23e",
+      "id": "cov_contiguous_directions_001",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5233,
+      "stimulus": "corpus/cov_contiguous_directions_001.stim",
+      "stimulus_sha256": "2dc55c2ed0e9176b312471a0461918fba778f5594aa7520f779347a72e77fcc4",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_contiguous_directions_110.expected",
+      "expected_sha256": "dc18a84c0f0c55629cae2b9b612b79498cc400e43551a2fb79a9e2e808f53120",
+      "id": "cov_contiguous_directions_110",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5233,
+      "stimulus": "corpus/cov_contiguous_directions_110.stim",
+      "stimulus_sha256": "6f28e49720cd32a2c9e1a70ba058a4237e798d553a4093eca7c64345d6938b3b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_contiguous_directions_111.expected",
+      "expected_sha256": "e4e28c7cc51c006cc8d4611149767917d7c249be39b7e20e819fc084e31211f5",
+      "id": "cov_contiguous_directions_111",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 5233,
+      "stimulus": "corpus/cov_contiguous_directions_111.stim",
+      "stimulus_sha256": "f6ecea3619c239d61cc07ce9afbd196ccd0508ab3416395474ff98d4bf971d29",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_internal_invalid_gap_1.expected",
+      "expected_sha256": "26d1eb7669c9925c91fcb4fb7d5961f9220e3f4d56886365a4af57345edc85dc",
+      "id": "cov_internal_invalid_gap_1",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8365,
+      "stimulus": "corpus/cov_internal_invalid_gap_1.stim",
+      "stimulus_sha256": "2a40584308a8118b87121141e58e67f08dc5ba1ff6236f737317e9779a7faf89",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_internal_invalid_gap_256.expected",
+      "expected_sha256": "e0d78439f024c1e453a8cc8319381526b969d3ec19c61ae48b12c6367318ca3f",
+      "id": "cov_internal_invalid_gap_256",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8365,
+      "stimulus": "corpus/cov_internal_invalid_gap_256.stim",
+      "stimulus_sha256": "5f6b399741e801587346d3b6cc755f3a12777af969eabd0d513b7bbaf418a83b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_internal_invalid_gap_512.expected",
+      "expected_sha256": "ca92da0a52052367d2154ed28ad7cbdf7c8d9f7f900f3789e8aa5d5126f399d7",
+      "id": "cov_internal_invalid_gap_512",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8365,
+      "stimulus": "corpus/cov_internal_invalid_gap_512.stim",
+      "stimulus_sha256": "11e99176c6b85e7b0189a284ccc075e54a3ba7299ff79b7b539f936721269423",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_internal_invalid_gap_1023.expected",
+      "expected_sha256": "349869b91554f2e8ab46c2e560ae719fe8f6bb6120ecb086214f1a2734134311",
+      "id": "cov_internal_invalid_gap_1023",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 8365,
+      "stimulus": "corpus/cov_internal_invalid_gap_1023.stim",
+      "stimulus_sha256": "26af2b387f47b4983c827e6b141c5053334dc9e78866fc70c61097fe1ce71973",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_31.expected",
+      "expected_sha256": "82d90748104780da12d8878a6356e0925a43cee21c0eb02b31f6754eb738709c",
+      "id": "cov_bank_boundary_impulse_31",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_31.stim",
+      "stimulus_sha256": "19574569ed98db369050f984b06ba43d93a2b07f08e4e7ae6865998a863c7f6d",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_32.expected",
+      "expected_sha256": "3f3fe8e07540f0e4664433339c3d76ed43d48de24f8be9380fc08344e9d69849",
+      "id": "cov_bank_boundary_impulse_32",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_32.stim",
+      "stimulus_sha256": "998daf2e56523aa2c680e48f621d604ca5046c5d8949c1aeb2133fecd37791ab",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_33.expected",
+      "expected_sha256": "157bfdc52a1ae016ceb0ca185cab0903487a07a9111928c6c0d7c0551c959725",
+      "id": "cov_bank_boundary_impulse_33",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_33.stim",
+      "stimulus_sha256": "f17ecbda3a863508e6e0b86a0d36cbe733db752b8a2087881ad8cef230d9e4a3",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_63.expected",
+      "expected_sha256": "8fdbdcbcb68abb2ba1db9d85d30527131a6d2bcd513cfedd52d553e6d3262c86",
+      "id": "cov_bank_boundary_impulse_63",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_63.stim",
+      "stimulus_sha256": "f3074e89ba6e2ad9d7dd693210d600b9a41a9684f6178c3321c31d5f54e924ca",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_64.expected",
+      "expected_sha256": "cd70c453a5b567138ea3f8ba71894ffa6f26a316aa2e43fac26fc04910439deb",
+      "id": "cov_bank_boundary_impulse_64",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_64.stim",
+      "stimulus_sha256": "d9b922587353157459d654458816fae5409d574d2e9e04f291abfa83a46f8d9e",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_65.expected",
+      "expected_sha256": "756d2aaf7ef452ffd1cf7516be273b86ab7f38fb4184b5dc1aaa818b82edecf7",
+      "id": "cov_bank_boundary_impulse_65",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_65.stim",
+      "stimulus_sha256": "8f0e7b5a50819a2d9c31d3049667566c4cbd2b46eb8137adda0ab2957aecd81c",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_127.expected",
+      "expected_sha256": "2534b973676edd01f35d00fe4b2a370d3626b7368b415809915cdf4db79746cf",
+      "id": "cov_bank_boundary_impulse_127",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_127.stim",
+      "stimulus_sha256": "6db71878aa886af6c39f6f32836baf6b30c7dbe4aee18c1e676b15e23ad45225",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_128.expected",
+      "expected_sha256": "c9cfb9daca3f151e9d28c77bb6250a2f9289ac4f233600bdabac60bac5f60f44",
+      "id": "cov_bank_boundary_impulse_128",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_128.stim",
+      "stimulus_sha256": "baa6f4a75a37b9f7b6b5cbb2d4baa9fe7c234ff324ef193702544c2fd62beddf",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_129.expected",
+      "expected_sha256": "7ad58215cb628f53e1c1418128463f754e0a1bf505b04267e1750a94d600ff57",
+      "id": "cov_bank_boundary_impulse_129",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_129.stim",
+      "stimulus_sha256": "1396a7d15a7bcdf425780c0afc577a91d72be6312343b33eeecda9178e9f1e9f",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_255.expected",
+      "expected_sha256": "c6682a4a275a0102c67f11591d6d4dabb4a96e113dfa4b9676667c8a74b3e1a9",
+      "id": "cov_bank_boundary_impulse_255",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_255.stim",
+      "stimulus_sha256": "010b1a13c6163c8faacda505a1b026de918ed79afbcc0836d28361c8282a5377",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_256.expected",
+      "expected_sha256": "c9ca3aeef56b76fa8ed166ad72a58d863f668efeafba13e7691389544a9584a3",
+      "id": "cov_bank_boundary_impulse_256",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_256.stim",
+      "stimulus_sha256": "b729d336b2db16d4d9dd8ad97f14ab64e4d8044d26770ba6e79d3f989dd9c90c",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_257.expected",
+      "expected_sha256": "ab9bee429afe993d992d2599beac75750099e5b8e9cada2156a5d5ed3e8cf3d7",
+      "id": "cov_bank_boundary_impulse_257",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_257.stim",
+      "stimulus_sha256": "4c06c2742bcaa24e99a7292734751a0a0ee5539370c038f984d0b59c93d5893e",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_511.expected",
+      "expected_sha256": "75b3b06bd81ddcbff92038cfd1ce99280ceb103a508748ee7bc014066b32a400",
+      "id": "cov_bank_boundary_impulse_511",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_511.stim",
+      "stimulus_sha256": "ca1b423e61e385d1412f07b2bcf6ad6d6d71c1128b52b8ec147c298eb6ec89b3",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_bank_boundary_impulse_513.expected",
+      "expected_sha256": "1a33f2d4f0b29858234a44838db9e890f826dd5ea0f48bcd149b1e667a2ad2cf",
+      "id": "cov_bank_boundary_impulse_513",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_bank_boundary_impulse_513.stim",
+      "stimulus_sha256": "e80dfbcfaa4d1d8e63dc67a51406ec5eee34a252f7d9dd54ffbb4529b4e7fb1c",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_dc_real_max.expected",
+      "expected_sha256": "65b6d7aa0e1d1ad66535f45192fece81d32f94ccae901062982b8f70bd168985",
+      "id": "cov_dc_real_max",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_dc_real_max.stim",
+      "stimulus_sha256": "b5194ebfb3a75b926b61b408a4c5f297f4fcf0f54ee4fdfc6b53ec8f32d214f5",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_dc_real_min.expected",
+      "expected_sha256": "dbaf40d04bb5c397824338f93b3868e0f9d70b94954656e5102e1a6876c9c266",
+      "id": "cov_dc_real_min",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_dc_real_min.stim",
+      "stimulus_sha256": "c2bc65a2a4c9e1e14e682ebe5d9d356c34de47aa2d92b0238e424f0cc7c7463b",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_dc_imag_max.expected",
+      "expected_sha256": "31e185c9c513b735c7f46ff9425d1c280b1b9f6e599a1e79eca2fc2e38fc1fda",
+      "id": "cov_dc_imag_max",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_dc_imag_max.stim",
+      "stimulus_sha256": "22b12ce4f28353af14b73068ab64b59396279e5f5142197dc1ecc29e29a0b2e4",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_dc_imag_min.expected",
+      "expected_sha256": "893827498fe1baddf428564acdf41f4dc9a97cce0aee76c0ab353b1e84f67970",
+      "id": "cov_dc_imag_min",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_dc_imag_min.stim",
+      "stimulus_sha256": "07aba7fb36d04cae1623bd11c0a5b54d8738f9e9cf0519c276c5aa1099df243c",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_nyquist_real.expected",
+      "expected_sha256": "d4399367c3fd12120dbbaf03d7916a36cd47e80859ca0d5855ff3892e6ec924b",
+      "id": "cov_nyquist_real",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_nyquist_real.stim",
+      "stimulus_sha256": "1860e912c29a8f6a2d3ecd999aa2e8ff9374423848de5896ceb3656f39a71082",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_nyquist_imag.expected",
+      "expected_sha256": "96df91b5b9f1bb4f38d0557d0202409adabd4ca87b847878cf78842da2f18241",
+      "id": "cov_nyquist_imag",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_nyquist_imag.stim",
+      "stimulus_sha256": "dbd56e4ba4f32522a5c71fbb69ad53d21361679f98b581bfc68f7e304a2d69f7",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quarter_rotate_positive.expected",
+      "expected_sha256": "982a7781c00cd25f90cd8e6ccedd3a10b57f2379db514ede8d0cc7e4200839ba",
+      "id": "cov_quarter_rotate_positive",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quarter_rotate_positive.stim",
+      "stimulus_sha256": "fcd19013f7991e4801971f16bdda6b84251de9f64744e006ecbc8f62560beac9",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quarter_rotate_negative.expected",
+      "expected_sha256": "26e50401c5a5267043d5283d58dd35b8bceb55e2cdfb46768299b04103274e08",
+      "id": "cov_quarter_rotate_negative",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quarter_rotate_negative.stim",
+      "stimulus_sha256": "a94d051eecc097b37cab3b54a3f83fcee17665cca0e822e4ee8b9ac6fb900a67",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_conjugate_cancel_extreme.expected",
+      "expected_sha256": "4c2de951cef9e6b33668522802a5063eb902a1bc26195d1f4064df12e0a2690b",
+      "id": "cov_conjugate_cancel_extreme",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_conjugate_cancel_extreme.stim",
+      "stimulus_sha256": "02c7bd092d29ff55ed8c06337b11b17a4cf5bc49e237f8c44d9cee31c1acf6a4",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_dc_complex_opposite.expected",
+      "expected_sha256": "3646d2db41ed897c39ed327f6d5b4cc1c7dc5b882a8beee59efabe4703b2f583",
+      "id": "cov_dc_complex_opposite",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_dc_complex_opposite.stim",
+      "stimulus_sha256": "fec1de5a8a0c8be70aa873d30e8027dd566cea31774c6f1c7df95fb7e29937d2",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_inverse_dc_real_max.expected",
+      "expected_sha256": "7a2eafd8022fa05260aa1d5422508234a2b2acf3f46abcc9e9d83039ee800f8c",
+      "id": "cov_inverse_dc_real_max",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_inverse_dc_real_max.stim",
+      "stimulus_sha256": "ff6d7019fb1ee22012eb3dde49c32a3950179ff6f038b0134d8df7c2b35d7dda",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_inverse_dc_real_min.expected",
+      "expected_sha256": "398de53f6461efa95133db20b5f121637153f862f5e9c0c23be8d7e4f0f881bb",
+      "id": "cov_inverse_dc_real_min",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_inverse_dc_real_min.stim",
+      "stimulus_sha256": "7f24513c6eb821b57185f6ab21366751e54e6389b7549bff9326e371098ca2e2",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_inverse_dc_complex_min.expected",
+      "expected_sha256": "7045c41570adea13a326cebea6f541026638d63f4358ae52daf8155837c4831b",
+      "id": "cov_inverse_dc_complex_min",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_inverse_dc_complex_min.stim",
+      "stimulus_sha256": "3b2cdeec32a90e5c1b971650659911da96c8b4ec194f5664659c8170a6e20207",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_small_signed_cancellation.expected",
+      "expected_sha256": "aae6db791d5f17489b67a9c9b12bd9581eb7372cdeda56ce260046eb20e5518b",
+      "id": "cov_small_signed_cancellation",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_small_signed_cancellation.stim",
+      "stimulus_sha256": "5e5ef5118f6ec7c9c26e43ae03b72f19a9494138fb142238845c78f32fcac44f",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_255.expected",
+      "expected_sha256": "c2ebd7a7e14a968c5bc7b3bad20cdd1285c79101ad3c5036d061ddbb0009c3c3",
+      "id": "cov_quadrant_adjacent_tone_255",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_255.stim",
+      "stimulus_sha256": "e9040571529548257bdda727a1580e66d8e1a146da7671f6d9b08069cb4b00d3",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_257.expected",
+      "expected_sha256": "7e08c671699cab1b091f03491ed0c9f2c91ac83614d5b7a382874a5760a9104d",
+      "id": "cov_quadrant_adjacent_tone_257",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_257.stim",
+      "stimulus_sha256": "3918052ee6c24460f87c0f69688e90eb8621772526500a1b9bd6a5ecfac994ca",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_511.expected",
+      "expected_sha256": "78f928bb03f7b01760e4d73f664f18b3855a6517944e6b686b51916d4bfe1ce5",
+      "id": "cov_quadrant_adjacent_tone_511",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_511.stim",
+      "stimulus_sha256": "2ca02ba0ece1b9c54aaf6634f5350b0462bd2894b421ecdc6194d574669ef775",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_513.expected",
+      "expected_sha256": "d6eb3ac930e88fa92df04d35f2faccc5cfbb0e414b5583d9ad52518d8f560265",
+      "id": "cov_quadrant_adjacent_tone_513",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_513.stim",
+      "stimulus_sha256": "bde901045d46f65508ef84f993069d5083ef560ebff8d5a90fd4713bd5a03c58",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_767.expected",
+      "expected_sha256": "36d2dd2d2915e6122adfd13946d3e64a6e4d27e8486f5da5b5c6cb7921083666",
+      "id": "cov_quadrant_adjacent_tone_767",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_767.stim",
+      "stimulus_sha256": "2c22b1092588cbe58de7b74327c4aee5145ff4dc4c74ac2b04db6b55c2c737e9",
+      "timeout_sec": 1800
+    },
+    {
+      "config": {
+        "BITREV": 0,
+        "COEFW": 18,
+        "DATAW": 16,
+        "HINT": 64,
+        "NPOINTS": 1024
+      },
+      "expected": "corpus/cov_quadrant_adjacent_tone_769.expected",
+      "expected_sha256": "1027a090798323210e71d3f88fdb3d13cfab4a5f7ee2612c23c527402b8bcbb6",
+      "id": "cov_quadrant_adjacent_tone_769",
+      "input_format": "fft-sram-rdata-response-cycles-v1",
+      "output_format": "fft-sram-port-observation-v1",
+      "rows": 3185,
+      "stimulus": "corpus/cov_quadrant_adjacent_tone_769.stim",
+      "stimulus_sha256": "331170dcd96798d2e14e9c95b176f4014f83e7e325ccaa4d791d58c39505ac8c",
+      "timeout_sec": 1800
+    }
+  ],
+  "configuration": {
+    "BITREV": 0,
+    "COEFW": 18,
+    "DATAW": 16,
+    "HINT": 64,
+    "NPOINTS": 1024
+  },
+  "count": 101,
+  "format": "fft-private-external-cases-v1",
+  "oracle_origin": "verified_oracle_netlist"
+}

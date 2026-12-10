@@ -1,0 +1,117 @@
+{
+  "format": "chip-power-driver-input-inventory-v1",
+  "source_sha256": "7aa79ed50ce342f36b427c5bff4c389456c78cf84d944ebd6d4e84412bfb9913",
+  "primary_clocks": [
+    "clk"
+  ],
+  "designated_storage_responses": [
+    "sram0_rdata",
+    "sram1_rdata",
+    "sram2_rdata",
+    "sram3_rdata",
+    "sram4_rdata",
+    "sram5_rdata",
+    "sram6_rdata",
+    "sram7_rdata",
+    "sram8_rdata",
+    "sram9_rdata"
+  ],
+  "inputs": [
+    {
+      "name": "clk",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "rst",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input1",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input0",
+      "width": 8,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input3",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "input2",
+      "width": 1,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram0_rdata",
+      "width": 14,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram1_rdata",
+      "width": 8,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram2_rdata",
+      "width": 8,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram3_rdata",
+      "width": 8,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram4_rdata",
+      "width": 8,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram5_rdata",
+      "width": 26,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram6_rdata",
+      "width": 66,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram7_rdata",
+      "width": 18,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram8_rdata",
+      "width": 18,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    },
+    {
+      "name": "sram9_rdata",
+      "width": 35,
+      "value": 0,
+      "origin": "existing_procedural_binary_assignment"
+    }
+  ]
+}

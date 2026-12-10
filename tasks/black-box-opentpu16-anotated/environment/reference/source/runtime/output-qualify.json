@@ -1,0 +1,697 @@
+{
+  "format": "clx-output-qualify-spec-v1",
+  "groups": [
+    {
+      "data": [
+        "output7",
+        "output0"
+      ],
+      "id": "q0",
+      "qualifier": "output2"
+    },
+    {
+      "data": [
+        "output8"
+      ],
+      "id": "q1",
+      "qualifier": "output1"
+    },
+    {
+      "data": [
+        "output3"
+      ],
+      "id": "q2",
+      "qualifier": "output4"
+    },
+    {
+      "data": [
+        "sram0_waddr0",
+        "sram0_wdata0"
+      ],
+      "id": "q3",
+      "qualifier": "sram0_we0"
+    },
+    {
+      "data": [
+        "sram0_waddr1",
+        "sram0_wdata1"
+      ],
+      "id": "q4",
+      "qualifier": "sram0_we1"
+    },
+    {
+      "data": [
+        "sram1_waddr",
+        "sram1_wdata"
+      ],
+      "id": "q5",
+      "qualifier": "sram1_we"
+    },
+    {
+      "data": [
+        "sram2_waddr",
+        "sram2_wdata"
+      ],
+      "id": "q6",
+      "qualifier": "sram2_we"
+    },
+    {
+      "data": [
+        "sram3_waddr",
+        "sram3_wdata"
+      ],
+      "id": "q7",
+      "qualifier": "sram3_we"
+    },
+    {
+      "data": [
+        "sram4_waddr",
+        "sram4_wdata"
+      ],
+      "id": "q8",
+      "qualifier": "sram4_we"
+    },
+    {
+      "data": [
+        "sram5_waddr",
+        "sram5_wdata"
+      ],
+      "id": "q9",
+      "qualifier": "sram5_we"
+    },
+    {
+      "data": [
+        "sram6_waddr",
+        "sram6_wdata"
+      ],
+      "id": "q10",
+      "qualifier": "sram6_we"
+    },
+    {
+      "data": [
+        "sram7_waddr",
+        "sram7_wdata"
+      ],
+      "id": "q11",
+      "qualifier": "sram7_we"
+    },
+    {
+      "data": [
+        "sram8_waddr",
+        "sram8_wdata"
+      ],
+      "id": "q12",
+      "qualifier": "sram8_we"
+    },
+    {
+      "data": [
+        "sram9_waddr",
+        "sram9_wdata"
+      ],
+      "id": "q13",
+      "qualifier": "sram9_we"
+    },
+    {
+      "data": [
+        "sram10_waddr",
+        "sram10_wdata"
+      ],
+      "id": "q14",
+      "qualifier": "sram10_we"
+    },
+    {
+      "data": [
+        "sram11_waddr",
+        "sram11_wdata"
+      ],
+      "id": "q15",
+      "qualifier": "sram11_we"
+    },
+    {
+      "data": [
+        "sram12_waddr",
+        "sram12_wdata"
+      ],
+      "id": "q16",
+      "qualifier": "sram12_we"
+    },
+    {
+      "data": [
+        "sram13_waddr",
+        "sram13_wdata"
+      ],
+      "id": "q17",
+      "qualifier": "sram13_we"
+    },
+    {
+      "data": [
+        "sram14_waddr",
+        "sram14_wdata"
+      ],
+      "id": "q18",
+      "qualifier": "sram14_we"
+    },
+    {
+      "data": [
+        "sram15_waddr",
+        "sram15_wdata"
+      ],
+      "id": "q19",
+      "qualifier": "sram15_we"
+    },
+    {
+      "data": [
+        "sram16_waddr",
+        "sram16_wdata"
+      ],
+      "id": "q20",
+      "qualifier": "sram16_we"
+    }
+  ],
+  "outputs": [
+    [
+      "output0",
+      128
+    ],
+    [
+      "output1",
+      1
+    ],
+    [
+      "output2",
+      1
+    ],
+    [
+      "output3",
+      40
+    ],
+    [
+      "output4",
+      1
+    ],
+    [
+      "output5",
+      12
+    ],
+    [
+      "output6",
+      1
+    ],
+    [
+      "output7",
+      64
+    ],
+    [
+      "output8",
+      64
+    ],
+    [
+      "sram0_we0",
+      1
+    ],
+    [
+      "sram0_we1",
+      1
+    ],
+    [
+      "sram0_waddr0",
+      12
+    ],
+    [
+      "sram0_waddr1",
+      12
+    ],
+    [
+      "sram0_raddr0",
+      12
+    ],
+    [
+      "sram0_raddr1",
+      12
+    ],
+    [
+      "sram0_wdata0",
+      128
+    ],
+    [
+      "sram0_wdata1",
+      128
+    ],
+    [
+      "sram0_rdata0",
+      128
+    ],
+    [
+      "sram0_rdata1",
+      128
+    ],
+    [
+      "sram1_we",
+      1
+    ],
+    [
+      "sram1_waddr",
+      16
+    ],
+    [
+      "sram1_raddr0",
+      16
+    ],
+    [
+      "sram1_raddr1",
+      16
+    ],
+    [
+      "sram1_wdata",
+      32
+    ],
+    [
+      "sram1_rdata0",
+      32
+    ],
+    [
+      "sram1_rdata1",
+      32
+    ],
+    [
+      "sram2_we",
+      1
+    ],
+    [
+      "sram2_waddr",
+      16
+    ],
+    [
+      "sram2_raddr0",
+      16
+    ],
+    [
+      "sram2_raddr1",
+      16
+    ],
+    [
+      "sram2_wdata",
+      32
+    ],
+    [
+      "sram2_rdata0",
+      32
+    ],
+    [
+      "sram2_rdata1",
+      32
+    ],
+    [
+      "sram3_we",
+      1
+    ],
+    [
+      "sram3_waddr",
+      16
+    ],
+    [
+      "sram3_raddr0",
+      16
+    ],
+    [
+      "sram3_raddr1",
+      16
+    ],
+    [
+      "sram3_wdata",
+      32
+    ],
+    [
+      "sram3_rdata0",
+      32
+    ],
+    [
+      "sram3_rdata1",
+      32
+    ],
+    [
+      "sram4_we",
+      1
+    ],
+    [
+      "sram4_waddr",
+      16
+    ],
+    [
+      "sram4_raddr0",
+      16
+    ],
+    [
+      "sram4_raddr1",
+      16
+    ],
+    [
+      "sram4_wdata",
+      32
+    ],
+    [
+      "sram4_rdata0",
+      32
+    ],
+    [
+      "sram4_rdata1",
+      32
+    ],
+    [
+      "sram5_we",
+      1
+    ],
+    [
+      "sram5_waddr",
+      16
+    ],
+    [
+      "sram5_raddr0",
+      16
+    ],
+    [
+      "sram5_raddr1",
+      16
+    ],
+    [
+      "sram5_wdata",
+      32
+    ],
+    [
+      "sram5_rdata0",
+      32
+    ],
+    [
+      "sram5_rdata1",
+      32
+    ],
+    [
+      "sram6_we",
+      1
+    ],
+    [
+      "sram6_waddr",
+      16
+    ],
+    [
+      "sram6_raddr0",
+      16
+    ],
+    [
+      "sram6_raddr1",
+      16
+    ],
+    [
+      "sram6_wdata",
+      32
+    ],
+    [
+      "sram6_rdata0",
+      32
+    ],
+    [
+      "sram6_rdata1",
+      32
+    ],
+    [
+      "sram7_we",
+      1
+    ],
+    [
+      "sram7_waddr",
+      16
+    ],
+    [
+      "sram7_raddr0",
+      16
+    ],
+    [
+      "sram7_raddr1",
+      16
+    ],
+    [
+      "sram7_wdata",
+      32
+    ],
+    [
+      "sram7_rdata0",
+      32
+    ],
+    [
+      "sram7_rdata1",
+      32
+    ],
+    [
+      "sram8_we",
+      1
+    ],
+    [
+      "sram8_waddr",
+      16
+    ],
+    [
+      "sram8_raddr0",
+      16
+    ],
+    [
+      "sram8_raddr1",
+      16
+    ],
+    [
+      "sram8_wdata",
+      32
+    ],
+    [
+      "sram8_rdata0",
+      32
+    ],
+    [
+      "sram8_rdata1",
+      32
+    ],
+    [
+      "sram9_we",
+      1
+    ],
+    [
+      "sram9_waddr",
+      16
+    ],
+    [
+      "sram9_raddr0",
+      16
+    ],
+    [
+      "sram9_raddr1",
+      16
+    ],
+    [
+      "sram9_wdata",
+      32
+    ],
+    [
+      "sram9_rdata0",
+      32
+    ],
+    [
+      "sram9_rdata1",
+      32
+    ],
+    [
+      "sram10_we",
+      1
+    ],
+    [
+      "sram10_waddr",
+      16
+    ],
+    [
+      "sram10_raddr0",
+      16
+    ],
+    [
+      "sram10_raddr1",
+      16
+    ],
+    [
+      "sram10_wdata",
+      32
+    ],
+    [
+      "sram10_rdata0",
+      32
+    ],
+    [
+      "sram10_rdata1",
+      32
+    ],
+    [
+      "sram11_we",
+      1
+    ],
+    [
+      "sram11_waddr",
+      16
+    ],
+    [
+      "sram11_raddr0",
+      16
+    ],
+    [
+      "sram11_raddr1",
+      16
+    ],
+    [
+      "sram11_wdata",
+      32
+    ],
+    [
+      "sram11_rdata0",
+      32
+    ],
+    [
+      "sram11_rdata1",
+      32
+    ],
+    [
+      "sram12_we",
+      1
+    ],
+    [
+      "sram12_waddr",
+      16
+    ],
+    [
+      "sram12_raddr0",
+      16
+    ],
+    [
+      "sram12_raddr1",
+      16
+    ],
+    [
+      "sram12_wdata",
+      32
+    ],
+    [
+      "sram12_rdata0",
+      32
+    ],
+    [
+      "sram12_rdata1",
+      32
+    ],
+    [
+      "sram13_we",
+      1
+    ],
+    [
+      "sram13_waddr",
+      16
+    ],
+    [
+      "sram13_raddr0",
+      16
+    ],
+    [
+      "sram13_raddr1",
+      16
+    ],
+    [
+      "sram13_wdata",
+      32
+    ],
+    [
+      "sram13_rdata0",
+      32
+    ],
+    [
+      "sram13_rdata1",
+      32
+    ],
+    [
+      "sram14_we",
+      1
+    ],
+    [
+      "sram14_waddr",
+      16
+    ],
+    [
+      "sram14_raddr0",
+      16
+    ],
+    [
+      "sram14_raddr1",
+      16
+    ],
+    [
+      "sram14_wdata",
+      32
+    ],
+    [
+      "sram14_rdata0",
+      32
+    ],
+    [
+      "sram14_rdata1",
+      32
+    ],
+    [
+      "sram15_we",
+      1
+    ],
+    [
+      "sram15_waddr",
+      16
+    ],
+    [
+      "sram15_raddr0",
+      16
+    ],
+    [
+      "sram15_raddr1",
+      16
+    ],
+    [
+      "sram15_wdata",
+      32
+    ],
+    [
+      "sram15_rdata0",
+      32
+    ],
+    [
+      "sram15_rdata1",
+      32
+    ],
+    [
+      "sram16_we",
+      1
+    ],
+    [
+      "sram16_waddr",
+      16
+    ],
+    [
+      "sram16_raddr0",
+      16
+    ],
+    [
+      "sram16_raddr1",
+      16
+    ],
+    [
+      "sram16_wdata",
+      32
+    ],
+    [
+      "sram16_rdata0",
+      32
+    ],
+    [
+      "sram16_rdata1",
+      32
+    ]
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "214322eb7c1032430bf085ded3726fa974fcfef34ff538383d208a55166abb48",
+      "functional_case_id": "warm_errors8_clean_0",
+      "id": "warm_errors8_clean_0",
+      "oracle_gold_sha256": "980afd5d6eb283ab5693f8883592409444d5d52851126bae216a763bd9d28336",
+      "stimulus_sha256": "0a8ca212ea1691a79f52cbea22502d28bfe22c58474124959dfa3964ce8a00cd",
+      "window": {
+        "end_tick": 114110,
+        "start_tick": 109110,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8d4601b69fc181a61e34165ca919d3b34746c8f72f56eef5fec0741d1a671a50",
+      "functional_case_id": "errors_8_0",
+      "id": "errors_8_0",
+      "oracle_gold_sha256": "a69abddc7ca180dc0745643d3bb3db7aec4b04d9e6a87bee1602a8c68a870b55",
+      "stimulus_sha256": "96a84ac3b8230877d80a4d5df35974593ebb76d61c8528b6ff82df6e6682d32c",
+      "window": {
+        "end_tick": 78610,
+        "start_tick": 50000,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e6fefb8dea8538aa9f95ae8700c1f754bcff8aad4b99ab2a66c8541c3f1ef6a0",
+      "functional_case_id": "mixed_stream_0",
+      "id": "mixed_stream_0",
+      "oracle_gold_sha256": "0d4954af2b7ce9df876e7cf6f3af365565f6d6c009224a968f80c0db959c9b8f",
+      "stimulus_sha256": "f20b5284531ce4468c5f61f25059d247e4649727fc18d2f4d55dca75b6d563ed",
+      "window": {
+        "end_tick": 127490,
+        "start_tick": 100000,
+        "time_unit_s": 1e-09
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "91158ba35178c5635391c96b0c953564ac6ff27459f404fae5d1b3ee4043c687",
+  "direct_measurement_context": {
+    "constraints_sha256": "91158ba35178c5635391c96b0c953564ac6ff27459f404fae5d1b3ee4043c687",
+    "direct_runtime_sha256": {
+      "bounded_runtime": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638",
+      "common": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
+      "direct_ad": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd",
+      "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
+      "native_case_validator": "e0d644a6057d5ad9d6ddefc42bd96df2e1e02a2159eb0a7c103b92f2a05d0e2a",
+      "native_initial_state": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+      "native_initialization_catalog": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+      "native_power_preparation": "f4e10e0bb621048b15535da31fab97aa16a84a5c6071628c8e7c014f20197349",
+      "observer_projection": "9ac0651a60ae52d5fa411bcd34af13fc813432acd7f2ee25ca92b0b5488942c5",
+      "observer_renderer": "ecddcad646fb58fb4e67dec43f4d275f5237206cdc0ccbb9754e5c6bf8140a2e",
+      "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
+      "power_startup_policy": "267596b9729fd96b3a1edc8062e76990dc0eb83889de55a2e9beed6dc876f225",
+      "power_startup_transform": "bb7380f92157091d202dcc0d05c8cd973333ffc2792badf08aa3e56e997013e7",
+      "power_view": "8f997f24251d376c94a052118d0551add25780035af8e44cf0a6ccb0b81ecf76",
+      "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+    },
+    "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "format": "chip-direct-netlist-power-context-v1",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
+    "power_config_sha256": "bfbbc040577702f5b27018e13f7dedb84588d683ecba7962c8f30b1546c6ca00",
+    "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
+    "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
+  },
+  "expected_case_ids": [
+    "warm_errors8_clean_0",
+    "errors_8_0",
+    "mixed_stream_0"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "3e9363caf9bc9ae83edd742dd06deafac2693f446408b053000128b2c83fc142",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "a64fc7e00fb3a330eb1706dce94feb5dbaf7d71a529fad83f627c7baad15ac8e",
+  "source_plan": {
+    "path": "/P-inputs/source-plan-expanded.unsealed.json",
+    "sha256": "211350d2e4c83159fbf604b021a8c0c1465fa714b788dc30df9611afaadc5a2d"
+  },
+  "source_proposal": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/rs_decoder/power-window-proposal-v4.json",
+    "sha256": "1beb8f5adda5f1aa46cf5cabcba5dc4a68fd398b073dc5c1c02705c0dd61a6f2"
+  },
+  "unsealed_direct_context": true,
+  "window_revision": {
+    "audit": {
+      "path": "/var/tmp/hubwork/power-window-audit/AUDIT.json",
+      "sha256": "67244a27270baed98fdcbe7fd40e9721458efa0f76038f0c6b184e9fa121dca8"
+    },
+    "changes": [
+      {
+        "case": "errors_8_0",
+        "functional_span_rows": [
+          7,
+          7861
+        ],
+        "new_rows": [
+          5000,
+          7861
+        ],
+        "old_rows": [
+          5000,
+          8500
+        ],
+        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
+      },
+      {
+        "case": "mixed_stream_0",
+        "functional_span_rows": [
+          7,
+          12749
+        ],
+        "new_rows": [
+          10000,
+          12749
+        ],
+        "old_rows": [
+          10000,
+          13000
+        ],
+        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
+      }
+    ],
+    "date": "2026-11-13",
+    "rule": "owner 2026-11-13: power windows must be functional workload (v2all/WINDOW-FIX.md)",
+    "window_metrics": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/WINDOW-METRICS-R3.json",
+      "sha256": "28e9bcea9290bd56452977bb6cba6af347756fa43d9446b32e55642baa025838"
+    }
+  },
+  "workload_revision": "v2-upstream-sram-functional-windows-r3"
+}

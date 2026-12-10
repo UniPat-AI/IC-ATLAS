@@ -1,0 +1,25 @@
+{
+  "concurrency": "one isolated main-thread subreaper supervisor per execute call; no global signal/reaper mutation in caller",
+  "container_resources": {
+    "cpus": 32,
+    "memory_mb": 16384
+  },
+  "cpus": 8,
+  "format": "headroom-execution-policy-v1",
+  "memory_headroom": {
+    "format": "chip-cgroup-phase-headroom-v1",
+    "reference_peak_bytes": 3443888128,
+    "reference_profile": "production-functional"
+  },
+  "memory_mb": null,
+  "mode": "headroom",
+  "no_RLIMIT_AS": true,
+  "no_RLIMIT_CPU": true,
+  "no_RLIMIT_FSIZE": true,
+  "no_affinity_or_task_cgroup_cap": false,
+  "runtime_mode": "no_task_hard_limits",
+  "runtime_policy_sha256": "001f5b7af6ff0ca59029b18e6779c02aee159cc8f008026b03a39f8263b94416",
+  "start_min_diskfree_mb": 196608,
+  "terminate_diskfree_mb": 131072,
+  "uid_and_landlock_preserved": true
+}

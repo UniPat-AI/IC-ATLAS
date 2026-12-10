@@ -1,0 +1,765 @@
+{
+  "ad_config_sha256": "38659aef46d7f6e50ec534df806e43276bde9d73153c78613e07812c272be1f8",
+  "ad_constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
+  "ad_context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+  "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
+  "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "ad_measurement_id": "4f27c7dcdd79bd01d656ea5527ad6b9fe565a30b769ea5f61832cdd7a46c4008",
+  "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+  "area": 110010.68400000001,
+  "area_unit": "um^2",
+  "constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
+  "context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+  "context_migration_id": "232851901b655e18990b9bf23aeaa6a382564020d9fe163c1952235f10513a77",
+  "context_only_migration": true,
+  "delay": 1.0984459999999996,
+  "delay_unit": "ns",
+  "design_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+  "format": "chip-ppa-metrics-v2",
+  "functional_compile_receipt_sha256": "2e9464138e39aa0c3f9653665f173a73a35ae6cb3f14784a375de129a35618bc",
+  "functional_model_sha256": "e06674cb1664d54400c00cbf4172b4a60ef7452e57c5bf62325ff214a389fbde",
+  "functional_sim_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+  "functional_suite_extension_bridge": {
+    "format": "chip-unchanged-physical-measurement-expanded-functional-registry-v1",
+    "new_EDA_measurements_claimed": false,
+    "new_power_plan": {
+      "bytes": 7268,
+      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/successor/Task/tests/private_power/direct-power-plan.json",
+      "sha256": "34a155d189c373a5ac3bcf36868df65f3a663d964981135f0ee346f2f1ed2524"
+    },
+    "original_power_plan": {
+      "bytes": 7268,
+      "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/direct-power-plan.json",
+      "sha256": "96c3415aaee65b33f76e408ac349dddc6089e7e379c12d394ac391ed3c0a3394"
+    },
+    "parent_actual_metric": {
+      "bytes": 42571,
+      "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/reference-netlist-metrics.json",
+      "sha256": "2f0e46d9e6a1f5e0b76e4c54199b6dde26b08e7d44768e2ddf87c39a62644d90"
+    },
+    "parent_measurement_id": "0673b95a58cf23c74f8bf1e2709ece8c7a3d95de492603856c57acf989fe2fe0",
+    "physical_measurement_ids_unchanged": true,
+    "physical_power_cases_unchanged": true,
+    "physical_power_context_unchanged": true,
+    "scope": "Only independent F registry denominator and consequent plan metadata identities change. Exact same netlist, native engines,model,SDC,10 power stimuli/windows and raw physical P/A/D records retained."
+  },
+  "hardware_graph_format": "json",
+  "hardware_graph_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+  "hardware_sim_binding_sha256": "5d527f465afb4be41cca3bfc5360318443a8bd6000e180914ce0a4c76f462ab3",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "mapped_json_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+  "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+  "measurement_id": "0673b95a58cf23c74f8bf1e2709ece8c7a3d95de492603856c57acf989fe2fe0",
+  "power": 0.009858651531080226,
+  "power_context_id": "69ae1f4e6c25d02bf77aaabd3c9270317c82b358a1c7be094237e0fe33c45ce5",
+  "power_evidence": {
+    "ad_config_sha256": "38659aef46d7f6e50ec534df806e43276bde9d73153c78613e07812c272be1f8",
+    "ad_constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
+    "ad_context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+    "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
+    "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "ad_measurement_id": "4f27c7dcdd79bd01d656ea5527ad6b9fe565a30b769ea5f61832cdd7a46c4008",
+    "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+    "cases": [
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-08/stimulus.hex",
+            "sha256": "908b231a58dd266e848864e5c1ec03996ea797094eed9e7d753a5ad41236cc2f"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/arbitration_all_31.gz",
+            "sha256": "1919347d3ab3200e5d7c23f2b5666fce3b9db06d7d8ed5addaf359b9347ffef8"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 1755,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 2.4999999999999998e-06,
+        "energy_j": 2.4705589748919997e-08,
+        "id": "arbitration_all_31",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "3a759f9ecfd31d2a3ea28c72c5682f2e0e50a80e32bdaa7dd8f85db6049fc891",
+        "native_metric_sha256": "9b9b35f5844a99f1b3abdb73238aa8014dc10133f2391ca57766588a1d516b5b",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "d2293e4139fe50ba348011ce6437d14541a8d7ea0d0a6f6da1e94d607b958943",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "b36ebb79e54a0aa7e4384eced2a146ea5b7a8b8a0f4a8d50f06993ca70bbdb70",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "arbitration_all_31",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 88450,
+          "output_trace_sha256": "f1eb4ea379e05ea3d12942995fb207cc7309211051a3a3b0e0a098129f004e66",
+          "passed": true,
+          "reference_sha256": "1919347d3ab3200e5d7c23f2b5666fce3b9db06d7d8ed5addaf359b9347ffef8",
+          "replay_sha256": "3f11d43b00de786488d0cf747e6c4560cdb41b57db3a11cee63242db80db84c1",
+          "samples": 1755,
+          "vcd_sha256": "6c93582b6a614affd64803da4df2174e8e9bddde645e0afe2e4fd0dd8d52d19e"
+        },
+        "stimulus_sha256": "8be0577c69f983a3522409ecdceba4608aabadddb4e2e83e36aa94ad899b7980",
+        "vcd_sha256": "6c93582b6a614affd64803da4df2174e8e9bddde645e0afe2e4fd0dd8d52d19e",
+        "window_sha256": "db20f6871427a5f6990f49d48227a32c84e9789a2c31699fce5bdfc6ef709475"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-01/stimulus.hex",
+            "sha256": "770f1ed25e3158473bb46e10111c594466a94ff0a3f7d79e7771ee3dfa18a3e5"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/bridge_0_read.gz",
+            "sha256": "ab698e2d74052b36519b3839238ea90155a4d797cc50127f72e7c625faf1d593"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 19,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.0999999999999999e-07,
+        "energy_j": 1.0518874786794e-09,
+        "id": "bridge_0_read",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "eccffa4e530740d761becd723de3d668d3dd429f2bde82a632d31ab55f2a0d3a",
+        "native_metric_sha256": "2962a101a072d2b9300f33422a798c3b56bb6cc9b5c8e6e777f9575f965f40d3",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "a12f0dcbd5b45ecd640e8b762b88bfb8a94cfc10b8a7f2b3680ebf323c0c119b",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "aa048a079992fef1a4b050d4f967658622e6ddda7065252cb0c0a1869d758b20",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "bridge_0_read",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 984,
+          "output_trace_sha256": "b5daccbeaa073fcb741f60ea348d5b29e8d85ccf2e288d753c93f632fff1830b",
+          "passed": true,
+          "reference_sha256": "ab698e2d74052b36519b3839238ea90155a4d797cc50127f72e7c625faf1d593",
+          "replay_sha256": "99752331d3b8266aa8cc5a3b6ff6e4225b447fda1e3a7ea4a8a19d888a7c8e1b",
+          "samples": 19,
+          "vcd_sha256": "ec5e90ae776d54f569d4e0b92689ba74ae1fbc5dc386bff6eaba33fee0f86052"
+        },
+        "stimulus_sha256": "e88044ae19d519385f6ecd1e49a1baabba138a493df63049a0a67a7e8d4f5199",
+        "vcd_sha256": "ec5e90ae776d54f569d4e0b92689ba74ae1fbc5dc386bff6eaba33fee0f86052",
+        "window_sha256": "fef3bfe3ffeb2e27002db25713181903fa40017b83d8c16721df84dadad824dd"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-02/stimulus.hex",
+            "sha256": "d6e734d0daa08ad536ffe43bef0c80a82b16781386a92b302c97ae6c6f967513"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/bridge_0_write.gz",
+            "sha256": "157c473d1f96c1065f05f445cc2dd8f37382297291a8bf83f90e5569dcf86470"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 19,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.0999999999999999e-07,
+        "energy_j": 1.0518486518412398e-09,
+        "id": "bridge_0_write",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "3243f6425af6db81ff2a84a5733428a3e8de63af00b7a673cf30765fbaa62b56",
+        "native_metric_sha256": "9a033c5f1634bd5f1c4aa5024e45b3afc1d29093f2fe0339c3dd94e5e96fbf8c",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "ffa1b3e2dea93e7b04e668c0a3bb02d7f7c2c6bdf68ec99ee4e05cee1791f109",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "f6762fd78e4e8f0e54fcc6fc2e8862be2311d763f10d6b800cb458316f51e908",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "bridge_0_write",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 984,
+          "output_trace_sha256": "185f271ef55211009bc7cedbfb0ee3857bc0b4682811a896e32b19806f49282a",
+          "passed": true,
+          "reference_sha256": "157c473d1f96c1065f05f445cc2dd8f37382297291a8bf83f90e5569dcf86470",
+          "replay_sha256": "4912ca46455705815cf08467cd13edd1951011ac555bcf161f6e6920f972b9af",
+          "samples": 19,
+          "vcd_sha256": "67186b6b711da5a808f12ddc83d60562ec6429448276213564635701a2dda1a8"
+        },
+        "stimulus_sha256": "a0cac76c3b45e4175481e9686c250ebc262957209d293e49d3cd3ff6240339cc",
+        "vcd_sha256": "67186b6b711da5a808f12ddc83d60562ec6429448276213564635701a2dda1a8",
+        "window_sha256": "fef3bfe3ffeb2e27002db25713181903fa40017b83d8c16721df84dadad824dd"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-03/stimulus.hex",
+            "sha256": "230904de14fc190f2e0333c45cf2236e596f2c8c3c6a60bebd1d4467328f327e"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/bridge_1_read.gz",
+            "sha256": "88895d78fd3a91e59e329a64bf74b001259363e8babf5b0342bdf057656485b4"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 19,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.0999999999999999e-07,
+        "energy_j": 1.0451327357441298e-09,
+        "id": "bridge_1_read",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "f16b35c2e35758355e3a5faa8c4dfc6c18445f0ddf2c5d9f67e431bb54c459dd",
+        "native_metric_sha256": "73e4819e32768239d50932e914b3e8ee7995896fc916d2db7dac6246e701be2d",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "1fb9470ded41bc01d688b12bd992645cfee90a90137ce83c1395eda8355d2328",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "7844c2bbfc86699791ccb53ea3ed2648cacc2594d96e624f6dd0792c265777b0",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "bridge_1_read",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 984,
+          "output_trace_sha256": "222c92b7578675861a2399baffe87322a4a665fdcffb74e6bea5791954d7cff1",
+          "passed": true,
+          "reference_sha256": "88895d78fd3a91e59e329a64bf74b001259363e8babf5b0342bdf057656485b4",
+          "replay_sha256": "2d8c97a2ae26884fb719f7b06d91f64500a27a31d5fcfe56f7fb1173d283b1a2",
+          "samples": 19,
+          "vcd_sha256": "251307e8580cb3955413a736e8cf02ade2f3e6ac64b49e97004bbcb9af25f385"
+        },
+        "stimulus_sha256": "593c8a5e48487b4abab7650c5f14b760327bd89a13ccbf167a1f052649c04285",
+        "vcd_sha256": "251307e8580cb3955413a736e8cf02ade2f3e6ac64b49e97004bbcb9af25f385",
+        "window_sha256": "fef3bfe3ffeb2e27002db25713181903fa40017b83d8c16721df84dadad824dd"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-04/stimulus.hex",
+            "sha256": "ccb9e105347a5319cfd963aab6dddca7481b3edbf16f70f6389819ad275bcd7d"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/bridge_1_write.gz",
+            "sha256": "bd90e0c3860e3a6ef1287b35aa72608e804326f5da293cfc9c41c6930bcfc65c"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 19,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.0999999999999999e-07,
+        "energy_j": 1.0468070022762e-09,
+        "id": "bridge_1_write",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "2a3052c3f1f6fbe8125c36a88b00a83da899c9167e6745247c3df5c30d4124e2",
+        "native_metric_sha256": "0e71b78e25df7bb81718d8bbf0d9636f15fbc8c0527d379f229b0ae541364f26",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "debd4e3406494b796e7cc6ed9dcf8363044f675ab16937ccb14a8a938f648c11",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "58425d700d2ab24fb09202cf564c06965bf3de256f61b609159943950794117b",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "bridge_1_write",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 984,
+          "output_trace_sha256": "b10203b4f2370523b13ef889601aa5c65995b87b6bcf5761ab7e0a17db144754",
+          "passed": true,
+          "reference_sha256": "bd90e0c3860e3a6ef1287b35aa72608e804326f5da293cfc9c41c6930bcfc65c",
+          "replay_sha256": "f5bf428c568c512b7ec02fadd004a8d46a85f42b9f8bcf6cb0a8871899c9bf46",
+          "samples": 19,
+          "vcd_sha256": "62c400a525a2e5f9e8f1758fca2175394a3ad66a5893b2c37d18f1d4582db9e0"
+        },
+        "stimulus_sha256": "6b476980c2ac70e0d63edb0a0e613107f4b6bb1d682edad5b4e642c896ffa3cf",
+        "vcd_sha256": "62c400a525a2e5f9e8f1758fca2175394a3ad66a5893b2c37d18f1d4582db9e0",
+        "window_sha256": "fef3bfe3ffeb2e27002db25713181903fa40017b83d8c16721df84dadad824dd"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-07/stimulus.hex",
+            "sha256": "c61cce3b688c778d6d1f9bb856b5469fdaf0d7439af753084b1bbe258370c60d"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/circular_both.gz",
+            "sha256": "b96027d43422eb0a01e457c5423d539f5f40f57450a0fb6b1c704a956c834421"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 254,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 2e-06,
+        "energy_j": 1.965164206922e-08,
+        "id": "circular_both",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "207cf5f0905d52223d281bc3e0a1f028c6ff042f677fcf86d23475ade2c080f9",
+        "native_metric_sha256": "bee601f78b75a211141d1cd4c285454cb369b96a2ad8af934d3547e2f0581d38",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "a7f0a2d38010eadf48ff115a58f286e49deb0b3d59059b7b255aa9a186007a4f",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "9474ed8d693ab8e4b14d97a8f2050a7a88b9df1eff2fc74f4cec0d1c2acfadea",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "circular_both",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 14375,
+          "output_trace_sha256": "6d3961a35ca4311c2b7afab1da8ac50292c614d2d889e6d03cbcbfce9ba7f309",
+          "passed": true,
+          "reference_sha256": "b96027d43422eb0a01e457c5423d539f5f40f57450a0fb6b1c704a956c834421",
+          "replay_sha256": "7102f0a9fea7950d0d64ebba956c0432166f1f6f8019337f2ffb1794f6b58ae9",
+          "samples": 254,
+          "vcd_sha256": "c00fe579e9984aa9e42fee452a73bb9959c25ee0ecba5299b73735af19c505ca"
+        },
+        "stimulus_sha256": "c5deecc9c8139bfcfbaafd8d30409227cd561980644494234522fdc92a8b30e7",
+        "vcd_sha256": "c00fe579e9984aa9e42fee452a73bb9959c25ee0ecba5299b73735af19c505ca",
+        "window_sha256": "3fa56a64909150ffbf3119c1ed177c375a5f24674e00c09ac1df9f566f3c3d54"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-06/stimulus.hex",
+            "sha256": "7d79caa13e5348bad5cb335e6f59a08f0d710675c50f32312899f11540ad513e"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/descriptor_chain_two.gz",
+            "sha256": "f86ff0903bd471b9220463cb8ab7e9a2d40dac7987f0eef2129f960072f4cea8"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 400,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 3.4e-06,
+        "energy_j": 3.34130035713312e-08,
+        "id": "descriptor_chain_two",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "86f3c5d1f26d8e9bdd302aeec82348c2d9fa2f5f3a511aff6ef3748fdefa923e",
+        "native_metric_sha256": "9e732e806069389c0b340e9437cc5c67d7e686c0fcf39a60d240eaa966b30ea1",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "48c07a73a446e375cadacc1a954d4f065fd92f2ef0a854261c9262ce10e7ba08",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "33064ca4210e5cdce59ff88f7ea0f520cc1f6fd5d735ddc6709a8588d2894efc",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "descriptor_chain_two",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 21449,
+          "output_trace_sha256": "bd72c17da191e9f36dd027b873b0716563d69b698fd98ea37e5d907e5a6198a1",
+          "passed": true,
+          "reference_sha256": "f86ff0903bd471b9220463cb8ab7e9a2d40dac7987f0eef2129f960072f4cea8",
+          "replay_sha256": "497a5fb58bc98823ab4edd43de20b2561baa44a51b9d42b266495e6af362404f",
+          "samples": 400,
+          "vcd_sha256": "3ac3c37fa54286bc6995729eb8083030d1b2eb3b32b62b9a794f343c37ebfd0e"
+        },
+        "stimulus_sha256": "76a461b27d696b42819a7d2de249c967d5e3913ac9c665c33b821b19eae9cd4e",
+        "vcd_sha256": "3ac3c37fa54286bc6995729eb8083030d1b2eb3b32b62b9a794f343c37ebfd0e",
+        "window_sha256": "bc861c9b9a0c876cc0b59fd8478cfce3f794a64fbebea6630571878601ee9f04"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-09/stimulus.hex",
+            "sha256": "a9dcf48cf41ebb8fe7f3fe28324f797096d7def72c5839ae5e8ccdf1c93e378e"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/handshake_chunk7_held1.gz",
+            "sha256": "334041a739862b258ca2799b5a92d8f4b8f3bce8443e3979e3b4486035c08757"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 128,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 4.3e-07,
+        "energy_j": 4.21040143817682e-09,
+        "id": "handshake_chunk7_held1",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "9b473d4c58fedd1cfb1c3ecf34d480727f3c15cf0d9cfa5e4f817e66fedc7969",
+        "native_metric_sha256": "481763c22825b74203c27d22b094834d9c328fb3e5e028b6c7358391d39bb967",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "0131e5b26cf433dca6e69f78392c865d64f639401b0e783cb5f22ed92c57ae9c",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "4b5c5a15451bcc7b5dc2def90d83047bf75a9163cdc9e796dc1b0d980b4b66d1",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "handshake_chunk7_held1",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 7577,
+          "output_trace_sha256": "a9c2f8a941bd3baf5dedcc7cb9945f87d23c0bc5a60bf936ccc1cf0165cca44b",
+          "passed": true,
+          "reference_sha256": "334041a739862b258ca2799b5a92d8f4b8f3bce8443e3979e3b4486035c08757",
+          "replay_sha256": "60b62480cef85c84e3e279def7479425353270c88961f2e93a7897182dc8446d",
+          "samples": 128,
+          "vcd_sha256": "c7fa78af3cb8907f084925a9bf17eadfb5e7c1ee0d2f0e641df06e4d40cccff1"
+        },
+        "stimulus_sha256": "ee87f4b49382daa3d6367068e0c52b0010515ee7069f302961c80f9f15c8695f",
+        "vcd_sha256": "c7fa78af3cb8907f084925a9bf17eadfb5e7c1ee0d2f0e641df06e4d40cccff1",
+        "window_sha256": "184f6cb17407e113a05deb1097908113eeb50295b63f31d398ff6ad5331068f0"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-00/stimulus.hex",
+            "sha256": "62e90fe946cfc3b7f3f677e627a18b5dc851257b20a352e66d475b2710c7b0a4"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/register_channel_00.gz",
+            "sha256": "a943275e896fb823ab841fe186dc3bfe933027b3ede6d963771799e179aaa055"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 122,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.1399999999999999e-06,
+        "energy_j": 1.12089326977734e-08,
+        "id": "register_channel_00",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "79e834a4413ae066fbea6c978cf11d8eebf2267c84fdf539bf43250976f2d1e6",
+        "native_metric_sha256": "5fc69d28798d7504b322a6abe706c2ee1c9d4f1ab901a8fe676b6fdd64147c59",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "09dd7e7ba57e6dce37c33efd7e85ebcbb42c488491308e9eb763e99e59ab1f78",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "52b0f904481ff09e8b40315c810a4920522febef775578e4eae3d88a008279bb",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "register_channel_00",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 5707,
+          "output_trace_sha256": "26c2402c3b57703ac5bd345b0a88a19959beb21068a10f21ea6dca50f3b3affe",
+          "passed": true,
+          "reference_sha256": "a943275e896fb823ab841fe186dc3bfe933027b3ede6d963771799e179aaa055",
+          "replay_sha256": "cada27a4b170442b73c309fc06afbecca6c5adc1fe4aa64260e13afb10772d46",
+          "samples": 122,
+          "vcd_sha256": "ec35a37b198c5368f40836b843df1c370b6693db1a6713191d1210c86eae6c6f"
+        },
+        "stimulus_sha256": "c35518839bce52a75b3c729b57b47ca11348d2fbbbf186831969d3b7f58371a3",
+        "vcd_sha256": "ec35a37b198c5368f40836b843df1c370b6693db1a6713191d1210c86eae6c6f",
+        "window_sha256": "e59b5607b957da684c9193fbe9899b2c682757cbd56d49ed28330b01e74bcb72"
+      },
+      {
+        "actual_complete_input_proof": {
+          "actual_stimulus": {
+            "path": "/work/candidates/timing-1000ps-pibuffer/evaluation/functional/P-case-05/stimulus.hex",
+            "sha256": "6a09a0cd591a8825ede007d14c7169a67842117a94fed8d9fd56b59595edded5"
+          },
+          "checker_sha256": "e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755",
+          "compiled_testbench_sha256": "36b4136c9cfc6fa0303c807924eaa75c5399cf88c560046371b673c608fbcecd",
+          "cycle_runtime": {
+            "path": "/opt/chip/netlist/cycle_replay.py",
+            "sha256": "73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41"
+          },
+          "decoder": {
+            "path": "/opt/chip/integrity_trace_io.py",
+            "sha256": "b38954a87c627dc22711f7b2369efc2b257454bd4ffde04e887f75fcc0c40629"
+          },
+          "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+          "format": "chip-direct-netlist-cycle-input-binding-v1",
+          "interface": {
+            "path": "/opt/chip/netlist/cycle-interface.json",
+            "sha256": "571e57c1b48fbcd4dabf9eb7b0630773db1bd703e43660873fa3e72da08fc3e9"
+          },
+          "original_reference": {
+            "path": "/opt/grader/traces/size_255_chunk_31.gz",
+            "sha256": "10ab74deb4330f4767971393c9cfd5641651a1bed95195fe190f316dd0e9c944"
+          },
+          "public_input_initialization": "static_zero_declarations_before_initial_processes",
+          "qualified": true,
+          "rows": 1127,
+          "scope": "Exact complete decoded input words and actual compiled packing/protocol; no output comparison or numeric P algorithm."
+        },
+        "ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+        "duration_s": 1.067e-05,
+        "energy_j": 1.0550580311566867e-07,
+        "id": "size_255_chunk_31",
+        "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+        "measurement_id": "970f51e68b9fec0ef73e07333ec0b6804349ac355ead50b3b831666f64dc9712",
+        "native_metric_sha256": "bb146db4d070bbe5ea1e41ac8414f932c0a35235db77b6db10f916da599b9826",
+        "oracle_output_validation": {
+          "canonical_stimulus_policy_sha256": "d792dc3018270e28411cba4c36136eb724258c55c58e9d0e9371b41c716639b1",
+          "canonical_stimulus_sha256": "850677a56642de207579780e6586d21991aaf3de064a4fbf74fa6371e35d2bcb",
+          "comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
+          "cycle_exact": true,
+          "driver_request_sha256": "761b4b845bfdfdb721531e8a4a06814d0eb66e0bd9e738d5a3002a3a31cc23d4",
+          "format": "chip-ppa-power-oracle-validation-v1",
+          "full_case_completed": true,
+          "functional_case_id": "size_255_chunk_31",
+          "kind": "oracle_reference_defined",
+          "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+          "oracle_defined_bits": 118982,
+          "output_trace_sha256": "d461cadca1251b912da60e1dd685564bf4611fc807fe99ade902a0d630819de7",
+          "passed": true,
+          "reference_sha256": "10ab74deb4330f4767971393c9cfd5641651a1bed95195fe190f316dd0e9c944",
+          "replay_sha256": "6b5d0b89a26d1135013a6de643bd6c08e6f6fea151704ac2d399a94bc7ac76a7",
+          "samples": 1127,
+          "vcd_sha256": "f646a9330656e13ff0873ba92c11094b23c58de73c9e200c02628b6637ad8b73"
+        },
+        "stimulus_sha256": "be1e32c0cc923de5dc12701c8646200ed8a561adec8f3a059aa53efb7d9476a9",
+        "vcd_sha256": "f646a9330656e13ff0873ba92c11094b23c58de73c9e200c02628b6637ad8b73",
+        "window_sha256": "fa4a166cc2df0ad1f999ff966c80fcda24e5deeeccc446fbf854f408fb012368"
+      }
+    ],
+    "default_activity_used": false,
+    "design_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+    "format": "chip-ppa-power-evidence-v1",
+    "functional_compile_receipt_sha256": "2e9464138e39aa0c3f9653665f173a73a35ae6cb3f14784a375de129a35618bc",
+    "functional_model_sha256": "e06674cb1664d54400c00cbf4172b4a60ef7452e57c5bf62325ff214a389fbde",
+    "functional_sim_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+    "hardware_graph_format": "json",
+    "hardware_graph_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+    "hardware_sim_binding_sha256": "5d527f465afb4be41cca3bfc5360318443a8bd6000e180914ce0a4c76f462ab3",
+    "mapped_json_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+    "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b"
+  },
+  "power_measurement_ids": [
+    "3a759f9ecfd31d2a3ea28c72c5682f2e0e50a80e32bdaa7dd8f85db6049fc891",
+    "eccffa4e530740d761becd723de3d668d3dd429f2bde82a632d31ab55f2a0d3a",
+    "3243f6425af6db81ff2a84a5733428a3e8de63af00b7a673cf30765fbaa62b56",
+    "f16b35c2e35758355e3a5faa8c4dfc6c18445f0ddf2c5d9f67e431bb54c459dd",
+    "2a3052c3f1f6fbe8125c36a88b00a83da899c9167e6745247c3df5c30d4124e2",
+    "207cf5f0905d52223d281bc3e0a1f028c6ff042f677fcf86d23475ade2c080f9",
+    "86f3c5d1f26d8e9bdd302aeec82348c2d9fa2f5f3a511aff6ef3748fdefa923e",
+    "9b473d4c58fedd1cfb1c3ecf34d480727f3c15cf0d9cfa5e4f817e66fedc7969",
+    "79e834a4413ae066fbea6c978cf11d8eebf2267c84fdf539bf43250976f2d1e6",
+    "970f51e68b9fec0ef73e07333ec0b6804349ac355ead50b3b831666f64dc9712"
+  ],
+  "power_quality": "actual_mapped_gate_vcd",
+  "power_status": "measured",
+  "power_unit": "W",
+  "reference_context_migration": {
+    "actual_equal_graph": {
+      "actual_simulation_and_PPA_netlists_byte_identical": true,
+      "decorated_through_test_sh_shim": true,
+      "functional_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+      "hardware_graph_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
+      "initial_state_sha256": "b6fb2fb2b5afdeb22dc0582dfda501c88150dae0c7d66b42e3cc2e69f2242746",
+      "original_physical_graph_preserved": true,
+      "passed": true,
+      "physical_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
+      "plain_and_decorated_actual_native_intakes_accepted": true
+    },
+    "exact_AD_hash_changes": {
+      "/config/direct_netlist_runtime/common/sha256": [
+        "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
+        "3ab4271a8dbfdafa0b9ae2c93934e818f06d5fc5ec652b695929ba5f5429debd"
+      ],
+      "/config/pinned_files/15/sha256": [
+        "5b9c4a92200c0f33d4a399188ec280683b1e60b01cfbf5b61bcf10631b4b7a5e",
+        "e600f20f859ccef3b1e1fc5e3dac1f0d881ab3d56feb3359389a83fd62a643c1"
+      ],
+      "/config/pinned_files/2/sha256": [
+        "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
+        "3ab4271a8dbfdafa0b9ae2c93934e818f06d5fc5ec652b695929ba5f5429debd"
+      ],
+      "/config/timing_core/sha256": [
+        "5b9c4a92200c0f33d4a399188ec280683b1e60b01cfbf5b61bcf10631b4b7a5e",
+        "e600f20f859ccef3b1e1fc5e3dac1f0d881ab3d56feb3359389a83fd62a643c1"
+      ]
+    },
+    "format": "chip-reference-context-only-migration-v1",
+    "new_measurement": false,
+    "numeric_values_VCD_energy_duration_and_physical_measurement_IDs_unchanged": true,
+    "original_ad_measurement_id": "4f27c7dcdd79bd01d656ea5527ad6b9fe565a30b769ea5f61832cdd7a46c4008",
+    "original_ad_metric_sha256": "12a6829814c26202e6922b0e56b214216b705df010dbeca5465bac9aee3c81da",
+    "original_measurement_id": "0673b95a58cf23c74f8bf1e2709ece8c7a3d95de492603856c57acf989fe2fe0",
+    "raw_provenance": {
+      "source-ad-config.json": {
+        "immutable_source_copy": "/author/installed-original/opt/chip/netlist/config.json",
+        "sha256": "90fdf1b38e0180c47cc99e8d8763da5ae87481ffcf3b1db6a322d5d4a90886ae"
+      },
+      "source-power-plan.json": {
+        "immutable_source_copy": "/author/installed-original/opt/chip/ppa_private/direct-power-plan.json",
+        "sha256": "34a155d189c373a5ac3bcf36868df65f3a663d964981135f0ee346f2f1ed2524"
+      },
+      "source-reference-metrics.json": {
+        "immutable_source_copy": "/author/installed-original/opt/chip/ppa_private/reference-netlist-metrics.json",
+        "sha256": "79b4a8677dd41ea6529b2fd3ff360be3eaac3d5953b186a5edbb994a6558dfa7"
+      }
+    },
+    "reference_only": true,
+    "source_AD_context": "b1f2a4f074dda094d169f11d5928b9d0016e74b78215691e587df45d88935e60",
+    "source_AD_context_rebuilt": "legacy schema without context_document: source AD context rebuilt by the unchanged engine from the original configuration; its canonical hash equals the recorded ad_context_id",
+    "source_P_context": "e8017ea3e8b9e60c30589b2296c7a0c2e6aec8937c79e5d964adc1c43de81694",
+    "target_AD_context": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+    "target_P_context": "69ae1f4e6c25d02bf77aaabd3c9270317c82b358a1c7be094237e0fe33c45ce5"
+  },
+  "reference_only": true,
+  "source_actual_composition_manifest_sha256": "2965177bd7b59cb507090b7057991b081daf5d0c9f3c79aeaaedff1dac6bf0ad",
+  "source_actual_metric_sha256": "db857b1c8a7996055dd8238a3648e64bb51d18ea8ff37ad1e75b856b4add6d2b",
+  "stage": "post_synthesis",
+  "status": "measured",
+  "workload_sha256": "3b65e5960a30ec71670fa45a56bb8ebb9460f017df2327d177fad4f0c5fee9aa"
+}

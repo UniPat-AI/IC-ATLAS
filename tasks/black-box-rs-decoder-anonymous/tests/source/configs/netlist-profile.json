@@ -1,0 +1,257 @@
+{
+  "compile": {
+    "functional_profile": {
+      "path": "/fixed-model/simulation.json",
+      "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+    },
+    "memory_bytes": 8589934592,
+    "runtime_dependencies": [
+      {
+        "path": "/usr/bin/iverilog",
+        "sha256": "a6071e4b4a68feafca0c8ee0e6aa275eee9a43a108c62801cfd1eca6eab6d8a3"
+      },
+      {
+        "path": "/usr/bin/vvp",
+        "sha256": "a10bd7d4a0850308ac8c2c98115b6a3084f9be978307610f2a521190c28f4023"
+      },
+      {
+        "path": "/usr/bin/yosys",
+        "sha256": "88c0a12bb814a1a8716b1ae10b482e35d3005ed558e1f5f626b3dc983ea3abd0"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/blif-s.conf",
+        "sha256": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/blif.conf",
+        "sha256": "3ce285013d51a0f632be229a513c17d4f8a314319c0e7d7fbbe53a2339580e1c"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/blif.tgt",
+        "sha256": "d0cbf2e24666d55aff2ee988ad3347db38c3270d362b45ca8e9217948e73adfe"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/cadpli.vpl",
+        "sha256": "865029a77188db6f3518fb34791f6edcbfc6ea62c508fb0bac95f1847220680e"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/include/constants.vams",
+        "sha256": "48cb40767dd73f50a3288c0b8b5fc779a6462b4e27f565dd9aae31a53f4a6f09"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/include/disciplines.vams",
+        "sha256": "6540e1f3f01b64eee3a26239c1bab6fe80db5b1fca30e336fe40189b52add231"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/ivl",
+        "sha256": "85568f74fc0cf8dd3811628203621a0cfddb59d2f6f51c1371465ecdc1282b16"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/ivlpp",
+        "sha256": "c6f1072b825e30dd79267e7056f57447f2aea8655f6e24e1e3eb243e988aa4f1"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/null-s.conf",
+        "sha256": "8a4b79342b5d58fcd576238e928403c986bf623e5e9c63fc7e199f5c5bf57fae"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/null.conf",
+        "sha256": "313ef43d707cf69cabac9b02c1cee5223b7179007aa627c0963a567691751cd0"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/null.tgt",
+        "sha256": "e2d656691ccd392c46e92cc856a16da611fc3907541b0e89a7d8dd7717f262d5"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/pcb-s.conf",
+        "sha256": "2f184346cab431bfa26ef1bf0a906a8d78469aae495f93974896ec952dee3657"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/pcb.conf",
+        "sha256": "5a84492e9e830658590cc28d5c39d8b137124ac2f6e5c111a838d91b99aa3cb9"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/pcb.tgt",
+        "sha256": "97f1983b021e61e7404c4cca31b4a74f65d217a450a0404950620ec26db3c197"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/sizer-s.conf",
+        "sha256": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/sizer.conf",
+        "sha256": "03a8f24468995e87b23840915b613abd339843a6ec6d0931b57ea56720ff415d"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/sizer.tgt",
+        "sha256": "535a22b1527d979fa8af7e2d814ebccfd89ab1908ac7edde964993a568b4aa5b"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/stub-s.conf",
+        "sha256": "ca77cff51d74ad77e33efd589c82fb410823ad88a5933a5e4aca86251250b302"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/stub.conf",
+        "sha256": "03c9241decbe4502f087790fe7eaf6568fb7992788fbf56be0f69737a98c67fb"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/stub.tgt",
+        "sha256": "9813d335364d8bac054782a2c4b69f898715325bd9153cb1dfb4d4c305c325c3"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/system.vpi",
+        "sha256": "6868f58ea8946117f02081ba8d5de3ad2faa4282268f1338c6a00cbe9743aa60"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi",
+        "sha256": "262ae7cb39f33e902a20f38c8b09485e59de2bfa95df2318b8a50e6b304bb80c"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/v2009.vpi",
+        "sha256": "70b346009b85cd201efb4c39e4160af31dd382ada1d3377ad4f4e751c5164dbf"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi",
+        "sha256": "6778d7fce72f28a66f58574de8c5349e4a6db9870957abcca4ae47624b3039e6"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdl-s.conf",
+        "sha256": "d9b3d7de12e25e14c86738110f4e2baf3711f60a161e34ad329104f13ccabc5d"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdl.conf",
+        "sha256": "7f8563bd0a386bedf111f5f23ce827b8efd6749cb3b104cf236358324ccd840a"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdl.tgt",
+        "sha256": "fb410b5516953774dd7235fbb8e619706c997a078735582b4e328902dacc6dfb"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi",
+        "sha256": "0704b9c10be2a9a07990fd1d319d0758329157061c2fad1bc6fe2ff093fcd659"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi",
+        "sha256": "51e22882b916f835c9666e0f0e736e09b9888671d159d6bbddfae49d7815a34f"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vhdlpp",
+        "sha256": "53241cae469ab7b6007d0ca337be73458b7f974e008cab0e70950912fc460b52"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vlog95-s.conf",
+        "sha256": "f4f09237dc90f1e4e58658b2bb14bb446e93619c911b8ead10cc0240f64cad51"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vlog95.conf",
+        "sha256": "47d4a923819bdf601c5fa62065b6787f81d2ea64cb0e6b33c33c4e9001d356c0"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vlog95.tgt",
+        "sha256": "d38913f8714e95d816715d3558386c40ec1e325e681c759ed96a17099bfecabd"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vpi_debug.vpi",
+        "sha256": "c867c851e5d38c737ba584b5fad1aad018efc453e38c575571f6ae47cd080049"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vvp-s.conf",
+        "sha256": "34cc3cf237ec8a86b3b740dd656a6953bbe3ff681da0dd0c7dde004c2d98dd84"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vvp.conf",
+        "sha256": "6013ffb100e35d3a4656d3a24836be36bb782957c174e527c1c570ffe7aa5b41"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ivl/vvp.tgt",
+        "sha256": "b8bc79e5fcaaa1b80c61b18823b16e766e636675ea6b8dc0f59e5d3bf7eabc93"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+        "sha256": "c20a2dc8917c755f02b94049356320fe1f62ac7d9f8994731f807d9df39302da"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4",
+        "sha256": "cc08c9f50a8009ffd6391e0116a100369b11ca9238fa52392c019e6645b122a1"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+        "sha256": "3a15d66867d83762c7f2f1e37359cb8f6c5743edb369c65285cb0b1c4f7498bf"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libffi.so.8.1.4",
+        "sha256": "00f593fe192f2851b8ce23b25cec2488d769beb5a8f63e8c9e563071e1075153"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+        "sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libm.so.6",
+        "sha256": "fce00b6f25f459cf4ae0b7fae4257909a1a8a86f9149e7c029a5d617baf1ccd0"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libreadline.so.8.2",
+        "sha256": "0a079f958147699f7bb5bf228406a5d878dc2387fe9cdc5cce6f3e35e20380fc"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33",
+        "sha256": "1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libtcl8.6.so",
+        "sha256": "2d072235d4a518cb02fd8c6a2dd052119545a9a4406cb69e8cdeef156571dec2"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libtinfo.so.6.4",
+        "sha256": "e6089d7bb95eee5b545f3770dd69095b0bca47d26701cad145af429561d16306"
+      },
+      {
+        "path": "/usr/lib/x86_64-linux-gnu/libz.so.1.3",
+        "sha256": "86200da370f20476a2507e9097a789b5ef97269b4ca8d5e164ad82dab9d99892"
+      },
+      {
+        "path": "/usr/share/doc/iverilog/copyright",
+        "sha256": "08a7c438f641b5dca0e234b1a18063796ee3ef8e5d902d72dc9ec799b8c17525"
+      },
+      {
+        "path": "/fixed-model/simulation.json",
+        "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+      }
+    ],
+    "wall_sec": 300
+  },
+  "functional_binding_sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
+  "intake_config": {
+    "path": "/map-config/direct-config.json",
+    "sha256": "58f310dffdf3f5c1f11c58e01f4c40452b26fa9daf3777a3d5db5efc838722c1"
+  },
+  "intake_engine": {
+    "path": "/direct-engine/netlist_intake.py",
+    "sha256": "7669f12d5ddc51233d7116591031d1569778c29675ff38045af5dd6e9cd08675"
+  },
+  "mandatory_model_contract": {
+    "path": "/fixed-model/model-contract.json",
+    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+  },
+  "package": {
+    "limits": {
+      "max_bytes": null,
+      "max_depth": 16,
+      "max_dirs": 256,
+      "max_entries_per_directory": 2048,
+      "max_files": 1024,
+      "max_path": 512
+    },
+    "wall_sec": 120
+  },
+  "replay": {
+    "case_memory_bytes": 1073741824,
+    "case_wall_sec": 300,
+    "max_parallel": 8,
+    "memory_mb": 16384,
+    "wall_sec": 1500
+  },
+  "snapshot_helper_sha256": "2ab035ff6380abe42dffe3bbc0b6ab63fa6309c1a2b7a9c4b16a7c296be8157b",
+  "status": "qualified_direct_netlist_runtime"
+}

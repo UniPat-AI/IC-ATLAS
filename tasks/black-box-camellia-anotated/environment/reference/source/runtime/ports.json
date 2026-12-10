@@ -1,0 +1,62 @@
+{
+  "format": "chip-pin-interface-v1",
+  "input_bits": 390,
+  "output_bits": 129,
+  "ports": [
+    {
+      "direction": "input",
+      "name": "clk",
+      "row_offset": 0,
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "rst",
+      "row_offset": 1,
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "input1",
+      "row_offset": 2,
+      "width": 128
+    },
+    {
+      "direction": "input",
+      "name": "input2",
+      "row_offset": 130,
+      "width": 1
+    },
+    {
+      "direction": "input",
+      "name": "input3",
+      "row_offset": 131,
+      "width": 256
+    },
+    {
+      "direction": "input",
+      "name": "input0",
+      "row_offset": 387,
+      "width": 2
+    },
+    {
+      "direction": "input",
+      "name": "input4",
+      "row_offset": 389,
+      "width": 1
+    },
+    {
+      "direction": "output",
+      "name": "output1",
+      "row_offset": 0,
+      "width": 128
+    },
+    {
+      "direction": "output",
+      "name": "output0",
+      "row_offset": 128,
+      "width": 1
+    }
+  ],
+  "top": "dut"
+}

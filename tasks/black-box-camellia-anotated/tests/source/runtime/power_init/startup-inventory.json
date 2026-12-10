@@ -1,0 +1,64 @@
+{
+  "format": "chip-power-startup-driver-inventory-v1",
+  "rule": "chip-power-only-static-external-startup-v1",
+  "source_driver_sha256": "6901425b3c2b202fac4c11d6dd02775d4ade380c4d3f4ecac3903ef7263ec37c",
+  "interface_sha256": "24f2c2c390464e70edf80a219667f21de3dedd77796cc28f4818e5b86bb17ad8",
+  "approved_policy_sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8",
+  "primary_clocks": [
+    "clk"
+  ],
+  "source_initial_clock_levels": {
+    "clk": "0"
+  },
+  "drivers": [
+    {
+      "name": "clk",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "clk=0;",
+      "role": "primary_clock"
+    },
+    {
+      "name": "rst",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "rst=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input1",
+      "width": 128,
+      "initial_bits": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "original_initial_assignment": "input1=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input2",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "input2=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input3",
+      "width": 256,
+      "initial_bits": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "original_initial_assignment": "input3=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input0",
+      "width": 2,
+      "initial_bits": "00",
+      "original_initial_assignment": "input0=0;",
+      "role": "external_input"
+    },
+    {
+      "name": "input4",
+      "width": 1,
+      "initial_bits": "0",
+      "original_initial_assignment": "input4=0;",
+      "role": "external_input"
+    }
+  ]
+}

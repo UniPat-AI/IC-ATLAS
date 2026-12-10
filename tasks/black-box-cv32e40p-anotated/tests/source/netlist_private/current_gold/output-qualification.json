@@ -1,0 +1,36 @@
+{
+  "format": "chip-private-output-qualification-v2",
+  "interface_sha256": "f4cdcc383c0bf1f8ae6c0a8c9985275b2c7b874dae7b788c3bbb2a1a559228f9",
+  "groups": [
+    {
+      "qualifier": "output1",
+      "data": [
+        "output4"
+      ]
+    },
+    {
+      "qualifier": "output12",
+      "data": [
+        "output2",
+        "output11",
+        "output5"
+      ]
+    },
+    {
+      "all_qualifiers": [
+        "output12",
+        "output2"
+      ],
+      "data": [
+        "output10"
+      ]
+    },
+    {
+      "qualifier": "output3",
+      "data": [
+        "output7"
+      ]
+    }
+  ],
+  "rule": "A scalar qualifier masks only on exact 0. A conjunction masks iff either scalar is exact 0; otherwise preserve available raw reference bits, including unknown qualifier combinations. Qualifiers and other controls retain their own scoring rules."
+}

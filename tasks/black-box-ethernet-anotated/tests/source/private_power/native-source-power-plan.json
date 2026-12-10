@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "6285285abac50fa351477ecfc01b8a7d887e717d55583de5a6d72b7b11265f95",
+      "functional_case_id": "frontdoor_udp_full_capacity_warmup_v1",
+      "id": "frontdoor_full_capacity_active",
+      "oracle_gold_sha256": "5494f365b17978ceb8a08af1762ef068fa92d825676cd8b102a044c627fa5049",
+      "stimulus_sha256": "e215cd63e37dc81cf70d41405bc16cb4d32e8f41ac25e16ebc10943258b3bd51",
+      "window": {
+        "end_tick": 146890000,
+        "start_tick": 108190000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "id": "native_cache_collide_01",
+      "functional_case_id": "cache_collide_01",
+      "stimulus_sha256": "f5884ad314b0b276fcf877332271a4838576d143434c267fbc53019744ad2f9c",
+      "oracle_gold_sha256": "48120db0cc266ddc5754e8842d4070c74f015a88b0e2c12791348f3f13496434",
+      "canonical_stimulus_sha256": "c5addcb7fbd9c7d8a1cd1b39be16fdc1a8efc8ce387a660846a744242a900f02",
+      "window": {
+        "start_tick": 430000,
+        "end_tick": 3230000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "id": "native_udp_long_tx_02",
+      "functional_case_id": "udp_long_tx_02",
+      "stimulus_sha256": "e8b57274f4020a9085aab4eeb4aafeaac9e14e5f209bc99667cc16e8f18a8b1b",
+      "oracle_gold_sha256": "27920d2b177d044e9505c7505bb92b27fb521614e706c2fabc25ea39a2a5dfe6",
+      "canonical_stimulus_sha256": "a61e5b7313ffdfe49fab2ff17ffbb5bb689f8e59b208f1f959d05cb2e6df5408",
+      "window": {
+        "start_tick": 6110000,
+        "end_tick": 15110000,
+        "time_unit_s": 1e-12
+      }
+    },
+    {
+      "id": "native_udp_long_rx_01",
+      "functional_case_id": "udp_long_rx_01",
+      "stimulus_sha256": "70ba8f5cd6586c117a207ed0ccc5a2c682f173376a2fb556a1d5fb29a384edac",
+      "oracle_gold_sha256": "d2711120cebf494feea020ca6353459d4e79f28a2edf1b904b9313e62983f06a",
+      "canonical_stimulus_sha256": "4bfd28a8921dc4ee84fdad5e4dd7fb8cc2d661e20a2eb648ba3c5b409c39b290",
+      "window": {
+        "start_tick": 1030000,
+        "end_tick": 13030000,
+        "time_unit_s": 1e-12
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "ac8a166c64eff47d912094fb7a63472dd7a2d7be8a4aa51293f74a4780f92b64",
+  "expected_case_ids": [
+    "frontdoor_full_capacity_active",
+    "native_cache_collide_01",
+    "native_udp_long_tx_02",
+    "native_udp_long_rx_01"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "6d5792e8ee0bb551feebec42b50ebc0bee6c81bf17654190630c7ae8e5842685",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "e6c7efbf6c006afe0a6a71e2363f3173e21f117e06b84ef43fb0bfa7d05c83e3"
+}

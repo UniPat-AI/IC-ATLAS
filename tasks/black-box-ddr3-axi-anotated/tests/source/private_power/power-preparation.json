@@ -1,0 +1,156 @@
+{
+  "cases": [
+    {
+      "defined_bits": 2060813,
+      "expected": {
+        "path": "/opt/chip/ppa_private/prepared-power/warm_all_arrays_then_mixed_traffic/gold.txt.gz",
+        "sha256": "118819a89bf47af05ddebb250ab84516a8531d481f7c64339ccb43b6af895dbd"
+      },
+      "external_storage_override": false,
+      "format": "chip-real-pin-power-preparation-v1",
+      "functional_case_id": "warm_all_arrays_then_mixed_traffic",
+      "initial_state_override": false,
+      "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "oracle_gold_sha256": "9805725d0322bdc2304b97ad6b1fdc561357572c6f6bde1177490f99981b3eae",
+      "parent_host_input_suffix_exact": true,
+      "parent_known_values_retained": true,
+      "parent_raw_stimulus_sha256": "2d659d13ba1f8815d25bae166a16ae2d0709dffa9590b7bee4ae303733e1838a",
+      "parent_window_ns": [
+        607430,
+        619830
+      ],
+      "prefix_samples": 0,
+      "prefix_stimulus_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "qualification_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
+      "raw_stimulus_sha256": "2d659d13ba1f8815d25bae166a16ae2d0709dffa9590b7bee4ae303733e1838a",
+      "rule": "public-pin-reset-writes-v1",
+      "samples": 63983,
+      "source_defined_subset_checked": true,
+      "source_qualification_sha256": "edc7263c401f2d4059d64b93a886d24915cbc46da56c688ad3cb5b1a8d859283",
+      "stimulus": {
+        "path": "/opt/chip/ppa_private/prepared-power/warm_all_arrays_then_mixed_traffic/stimulus.txt.gz",
+        "sha256": "d3e1d560534014b1926a67c7553ae6fc644d8bef60d888cb9ee05928570dd8fe"
+      },
+      "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
+      "window_ns": [
+        607430,
+        619830
+      ]
+    },
+    {
+      "defined_bits": 3908889,
+      "expected": {
+        "path": "/opt/chip/ppa_private/prepared-power/write_length_256/gold.txt.gz",
+        "sha256": "5009af2880940fd9abd5a5432b4366f19ccc66ea2130200548b733dc1a0c7a1f"
+      },
+      "external_storage_override": false,
+      "format": "chip-real-pin-power-preparation-v1",
+      "functional_case_id": "write_length_256",
+      "initial_state_override": false,
+      "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "oracle_gold_sha256": "19c5df2a7a9cecb589df701608e4bfffff12d81ed2f84dd9144465f41d27bfb7",
+      "parent_host_input_suffix_exact": true,
+      "parent_known_values_retained": true,
+      "parent_raw_stimulus_sha256": "cab1ae9c9c99637844b5eaaf00d0202844e2b870fa1cda47939a5c3db5b943eb",
+      "parent_window_ns": [
+        601080,
+        604000
+      ],
+      "prefix_samples": 60743,
+      "prefix_stimulus_sha256": "75d7f5ce9a20967cc54e94e0571d24a15fd34001c2b9d4d75c333b1e886f8877",
+      "qualification_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
+      "raw_stimulus_sha256": "6e1391cbaf8008ac8a57ab47f13cc51ea93f941d3b6d52d08b0976e40a633402",
+      "rule": "public-pin-reset-writes-v1",
+      "samples": 121477,
+      "source_defined_subset_checked": true,
+      "source_qualification_sha256": "66a44c1d451390878a2a015994a990772a29f1cf069b3933ad00a0579463219a",
+      "stimulus": {
+        "path": "/opt/chip/ppa_private/prepared-power/write_length_256/stimulus.txt.gz",
+        "sha256": "08e4cacf0aad19f0fd70e2bf86195712cc3c4dba96b864a512163e63be6950e4"
+      },
+      "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
+      "window_ns": [
+        1208510,
+        1211430
+      ]
+    },
+    {
+      "defined_bits": 3890227,
+      "expected": {
+        "path": "/opt/chip/ppa_private/prepared-power/read_length_256/gold.txt.gz",
+        "sha256": "647b08459843cd7b4b6c18101a35aed375860f1ac20f6852574fff74b81f61ab"
+      },
+      "external_storage_override": false,
+      "format": "chip-real-pin-power-preparation-v1",
+      "functional_case_id": "read_length_256",
+      "initial_state_override": false,
+      "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "oracle_gold_sha256": "193483f4807e063862e052e2c60cdb3affdf9d00f473cb76a4a788cd57d342df",
+      "parent_host_input_suffix_exact": true,
+      "parent_known_values_retained": true,
+      "parent_raw_stimulus_sha256": "15d8a5930e768a1d0ec71d295d4f91e83844c6400086fcad2105b5e8528dcdb9",
+      "parent_window_ns": [
+        601080,
+        603830
+      ],
+      "prefix_samples": 60743,
+      "prefix_stimulus_sha256": "75d7f5ce9a20967cc54e94e0571d24a15fd34001c2b9d4d75c333b1e886f8877",
+      "qualification_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
+      "raw_stimulus_sha256": "d369b0a826e2e70a472cfd71270e404f1d92bc9030249f85a4ac4b9d919c78c3",
+      "rule": "public-pin-reset-writes-v1",
+      "samples": 121182,
+      "source_defined_subset_checked": true,
+      "source_qualification_sha256": "4b287d8f26fa291036dae9417979aa66a7a717c1680f517a157e50ebe8763f54",
+      "stimulus": {
+        "path": "/opt/chip/ppa_private/prepared-power/read_length_256/stimulus.txt.gz",
+        "sha256": "6b278ac04b27b0c15aa7164cb13243195c3bb678d9dc1d11e7a977ca8ad279ec"
+      },
+      "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
+      "window_ns": [
+        1208510,
+        1211260
+      ]
+    },
+    {
+      "defined_bits": 3986819,
+      "expected": {
+        "path": "/opt/chip/ppa_private/prepared-power/sequence_queue_wrap/gold.txt.gz",
+        "sha256": "24b83ebb350c9b9e82e3324d043b2595dcb60c2b4b84ddf331b13e62f5947602"
+      },
+      "external_storage_override": false,
+      "format": "chip-real-pin-power-preparation-v1",
+      "functional_case_id": "sequence_queue_wrap",
+      "initial_state_override": false,
+      "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "oracle_gold_sha256": "ae1b5507e8f5f82c46b036f211172583b511c8872b3bcb96a0790eea0db79c3b",
+      "parent_host_input_suffix_exact": true,
+      "parent_known_values_retained": true,
+      "parent_raw_stimulus_sha256": "6955c127aa8db84336b50f581383fb219ae921f5c1cded2e96c7844f58321c1f",
+      "parent_window_ns": [
+        611310,
+        633310
+      ],
+      "prefix_samples": 60743,
+      "prefix_stimulus_sha256": "75d7f5ce9a20967cc54e94e0571d24a15fd34001c2b9d4d75c333b1e886f8877",
+      "qualification_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
+      "raw_stimulus_sha256": "289e295a1fffd150ef295c9c4323c1a5485481ef567a2a9e843acdb0d24be96b",
+      "rule": "public-pin-reset-writes-v1",
+      "samples": 124130,
+      "source_defined_subset_checked": true,
+      "source_qualification_sha256": "e940e81e24bad06b239596724634feee87365f73f3252b7dd8b20013ce835a0d",
+      "stimulus": {
+        "path": "/opt/chip/ppa_private/prepared-power/sequence_queue_wrap/stimulus.txt.gz",
+        "sha256": "bb29fc1eeaaba909557014f7a5feaff9193b2ca667692e4477c12802cd229e45"
+      },
+      "v2_derivation": "window-fix 2026-11-13: rows [0, 60743) of warm_all_arrays_then_mixed_traffic (the same warm-up prefix as the other prefixed windows) followed by gen/sequence_queue_wrap.stim; target = qualified v2 reference-core replay (tests/runtime/driver.v, verifier compile flags), v1 functional masks; the suffix keeps every defined bit of the hidden gold",
+      "window_ns": [
+        1218740,
+        1240740
+      ]
+    }
+  ],
+  "format": "chip-real-pin-power-preparation-manifest-v1",
+  "functional_denominator_unchanged": 178,
+  "functional_manifest_sha256": "238d826328d68dad0d47a7f47a67351e8f014065b576255b97a8db48cc9f62b2",
+  "rule": "public-pin-reset-writes-v1"
+}

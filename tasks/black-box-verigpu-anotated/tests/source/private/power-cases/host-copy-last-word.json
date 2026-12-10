@@ -1,0 +1,26 @@
+{
+  "actual_emissions": [],
+  "behavior": "host accesses final memory word",
+  "cycles": 267,
+  "expected": "traces/host-copy-last-word.samples",
+  "expected_host_copy_words": [
+    4275878552
+  ],
+  "expected_sha256": "4b6314e64cab72f1927f4c5642133e60258bd7f10dd039394bf9c65342cba525",
+  "family": "host-lifecycle",
+  "independent_semantic_match": true,
+  "input": "traces/host-copy-last-word.cycles",
+  "input_sha256": "cbe8cfa14bd8985c2cec8bfdf45b612b62d0f2ef2dac480a186930074f88b9cf",
+  "kind": "host-transactions",
+  "name": "host-copy-last-word",
+  "original_expected_sha256": "3f750c7d2a6cd34af8d31b340ee584b3ee114ab0e9bc42f8e1f12e0569d4a540",
+  "original_input_sha256": "55415ec83c195d19a186807286531db83d00611ee6252850aaa92cb2c4bb99a9",
+  "prior_policy_body_cycles": 22,
+  "prior_policy_body_gold_sha256": "9bb8c0bfaf65f749ee63523f36faf2b0e04dbd590e0b3ace31790637e02d6656",
+  "prior_policy_body_input_sha256": "8089e0a1f6bd0833e62c23ecf9b2055eb10d46dd301b926b1a3ccbae36ff93b8",
+  "prior_policy_body_samples": 44,
+  "provenance": "newly authored host transaction scenario; independent dictionary memory model",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 534
+}

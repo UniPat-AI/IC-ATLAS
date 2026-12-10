@@ -1,0 +1,111 @@
+{
+  "format": "chip-private-native-port-bijection-v1",
+  "seed": "226e3a22262dc6a5b34d71aad8f11d64168ef19912f55bdadf4aa111a41ee686",
+  "algorithm": "v2: functional ports keep their v1 public names renumbered densely by the rank of the v1 number; SRAM pins keep sram<k>_<role>",
+  "mapping": {
+    "clk": "clk",
+    "rstn": "rst",
+    "frame_start": "input4",
+    "width_m1": "input1",
+    "height_m1": "input3",
+    "pixel_valid": "input0",
+    "pixel": "input2",
+    "sram0_rdata": "sram0_rdata",
+    "sram1_rdata": "sram1_rdata",
+    "out_valid": "output0",
+    "out_last": "output1",
+    "out_data": "output2",
+    "sram0_we": "sram0_we",
+    "sram0_waddr": "sram0_waddr",
+    "sram0_wdata": "sram0_wdata",
+    "sram0_raddr": "sram0_raddr",
+    "sram1_we": "sram1_we",
+    "sram1_waddr": "sram1_waddr",
+    "sram1_wdata": "sram1_wdata",
+    "sram1_raddr": "sram1_raddr"
+  },
+  "source_interface": {
+    "inputs": {
+      "clk": 1,
+      "rstn": 1,
+      "frame_start": 1,
+      "width_m1": 14,
+      "height_m1": 14,
+      "pixel_valid": 1,
+      "pixel": 8,
+      "sram0_rdata": 8,
+      "sram1_rdata": 13
+    },
+    "outputs": {
+      "out_valid": 1,
+      "out_last": 1,
+      "out_data": 16,
+      "sram0_we": 1,
+      "sram0_waddr": 14,
+      "sram0_wdata": 8,
+      "sram0_raddr": 14,
+      "sram1_we": 1,
+      "sram1_waddr": 9,
+      "sram1_wdata": 13,
+      "sram1_raddr": 9
+    }
+  },
+  "interface": {
+    "inputs": {
+      "clk": 1,
+      "rst": 1,
+      "input4": 1,
+      "input1": 14,
+      "input3": 14,
+      "input0": 1,
+      "input2": 8,
+      "sram0_rdata": 8,
+      "sram1_rdata": 13
+    },
+    "outputs": {
+      "output0": 1,
+      "output1": 1,
+      "output2": 16,
+      "sram0_we": 1,
+      "sram0_waddr": 14,
+      "sram0_wdata": 8,
+      "sram0_raddr": 14,
+      "sram1_we": 1,
+      "sram1_waddr": 9,
+      "sram1_wdata": 13,
+      "sram1_raddr": 9
+    }
+  },
+  "row_order_preserved": true,
+  "output_order_preserved": true,
+  "source_interface_sha256": "e54d6ddd80f3410f3d905b8ebf4730c4a7507b88e5d456f929b60411dcc1684a",
+  "new_interface_sha256": "d663e7c8001d396a3e7fb033d8e5d4bdb41f3bd24f3d5ab17ab5bd809506cb05",
+  "sampling_changed": true,
+  "source_canonical_context_retained": false,
+  "clock_reset_review": {
+    "clk": "functional clock",
+    "rstn": "functional reset; only its name changes"
+  },
+  "v1_names": {
+    "rstn": "rst",
+    "frame_start": "input8",
+    "width_m1": "input1",
+    "height_m1": "input4",
+    "pixel_valid": "input0",
+    "pixel": "input3",
+    "out_valid": "output1",
+    "out_last": "output10",
+    "out_data": "output19",
+    "sram0_we": "output14",
+    "sram0_waddr": "output8",
+    "sram0_wdata": "output22",
+    "sram0_raddr": "output13",
+    "sram0_rdata": "input5",
+    "sram1_we": "output6",
+    "sram1_waddr": "output3",
+    "sram1_wdata": "output4",
+    "sram1_raddr": "output20",
+    "sram1_rdata": "input6"
+  },
+  "v1_bijection_sha256": "29630e562109a3b24a8043fdbfe8fc71493c3c21d982d4acf87f2159b544b503"
+}

@@ -1,0 +1,1 @@
+FROM 127.0.0.1:5000/chiprogrambench/verigpu-ppa-runtime@sha256:f7589a8764e7f1413264dd2f8286d3057a0130614338d973fb0b1783ded1d1e4

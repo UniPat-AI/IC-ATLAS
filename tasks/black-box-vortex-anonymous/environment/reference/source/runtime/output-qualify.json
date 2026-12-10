@@ -1,0 +1,1791 @@
+{
+  "format": "chip-output-qualify-raw-guard-dag-v1",
+  "groups": [
+    {
+      "data": [
+        "output1[0]",
+        "output6[25:0]",
+        "output4[52:0]"
+      ],
+      "id": "g0",
+      "qualifier": "output2[0]"
+    },
+    {
+      "data": [
+        "output9[63:0]"
+      ],
+      "id": "main_lane0_byteen",
+      "qualifier": "output2[0] && output1[0]"
+    },
+    {
+      "data": [
+        "output3[7:0]"
+      ],
+      "id": "main_lane0_byte0",
+      "qualifier": "output2[0] && output1[0] && output9[0]"
+    },
+    {
+      "data": [
+        "output3[15:8]"
+      ],
+      "id": "main_lane0_byte1",
+      "qualifier": "output2[0] && output1[0] && output9[1]"
+    },
+    {
+      "data": [
+        "output3[23:16]"
+      ],
+      "id": "main_lane0_byte2",
+      "qualifier": "output2[0] && output1[0] && output9[2]"
+    },
+    {
+      "data": [
+        "output3[31:24]"
+      ],
+      "id": "main_lane0_byte3",
+      "qualifier": "output2[0] && output1[0] && output9[3]"
+    },
+    {
+      "data": [
+        "output3[39:32]"
+      ],
+      "id": "main_lane0_byte4",
+      "qualifier": "output2[0] && output1[0] && output9[4]"
+    },
+    {
+      "data": [
+        "output3[47:40]"
+      ],
+      "id": "main_lane0_byte5",
+      "qualifier": "output2[0] && output1[0] && output9[5]"
+    },
+    {
+      "data": [
+        "output3[55:48]"
+      ],
+      "id": "main_lane0_byte6",
+      "qualifier": "output2[0] && output1[0] && output9[6]"
+    },
+    {
+      "data": [
+        "output3[63:56]"
+      ],
+      "id": "main_lane0_byte7",
+      "qualifier": "output2[0] && output1[0] && output9[7]"
+    },
+    {
+      "data": [
+        "output3[71:64]"
+      ],
+      "id": "main_lane0_byte8",
+      "qualifier": "output2[0] && output1[0] && output9[8]"
+    },
+    {
+      "data": [
+        "output3[79:72]"
+      ],
+      "id": "main_lane0_byte9",
+      "qualifier": "output2[0] && output1[0] && output9[9]"
+    },
+    {
+      "data": [
+        "output3[87:80]"
+      ],
+      "id": "main_lane0_byte10",
+      "qualifier": "output2[0] && output1[0] && output9[10]"
+    },
+    {
+      "data": [
+        "output3[95:88]"
+      ],
+      "id": "main_lane0_byte11",
+      "qualifier": "output2[0] && output1[0] && output9[11]"
+    },
+    {
+      "data": [
+        "output3[103:96]"
+      ],
+      "id": "main_lane0_byte12",
+      "qualifier": "output2[0] && output1[0] && output9[12]"
+    },
+    {
+      "data": [
+        "output3[111:104]"
+      ],
+      "id": "main_lane0_byte13",
+      "qualifier": "output2[0] && output1[0] && output9[13]"
+    },
+    {
+      "data": [
+        "output3[119:112]"
+      ],
+      "id": "main_lane0_byte14",
+      "qualifier": "output2[0] && output1[0] && output9[14]"
+    },
+    {
+      "data": [
+        "output3[127:120]"
+      ],
+      "id": "main_lane0_byte15",
+      "qualifier": "output2[0] && output1[0] && output9[15]"
+    },
+    {
+      "data": [
+        "output3[135:128]"
+      ],
+      "id": "main_lane0_byte16",
+      "qualifier": "output2[0] && output1[0] && output9[16]"
+    },
+    {
+      "data": [
+        "output3[143:136]"
+      ],
+      "id": "main_lane0_byte17",
+      "qualifier": "output2[0] && output1[0] && output9[17]"
+    },
+    {
+      "data": [
+        "output3[151:144]"
+      ],
+      "id": "main_lane0_byte18",
+      "qualifier": "output2[0] && output1[0] && output9[18]"
+    },
+    {
+      "data": [
+        "output3[159:152]"
+      ],
+      "id": "main_lane0_byte19",
+      "qualifier": "output2[0] && output1[0] && output9[19]"
+    },
+    {
+      "data": [
+        "output3[167:160]"
+      ],
+      "id": "main_lane0_byte20",
+      "qualifier": "output2[0] && output1[0] && output9[20]"
+    },
+    {
+      "data": [
+        "output3[175:168]"
+      ],
+      "id": "main_lane0_byte21",
+      "qualifier": "output2[0] && output1[0] && output9[21]"
+    },
+    {
+      "data": [
+        "output3[183:176]"
+      ],
+      "id": "main_lane0_byte22",
+      "qualifier": "output2[0] && output1[0] && output9[22]"
+    },
+    {
+      "data": [
+        "output3[191:184]"
+      ],
+      "id": "main_lane0_byte23",
+      "qualifier": "output2[0] && output1[0] && output9[23]"
+    },
+    {
+      "data": [
+        "output3[199:192]"
+      ],
+      "id": "main_lane0_byte24",
+      "qualifier": "output2[0] && output1[0] && output9[24]"
+    },
+    {
+      "data": [
+        "output3[207:200]"
+      ],
+      "id": "main_lane0_byte25",
+      "qualifier": "output2[0] && output1[0] && output9[25]"
+    },
+    {
+      "data": [
+        "output3[215:208]"
+      ],
+      "id": "main_lane0_byte26",
+      "qualifier": "output2[0] && output1[0] && output9[26]"
+    },
+    {
+      "data": [
+        "output3[223:216]"
+      ],
+      "id": "main_lane0_byte27",
+      "qualifier": "output2[0] && output1[0] && output9[27]"
+    },
+    {
+      "data": [
+        "output3[231:224]"
+      ],
+      "id": "main_lane0_byte28",
+      "qualifier": "output2[0] && output1[0] && output9[28]"
+    },
+    {
+      "data": [
+        "output3[239:232]"
+      ],
+      "id": "main_lane0_byte29",
+      "qualifier": "output2[0] && output1[0] && output9[29]"
+    },
+    {
+      "data": [
+        "output3[247:240]"
+      ],
+      "id": "main_lane0_byte30",
+      "qualifier": "output2[0] && output1[0] && output9[30]"
+    },
+    {
+      "data": [
+        "output3[255:248]"
+      ],
+      "id": "main_lane0_byte31",
+      "qualifier": "output2[0] && output1[0] && output9[31]"
+    },
+    {
+      "data": [
+        "output3[263:256]"
+      ],
+      "id": "main_lane0_byte32",
+      "qualifier": "output2[0] && output1[0] && output9[32]"
+    },
+    {
+      "data": [
+        "output3[271:264]"
+      ],
+      "id": "main_lane0_byte33",
+      "qualifier": "output2[0] && output1[0] && output9[33]"
+    },
+    {
+      "data": [
+        "output3[279:272]"
+      ],
+      "id": "main_lane0_byte34",
+      "qualifier": "output2[0] && output1[0] && output9[34]"
+    },
+    {
+      "data": [
+        "output3[287:280]"
+      ],
+      "id": "main_lane0_byte35",
+      "qualifier": "output2[0] && output1[0] && output9[35]"
+    },
+    {
+      "data": [
+        "output3[295:288]"
+      ],
+      "id": "main_lane0_byte36",
+      "qualifier": "output2[0] && output1[0] && output9[36]"
+    },
+    {
+      "data": [
+        "output3[303:296]"
+      ],
+      "id": "main_lane0_byte37",
+      "qualifier": "output2[0] && output1[0] && output9[37]"
+    },
+    {
+      "data": [
+        "output3[311:304]"
+      ],
+      "id": "main_lane0_byte38",
+      "qualifier": "output2[0] && output1[0] && output9[38]"
+    },
+    {
+      "data": [
+        "output3[319:312]"
+      ],
+      "id": "main_lane0_byte39",
+      "qualifier": "output2[0] && output1[0] && output9[39]"
+    },
+    {
+      "data": [
+        "output3[327:320]"
+      ],
+      "id": "main_lane0_byte40",
+      "qualifier": "output2[0] && output1[0] && output9[40]"
+    },
+    {
+      "data": [
+        "output3[335:328]"
+      ],
+      "id": "main_lane0_byte41",
+      "qualifier": "output2[0] && output1[0] && output9[41]"
+    },
+    {
+      "data": [
+        "output3[343:336]"
+      ],
+      "id": "main_lane0_byte42",
+      "qualifier": "output2[0] && output1[0] && output9[42]"
+    },
+    {
+      "data": [
+        "output3[351:344]"
+      ],
+      "id": "main_lane0_byte43",
+      "qualifier": "output2[0] && output1[0] && output9[43]"
+    },
+    {
+      "data": [
+        "output3[359:352]"
+      ],
+      "id": "main_lane0_byte44",
+      "qualifier": "output2[0] && output1[0] && output9[44]"
+    },
+    {
+      "data": [
+        "output3[367:360]"
+      ],
+      "id": "main_lane0_byte45",
+      "qualifier": "output2[0] && output1[0] && output9[45]"
+    },
+    {
+      "data": [
+        "output3[375:368]"
+      ],
+      "id": "main_lane0_byte46",
+      "qualifier": "output2[0] && output1[0] && output9[46]"
+    },
+    {
+      "data": [
+        "output3[383:376]"
+      ],
+      "id": "main_lane0_byte47",
+      "qualifier": "output2[0] && output1[0] && output9[47]"
+    },
+    {
+      "data": [
+        "output3[391:384]"
+      ],
+      "id": "main_lane0_byte48",
+      "qualifier": "output2[0] && output1[0] && output9[48]"
+    },
+    {
+      "data": [
+        "output3[399:392]"
+      ],
+      "id": "main_lane0_byte49",
+      "qualifier": "output2[0] && output1[0] && output9[49]"
+    },
+    {
+      "data": [
+        "output3[407:400]"
+      ],
+      "id": "main_lane0_byte50",
+      "qualifier": "output2[0] && output1[0] && output9[50]"
+    },
+    {
+      "data": [
+        "output3[415:408]"
+      ],
+      "id": "main_lane0_byte51",
+      "qualifier": "output2[0] && output1[0] && output9[51]"
+    },
+    {
+      "data": [
+        "output3[423:416]"
+      ],
+      "id": "main_lane0_byte52",
+      "qualifier": "output2[0] && output1[0] && output9[52]"
+    },
+    {
+      "data": [
+        "output3[431:424]"
+      ],
+      "id": "main_lane0_byte53",
+      "qualifier": "output2[0] && output1[0] && output9[53]"
+    },
+    {
+      "data": [
+        "output3[439:432]"
+      ],
+      "id": "main_lane0_byte54",
+      "qualifier": "output2[0] && output1[0] && output9[54]"
+    },
+    {
+      "data": [
+        "output3[447:440]"
+      ],
+      "id": "main_lane0_byte55",
+      "qualifier": "output2[0] && output1[0] && output9[55]"
+    },
+    {
+      "data": [
+        "output3[455:448]"
+      ],
+      "id": "main_lane0_byte56",
+      "qualifier": "output2[0] && output1[0] && output9[56]"
+    },
+    {
+      "data": [
+        "output3[463:456]"
+      ],
+      "id": "main_lane0_byte57",
+      "qualifier": "output2[0] && output1[0] && output9[57]"
+    },
+    {
+      "data": [
+        "output3[471:464]"
+      ],
+      "id": "main_lane0_byte58",
+      "qualifier": "output2[0] && output1[0] && output9[58]"
+    },
+    {
+      "data": [
+        "output3[479:472]"
+      ],
+      "id": "main_lane0_byte59",
+      "qualifier": "output2[0] && output1[0] && output9[59]"
+    },
+    {
+      "data": [
+        "output3[487:480]"
+      ],
+      "id": "main_lane0_byte60",
+      "qualifier": "output2[0] && output1[0] && output9[60]"
+    },
+    {
+      "data": [
+        "output3[495:488]"
+      ],
+      "id": "main_lane0_byte61",
+      "qualifier": "output2[0] && output1[0] && output9[61]"
+    },
+    {
+      "data": [
+        "output3[503:496]"
+      ],
+      "id": "main_lane0_byte62",
+      "qualifier": "output2[0] && output1[0] && output9[62]"
+    },
+    {
+      "data": [
+        "output3[511:504]"
+      ],
+      "id": "main_lane0_byte63",
+      "qualifier": "output2[0] && output1[0] && output9[63]"
+    },
+    {
+      "data": [
+        "output1[1]",
+        "output6[51:26]",
+        "output4[105:53]"
+      ],
+      "id": "g1",
+      "qualifier": "output2[1]"
+    },
+    {
+      "data": [
+        "output9[127:64]"
+      ],
+      "id": "main_lane1_byteen",
+      "qualifier": "output2[1] && output1[1]"
+    },
+    {
+      "data": [
+        "output3[519:512]"
+      ],
+      "id": "main_lane1_byte0",
+      "qualifier": "output2[1] && output1[1] && output9[64]"
+    },
+    {
+      "data": [
+        "output3[527:520]"
+      ],
+      "id": "main_lane1_byte1",
+      "qualifier": "output2[1] && output1[1] && output9[65]"
+    },
+    {
+      "data": [
+        "output3[535:528]"
+      ],
+      "id": "main_lane1_byte2",
+      "qualifier": "output2[1] && output1[1] && output9[66]"
+    },
+    {
+      "data": [
+        "output3[543:536]"
+      ],
+      "id": "main_lane1_byte3",
+      "qualifier": "output2[1] && output1[1] && output9[67]"
+    },
+    {
+      "data": [
+        "output3[551:544]"
+      ],
+      "id": "main_lane1_byte4",
+      "qualifier": "output2[1] && output1[1] && output9[68]"
+    },
+    {
+      "data": [
+        "output3[559:552]"
+      ],
+      "id": "main_lane1_byte5",
+      "qualifier": "output2[1] && output1[1] && output9[69]"
+    },
+    {
+      "data": [
+        "output3[567:560]"
+      ],
+      "id": "main_lane1_byte6",
+      "qualifier": "output2[1] && output1[1] && output9[70]"
+    },
+    {
+      "data": [
+        "output3[575:568]"
+      ],
+      "id": "main_lane1_byte7",
+      "qualifier": "output2[1] && output1[1] && output9[71]"
+    },
+    {
+      "data": [
+        "output3[583:576]"
+      ],
+      "id": "main_lane1_byte8",
+      "qualifier": "output2[1] && output1[1] && output9[72]"
+    },
+    {
+      "data": [
+        "output3[591:584]"
+      ],
+      "id": "main_lane1_byte9",
+      "qualifier": "output2[1] && output1[1] && output9[73]"
+    },
+    {
+      "data": [
+        "output3[599:592]"
+      ],
+      "id": "main_lane1_byte10",
+      "qualifier": "output2[1] && output1[1] && output9[74]"
+    },
+    {
+      "data": [
+        "output3[607:600]"
+      ],
+      "id": "main_lane1_byte11",
+      "qualifier": "output2[1] && output1[1] && output9[75]"
+    },
+    {
+      "data": [
+        "output3[615:608]"
+      ],
+      "id": "main_lane1_byte12",
+      "qualifier": "output2[1] && output1[1] && output9[76]"
+    },
+    {
+      "data": [
+        "output3[623:616]"
+      ],
+      "id": "main_lane1_byte13",
+      "qualifier": "output2[1] && output1[1] && output9[77]"
+    },
+    {
+      "data": [
+        "output3[631:624]"
+      ],
+      "id": "main_lane1_byte14",
+      "qualifier": "output2[1] && output1[1] && output9[78]"
+    },
+    {
+      "data": [
+        "output3[639:632]"
+      ],
+      "id": "main_lane1_byte15",
+      "qualifier": "output2[1] && output1[1] && output9[79]"
+    },
+    {
+      "data": [
+        "output3[647:640]"
+      ],
+      "id": "main_lane1_byte16",
+      "qualifier": "output2[1] && output1[1] && output9[80]"
+    },
+    {
+      "data": [
+        "output3[655:648]"
+      ],
+      "id": "main_lane1_byte17",
+      "qualifier": "output2[1] && output1[1] && output9[81]"
+    },
+    {
+      "data": [
+        "output3[663:656]"
+      ],
+      "id": "main_lane1_byte18",
+      "qualifier": "output2[1] && output1[1] && output9[82]"
+    },
+    {
+      "data": [
+        "output3[671:664]"
+      ],
+      "id": "main_lane1_byte19",
+      "qualifier": "output2[1] && output1[1] && output9[83]"
+    },
+    {
+      "data": [
+        "output3[679:672]"
+      ],
+      "id": "main_lane1_byte20",
+      "qualifier": "output2[1] && output1[1] && output9[84]"
+    },
+    {
+      "data": [
+        "output3[687:680]"
+      ],
+      "id": "main_lane1_byte21",
+      "qualifier": "output2[1] && output1[1] && output9[85]"
+    },
+    {
+      "data": [
+        "output3[695:688]"
+      ],
+      "id": "main_lane1_byte22",
+      "qualifier": "output2[1] && output1[1] && output9[86]"
+    },
+    {
+      "data": [
+        "output3[703:696]"
+      ],
+      "id": "main_lane1_byte23",
+      "qualifier": "output2[1] && output1[1] && output9[87]"
+    },
+    {
+      "data": [
+        "output3[711:704]"
+      ],
+      "id": "main_lane1_byte24",
+      "qualifier": "output2[1] && output1[1] && output9[88]"
+    },
+    {
+      "data": [
+        "output3[719:712]"
+      ],
+      "id": "main_lane1_byte25",
+      "qualifier": "output2[1] && output1[1] && output9[89]"
+    },
+    {
+      "data": [
+        "output3[727:720]"
+      ],
+      "id": "main_lane1_byte26",
+      "qualifier": "output2[1] && output1[1] && output9[90]"
+    },
+    {
+      "data": [
+        "output3[735:728]"
+      ],
+      "id": "main_lane1_byte27",
+      "qualifier": "output2[1] && output1[1] && output9[91]"
+    },
+    {
+      "data": [
+        "output3[743:736]"
+      ],
+      "id": "main_lane1_byte28",
+      "qualifier": "output2[1] && output1[1] && output9[92]"
+    },
+    {
+      "data": [
+        "output3[751:744]"
+      ],
+      "id": "main_lane1_byte29",
+      "qualifier": "output2[1] && output1[1] && output9[93]"
+    },
+    {
+      "data": [
+        "output3[759:752]"
+      ],
+      "id": "main_lane1_byte30",
+      "qualifier": "output2[1] && output1[1] && output9[94]"
+    },
+    {
+      "data": [
+        "output3[767:760]"
+      ],
+      "id": "main_lane1_byte31",
+      "qualifier": "output2[1] && output1[1] && output9[95]"
+    },
+    {
+      "data": [
+        "output3[775:768]"
+      ],
+      "id": "main_lane1_byte32",
+      "qualifier": "output2[1] && output1[1] && output9[96]"
+    },
+    {
+      "data": [
+        "output3[783:776]"
+      ],
+      "id": "main_lane1_byte33",
+      "qualifier": "output2[1] && output1[1] && output9[97]"
+    },
+    {
+      "data": [
+        "output3[791:784]"
+      ],
+      "id": "main_lane1_byte34",
+      "qualifier": "output2[1] && output1[1] && output9[98]"
+    },
+    {
+      "data": [
+        "output3[799:792]"
+      ],
+      "id": "main_lane1_byte35",
+      "qualifier": "output2[1] && output1[1] && output9[99]"
+    },
+    {
+      "data": [
+        "output3[807:800]"
+      ],
+      "id": "main_lane1_byte36",
+      "qualifier": "output2[1] && output1[1] && output9[100]"
+    },
+    {
+      "data": [
+        "output3[815:808]"
+      ],
+      "id": "main_lane1_byte37",
+      "qualifier": "output2[1] && output1[1] && output9[101]"
+    },
+    {
+      "data": [
+        "output3[823:816]"
+      ],
+      "id": "main_lane1_byte38",
+      "qualifier": "output2[1] && output1[1] && output9[102]"
+    },
+    {
+      "data": [
+        "output3[831:824]"
+      ],
+      "id": "main_lane1_byte39",
+      "qualifier": "output2[1] && output1[1] && output9[103]"
+    },
+    {
+      "data": [
+        "output3[839:832]"
+      ],
+      "id": "main_lane1_byte40",
+      "qualifier": "output2[1] && output1[1] && output9[104]"
+    },
+    {
+      "data": [
+        "output3[847:840]"
+      ],
+      "id": "main_lane1_byte41",
+      "qualifier": "output2[1] && output1[1] && output9[105]"
+    },
+    {
+      "data": [
+        "output3[855:848]"
+      ],
+      "id": "main_lane1_byte42",
+      "qualifier": "output2[1] && output1[1] && output9[106]"
+    },
+    {
+      "data": [
+        "output3[863:856]"
+      ],
+      "id": "main_lane1_byte43",
+      "qualifier": "output2[1] && output1[1] && output9[107]"
+    },
+    {
+      "data": [
+        "output3[871:864]"
+      ],
+      "id": "main_lane1_byte44",
+      "qualifier": "output2[1] && output1[1] && output9[108]"
+    },
+    {
+      "data": [
+        "output3[879:872]"
+      ],
+      "id": "main_lane1_byte45",
+      "qualifier": "output2[1] && output1[1] && output9[109]"
+    },
+    {
+      "data": [
+        "output3[887:880]"
+      ],
+      "id": "main_lane1_byte46",
+      "qualifier": "output2[1] && output1[1] && output9[110]"
+    },
+    {
+      "data": [
+        "output3[895:888]"
+      ],
+      "id": "main_lane1_byte47",
+      "qualifier": "output2[1] && output1[1] && output9[111]"
+    },
+    {
+      "data": [
+        "output3[903:896]"
+      ],
+      "id": "main_lane1_byte48",
+      "qualifier": "output2[1] && output1[1] && output9[112]"
+    },
+    {
+      "data": [
+        "output3[911:904]"
+      ],
+      "id": "main_lane1_byte49",
+      "qualifier": "output2[1] && output1[1] && output9[113]"
+    },
+    {
+      "data": [
+        "output3[919:912]"
+      ],
+      "id": "main_lane1_byte50",
+      "qualifier": "output2[1] && output1[1] && output9[114]"
+    },
+    {
+      "data": [
+        "output3[927:920]"
+      ],
+      "id": "main_lane1_byte51",
+      "qualifier": "output2[1] && output1[1] && output9[115]"
+    },
+    {
+      "data": [
+        "output3[935:928]"
+      ],
+      "id": "main_lane1_byte52",
+      "qualifier": "output2[1] && output1[1] && output9[116]"
+    },
+    {
+      "data": [
+        "output3[943:936]"
+      ],
+      "id": "main_lane1_byte53",
+      "qualifier": "output2[1] && output1[1] && output9[117]"
+    },
+    {
+      "data": [
+        "output3[951:944]"
+      ],
+      "id": "main_lane1_byte54",
+      "qualifier": "output2[1] && output1[1] && output9[118]"
+    },
+    {
+      "data": [
+        "output3[959:952]"
+      ],
+      "id": "main_lane1_byte55",
+      "qualifier": "output2[1] && output1[1] && output9[119]"
+    },
+    {
+      "data": [
+        "output3[967:960]"
+      ],
+      "id": "main_lane1_byte56",
+      "qualifier": "output2[1] && output1[1] && output9[120]"
+    },
+    {
+      "data": [
+        "output3[975:968]"
+      ],
+      "id": "main_lane1_byte57",
+      "qualifier": "output2[1] && output1[1] && output9[121]"
+    },
+    {
+      "data": [
+        "output3[983:976]"
+      ],
+      "id": "main_lane1_byte58",
+      "qualifier": "output2[1] && output1[1] && output9[122]"
+    },
+    {
+      "data": [
+        "output3[991:984]"
+      ],
+      "id": "main_lane1_byte59",
+      "qualifier": "output2[1] && output1[1] && output9[123]"
+    },
+    {
+      "data": [
+        "output3[999:992]"
+      ],
+      "id": "main_lane1_byte60",
+      "qualifier": "output2[1] && output1[1] && output9[124]"
+    },
+    {
+      "data": [
+        "output3[1007:1000]"
+      ],
+      "id": "main_lane1_byte61",
+      "qualifier": "output2[1] && output1[1] && output9[125]"
+    },
+    {
+      "data": [
+        "output3[1015:1008]"
+      ],
+      "id": "main_lane1_byte62",
+      "qualifier": "output2[1] && output1[1] && output9[126]"
+    },
+    {
+      "data": [
+        "output3[1023:1016]"
+      ],
+      "id": "main_lane1_byte63",
+      "qualifier": "output2[1] && output1[1] && output9[127]"
+    },
+    {
+      "data": [
+        "output0"
+      ],
+      "id": "g2",
+      "qualifier": "output5"
+    },
+    {
+      "data": [
+        "sram0_addr"
+      ],
+      "id": "sram0_addr",
+      "qualifier": "sram0_we || sram0_re"
+    },
+    {
+      "data": [
+        "sram0_wdata"
+      ],
+      "id": "sram0_wdata",
+      "qualifier": "sram0_we"
+    },
+    {
+      "data": [
+        "sram1_addr"
+      ],
+      "id": "sram1_addr",
+      "qualifier": "sram1_we || sram1_re"
+    },
+    {
+      "data": [
+        "sram1_wdata"
+      ],
+      "id": "sram1_wdata",
+      "qualifier": "sram1_we"
+    },
+    {
+      "data": [
+        "sram2_addr"
+      ],
+      "id": "sram2_addr",
+      "qualifier": "sram2_we || sram2_re"
+    },
+    {
+      "data": [
+        "sram2_wdata"
+      ],
+      "id": "sram2_wdata",
+      "qualifier": "sram2_we"
+    },
+    {
+      "data": [
+        "sram3_addr"
+      ],
+      "id": "sram3_addr",
+      "qualifier": "sram3_we || sram3_re"
+    },
+    {
+      "data": [
+        "sram3_wdata"
+      ],
+      "id": "sram3_wdata",
+      "qualifier": "sram3_we"
+    },
+    {
+      "data": [
+        "sram4_addr"
+      ],
+      "id": "sram4_addr",
+      "qualifier": "sram4_we || sram4_re"
+    },
+    {
+      "data": [
+        "sram4_wdata"
+      ],
+      "id": "sram4_wdata",
+      "qualifier": "sram4_we"
+    },
+    {
+      "data": [
+        "sram5_addr"
+      ],
+      "id": "sram5_addr",
+      "qualifier": "sram5_we || sram5_re"
+    },
+    {
+      "data": [
+        "sram5_wdata"
+      ],
+      "id": "sram5_wdata",
+      "qualifier": "sram5_we"
+    },
+    {
+      "data": [
+        "sram6_addr"
+      ],
+      "id": "sram6_addr",
+      "qualifier": "sram6_we || sram6_re"
+    },
+    {
+      "data": [
+        "sram6_wdata"
+      ],
+      "id": "sram6_wdata",
+      "qualifier": "sram6_we"
+    },
+    {
+      "data": [
+        "sram7_addr"
+      ],
+      "id": "sram7_addr",
+      "qualifier": "sram7_we || sram7_re"
+    },
+    {
+      "data": [
+        "sram7_wdata"
+      ],
+      "id": "sram7_wdata",
+      "qualifier": "sram7_we"
+    },
+    {
+      "data": [
+        "sram8_addr"
+      ],
+      "id": "sram8_addr",
+      "qualifier": "sram8_we || sram8_re"
+    },
+    {
+      "data": [
+        "sram8_wdata"
+      ],
+      "id": "sram8_wdata",
+      "qualifier": "sram8_we"
+    },
+    {
+      "data": [
+        "sram9_addr"
+      ],
+      "id": "sram9_addr",
+      "qualifier": "sram9_we || sram9_re"
+    },
+    {
+      "data": [
+        "sram9_wdata"
+      ],
+      "id": "sram9_wdata",
+      "qualifier": "sram9_we"
+    },
+    {
+      "data": [
+        "sram10_addr"
+      ],
+      "id": "sram10_addr",
+      "qualifier": "sram10_we || sram10_re"
+    },
+    {
+      "data": [
+        "sram10_wdata"
+      ],
+      "id": "sram10_wdata",
+      "qualifier": "sram10_we"
+    },
+    {
+      "data": [
+        "sram11_addr"
+      ],
+      "id": "sram11_addr",
+      "qualifier": "sram11_we || sram11_re"
+    },
+    {
+      "data": [
+        "sram11_wdata"
+      ],
+      "id": "sram11_wdata",
+      "qualifier": "sram11_we"
+    },
+    {
+      "data": [
+        "sram12_addr"
+      ],
+      "id": "sram12_addr",
+      "qualifier": "sram12_we || sram12_re"
+    },
+    {
+      "data": [
+        "sram12_wdata"
+      ],
+      "id": "sram12_wdata",
+      "qualifier": "sram12_we"
+    },
+    {
+      "data": [
+        "sram13_addr"
+      ],
+      "id": "sram13_addr",
+      "qualifier": "sram13_we || sram13_re"
+    },
+    {
+      "data": [
+        "sram13_wdata"
+      ],
+      "id": "sram13_wdata",
+      "qualifier": "sram13_we"
+    },
+    {
+      "data": [
+        "sram14_addr"
+      ],
+      "id": "sram14_addr",
+      "qualifier": "sram14_we || sram14_re"
+    },
+    {
+      "data": [
+        "sram14_wdata"
+      ],
+      "id": "sram14_wdata",
+      "qualifier": "sram14_we"
+    },
+    {
+      "data": [
+        "sram15_addr"
+      ],
+      "id": "sram15_addr",
+      "qualifier": "sram15_we || sram15_re"
+    },
+    {
+      "data": [
+        "sram15_wdata"
+      ],
+      "id": "sram15_wdata",
+      "qualifier": "sram15_we"
+    },
+    {
+      "data": [
+        "sram16_addr"
+      ],
+      "id": "sram16_addr",
+      "qualifier": "sram16_we || sram16_re"
+    },
+    {
+      "data": [
+        "sram16_wmask"
+      ],
+      "id": "sram16_wmask",
+      "qualifier": "sram16_we"
+    },
+    {
+      "data": [
+        "sram16_wdata[7:0]"
+      ],
+      "id": "sram16_wdata_lane0",
+      "qualifier": "sram16_we && sram16_wmask[0]"
+    },
+    {
+      "data": [
+        "sram16_wdata[15:8]"
+      ],
+      "id": "sram16_wdata_lane1",
+      "qualifier": "sram16_we && sram16_wmask[1]"
+    },
+    {
+      "data": [
+        "sram16_wdata[23:16]"
+      ],
+      "id": "sram16_wdata_lane2",
+      "qualifier": "sram16_we && sram16_wmask[2]"
+    },
+    {
+      "data": [
+        "sram16_wdata[31:24]"
+      ],
+      "id": "sram16_wdata_lane3",
+      "qualifier": "sram16_we && sram16_wmask[3]"
+    },
+    {
+      "data": [
+        "sram17_addr"
+      ],
+      "id": "sram17_addr",
+      "qualifier": "sram17_we || sram17_re"
+    },
+    {
+      "data": [
+        "sram17_wmask"
+      ],
+      "id": "sram17_wmask",
+      "qualifier": "sram17_we"
+    },
+    {
+      "data": [
+        "sram17_wdata[7:0]"
+      ],
+      "id": "sram17_wdata_lane0",
+      "qualifier": "sram17_we && sram17_wmask[0]"
+    },
+    {
+      "data": [
+        "sram17_wdata[15:8]"
+      ],
+      "id": "sram17_wdata_lane1",
+      "qualifier": "sram17_we && sram17_wmask[1]"
+    },
+    {
+      "data": [
+        "sram17_wdata[23:16]"
+      ],
+      "id": "sram17_wdata_lane2",
+      "qualifier": "sram17_we && sram17_wmask[2]"
+    },
+    {
+      "data": [
+        "sram17_wdata[31:24]"
+      ],
+      "id": "sram17_wdata_lane3",
+      "qualifier": "sram17_we && sram17_wmask[3]"
+    },
+    {
+      "data": [
+        "sram18_addr"
+      ],
+      "id": "sram18_addr",
+      "qualifier": "sram18_we || sram18_re"
+    },
+    {
+      "data": [
+        "sram18_wmask"
+      ],
+      "id": "sram18_wmask",
+      "qualifier": "sram18_we"
+    },
+    {
+      "data": [
+        "sram18_wdata[7:0]"
+      ],
+      "id": "sram18_wdata_lane0",
+      "qualifier": "sram18_we && sram18_wmask[0]"
+    },
+    {
+      "data": [
+        "sram18_wdata[15:8]"
+      ],
+      "id": "sram18_wdata_lane1",
+      "qualifier": "sram18_we && sram18_wmask[1]"
+    },
+    {
+      "data": [
+        "sram18_wdata[23:16]"
+      ],
+      "id": "sram18_wdata_lane2",
+      "qualifier": "sram18_we && sram18_wmask[2]"
+    },
+    {
+      "data": [
+        "sram18_wdata[31:24]"
+      ],
+      "id": "sram18_wdata_lane3",
+      "qualifier": "sram18_we && sram18_wmask[3]"
+    },
+    {
+      "data": [
+        "sram19_addr"
+      ],
+      "id": "sram19_addr",
+      "qualifier": "sram19_we || sram19_re"
+    },
+    {
+      "data": [
+        "sram19_wmask"
+      ],
+      "id": "sram19_wmask",
+      "qualifier": "sram19_we"
+    },
+    {
+      "data": [
+        "sram19_wdata[7:0]"
+      ],
+      "id": "sram19_wdata_lane0",
+      "qualifier": "sram19_we && sram19_wmask[0]"
+    },
+    {
+      "data": [
+        "sram19_wdata[15:8]"
+      ],
+      "id": "sram19_wdata_lane1",
+      "qualifier": "sram19_we && sram19_wmask[1]"
+    },
+    {
+      "data": [
+        "sram19_wdata[23:16]"
+      ],
+      "id": "sram19_wdata_lane2",
+      "qualifier": "sram19_we && sram19_wmask[2]"
+    },
+    {
+      "data": [
+        "sram19_wdata[31:24]"
+      ],
+      "id": "sram19_wdata_lane3",
+      "qualifier": "sram19_we && sram19_wmask[3]"
+    }
+  ],
+  "outputs": [
+    [
+      "output0",
+      32
+    ],
+    [
+      "output1",
+      2
+    ],
+    [
+      "output2",
+      2
+    ],
+    [
+      "output3",
+      1024
+    ],
+    [
+      "output4",
+      106
+    ],
+    [
+      "output5",
+      1
+    ],
+    [
+      "output6",
+      52
+    ],
+    [
+      "output7",
+      1
+    ],
+    [
+      "output8",
+      2
+    ],
+    [
+      "output9",
+      128
+    ],
+    [
+      "sram0_we",
+      1
+    ],
+    [
+      "sram0_re",
+      1
+    ],
+    [
+      "sram0_addr",
+      6
+    ],
+    [
+      "sram0_wdata",
+      32
+    ],
+    [
+      "sram0_rdata",
+      32
+    ],
+    [
+      "sram1_we",
+      1
+    ],
+    [
+      "sram1_re",
+      1
+    ],
+    [
+      "sram1_addr",
+      6
+    ],
+    [
+      "sram1_wdata",
+      32
+    ],
+    [
+      "sram1_rdata",
+      32
+    ],
+    [
+      "sram2_we",
+      1
+    ],
+    [
+      "sram2_re",
+      1
+    ],
+    [
+      "sram2_addr",
+      6
+    ],
+    [
+      "sram2_wdata",
+      32
+    ],
+    [
+      "sram2_rdata",
+      32
+    ],
+    [
+      "sram3_we",
+      1
+    ],
+    [
+      "sram3_re",
+      1
+    ],
+    [
+      "sram3_addr",
+      6
+    ],
+    [
+      "sram3_wdata",
+      32
+    ],
+    [
+      "sram3_rdata",
+      32
+    ],
+    [
+      "sram4_we",
+      1
+    ],
+    [
+      "sram4_re",
+      1
+    ],
+    [
+      "sram4_addr",
+      6
+    ],
+    [
+      "sram4_wdata",
+      32
+    ],
+    [
+      "sram4_rdata",
+      32
+    ],
+    [
+      "sram5_we",
+      1
+    ],
+    [
+      "sram5_re",
+      1
+    ],
+    [
+      "sram5_addr",
+      6
+    ],
+    [
+      "sram5_wdata",
+      32
+    ],
+    [
+      "sram5_rdata",
+      32
+    ],
+    [
+      "sram6_we",
+      1
+    ],
+    [
+      "sram6_re",
+      1
+    ],
+    [
+      "sram6_addr",
+      6
+    ],
+    [
+      "sram6_wdata",
+      32
+    ],
+    [
+      "sram6_rdata",
+      32
+    ],
+    [
+      "sram7_we",
+      1
+    ],
+    [
+      "sram7_re",
+      1
+    ],
+    [
+      "sram7_addr",
+      6
+    ],
+    [
+      "sram7_wdata",
+      32
+    ],
+    [
+      "sram7_rdata",
+      32
+    ],
+    [
+      "sram8_we",
+      1
+    ],
+    [
+      "sram8_re",
+      1
+    ],
+    [
+      "sram8_addr",
+      6
+    ],
+    [
+      "sram8_wdata",
+      32
+    ],
+    [
+      "sram8_rdata",
+      32
+    ],
+    [
+      "sram9_we",
+      1
+    ],
+    [
+      "sram9_re",
+      1
+    ],
+    [
+      "sram9_addr",
+      6
+    ],
+    [
+      "sram9_wdata",
+      32
+    ],
+    [
+      "sram9_rdata",
+      32
+    ],
+    [
+      "sram10_we",
+      1
+    ],
+    [
+      "sram10_re",
+      1
+    ],
+    [
+      "sram10_addr",
+      6
+    ],
+    [
+      "sram10_wdata",
+      32
+    ],
+    [
+      "sram10_rdata",
+      32
+    ],
+    [
+      "sram11_we",
+      1
+    ],
+    [
+      "sram11_re",
+      1
+    ],
+    [
+      "sram11_addr",
+      6
+    ],
+    [
+      "sram11_wdata",
+      32
+    ],
+    [
+      "sram11_rdata",
+      32
+    ],
+    [
+      "sram12_we",
+      1
+    ],
+    [
+      "sram12_re",
+      1
+    ],
+    [
+      "sram12_addr",
+      6
+    ],
+    [
+      "sram12_wdata",
+      32
+    ],
+    [
+      "sram12_rdata",
+      32
+    ],
+    [
+      "sram13_we",
+      1
+    ],
+    [
+      "sram13_re",
+      1
+    ],
+    [
+      "sram13_addr",
+      6
+    ],
+    [
+      "sram13_wdata",
+      32
+    ],
+    [
+      "sram13_rdata",
+      32
+    ],
+    [
+      "sram14_we",
+      1
+    ],
+    [
+      "sram14_re",
+      1
+    ],
+    [
+      "sram14_addr",
+      6
+    ],
+    [
+      "sram14_wdata",
+      32
+    ],
+    [
+      "sram14_rdata",
+      32
+    ],
+    [
+      "sram15_we",
+      1
+    ],
+    [
+      "sram15_re",
+      1
+    ],
+    [
+      "sram15_addr",
+      6
+    ],
+    [
+      "sram15_wdata",
+      32
+    ],
+    [
+      "sram15_rdata",
+      32
+    ],
+    [
+      "sram16_we",
+      1
+    ],
+    [
+      "sram16_re",
+      1
+    ],
+    [
+      "sram16_addr",
+      10
+    ],
+    [
+      "sram16_wdata",
+      32
+    ],
+    [
+      "sram16_wmask",
+      4
+    ],
+    [
+      "sram16_rdata",
+      32
+    ],
+    [
+      "sram17_we",
+      1
+    ],
+    [
+      "sram17_re",
+      1
+    ],
+    [
+      "sram17_addr",
+      10
+    ],
+    [
+      "sram17_wdata",
+      32
+    ],
+    [
+      "sram17_wmask",
+      4
+    ],
+    [
+      "sram17_rdata",
+      32
+    ],
+    [
+      "sram18_we",
+      1
+    ],
+    [
+      "sram18_re",
+      1
+    ],
+    [
+      "sram18_addr",
+      10
+    ],
+    [
+      "sram18_wdata",
+      32
+    ],
+    [
+      "sram18_wmask",
+      4
+    ],
+    [
+      "sram18_rdata",
+      32
+    ],
+    [
+      "sram19_we",
+      1
+    ],
+    [
+      "sram19_re",
+      1
+    ],
+    [
+      "sram19_addr",
+      10
+    ],
+    [
+      "sram19_wdata",
+      32
+    ],
+    [
+      "sram19_wmask",
+      4
+    ],
+    [
+      "sram19_rdata",
+      32
+    ]
+  ],
+  "scope": "133 v1 functional-output groups renamed to v2 port names; SRAM request groups: addr by we||re, wdata by we (SRAM 0..15) or we&&wmask[j] per 8-bit lane (SRAM 16..19), wmask by we; probe transport layout (SRAM read data shown unmasked)"
+}

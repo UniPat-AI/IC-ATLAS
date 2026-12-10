@@ -1,0 +1,39 @@
+{
+  "files": {
+    "binary_reference_service.py": "2049e01ebe7ec3c1dfec391478bf8f50ef4b04a73cc8f66c461f94a4a9fcefb6",
+    "chipprobe.py": "a09a432b57c6ab267ebb556e53f5aeb992ba888a1e099e6cd49de1727d7cdd44",
+    "interface.json": "f4cdcc383c0bf1f8ae6c0a8c9985275b2c7b874dae7b788c3bbb2a1a559228f9",
+    "model-profile.json": "2ba226732df9a2c5db76e8ed050c4fd39cb4d403fe0011e02f0bab301f59f8fc",
+    "model.vvp": "381addd133f0df246cd95f944a8570d7b7b42201408a767073c46aeeb19c5a78",
+    "named_settle.vpi": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff",
+    "netlist_sim.py": "a0b0a8c64d03cb38980f4385b74e1d617d8e38b97a43c1e476ad120b4bc47903",
+    "replay_worker.py": "6fa63633f6220578a0f289e877070048adb78aaf707a9d4c182e4655ff104fe2",
+    "session_io.c": "d61b2db1d5cdb682c189388b38ed7acdd01d839f8c7b2db7a9149df8ad60848a",
+    "session_io.so": "3f60250f994c5410ae66aba765c6d81d4ef7f5e65cad120d915e8628f60ed707",
+    "single_instance.py": "0936d8faffe75be86e5e4da1e4cc3a8939462e7792a9eafcfcc03732c1ce9f33"
+  },
+  "format": "chip-private-pin-reference-v1",
+  "native_runtime_files": {
+    "/opt/ppa-cad/bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+    "/opt/ppa-cad/lib/ivl/system.vpi": "fe83b84334b9aa0885fcf18e5211c7706deeb25b4e7af01cbf2634da881b87cb",
+    "/opt/ppa-cad/lib/ivl/v2005_math.vpi": "07d7a4bd4d1ecadea546ff66770f67413c06fe316410954b1b7d1325f287734a",
+    "/opt/ppa-cad/lib/ivl/v2009.vpi": "583e696e6c59583f0fc9b42ff3d218ac271842542388d988fe1f73045f0b525e",
+    "/opt/ppa-cad/lib/ivl/va_math.vpi": "98fe6a77e7f9be9c44be267af0ea1b9895be0c07d363269546c72d439cc102c0",
+    "/opt/ppa-cad/lib/ivl/vhdl_sys.vpi": "797dac47997ff022a0afcb946474b154d00fc787970d874013b84e7c22aa0d39",
+    "/opt/ppa-cad/lib/ivl/vhdl_textio.vpi": "ee63fa3b846f945469032f5254894956879bb98a5be69c245508bcd1aea07f3d",
+    "/opt/ppa-cad/lib/ld-linux-x86-64.so.2": "c5e80a563850d6ab5c2f2482e4202d9c1b71fbf44854b8c399e63527202c64e1",
+    "/opt/ppa-cad/lib/libbz2.so.1.0": "4427719530606773e846e443d0288b32ee7fbdcf0a6f80638c5eda4c810e92eb",
+    "/opt/ppa-cad/lib/libc.so.6": "a3947513a02831ec692ebf13053c07614882ab54a2101fb91a1b15724062ed0c",
+    "/opt/ppa-cad/lib/libgcc_s.so.1": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+    "/opt/ppa-cad/lib/libm.so.6": "beea4eeacfcfa2cd96011b959a826c97cf4a774017e214f6a34d7eea3d49cd88",
+    "/opt/ppa-cad/lib/libreadline.so.8": "d2e865b97bc4631f9eec46a202d69f5407695734a3bbaeb8c838a93d1bfe5902",
+    "/opt/ppa-cad/lib/libstdc++.so.6": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+    "/opt/ppa-cad/lib/libtinfo.so.6": "085dbbe5dc38619276bdd0af37ae588969b1308baded09a2990ce8824a602912",
+    "/opt/ppa-cad/lib/libvvp.so.1": "c1ab0bfdf7a2972bf16d63928fbf02d82746ee6b62e45a6f29e113e6eca45f0e",
+    "/opt/ppa-cad/lib/libz.so.1": "fbf56b0e59287033b6579bbbeae2f9de2fe86ad5bf2bd44d44aad67a15109318",
+    "/opt/ppa-cad/libexec/vvp": "e11e9b08b91018580da927edd9fb547822a7ea4f711da0cd6570e1d43096fb2a",
+    "/opt/ppa-cad/license/LICENSE.iverilog": "6198e43b7e1d3e430931c3c1860166224a29338eec1a5e3a3be73642180353e1"
+  },
+  "no_tests_hidden_stimulus_gold_case_selectors_or_scorer": true,
+  "reference_kind": "verified_oracle_netlist"
+}

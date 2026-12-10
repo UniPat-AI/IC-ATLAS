@@ -1,0 +1,4 @@
+foreach c {read_liberty read_verilog link_design read_sdc check_setup report_checks report_power set_power_activity read_vcd read_saif report_activity_annotation} {puts "CAP $c [llength [info commands $c]]"}
+help read_vcd
+help report_activity_annotation
+exit

@@ -1,0 +1,1863 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "a0402932ac2923b8829d3e34dec53befc718f7223b92b5ff41c2f2aca05dbc3a",
+      "cycles": 569,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a0402932ac2923b8829d3e34dec53befc718f7223b92b5ff41c2f2aca05dbc3a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/bht_alternating_pattern/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "bht_alternating_pattern"
+    },
+    {
+      "canonical_stimulus_sha256": "666b54e484a7a7fa634dbdf90b9b5a8299dd83c85eb334282d0f326d5c2aab91",
+      "cycles": 2400,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "666b54e484a7a7fa634dbdf90b9b5a8299dd83c85eb334282d0f326d5c2aab91",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/btb_capacity_200_jumps/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "btb_capacity_200_jumps"
+    },
+    {
+      "canonical_stimulus_sha256": "56d5b00d5dba45d37f6d3a58398176ec478eee326f93bacf20974586c5e1d2f9",
+      "cycles": 1033,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "56d5b00d5dba45d37f6d3a58398176ec478eee326f93bacf20974586c5e1d2f9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/btb_capacity_64_jumps/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "btb_capacity_64_jumps"
+    },
+    {
+      "canonical_stimulus_sha256": "403033696ab8c808fdcd4e3d8d4b740a1536fc67008239a8bfc0622b727484ae",
+      "cycles": 1132,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "403033696ab8c808fdcd4e3d8d4b740a1536fc67008239a8bfc0622b727484ae",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/btb_index_alias_stride/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "btb_index_alias_stride"
+    },
+    {
+      "canonical_stimulus_sha256": "2cde5e642d97c1b0f1f330d7bf804ea0f322f5e387b61d64272de35646220c50",
+      "cycles": 298,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "2cde5e642d97c1b0f1f330d7bf804ea0f322f5e387b61d64272de35646220c50",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/bus_clock_enable_half_rate/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "bus_clock_enable_half_rate"
+    },
+    {
+      "canonical_stimulus_sha256": "bc48088ace5f7837bc47445c1dfefa2f18ed56719ab0f5813c22ad50a8715a74",
+      "cycles": 225,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "bc48088ace5f7837bc47445c1dfefa2f18ed56719ab0f5813c22ad50a8715a74",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-external-debug-halt-resume/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-external-debug-halt-resume"
+    },
+    {
+      "canonical_stimulus_sha256": "ed71fb64308d38ebd87695d52a36148d7e6fc5ce2a6a6afd85e10833ab80ed91",
+      "cycles": 90,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ed71fb64308d38ebd87695d52a36148d7e6fc5ce2a6a6afd85e10833ab80ed91",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-jtag-id-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-jtag-id-0"
+    },
+    {
+      "canonical_stimulus_sha256": "bbe04bb6e6ec069bd7d52926a0863100301c7aa60547eec5659f23af729f5cd8",
+      "cycles": 392,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "bbe04bb6e6ec069bd7d52926a0863100301c7aa60547eec5659f23af729f5cd8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-masked-timer/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-masked-timer"
+    },
+    {
+      "canonical_stimulus_sha256": "f3c00390d52ae33ac866bc35c4a9c27c94715067a3fedf661f3e06347a9ec90c",
+      "cycles": 175,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f3c00390d52ae33ac866bc35c4a9c27c94715067a3fedf661f3e06347a9ec90c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-nonmaskable-interrupt/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-nonmaskable-interrupt"
+    },
+    {
+      "canonical_stimulus_sha256": "48706fca2911eef89e4c428d85241c2fda03ddd792c21af8f0f4576397e5b905",
+      "cycles": 175,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "48706fca2911eef89e4c428d85241c2fda03ddd792c21af8f0f4576397e5b905",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-nonmaskable-while-mie-clear/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-nonmaskable-while-mie-clear"
+    },
+    {
+      "canonical_stimulus_sha256": "9c24a94a2a2332b8369694bb5a6c0335a8b2548e63f7a8e8ec6034539986851b",
+      "cycles": 228,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "9c24a94a2a2332b8369694bb5a6c0335a8b2548e63f7a8e8ec6034539986851b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-power-halt-resume/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-power-halt-resume"
+    },
+    {
+      "canonical_stimulus_sha256": "c7c5c8338d2e06ac6c2e31417e49efc0ea8aad575da39cdf94bab4bbf53188d3",
+      "cycles": 176,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "c7c5c8338d2e06ac6c2e31417e49efc0ea8aad575da39cdf94bab4bbf53188d3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-timer-interrupt-running/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-timer-interrupt-running"
+    },
+    {
+      "canonical_stimulus_sha256": "644360517139658f964827a22092d89e0dd4e1f262f9d4161beadcdb4f8aab12",
+      "cycles": 176,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "644360517139658f964827a22092d89e0dd4e1f262f9d4161beadcdb4f8aab12",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/control-timer-interrupt-wfi/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "control-timer-interrupt-wfi"
+    },
+    {
+      "canonical_stimulus_sha256": "5a90ef261ed58580919b5d0ab923f9d507bef25d4d71887fc1f374bf86e9b686",
+      "cycles": 626,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5a90ef261ed58580919b5d0ab923f9d507bef25d4d71887fc1f374bf86e9b686",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/csr_counters_and_events/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "csr_counters_and_events"
+    },
+    {
+      "canonical_stimulus_sha256": "31fefadc4431a00b23dafcebcbc9fb20c1b002b6f5922b1acaf03e8419b6afa1",
+      "cycles": 261,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "31fefadc4431a00b23dafcebcbc9fb20c1b002b6f5922b1acaf03e8419b6afa1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/csr_identity_and_misa/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "csr_identity_and_misa"
+    },
+    {
+      "canonical_stimulus_sha256": "2ac7cb09d1700982a8605a693c204c1669aa708a0b0c467690006ea608257747",
+      "cycles": 224,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "2ac7cb09d1700982a8605a693c204c1669aa708a0b0c467690006ea608257747",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dccm_misaligned_bank_cross/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dccm_misaligned_bank_cross"
+    },
+    {
+      "canonical_stimulus_sha256": "c4f35158b712416df3420161daacc4c649c7cf9c6fc4dfb2ba6a5892edf4feb2",
+      "cycles": 223,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "c4f35158b712416df3420161daacc4c649c7cf9c6fc4dfb2ba6a5892edf4feb2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dccm_store_buffer_full/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dccm_store_buffer_full"
+    },
+    {
+      "canonical_stimulus_sha256": "727483028443255e00034361647ff90ac42e9084cb322cd9522de7cceda338dd",
+      "cycles": 222,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "727483028443255e00034361647ff90ac42e9084cb322cd9522de7cceda338dd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dccm_store_load_forwarding/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dccm_store_load_forwarding"
+    },
+    {
+      "canonical_stimulus_sha256": "64fe9876e339f485ac9ca28df16366396e0d5e211fb1b84de026da4f878ce654",
+      "cycles": 868,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "64fe9876e339f485ac9ca28df16366396e0d5e211fb1b84de026da4f878ce654",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/divide_corner_cases/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "divide_corner_cases"
+    },
+    {
+      "canonical_stimulus_sha256": "fe07ae4f60069222d32f4c6c89ad4b1cd73191d5a320d3871457c49e04a32d13",
+      "cycles": 1391,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "fe07ae4f60069222d32f4c6c89ad4b1cd73191d5a320d3871457c49e04a32d13",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dma_core_dccm_share/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dma_core_dccm_share"
+    },
+    {
+      "canonical_stimulus_sha256": "785b07291348596943e67621d0fba9b263b1491769febbf83b3ad8525520af9d",
+      "cycles": 800,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "785b07291348596943e67621d0fba9b263b1491769febbf83b3ad8525520af9d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dma_dccm_sizes/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dma_dccm_sizes"
+    },
+    {
+      "canonical_stimulus_sha256": "ecf75a6eb4d9a56551ce05ebac1dbc82a46b7dde60151eabb44489acab5aca91",
+      "cycles": 700,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ecf75a6eb4d9a56551ce05ebac1dbc82a46b7dde60151eabb44489acab5aca91",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dma_iccm_readback/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dma_iccm_readback"
+    },
+    {
+      "canonical_stimulus_sha256": "5f0975d37d40b831ef441ec8258879f330bfc7dcf0f9b61a0929e7f1888ab3a0",
+      "cycles": 500,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5f0975d37d40b831ef441ec8258879f330bfc7dcf0f9b61a0929e7f1888ab3a0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dma_unmapped_error/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dma_unmapped_error"
+    },
+    {
+      "canonical_stimulus_sha256": "6b91a38c7c3223318dee5b00037e81560d903f7d33a43925fc61e4bd8f0284b5",
+      "cycles": 396,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "6b91a38c7c3223318dee5b00037e81560d903f7d33a43925fc61e4bd8f0284b5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/dual_issue_dependency_mix/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "dual_issue_dependency_mix"
+    },
+    {
+      "canonical_stimulus_sha256": "7a90ef468c0e07afdfff682a26473d0d7d82fac8701c79754e5fd0e3db574f5a",
+      "cycles": 1056,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "7a90ef468c0e07afdfff682a26473d0d7d82fac8701c79754e5fd0e3db574f5a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/ext_debug_halt_with_reset_run_hold/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "ext_debug_halt_with_reset_run_hold"
+    },
+    {
+      "canonical_stimulus_sha256": "b373e9bbf065ec5b8023d57e8ad6fdb390ef13ed61dce09e73f52c3df8338362",
+      "cycles": 53,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b373e9bbf065ec5b8023d57e8ad6fdb390ef13ed61dce09e73f52c3df8338362",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/external-rom-arithmetic/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "external-rom-arithmetic"
+    },
+    {
+      "canonical_stimulus_sha256": "09ee8263f644b42b6a92e04ef09a150f186352b99107e56796a2953693b33436",
+      "cycles": 250,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "09ee8263f644b42b6a92e04ef09a150f186352b99107e56796a2953693b33436",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/external_nonblocking_loads_waits/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "external_nonblocking_loads_waits"
+    },
+    {
+      "canonical_stimulus_sha256": "5e0915e996dd4e05c6f7555735f0fd689d6e5d1c7140dfba92dee913d1f2533f",
+      "cycles": 179,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5e0915e996dd4e05c6f7555735f0fd689d6e5d1c7140dfba92dee913d1f2533f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/external_store_waits_sizes/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "external_store_waits_sizes"
+    },
+    {
+      "canonical_stimulus_sha256": "0423d7278d7f79d91d306d906de981f451026c169a391a8a8510e0df0c4a3854",
+      "cycles": 208,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0423d7278d7f79d91d306d906de981f451026c169a391a8a8510e0df0c4a3854",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/fetch_bus_error/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "fetch_bus_error"
+    },
+    {
+      "canonical_stimulus_sha256": "943ce2adce1c0a63f8f935ffa517da164744698f8ad790772aed0ed211870b57",
+      "cycles": 939,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "943ce2adce1c0a63f8f935ffa517da164744698f8ad790772aed0ed211870b57",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/full-tcm-dma-and-execution/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "full-tcm-dma-and-execution"
+    },
+    {
+      "canonical_stimulus_sha256": "a5a2ed0565b55bc707d18326783891b21b21460972bf291f954ea4461a14b797",
+      "cycles": 1500,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a5a2ed0565b55bc707d18326783891b21b21460972bf291f954ea4461a14b797",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/fw_halt_wakeup_interrupts/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "fw_halt_wakeup_interrupts"
+    },
+    {
+      "canonical_stimulus_sha256": "2b575aab70c15c0572aa7937ec6994a9cbf3c3e3d9f7d4a54b868fec55564aa1",
+      "cycles": 1578,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "2b575aab70c15c0572aa7937ec6994a9cbf3c3e3d9f7d4a54b868fec55564aa1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/hello_world_print/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "hello_world_print"
+    },
+    {
+      "canonical_stimulus_sha256": "682b748d844cb1e7c252ffd5321a46bfe9482040d0c91f9fb1488d2e90be3f8a",
+      "cycles": 485,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "682b748d844cb1e7c252ffd5321a46bfe9482040d0c91f9fb1488d2e90be3f8a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/icache_disabled_region/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "icache_disabled_region"
+    },
+    {
+      "canonical_stimulus_sha256": "6f83502a564767b7c1d25915b7953f7f57741728e3180bd4f50463c266fb2fb1",
+      "cycles": 232,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "6f83502a564767b7c1d25915b7953f7f57741728e3180bd4f50463c266fb2fb1",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/icache_refill_after_external_write/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "icache_refill_after_external_write"
+    },
+    {
+      "canonical_stimulus_sha256": "8f3d7266553d1e458d99187fb874212941180f1e10f3493646027bdb79a29915",
+      "cycles": 577,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8f3d7266553d1e458d99187fb874212941180f1e10f3493646027bdb79a29915",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/icache_way_eviction/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "icache_way_eviction"
+    },
+    {
+      "canonical_stimulus_sha256": "a80b9965c988a2838b1990ae77af70a14b43e1a8b2d50fec0373fc65128cee90",
+      "cycles": 325,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a80b9965c988a2838b1990ae77af70a14b43e1a8b2d50fec0373fc65128cee90",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/iccm_exec_alu_loop/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "iccm_exec_alu_loop"
+    },
+    {
+      "canonical_stimulus_sha256": "e9a4b7d9c6f3b855b1770c814852a9354fff221160ccc716e1e870a9ae0796ba",
+      "cycles": 766,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "e9a4b7d9c6f3b855b1770c814852a9354fff221160ccc716e1e870a9ae0796ba",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/iccm_exec_branch_mix/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "iccm_exec_branch_mix"
+    },
+    {
+      "canonical_stimulus_sha256": "ed1276cd7d575e39ba36e8b453ae0c01b33b52bae756aacfaac0e41fe2198041",
+      "cycles": 379,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ed1276cd7d575e39ba36e8b453ae0c01b33b52bae756aacfaac0e41fe2198041",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/iccm_exec_compressed_boundaries/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "iccm_exec_compressed_boundaries"
+    },
+    {
+      "canonical_stimulus_sha256": "4b597c9ceb8b744737290788c8d17c143d0159fdc4b230595c8f30b0b24c330c",
+      "cycles": 395,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "4b597c9ceb8b744737290788c8d17c143d0159fdc4b230595c8f30b0b24c330c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/illegal_ecall_ebreak/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "illegal_ecall_ebreak"
+    },
+    {
+      "canonical_stimulus_sha256": "5abd81542d2731a0c3f2f811a07b7ba7ef043a11fba64790702fac1e7ab04211",
+      "cycles": 335,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5abd81542d2731a0c3f2f811a07b7ba7ef043a11fba64790702fac1e7ab04211",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/imem_random_wait_states/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "imem_random_wait_states"
+    },
+    {
+      "canonical_stimulus_sha256": "05aaef2306f8e0b29d60ea15bc8f279562c3ccf8df4395178327b84dd5168b10",
+      "cycles": 333,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "05aaef2306f8e0b29d60ea15bc8f279562c3ccf8df4395178327b84dd5168b10",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/imem_wait_states/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "imem_wait_states"
+    },
+    {
+      "canonical_stimulus_sha256": "4295fa15c4230c8d7622a0d7e11e3eebb8c69da5b0fedc971ecd9f8bafc64f66",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "4295fa15c4230c8d7622a0d7e11e3eebb8c69da5b0fedc971ecd9f8bafc64f66",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-add-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-add-2"
+    },
+    {
+      "canonical_stimulus_sha256": "cc0a6f16d998d94f6d9bc746426e1ff9bc18d73e2fed41907f819c46419e7b35",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "cc0a6f16d998d94f6d9bc746426e1ff9bc18d73e2fed41907f819c46419e7b35",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-addi-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-addi-3"
+    },
+    {
+      "canonical_stimulus_sha256": "f0dc59a76dcdcb0d16ae5f0aa666d719e83c8cf5757369755a14877b139d622f",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f0dc59a76dcdcb0d16ae5f0aa666d719e83c8cf5757369755a14877b139d622f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-and-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-and-2"
+    },
+    {
+      "canonical_stimulus_sha256": "297b257bffa4ad21673983f0dde084d8a1c6eba3bc1c140da83525fd33169564",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "297b257bffa4ad21673983f0dde084d8a1c6eba3bc1c140da83525fd33169564",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-andi-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-andi-3"
+    },
+    {
+      "canonical_stimulus_sha256": "0853d3c71bb1c4ac06545b685cf985d83c3cf94e3be51ea7530ea9536d2742d2",
+      "cycles": 58,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0853d3c71bb1c4ac06545b685cf985d83c3cf94e3be51ea7530ea9536d2742d2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-auipc-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-auipc-0"
+    },
+    {
+      "canonical_stimulus_sha256": "444a966d24cf6ddd2afd8c6dd62483b90dff5a892cffb22b4a5bf234150cad8b",
+      "cycles": 90,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "444a966d24cf6ddd2afd8c6dd62483b90dff5a892cffb22b4a5bf234150cad8b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-beq-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-beq-0"
+    },
+    {
+      "canonical_stimulus_sha256": "8a0c3ab1dc26685a86e637241c5b15ee43febf60958147ad2bc743a14a438b4d",
+      "cycles": 103,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8a0c3ab1dc26685a86e637241c5b15ee43febf60958147ad2bc743a14a438b4d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-bge-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-bge-2"
+    },
+    {
+      "canonical_stimulus_sha256": "1ebd7670839e5a5e8d55ee5ec5d8be497d86400120247e284335e488c32ad8b3",
+      "cycles": 103,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1ebd7670839e5a5e8d55ee5ec5d8be497d86400120247e284335e488c32ad8b3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-bgeu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-bgeu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "cff309754c734af80a830213b2ee562b0eb6471c7022ec4370ea82209e32a6b6",
+      "cycles": 103,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "cff309754c734af80a830213b2ee562b0eb6471c7022ec4370ea82209e32a6b6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-blt-5/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-blt-5"
+    },
+    {
+      "canonical_stimulus_sha256": "1d8436b51ab5caf2ab1029ff2f2a34801eafbf73045dafd19751c9cc21d0e8d3",
+      "cycles": 90,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1d8436b51ab5caf2ab1029ff2f2a34801eafbf73045dafd19751c9cc21d0e8d3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-bltu-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-bltu-3"
+    },
+    {
+      "canonical_stimulus_sha256": "b2a73718b6e6e307fb9d5d09ecae56eb9ff4d41f36e5e24d5506a8a6099d0c7d",
+      "cycles": 103,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b2a73718b6e6e307fb9d5d09ecae56eb9ff4d41f36e5e24d5506a8a6099d0c7d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-bne-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-bne-2"
+    },
+    {
+      "canonical_stimulus_sha256": "0349deb03e832e5afd1752fa6eee27a08beb8aa32a66ed2e3d283b87edcba4df",
+      "cycles": 89,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0349deb03e832e5afd1752fa6eee27a08beb8aa32a66ed2e3d283b87edcba4df",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-div-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-div-2"
+    },
+    {
+      "canonical_stimulus_sha256": "d21bda75aaeb5d4ffa8e6054cea5c3576796393aab47a39254dd4b4109b79aa6",
+      "cycles": 89,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "d21bda75aaeb5d4ffa8e6054cea5c3576796393aab47a39254dd4b4109b79aa6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-divu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-divu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "ffa29e6673e01ed5338afd9ea9bcf03406a312f6cae6060387886d27d3814d06",
+      "cycles": 58,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ffa29e6673e01ed5338afd9ea9bcf03406a312f6cae6060387886d27d3814d06",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-lui-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-lui-0"
+    },
+    {
+      "canonical_stimulus_sha256": "2023615fbbf5d4e186c733bd505cf43466ed7de2606ea4886a72f5bb8bb010cd",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "2023615fbbf5d4e186c733bd505cf43466ed7de2606ea4886a72f5bb8bb010cd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-mul-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-mul-2"
+    },
+    {
+      "canonical_stimulus_sha256": "5a1e7527d45d10ef9c486a6f6c0f5c89166e968f90e4cf8016b623d5260a8bb3",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5a1e7527d45d10ef9c486a6f6c0f5c89166e968f90e4cf8016b623d5260a8bb3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-mulh-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-mulh-2"
+    },
+    {
+      "canonical_stimulus_sha256": "e13e064d46caffcb5a7d0af9d7b27fe687bae786e64758376a100cd1c9194cb9",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "e13e064d46caffcb5a7d0af9d7b27fe687bae786e64758376a100cd1c9194cb9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-mulhsu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-mulhsu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "a0449a916c3fde57c8a4f0d28051622ca01cc0e7bebd575f2c038b4fbc10e252",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a0449a916c3fde57c8a4f0d28051622ca01cc0e7bebd575f2c038b4fbc10e252",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-mulhu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-mulhu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "5c0f4b0e3ab297b5ea6953d36300734f4c4569e146ef7652cfd219ce32ab87c3",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5c0f4b0e3ab297b5ea6953d36300734f4c4569e146ef7652cfd219ce32ab87c3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-or-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-or-2"
+    },
+    {
+      "canonical_stimulus_sha256": "1b7037eb9dd3d26ec75e74c242ae4885bd033c8c2f6f0420bbaa60fd2d2b0d1b",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1b7037eb9dd3d26ec75e74c242ae4885bd033c8c2f6f0420bbaa60fd2d2b0d1b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-ori-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-ori-3"
+    },
+    {
+      "canonical_stimulus_sha256": "b5c5593560edd0d1f0c99ef05ec6cc3c052dc4f676631fff4970729191710146",
+      "cycles": 90,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b5c5593560edd0d1f0c99ef05ec6cc3c052dc4f676631fff4970729191710146",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-rem-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-rem-2"
+    },
+    {
+      "canonical_stimulus_sha256": "78a266a4a464349455a1d45fa6b274cc9fcef61babc56bada94a711a7a2c1922",
+      "cycles": 90,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "78a266a4a464349455a1d45fa6b274cc9fcef61babc56bada94a711a7a2c1922",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-remu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-remu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "daf835dbbd94e9597796c0f7e8f8b31c4d753d4093d23450df6a7ca68820fcff",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "daf835dbbd94e9597796c0f7e8f8b31c4d753d4093d23450df6a7ca68820fcff",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-sll-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-sll-2"
+    },
+    {
+      "canonical_stimulus_sha256": "f314a6e7ae491edb0b2a2ed838bbd12c87dc87985160654ac33fedd419c22925",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f314a6e7ae491edb0b2a2ed838bbd12c87dc87985160654ac33fedd419c22925",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-slli-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-slli-3"
+    },
+    {
+      "canonical_stimulus_sha256": "b8122cb03bb333f56a232deea6be2c10778c38149a3027899ed3402b17d4b66e",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b8122cb03bb333f56a232deea6be2c10778c38149a3027899ed3402b17d4b66e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-slt-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-slt-2"
+    },
+    {
+      "canonical_stimulus_sha256": "bd5035534c3842ecba4f24960aa886ce282b5030eb5799b882015126f69207c8",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "bd5035534c3842ecba4f24960aa886ce282b5030eb5799b882015126f69207c8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-slti-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-slti-3"
+    },
+    {
+      "canonical_stimulus_sha256": "1be2b2282597154aafbb5f2997314aa4aa044ec3398dc3e72c5c484e63e3cd78",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1be2b2282597154aafbb5f2997314aa4aa044ec3398dc3e72c5c484e63e3cd78",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-sltiu-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-sltiu-3"
+    },
+    {
+      "canonical_stimulus_sha256": "c40e368652f60c378f0c96c2f870d28ee9ef1c0e2d9a3a1973cf70acfc3b1e48",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "c40e368652f60c378f0c96c2f870d28ee9ef1c0e2d9a3a1973cf70acfc3b1e48",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-sltu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-sltu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "a718cc889c480b79bf08e234d5a689eacea5efec399b3ee33e76adebe2483580",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a718cc889c480b79bf08e234d5a689eacea5efec399b3ee33e76adebe2483580",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-sra-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-sra-2"
+    },
+    {
+      "canonical_stimulus_sha256": "e615f6d6bad2cc00e8f91c3563ff2d117d39b87a36374feb5eaa9de71e62ea34",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "e615f6d6bad2cc00e8f91c3563ff2d117d39b87a36374feb5eaa9de71e62ea34",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-srai-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-srai-3"
+    },
+    {
+      "canonical_stimulus_sha256": "4b7a69f244bc0075f6c8e3aa94ecabdb67d2a3962b0b5aec7cb4249a479e5894",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "4b7a69f244bc0075f6c8e3aa94ecabdb67d2a3962b0b5aec7cb4249a479e5894",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-srl-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-srl-2"
+    },
+    {
+      "canonical_stimulus_sha256": "adb95679cb86414c61e1fd5a10d720437637c6d9380ff9622394f14338f0dce4",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "adb95679cb86414c61e1fd5a10d720437637c6d9380ff9622394f14338f0dce4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-srli-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-srli-3"
+    },
+    {
+      "canonical_stimulus_sha256": "b9b29a7433e894232dbdf6d2baabe6f5574f51d22d1917ebc557524158f4ca06",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b9b29a7433e894232dbdf6d2baabe6f5574f51d22d1917ebc557524158f4ca06",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-sub-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-sub-2"
+    },
+    {
+      "canonical_stimulus_sha256": "21a485cc3635333f6fcf07ca500d35ee85930ab31044fa91af13498fa4b356e8",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "21a485cc3635333f6fcf07ca500d35ee85930ab31044fa91af13498fa4b356e8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-xor-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-xor-2"
+    },
+    {
+      "canonical_stimulus_sha256": "1c9cfd91c2893951f66c3ad3702d9d27564c822a32a82393b98d0293efae01dd",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1c9cfd91c2893951f66c3ad3702d9d27564c822a32a82393b98d0293efae01dd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/integer-xori-3/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "integer-xori-3"
+    },
+    {
+      "canonical_stimulus_sha256": "c1a4bea06324a4e0129320b5e4dff4fd1e566e6585267ebc6f2bfb0461ce98b8",
+      "cycles": 4364,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "c1a4bea06324a4e0129320b5e4dff4fd1e566e6585267ebc6f2bfb0461ce98b8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/jtag_abstract_register_access/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "jtag_abstract_register_access"
+    },
+    {
+      "canonical_stimulus_sha256": "b6679142c7f08f90977414b531c9c4c8faa00b9550814b64f87e605e28d508bc",
+      "cycles": 2200,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "b6679142c7f08f90977414b531c9c4c8faa00b9550814b64f87e605e28d508bc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/jtag_dmi_halt_resume/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "jtag_dmi_halt_resume"
+    },
+    {
+      "canonical_stimulus_sha256": "e091f305d6c228d615649ac9492cb728db8008d78f78aedd93e98f5bbaeca205",
+      "cycles": 900,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "e091f305d6c228d615649ac9492cb728db8008d78f78aedd93e98f5bbaeca205",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/jtag_dtmcs_and_idcode/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "jtag_dtmcs_and_idcode"
+    },
+    {
+      "canonical_stimulus_sha256": "62717fcceae658603362988081eb01e3ccd752322c3622c78413bbc7ce537211",
+      "cycles": 4244,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "62717fcceae658603362988081eb01e3ccd752322c3622c78413bbc7ce537211",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/jtag_system_bus_access/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "jtag_system_bus_access"
+    },
+    {
+      "canonical_stimulus_sha256": "03eb8b0c9f5366762c5ad5ff43c74020bac6ffd996e4ebcd000c3daba33cb121",
+      "cycles": 170,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "03eb8b0c9f5366762c5ad5ff43c74020bac6ffd996e4ebcd000c3daba33cb121",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/load_bus_error/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "load_bus_error"
+    },
+    {
+      "canonical_stimulus_sha256": "24e4c2cce3d33067d89f9c440fe7b5c6e26f22082f77ed68465b82047fa33e01",
+      "cycles": 58,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "24e4c2cce3d33067d89f9c440fe7b5c6e26f22082f77ed68465b82047fa33e01",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-add/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-add"
+    },
+    {
+      "canonical_stimulus_sha256": "4152a8c427d0ac9bc8a92aceabba682685f587adc9b722de9810e2c1dcfa738b",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "4152a8c427d0ac9bc8a92aceabba682685f587adc9b722de9810e2c1dcfa738b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-addi-overflow/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-addi-overflow"
+    },
+    {
+      "canonical_stimulus_sha256": "60b467f035595f380f7abf4b90905da1d3dd339d1c705cbb0968edaae67ab2e6",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "60b467f035595f380f7abf4b90905da1d3dd339d1c705cbb0968edaae67ab2e6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-addi16sp/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-addi16sp"
+    },
+    {
+      "canonical_stimulus_sha256": "28054c8146b2271631fdca87feae71ea6e120e9c2afae2dfd77c5ac9cf5e7cbd",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "28054c8146b2271631fdca87feae71ea6e120e9c2afae2dfd77c5ac9cf5e7cbd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-addi4spn/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-addi4spn"
+    },
+    {
+      "canonical_stimulus_sha256": "d927cc02f9d9a34eb08e95735c6b8e9be82aaaed850523443811d34986cc601a",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "d927cc02f9d9a34eb08e95735c6b8e9be82aaaed850523443811d34986cc601a",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-and/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-and"
+    },
+    {
+      "canonical_stimulus_sha256": "d6bb82e9559b2e7f2a852c978fea25bfaa1d004c4bacc8fc374168ddc244489d",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "d6bb82e9559b2e7f2a852c978fea25bfaa1d004c4bacc8fc374168ddc244489d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-andi/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-andi"
+    },
+    {
+      "canonical_stimulus_sha256": "01669b83ed6c12886538d7d2fc34b9a558fba22332d99b608b65723fbeddf7cb",
+      "cycles": 79,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "01669b83ed6c12886538d7d2fc34b9a558fba22332d99b608b65723fbeddf7cb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-beqz-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-beqz-0"
+    },
+    {
+      "canonical_stimulus_sha256": "8b53af75c34c135f52448831c10e3fa38d3eb1d5f42e1639d2ff6c35ec3d5e1e",
+      "cycles": 79,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8b53af75c34c135f52448831c10e3fa38d3eb1d5f42e1639d2ff6c35ec3d5e1e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-bnez-1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-bnez-1"
+    },
+    {
+      "canonical_stimulus_sha256": "89d84d9635519b360128bd3012e17105da78bffd9189a474c6bacbadf49468eb",
+      "cycles": 78,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "89d84d9635519b360128bd3012e17105da78bffd9189a474c6bacbadf49468eb",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-j/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-j"
+    },
+    {
+      "canonical_stimulus_sha256": "80cfad60fc12eabf7a03592a8d89d6a3e674ce348a5a67c8ba0016472119b7e4",
+      "cycles": 69,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "80cfad60fc12eabf7a03592a8d89d6a3e674ce348a5a67c8ba0016472119b7e4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-jal/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-jal"
+    },
+    {
+      "canonical_stimulus_sha256": "fe306e835f03b4eedbe4ca27c109e4fa0d2e62ae2cc2144a769c1638c6a85f0c",
+      "cycles": 79,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "fe306e835f03b4eedbe4ca27c109e4fa0d2e62ae2cc2144a769c1638c6a85f0c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-jalr/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-jalr"
+    },
+    {
+      "canonical_stimulus_sha256": "ef16dd44290a0149aa5821697eb7eb321654e08a9f3ea23290b26f9d737548de",
+      "cycles": 79,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ef16dd44290a0149aa5821697eb7eb321654e08a9f3ea23290b26f9d737548de",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-jr/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-jr"
+    },
+    {
+      "canonical_stimulus_sha256": "f0cd12b22bc415044c30e576715eadedcbbcc248e5d40e081e9ca4bebca8d10c",
+      "cycles": 46,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f0cd12b22bc415044c30e576715eadedcbbcc248e5d40e081e9ca4bebca8d10c",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-li-negative/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-li-negative"
+    },
+    {
+      "canonical_stimulus_sha256": "6a51f31571ce46989b110c98f7209e80c038d724e1cfc061cdd4436d90193e6e",
+      "cycles": 46,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "6a51f31571ce46989b110c98f7209e80c038d724e1cfc061cdd4436d90193e6e",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-lui/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-lui"
+    },
+    {
+      "canonical_stimulus_sha256": "0d571877da29da7beeb431a6dd5bbfdf5ab32ee78b7acfa575fed76d0adc8be8",
+      "cycles": 64,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0d571877da29da7beeb431a6dd5bbfdf5ab32ee78b7acfa575fed76d0adc8be8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-lw/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-lw"
+    },
+    {
+      "canonical_stimulus_sha256": "319518635d98baf9528f640115881f6ee27b6e290170fd653be387d8443cb023",
+      "cycles": 64,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "319518635d98baf9528f640115881f6ee27b6e290170fd653be387d8443cb023",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-lwsp/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-lwsp"
+    },
+    {
+      "canonical_stimulus_sha256": "5f280cb3cb2fc3d4069b0db3c1e66acaf0722b435a56d7e7ad1f0ce8688aa423",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5f280cb3cb2fc3d4069b0db3c1e66acaf0722b435a56d7e7ad1f0ce8688aa423",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-mv/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-mv"
+    },
+    {
+      "canonical_stimulus_sha256": "860bd0b43d54551d171ca7cf919eadab64829738eb3b87c06066f0618e7cb957",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "860bd0b43d54551d171ca7cf919eadab64829738eb3b87c06066f0618e7cb957",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-or/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-or"
+    },
+    {
+      "canonical_stimulus_sha256": "ba9d50e5c759a7e2ef45d16c652fbd38f95fc2c5bed9e1505a9cba76cbe93982",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ba9d50e5c759a7e2ef45d16c652fbd38f95fc2c5bed9e1505a9cba76cbe93982",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-slli/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-slli"
+    },
+    {
+      "canonical_stimulus_sha256": "8559b1cd643ba3968e55569014acb57eb3d1490c5361d0ba3fef6d9feb3fa8b8",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8559b1cd643ba3968e55569014acb57eb3d1490c5361d0ba3fef6d9feb3fa8b8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-srai/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-srai"
+    },
+    {
+      "canonical_stimulus_sha256": "1638264d2a6c4365371527926c285d3ccbd88af33d618751c63a788ed3c4def2",
+      "cycles": 57,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1638264d2a6c4365371527926c285d3ccbd88af33d618751c63a788ed3c4def2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-srli/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-srli"
+    },
+    {
+      "canonical_stimulus_sha256": "139da66a7655ba4db53f885d407e60ec6850f547b362c58a928a81ac2bd1b24d",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "139da66a7655ba4db53f885d407e60ec6850f547b362c58a928a81ac2bd1b24d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-sub/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-sub"
+    },
+    {
+      "canonical_stimulus_sha256": "fdae8aa1ae3e414bf5b1b1317f9763ba99d5fdfb591a0078a87f38ed73fc3349",
+      "cycles": 69,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "fdae8aa1ae3e414bf5b1b1317f9763ba99d5fdfb591a0078a87f38ed73fc3349",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-sw-lw/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-sw-lw"
+    },
+    {
+      "canonical_stimulus_sha256": "cde56a1f8c7a8ecfba275d4cc370e4f5c1590b7b1b19aae702f5c1965dbb838b",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "cde56a1f8c7a8ecfba275d4cc370e4f5c1590b7b1b19aae702f5c1965dbb838b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-swsp-lwsp/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-swsp-lwsp"
+    },
+    {
+      "canonical_stimulus_sha256": "0845bfa520241b35a2280eb11c873332a272c983ac432ed5ad624fd4fdbed310",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0845bfa520241b35a2280eb11c873332a272c983ac432ed5ad624fd4fdbed310",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-c-xor/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-c-xor"
+    },
+    {
+      "canonical_stimulus_sha256": "82203ea93072b362cfa1f504d5a2e6b4b1e7e374369c304c09a0540f95bbc5e8",
+      "cycles": 160,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "82203ea93072b362cfa1f504d5a2e6b4b1e7e374369c304c09a0540f95bbc5e8",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-lb-1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-lb-1"
+    },
+    {
+      "canonical_stimulus_sha256": "9d078d346e0603d8907fc5edd5e99f9a6b59620cd93f1d70783a106bdd234fc0",
+      "cycles": 160,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "9d078d346e0603d8907fc5edd5e99f9a6b59620cd93f1d70783a106bdd234fc0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-lbu-1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-lbu-1"
+    },
+    {
+      "canonical_stimulus_sha256": "6da86428743edcceafad29d42f335a4ccf876410a063b0de51023004496e248d",
+      "cycles": 160,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "6da86428743edcceafad29d42f335a4ccf876410a063b0de51023004496e248d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-lh-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-lh-2"
+    },
+    {
+      "canonical_stimulus_sha256": "fd5a44d141c01a08993c60868e9fa61ee283f895d3fbbbd678f79a862f78ce36",
+      "cycles": 160,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "fd5a44d141c01a08993c60868e9fa61ee283f895d3fbbbd678f79a862f78ce36",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-lhu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-lhu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "0f60541ce36cf12a7a09314633b42fca585dd4b25aecbf1631a0a161830d3d08",
+      "cycles": 160,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "0f60541ce36cf12a7a09314633b42fca585dd4b25aecbf1631a0a161830d3d08",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-lw-4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-lw-4"
+    },
+    {
+      "canonical_stimulus_sha256": "cf83c332966bbe0b8a23345fdf917640a5ee66a73166a3532f346203cfb7f0ca",
+      "cycles": 168,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "cf83c332966bbe0b8a23345fdf917640a5ee66a73166a3532f346203cfb7f0ca",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-sb-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-sb-0"
+    },
+    {
+      "canonical_stimulus_sha256": "5e5db62c7f64261b7f3206abe57eebe22c171d8b349807a6eec7343bb7334107",
+      "cycles": 168,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5e5db62c7f64261b7f3206abe57eebe22c171d8b349807a6eec7343bb7334107",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-sh-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-sh-0"
+    },
+    {
+      "canonical_stimulus_sha256": "aa9e33f9647e8d7a5901e768fc0eaa7fd9f80371f75bbd1790510090948b8520",
+      "cycles": 168,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "aa9e33f9647e8d7a5901e768fc0eaa7fd9f80371f75bbd1790510090948b8520",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-dccm-sw-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-dccm-sw-0"
+    },
+    {
+      "canonical_stimulus_sha256": "a13aa426a6f3f2ffab210de21ec851e3a420e7c9b0484b359e4408c1c0b41759",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a13aa426a6f3f2ffab210de21ec851e3a420e7c9b0484b359e4408c1c0b41759",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-lb-1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-lb-1"
+    },
+    {
+      "canonical_stimulus_sha256": "ecde3b427a7ac89e59de9d47b9fd208426e30c337450dfdce1e502fa275acb29",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ecde3b427a7ac89e59de9d47b9fd208426e30c337450dfdce1e502fa275acb29",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-lbu-1/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-lbu-1"
+    },
+    {
+      "canonical_stimulus_sha256": "1aaeb5abb36b80d46e82b0e4a5e5308333bdb120297723f1c57987b4b23cdd09",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1aaeb5abb36b80d46e82b0e4a5e5308333bdb120297723f1c57987b4b23cdd09",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-lh-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-lh-2"
+    },
+    {
+      "canonical_stimulus_sha256": "ca3264a0041785faa47870086737f0abd12cfe91564d4b4fcdb595d84a0ddfc5",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ca3264a0041785faa47870086737f0abd12cfe91564d4b4fcdb595d84a0ddfc5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-lhu-2/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-lhu-2"
+    },
+    {
+      "canonical_stimulus_sha256": "3c44686411580c8e886176706225c5ac2ab7f652d95331bd7693850fc0aff7fd",
+      "cycles": 65,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "3c44686411580c8e886176706225c5ac2ab7f652d95331bd7693850fc0aff7fd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-lw-4/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-lw-4"
+    },
+    {
+      "canonical_stimulus_sha256": "ffa3f55e5795246d1801d26022293a3b438cf450cc49b90151020bc75a4b2fc9",
+      "cycles": 77,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ffa3f55e5795246d1801d26022293a3b438cf450cc49b90151020bc75a4b2fc9",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-sb-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-sb-0"
+    },
+    {
+      "canonical_stimulus_sha256": "ec6f35736ee840633c8c7901663333e7ee1266a61efc7c84f50ff8faa98f2247",
+      "cycles": 77,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ec6f35736ee840633c8c7901663333e7ee1266a61efc7c84f50ff8faa98f2247",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-sh-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-sh-0"
+    },
+    {
+      "canonical_stimulus_sha256": "ea79a952932757f8ab04a6310db5129654e893907b89ccfae03bcf82cf094881",
+      "cycles": 72,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ea79a952932757f8ab04a6310db5129654e893907b89ccfae03bcf82cf094881",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-external-sw-0/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-external-sw-0"
+    },
+    {
+      "canonical_stimulus_sha256": "1d85cd838cd050ea2b5d22139eed93782cb0e0e4c31d608a66f55938b6127dcd",
+      "cycles": 136,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1d85cd838cd050ea2b5d22139eed93782cb0e0e4c31d608a66f55938b6127dcd",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-icache-self-modifying-fence-i/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-icache-self-modifying-fence-i"
+    },
+    {
+      "canonical_stimulus_sha256": "f9f8abcb8a00cab27a9d7daa7d51edda4b7c27f7ec21c81bb9eefd05589221c6",
+      "cycles": 176,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f9f8abcb8a00cab27a9d7daa7d51edda4b7c27f7ec21c81bb9eefd05589221c6",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-icache-self-modifying-fence-i-waits/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-icache-self-modifying-fence-i-waits"
+    },
+    {
+      "canonical_stimulus_sha256": "f68f041b05092fabc11016ee86db33c20cc531c19f3a18f4c247812703f2ea9f",
+      "cycles": 69,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "f68f041b05092fabc11016ee86db33c20cc531c19f3a18f4c247812703f2ea9f",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-jal-link/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-jal-link"
+    },
+    {
+      "canonical_stimulus_sha256": "310c28aad1f830a63dc5f2452e22a6445f52de2762ac12702b684e62499b785d",
+      "cycles": 67,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "310c28aad1f830a63dc5f2452e22a6445f52de2762ac12702b684e62499b785d",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/memory-jalr-odd-target/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "memory-jalr-odd-target"
+    },
+    {
+      "canonical_stimulus_sha256": "1d9686362ca5c6d319237483b9ed13658967194fa319ef3297c89dc4abf36b51",
+      "cycles": 4266,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1d9686362ca5c6d319237483b9ed13658967194fa319ef3297c89dc4abf36b51",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/midrun_reset_iccm_persist/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "midrun_reset_iccm_persist"
+    },
+    {
+      "canonical_stimulus_sha256": "36c1be2750dbf56e7539a6ae8d8bc641ebd8465aed51ab97a7e5d3c876c70bd0",
+      "cycles": 203,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "36c1be2750dbf56e7539a6ae8d8bc641ebd8465aed51ab97a7e5d3c876c70bd0",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/misaligned_external_access/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "misaligned_external_access"
+    },
+    {
+      "canonical_stimulus_sha256": "e39ba1c453404eb0b970de6654c8933de1f354bd4b12ba276f893710465a9204",
+      "cycles": 240,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "e39ba1c453404eb0b970de6654c8933de1f354bd4b12ba276f893710465a9204",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/nmi_during_load_wait/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "nmi_during_load_wait"
+    },
+    {
+      "canonical_stimulus_sha256": "092a151f93324a0265cf371f609e05dc6fb7e4708f97286ea50f4f383e1a5ddc",
+      "cycles": 385,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "092a151f93324a0265cf371f609e05dc6fb7e4708f97286ea50f4f383e1a5ddc",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-disabled-source/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-disabled-source"
+    },
+    {
+      "canonical_stimulus_sha256": "7587975f47c5db32fadca119750a7db805857467549578041d9ff21a714ca9a7",
+      "cycles": 171,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "7587975f47c5db32fadca119750a7db805857467549578041d9ff21a714ca9a7",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-priority-threshold-allowed/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-priority-threshold-allowed"
+    },
+    {
+      "canonical_stimulus_sha256": "7bf87570cf3f23cd6549a64f32d40202766c70926e71d9f032242b6663e97da5",
+      "cycles": 385,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "7bf87570cf3f23cd6549a64f32d40202766c70926e71d9f032242b6663e97da5",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-priority-threshold-blocked/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-priority-threshold-blocked"
+    },
+    {
+      "canonical_stimulus_sha256": "ffb9a9a51615e2c174be2a7ce23d3cb4ff6536459e3304bd061c05fdcab254b3",
+      "cycles": 171,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ffb9a9a51615e2c174be2a7ce23d3cb4ff6536459e3304bd061c05fdcab254b3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-source1-level/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-source1-level"
+    },
+    {
+      "canonical_stimulus_sha256": "ffd19e7a969117e301b6aed6ddeae24cfb09c9b20709299bd40d81aef8542b82",
+      "cycles": 171,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "ffd19e7a969117e301b6aed6ddeae24cfb09c9b20709299bd40d81aef8542b82",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-source3-edge/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-source3-edge"
+    },
+    {
+      "canonical_stimulus_sha256": "fa69514f9fcbfda4c46cf2d90b9ff2e9c530cd08ead0dfaed1ada9d7ce727413",
+      "cycles": 171,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "fa69514f9fcbfda4c46cf2d90b9ff2e9c530cd08ead0dfaed1ada9d7ce727413",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic-pic-source8-level/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic-pic-source8-level"
+    },
+    {
+      "canonical_stimulus_sha256": "a7c20b8a9b406e0071f3a3a526997e0cca4c899aac82f611e31595589441b00b",
+      "cycles": 880,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "a7c20b8a9b406e0071f3a3a526997e0cca4c899aac82f611e31595589441b00b",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic_edge_gateway_clear/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic_edge_gateway_clear"
+    },
+    {
+      "canonical_stimulus_sha256": "8a2d07f723b352d2113c8bd8362f24dd952f80092448f19290fdeb8e72198cd4",
+      "cycles": 1060,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8a2d07f723b352d2113c8bd8362f24dd952f80092448f19290fdeb8e72198cd4",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/pic_eight_sources_priority/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "pic_eight_sources_priority"
+    },
+    {
+      "canonical_stimulus_sha256": "8f35a00a2fb8062a5121a8834d7a5a2bb68fd09d6afef6ec79509da4698c3a80",
+      "cycles": 717,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "8f35a00a2fb8062a5121a8834d7a5a2bb68fd09d6afef6ec79509da4698c3a80",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/power_halt_during_divide/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "power_halt_during_divide"
+    },
+    {
+      "canonical_stimulus_sha256": "478dec45d7d99c0a1c05c7d35c1ff2c84c412f76cd114e9dc1274de3d264db20",
+      "cycles": 417,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "478dec45d7d99c0a1c05c7d35c1ff2c84c412f76cd114e9dc1274de3d264db20",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/return_stack_overflow/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "return_stack_overflow"
+    },
+    {
+      "canonical_stimulus_sha256": "6c3e99ed2c8e4a7eaf65422d1cf1460e449bedaaf539d98a899417f8e0412391",
+      "cycles": 169,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "6c3e99ed2c8e4a7eaf65422d1cf1460e449bedaaf539d98a899417f8e0412391",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/store_bus_error/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "store_bus_error"
+    },
+    {
+      "canonical_stimulus_sha256": "1b99142356abcfa6bd5d52e4009a3b526f29cec56235d6ba7cc9664133786ea3",
+      "cycles": 849,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "1b99142356abcfa6bd5d52e4009a3b526f29cec56235d6ba7cc9664133786ea3",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/timer_and_external_same_cycle/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "timer_and_external_same_cycle"
+    },
+    {
+      "canonical_stimulus_sha256": "5acfe7a137a047fc0e8b10bdc4054fcd1afae8e3e8344d41e8c736368d9336f2",
+      "cycles": 158,
+      "evidence": {
+        "clock": "clk1",
+        "complete_input_sha256": "5acfe7a137a047fc0e8b10bdc4054fcd1afae8e3e8344d41e8c736368d9336f2",
+        "method": "count_fixed_primary_clock_rising_edges",
+        "offset": 1,
+        "source": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/hidden/cases/trigger_address_breakpoint/stimulus.bits",
+        "zero_edge_case": false
+      },
+      "id": "trigger_address_breakpoint"
+    }
+  ],
+  "format": "chip-cycle-weighted-functional-v1",
+  "functional_weight": 0.5,
+  "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
+  "optimization_requires": "every_case_passed",
+  "optimization_weight": 0.5,
+  "source_entry_sha256": "6e340dd0fde557584455ceb83d05cc3fdcffeedf622291d5ce5e49ab01f6d898",
+  "source_registry": {
+    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/cores_veer_eh1/Task/tests/runtime/functional_registry/functional-workload-evidence.json",
+    "sha256": "db1c25b9d7310ff78b81dd957933713873df9cd34b45db43d07148f26b94fc2c"
+  },
+  "task": "cores_veer_eh1",
+  "total_cycles": 51616,
+  "zero_edge_rule": "A nonempty subcycle/reset-only case occupies one minimum test cycle."
+}

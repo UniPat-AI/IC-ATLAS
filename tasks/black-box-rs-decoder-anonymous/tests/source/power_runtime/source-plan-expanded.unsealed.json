@@ -1,0 +1,103 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "214322eb7c1032430bf085ded3726fa974fcfef34ff538383d208a55166abb48",
+      "functional_case_id": "warm_errors8_clean_0",
+      "id": "warm_errors8_clean_0",
+      "oracle_gold_sha256": "980afd5d6eb283ab5693f8883592409444d5d52851126bae216a763bd9d28336",
+      "stimulus_sha256": "0a8ca212ea1691a79f52cbea22502d28bfe22c58474124959dfa3964ce8a00cd",
+      "window": {
+        "end_tick": 114110,
+        "start_tick": 109110,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8d4601b69fc181a61e34165ca919d3b34746c8f72f56eef5fec0741d1a671a50",
+      "functional_case_id": "errors_8_0",
+      "id": "errors_8_0",
+      "oracle_gold_sha256": "a69abddc7ca180dc0745643d3bb3db7aec4b04d9e6a87bee1602a8c68a870b55",
+      "stimulus_sha256": "96a84ac3b8230877d80a4d5df35974593ebb76d61c8528b6ff82df6e6682d32c",
+      "window": {
+        "end_tick": 78610,
+        "start_tick": 50000,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e6fefb8dea8538aa9f95ae8700c1f754bcff8aad4b99ab2a66c8541c3f1ef6a0",
+      "functional_case_id": "mixed_stream_0",
+      "id": "mixed_stream_0",
+      "oracle_gold_sha256": "0d4954af2b7ce9df876e7cf6f3af365565f6d6c009224a968f80c0db959c9b8f",
+      "stimulus_sha256": "f20b5284531ce4468c5f61f25059d247e4649727fc18d2f4d55dca75b6d563ed",
+      "window": {
+        "end_tick": 127490,
+        "start_tick": 100000,
+        "time_unit_s": 1e-09
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "91158ba35178c5635391c96b0c953564ac6ff27459f404fae5d1b3ee4043c687",
+  "expected_case_ids": [
+    "warm_errors8_clean_0",
+    "errors_8_0",
+    "mixed_stream_0"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "3e9363caf9bc9ae83edd742dd06deafac2693f446408b053000128b2c83fc142",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "e9c5989fbc2f2bb926b965d9544f35991d5ab9a54f038b303ca53d246eeecab4",
+  "source_proposal": {
+    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/rs_decoder/power-window-proposal-v4.json",
+    "sha256": "1beb8f5adda5f1aa46cf5cabcba5dc4a68fd398b073dc5c1c02705c0dd61a6f2"
+  },
+  "unsealed_direct_context": true,
+  "window_revision": {
+    "audit": {
+      "path": "/var/tmp/hubwork/power-window-audit/AUDIT.json",
+      "sha256": "67244a27270baed98fdcbe7fd40e9721458efa0f76038f0c6b184e9fa121dca8"
+    },
+    "changes": [
+      {
+        "case": "errors_8_0",
+        "functional_span_rows": [
+          7,
+          7861
+        ],
+        "new_rows": [
+          5000,
+          7861
+        ],
+        "old_rows": [
+          5000,
+          8500
+        ],
+        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
+      },
+      {
+        "case": "mixed_stream_0",
+        "functional_span_rows": [
+          7,
+          12749
+        ],
+        "new_rows": [
+          10000,
+          12749
+        ],
+        "old_rows": [
+          10000,
+          13000
+        ],
+        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
+      }
+    ],
+    "date": "2026-11-13",
+    "rule": "owner 2026-11-13: power windows must be functional workload (v2all/WINDOW-FIX.md)",
+    "window_metrics": {
+      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/WINDOW-METRICS-R3.json",
+      "sha256": "28e9bcea9290bd56452977bb6cba6af347756fa43d9446b32e55642baa025838"
+    }
+  },
+  "workload_revision": "v2-upstream-sram-functional-windows-r3"
+}

@@ -1,0 +1,76 @@
+{
+  "author_protocol_identity_sha256": "670d757486a3792b8f39827f03c4bb4fb71592552005413609c6459be9ada871",
+  "clock_port": "clk",
+  "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
+  "format": "chip-typed-static-cycle-transport-profile-v2",
+  "input_format_order": [
+    "rst",
+    "input4",
+    "input1",
+    "input3",
+    "input0",
+    "input2",
+    "sram0_rdata",
+    "sram1_rdata"
+  ],
+  "input_formats": {
+    "rst": "d",
+    "input4": "d",
+    "input1": "d",
+    "input3": "d",
+    "input0": "d",
+    "input2": "d",
+    "sram0_rdata": "b",
+    "sram1_rdata": "b"
+  },
+  "input_port_order": [
+    "clk",
+    "rst",
+    "input4",
+    "input1",
+    "input3",
+    "input0",
+    "input2",
+    "sram0_rdata",
+    "sram1_rdata"
+  ],
+  "interface": {
+    "path": "/opt/chip/interface.json",
+    "sha256": "d663e7c8001d396a3e7fb033d8e5d4bdb41f3bd24f3d5ab17ab5bd809506cb05"
+  },
+  "late_drive_fs": 6000000,
+  "late_input_initialization": "unknown_until_late_drive",
+  "late_inputs": [
+    "sram0_rdata",
+    "sram1_rdata"
+  ],
+  "output_port_order": [
+    "output0",
+    "output1",
+    "output2",
+    "sram0_we",
+    "sram0_waddr",
+    "sram0_wdata",
+    "sram0_raddr",
+    "sram1_we",
+    "sram1_waddr",
+    "sram1_wdata",
+    "sram1_raddr"
+  ],
+  "period_fs": 10000000,
+  "port_bijection_sha256": "e54c5e03a4ba0e4ed4588c46c8ffe12a65a787485def8193aaa177b296e29926",
+  "post_outputs": [
+    "sram0_we",
+    "sram0_waddr",
+    "sram0_wdata",
+    "sram0_raddr",
+    "sram1_we",
+    "sram1_waddr",
+    "sram1_wdata",
+    "sram1_raddr"
+  ],
+  "post_sample_fs": 9000000,
+  "public_input_initialization": "static_zero_declarations_before_initial_processes",
+  "sample_fs": 4000000,
+  "source_profile_sha256": "e915bf938c5e12e99593e40bc38889d0c7c10c7ca8db8f8a0af2052627d895db"
+}

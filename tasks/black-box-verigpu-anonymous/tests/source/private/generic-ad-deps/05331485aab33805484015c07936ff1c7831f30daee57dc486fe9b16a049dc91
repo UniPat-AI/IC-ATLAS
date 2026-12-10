@@ -1,0 +1,47 @@
+from pathlib import Path
+import subprocess,os,time,signal,uuid,json
+D=Path(__file__).resolve().parent/'toolchain-modern';name='ppa-opensta-build-'+uuid.uuid4().hex;label='chip.ppa.toolchain='+name;requested=[];errors=[];p=None;pre=False;events=[]
+def run(args,t=5):return subprocess.run(args,text=True,capture_output=True,timeout=t)
+def absent(t=5):
+ a=run(['docker','ps','-aq','--filter','name=^/'+name+'$'],t);b=run(['docker','ps','-aq','--filter','label='+label],t);return a.returncode==b.returncode==0 and not a.stdout.strip()and not b.stdout.strip()
+def handler(s,f):requested.append(s)
+for s in [signal.SIGTERM,signal.SIGINT,signal.SIGHUP]:signal.signal(s,handler)
+cmd=['docker','run','--rm','--name',name,'--label',label,'--cpus','4','--memory','8g','--memory-swap','8g','--pids-limit','1024','--mount','type=bind,src='+str(D)+',dst=/work','sha256:69f919497cada9a8611f3de61df902d9f94bf20f84552ef5bd93125c38608ef9','bash','/work/build.sh'];start=time.monotonic();reason=None;code=None
+try:
+ pre=absent();assert pre,'owned name/label must be absent before start'
+ with (D/'builder-r3.log').open('w')as log:
+  p=subprocess.Popen(cmd,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+  while p.poll()is None:
+   if requested:reason='external_signal';break
+   if time.monotonic()-start>=1800:reason='main_timeout';break
+   try:p.wait(timeout=1)
+   except subprocess.TimeoutExpired:pass
+  code=p.poll()
+except BaseException as e:errors.append(repr(e));reason=reason or'controller_error'
+finally:
+ cleanup_start=time.monotonic();end=cleanup_start+30
+ def rem():return max(.1,end-time.monotonic())
+ if p is not None:
+  if p.poll()is None:
+   for sig,wait in [(signal.SIGTERM,3),(signal.SIGKILL,5)]:
+    for direct in [False,True]:
+     try:p.send_signal(sig)if direct else os.killpg(p.pid,sig)
+     except ProcessLookupError:pass
+     except OSError as e:errors.append('signal '+repr(e))
+    try:p.wait(timeout=min(wait,rem()));break
+    except subprocess.TimeoutExpired:pass
+  try:p.wait(timeout=min(5,rem()))
+  except BaseException as e:errors.append('finalwait '+repr(e))
+  code=p.returncode
+ if pre and p is not None:
+  try:r=run(['docker','rm','-f',name],min(5,rem()))
+  except BaseException as e:errors.append('ownedrm '+repr(e))
+  try:
+   r=run(['docker','ps','-aq','--filter','label='+label],min(5,rem()))
+   if r.returncode:errors.append('labeldiscovery failed')
+   for cid in r.stdout.split():run(['docker','rm','-f',cid],min(5,rem()))
+  except BaseException as e:errors.append('labelrm '+repr(e))
+ try:gone=absent(min(5,rem()/2))
+ except BaseException as e:gone=False;errors.append('absence '+repr(e))
+ report={'command':cmd,'name':name,'label':label,'resource_bounds':'4CPU8GiB/main1800+cleanup30','preabsence':pre,'actual_exit':code,'reason':reason,'external_signals':requested,'cli_reaped':p is not None and p.returncode is not None,'final_name_label_absence':gone,'cleanup_errors':errors,'main_seconds':cleanup_start-start,'cleanup_seconds':time.monotonic()-cleanup_start,'total_seconds':time.monotonic()-start,'host_system_sdk_task_edits':False}
+ (D/'build-controller-r3-result.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report));raise SystemExit(0 if code==0 and not errors and gone and not requested and reason is None else 1)

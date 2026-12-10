@@ -1,0 +1,265 @@
+{
+  "top": "dut",
+  "ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 0
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 1
+    },
+    {
+      "name": "input0",
+      "direction": "input",
+      "width": 3,
+      "row_offset": 2
+    },
+    {
+      "name": "input1",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 5
+    },
+    {
+      "name": "input2",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 6
+    },
+    {
+      "name": "input3",
+      "direction": "input",
+      "width": 64,
+      "row_offset": 7
+    },
+    {
+      "name": "input4",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 71
+    },
+    {
+      "name": "input5",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 72
+    },
+    {
+      "name": "input6",
+      "direction": "input",
+      "width": 16,
+      "row_offset": 73
+    },
+    {
+      "name": "input7",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 89
+    },
+    {
+      "name": "input8",
+      "direction": "input",
+      "width": 3,
+      "row_offset": 90
+    },
+    {
+      "name": "input9",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 93
+    },
+    {
+      "name": "input10",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 94
+    },
+    {
+      "name": "input11",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 96
+    },
+    {
+      "name": "input12",
+      "direction": "input",
+      "width": 64,
+      "row_offset": 97
+    },
+    {
+      "name": "input13",
+      "direction": "input",
+      "width": 8,
+      "row_offset": 161
+    },
+    {
+      "name": "input14",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 169
+    },
+    {
+      "name": "input15",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 170
+    },
+    {
+      "name": "input16",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 172
+    },
+    {
+      "name": "input17",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 174
+    },
+    {
+      "name": "input18",
+      "direction": "input",
+      "width": 6,
+      "row_offset": 175
+    },
+    {
+      "name": "input19",
+      "direction": "input",
+      "width": 5,
+      "row_offset": 181
+    },
+    {
+      "name": "input20",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 186
+    },
+    {
+      "name": "input21",
+      "direction": "input",
+      "width": 16,
+      "row_offset": 187
+    },
+    {
+      "name": "input22",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 203
+    },
+    {
+      "name": "input23",
+      "direction": "input",
+      "width": 16,
+      "row_offset": 204
+    },
+    {
+      "name": "input24",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 220
+    },
+    {
+      "name": "input25",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 221
+    },
+    {
+      "name": "input26",
+      "direction": "input",
+      "width": 16,
+      "row_offset": 223
+    },
+    {
+      "name": "input27",
+      "direction": "input",
+      "width": 8,
+      "row_offset": 239
+    },
+    {
+      "name": "input28",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 247
+    },
+    {
+      "name": "input29",
+      "direction": "input",
+      "width": 16,
+      "row_offset": 248
+    },
+    {
+      "name": "input30",
+      "direction": "input",
+      "width": 6,
+      "row_offset": 264
+    },
+    {
+      "name": "input31",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 270
+    },
+    {
+      "name": "input32",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 271
+    },
+    {
+      "name": "input33",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 272
+    },
+    {
+      "name": "input34",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 273
+    },
+    {
+      "name": "input35",
+      "direction": "input",
+      "width": 6,
+      "row_offset": 274
+    },
+    {
+      "name": "input36",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 280
+    },
+    {
+      "name": "input37",
+      "direction": "input",
+      "width": 6,
+      "row_offset": 281
+    },
+    {
+      "name": "output0",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 0
+    },
+    {
+      "name": "output1",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1
+    },
+    {
+      "name": "output2",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 2
+    }
+  ],
+  "input_bits": 287,
+  "output_bits": 34
+}

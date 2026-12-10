@@ -32,7 +32,7 @@ services:
     entrypoint:
     - python3
     - /opt/chip_reference/oracle.py
-    image: ic-atlas-local/ethernet-reference:20261211
-    pull_policy: never
+    build:
+      context: ./reference
 volumes:
   probe-socket: null

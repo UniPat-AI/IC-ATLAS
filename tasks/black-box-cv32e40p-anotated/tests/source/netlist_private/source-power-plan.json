@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "a0090bef4b71a02efc36c3e739b3e02daf3d3d4d5d8d059d0339071592e5f42a",
+      "functional_case_id": "continuous_workloads_00",
+      "id": "continuous_workloads_00",
+      "oracle_gold_sha256": "d9fc190d9baf76e54b71096afc4e549f73de206faa0ea320ee0cf2fa1ba70fe3",
+      "stimulus_sha256": "c3ed7f9c245588a677638cf08e21aa8102aea709c8eaa4ff91b92c17bf7124ec",
+      "window": {
+        "start_tick": 395000000,
+        "end_tick": 1150000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "169aeed62f41c0893de8818a6b2d03e63a51d9842afecff313eca7c4dfb7cc3f",
+      "functional_case_id": "div_rem_04",
+      "id": "div_rem_04",
+      "oracle_gold_sha256": "1248eec40b1f283094183c5fb6506f9f292357b6cf333ce66bda9b0d40c1853c",
+      "stimulus_sha256": "b2ab18d4d189744521e5a1b5ba1c9ee71ed98dc9062dab276c0fd9f62a519d81",
+      "window": {
+        "start_tick": 75000000,
+        "end_tick": 1510000000,
+        "time_unit_s": 1e-15
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "20c5cae6bc07e029db6c3da2286c594d626a50049e2fb8d6ff2f1196ccf68fec",
+      "functional_case_id": "extension_fp_dynamic_frm_dependency",
+      "id": "extension_fp_dynamic_frm_dependency",
+      "oracle_gold_sha256": "002f56f116067f02c2fa07fdf8b9c22b2b073df7d0dc0093299435c4a05a80bc",
+      "stimulus_sha256": "7ac10862cbc460fbc20d7048d374ed670fb145ce4eeb0aef3c31d6148662abd1",
+      "window": {
+        "start_tick": 85000000,
+        "end_tick": 3490000000,
+        "time_unit_s": 1e-15
+      }
+    }
+  ],
+  "configuration_id": "default",
+  "constraints_sha256": "c6af1067a451648390286f2aa64566c7060506f9990c8e43659b191b5865a151",
+  "expected_case_ids": [
+    "continuous_workloads_00",
+    "div_rem_04",
+    "extension_fp_dynamic_frm_dependency"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "96b19cea2f2dfdc0ed9de1011d9c281b52fa5fc957bdf5098500ea14037f510b",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "9bc62695afde116918a8430612c2eacef1a65747cb73fb2cbde965cb8a6e464e"
+}

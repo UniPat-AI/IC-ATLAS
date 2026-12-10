@@ -1,0 +1,94 @@
+`timescale 1fs/1fs
+module cp_netlist_tb;
+reg [305:0] packed_inputs;
+integer inputs_fd,outputs_fd,got; event settled;
+reg [8191:0] input_path,output_path,wave_path; reg [63:0] capture_start_fs;
+reg [0:0] clk = 0;
+reg [0:0] rst = 0;
+reg [31:0] wb0s_data_i = 0;
+reg [31:0] wb0_addr_i = 0;
+reg [3:0] wb0_sel_i = 0;
+reg [0:0] wb0_we_i = 0;
+reg [0:0] wb0_cyc_i = 0;
+reg [0:0] wb0_stb_i = 0;
+reg [31:0] wb0m_data_i = 0;
+reg [0:0] wb0_ack_i = 0;
+reg [0:0] wb0_err_i = 0;
+reg [0:0] wb0_rty_i = 0;
+reg [31:0] wb1s_data_i = 0;
+reg [31:0] wb1_addr_i = 0;
+reg [3:0] wb1_sel_i = 0;
+reg [0:0] wb1_we_i = 0;
+reg [0:0] wb1_cyc_i = 0;
+reg [0:0] wb1_stb_i = 0;
+reg [31:0] wb1m_data_i = 0;
+reg [0:0] wb1_ack_i = 0;
+reg [0:0] wb1_err_i = 0;
+reg [0:0] wb1_rty_i = 0;
+reg [30:0] request = 0;
+reg [30:0] next_descriptor = 0;
+reg [30:0] restart = 0;
+wire [31:0] wb0s_data_o;
+wire [0:0] wb0_ack_o;
+wire [0:0] wb0_err_o;
+wire [0:0] wb0_rty_o;
+wire [31:0] wb0m_data_o;
+wire [31:0] wb0_addr_o;
+wire [3:0] wb0_sel_o;
+wire [0:0] wb0_we_o;
+wire [0:0] wb0_cyc_o;
+wire [0:0] wb0_stb_o;
+wire [31:0] wb1s_data_o;
+wire [0:0] wb1_ack_o;
+wire [0:0] wb1_err_o;
+wire [0:0] wb1_rty_o;
+wire [31:0] wb1m_data_o;
+wire [31:0] wb1_addr_o;
+wire [3:0] wb1_sel_o;
+wire [0:0] wb1_we_o;
+wire [0:0] wb1_cyc_o;
+wire [0:0] wb1_stb_o;
+wire [30:0] request_ack;
+wire [0:0] irq_a;
+wire [0:0] irq_b;
+dut dut_inst(.clk(clk),.rst(rst),.wb0s_data_i(wb0s_data_i),.wb0_addr_i(wb0_addr_i),.wb0_sel_i(wb0_sel_i),.wb0_we_i(wb0_we_i),.wb0_cyc_i(wb0_cyc_i),.wb0_stb_i(wb0_stb_i),.wb0m_data_i(wb0m_data_i),.wb0_ack_i(wb0_ack_i),.wb0_err_i(wb0_err_i),.wb0_rty_i(wb0_rty_i),.wb1s_data_i(wb1s_data_i),.wb1_addr_i(wb1_addr_i),.wb1_sel_i(wb1_sel_i),.wb1_we_i(wb1_we_i),.wb1_cyc_i(wb1_cyc_i),.wb1_stb_i(wb1_stb_i),.wb1m_data_i(wb1m_data_i),.wb1_ack_i(wb1_ack_i),.wb1_err_i(wb1_err_i),.wb1_rty_i(wb1_rty_i),.request(request),.next_descriptor(next_descriptor),.restart(restart),.wb0s_data_o(wb0s_data_o),.wb0_ack_o(wb0_ack_o),.wb0_err_o(wb0_err_o),.wb0_rty_o(wb0_rty_o),.wb0m_data_o(wb0m_data_o),.wb0_addr_o(wb0_addr_o),.wb0_sel_o(wb0_sel_o),.wb0_we_o(wb0_we_o),.wb0_cyc_o(wb0_cyc_o),.wb0_stb_o(wb0_stb_o),.wb1s_data_o(wb1s_data_o),.wb1_ack_o(wb1_ack_o),.wb1_err_o(wb1_err_o),.wb1_rty_o(wb1_rty_o),.wb1m_data_o(wb1m_data_o),.wb1_addr_o(wb1_addr_o),.wb1_sel_o(wb1_sel_o),.wb1_we_o(wb1_we_o),.wb1_cyc_o(wb1_cyc_o),.wb1_stb_o(wb1_stb_o),.request_ack(request_ack),.irq_a(irq_a),.irq_b(irq_b));
+initial begin
+if($value$plusargs("OWN_VCD=%s",wave_path)) begin
+if(!$value$plusargs("OWN_START_FS=%d",capture_start_fs))$fatal(1,"capture start absent");
+$dumpfile(wave_path); #(capture_start_fs); $dumpvars(0,dut_inst); end end
+initial begin
+if(!$value$plusargs("INPUT=%s",input_path)||!$value$plusargs("OUTPUT=%s",output_path))$fatal(1,"case paths absent");
+inputs_fd=$fopen(input_path,"r"); outputs_fd=$fopen(output_path,"w");
+if(!inputs_fd||!outputs_fd)$fatal(1,"case open failed");
+while(!$feof(inputs_fd))begin
+got=$fscanf(inputs_fd,"%h",packed_inputs); if(got==1)begin
+rst=packed_inputs[305 +: 1];
+wb0s_data_i=packed_inputs[273 +: 32];
+wb0_addr_i=packed_inputs[241 +: 32];
+wb0_sel_i=packed_inputs[237 +: 4];
+wb0_we_i=packed_inputs[236 +: 1];
+wb0_cyc_i=packed_inputs[235 +: 1];
+wb0_stb_i=packed_inputs[234 +: 1];
+wb0m_data_i=packed_inputs[202 +: 32];
+wb0_ack_i=packed_inputs[201 +: 1];
+wb0_err_i=packed_inputs[200 +: 1];
+wb0_rty_i=packed_inputs[199 +: 1];
+wb1s_data_i=packed_inputs[167 +: 32];
+wb1_addr_i=packed_inputs[135 +: 32];
+wb1_sel_i=packed_inputs[131 +: 4];
+wb1_we_i=packed_inputs[130 +: 1];
+wb1_cyc_i=packed_inputs[129 +: 1];
+wb1_stb_i=packed_inputs[128 +: 1];
+wb1m_data_i=packed_inputs[96 +: 32];
+wb1_ack_i=packed_inputs[95 +: 1];
+wb1_err_i=packed_inputs[94 +: 1];
+wb1_rty_i=packed_inputs[93 +: 1];
+request=packed_inputs[62 +: 31];
+next_descriptor=packed_inputs[31 +: 31];
+restart=packed_inputs[0 +: 31];
+$chip_power_settle(settled); @settled;
+#4000000; $chip_power_settle(settled); @settled;
+$fdisplay(outputs_fd,"%b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b %b",wb0s_data_o,wb0_ack_o,wb0_err_o,wb0_rty_o,wb0m_data_o,wb0_addr_o,wb0_sel_o,wb0_we_o,wb0_cyc_o,wb0_stb_o,wb1s_data_o,wb1_ack_o,wb1_err_o,wb1_rty_o,wb1m_data_o,wb1_addr_o,wb1_sel_o,wb1_we_o,wb1_cyc_o,wb1_stb_o,request_ack,irq_a,irq_b);
+#1000000; clk=1; $chip_power_settle(settled); @settled;
+#5000000; clk=0;
+end end $fclose(inputs_fd); $fclose(outputs_fd); $finish; end endmodule

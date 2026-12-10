@@ -1,0 +1,111 @@
+{
+  "format": "chip-private-reference-native-compilation-v2",
+  "argv": [
+    "/opt/ppa-cad/bin/iverilog",
+    "-B",
+    "t/opt/chip/private/probe/icarus_target",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/opt/chip/private/probe/model.vvp",
+    "/opt/oracle/oracle.v",
+    "/opt/oracle/sram_sp.v",
+    "/opt/oracle/chip.v",
+    "/opt/library/NangateOpenCellLibrary.v",
+    "/opt/chip/private/probe/chip_replay.v"
+  ],
+  "cwd": "/opt/chip/private/probe",
+  "compiler_uid": 1001,
+  "exit_code": 0,
+  "seconds": 14.036029584007338,
+  "inputs": [
+    {
+      "path": "/opt/oracle/oracle.v",
+      "sha256": "47c57dc83b891864e9dfa0033d2a47a93e20a80cc127a1cc34c0b5d936c25f9b",
+      "sha256_before": "47c57dc83b891864e9dfa0033d2a47a93e20a80cc127a1cc34c0b5d936c25f9b",
+      "sha256_after": "47c57dc83b891864e9dfa0033d2a47a93e20a80cc127a1cc34c0b5d936c25f9b"
+    },
+    {
+      "path": "/opt/oracle/sram_sp.v",
+      "sha256": "340baf331d4be0c4a2b0b7e1e02bb3f740d47dd5d16df3a16dafcb7424c508b5",
+      "sha256_before": "340baf331d4be0c4a2b0b7e1e02bb3f740d47dd5d16df3a16dafcb7424c508b5",
+      "sha256_after": "340baf331d4be0c4a2b0b7e1e02bb3f740d47dd5d16df3a16dafcb7424c508b5"
+    },
+    {
+      "path": "/opt/oracle/chip.v",
+      "sha256": "7f7a471e01151903a205c79c460c3bed7a4c7c92b00b04359d7c5de9cf6988c3",
+      "sha256_before": "7f7a471e01151903a205c79c460c3bed7a4c7c92b00b04359d7c5de9cf6988c3",
+      "sha256_after": "7f7a471e01151903a205c79c460c3bed7a4c7c92b00b04359d7c5de9cf6988c3"
+    },
+    {
+      "path": "/opt/library/NangateOpenCellLibrary.v",
+      "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_before": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "sha256_after": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+    },
+    {
+      "path": "/opt/chip/private/probe/chip_replay.v",
+      "sha256": "34e37413b2d838ee17a5f3ceb49abf8de512bb33e384e101cd232eb630f90a81",
+      "sha256_before": "34e37413b2d838ee17a5f3ceb49abf8de512bb33e384e101cd232eb630f90a81",
+      "sha256_after": "34e37413b2d838ee17a5f3ceb49abf8de512bb33e384e101cd232eb630f90a81"
+    }
+  ],
+  "model": {
+    "path": "/opt/chip/private/probe/model.vvp",
+    "sha256": "2b242eb21973378953c85c8fb548d1f5ffa0d4d1bff91b8b3ef49c58f58f927f"
+  },
+  "target_profile": {
+    "format": "chip-icarus-mapped-target-profile-v1",
+    "profile_id": "mapped-native-target-v1",
+    "profile_sha256": "5eb3f69b07112c490a03129cfecfcf07f45c0124775109466022c7054e532ac0",
+    "helper_sha256": "3e037adeaf12e6af47ae413ed53b8a25808844742846b13f1227a4b9f5b84e0f",
+    "target_config_sha256": "49a7b5510d9f9439386662ac6dd87bb8020232a8606c548f8b3c1eb97511b73f",
+    "qualified_runtime_relative_files": {
+      "bin/iverilog": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
+      "bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",
+      "lib/ivl/ivl": "888a4f5a9d0f381b72ba755cefa4b1dc036044428cab9e1f6ef4be9854b055fd",
+      "lib/ivl/ivlpp": "903113d60f198b8a072273a78c555124975e0ce12dd720b391f7964dbef8f784",
+      "lib/ivl/vvp.conf": "010640622bb192ad3d7b3d405e27b5c226955685b217b4f5c27cabf60ef99d6e",
+      "lib/ivl/vvp.tgt": "b5373e03b943aeb1966b1538e48e28ce43c90e1fbaae485d844229af46616d4f",
+      "libexec/iverilog": "7b6968a12aef0ce90d47a2c50a695393d8915565260c1c10ebf73a23165eae0f",
+      "libexec/ivl": "5ff542fce57d9ed20f0e284d1ba0bdbaac45167c7c6cd7195657bdf8e3fd5b0c",
+      "libexec/ivlpp": "7359ae742445c31110ba44023d07fd61f9f0aefbc854ecb3a173c99bce4d520d",
+      "libexec/vvp": "e11e9b08b91018580da927edd9fb547822a7ea4f711da0cd6570e1d43096fb2a"
+    }
+  },
+  "public_functional_profile": {
+    "path": "/opt/library/simulation.json",
+    "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
+  },
+  "state_policy": "unknown_until_real_pin_events",
+  "tools": [
+    {
+      "path": "/opt/ppa-cad/bin/iverilog",
+      "sha256": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d"
+    },
+    {
+      "path": "/opt/ppa-cad/bin/vvp",
+      "sha256": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc"
+    },
+    {
+      "path": "/opt/ppa-cad/libexec/iverilog",
+      "sha256": "7b6968a12aef0ce90d47a2c50a695393d8915565260c1c10ebf73a23165eae0f"
+    },
+    {
+      "path": "/opt/ppa-cad/libexec/ivl",
+      "sha256": "5ff542fce57d9ed20f0e284d1ba0bdbaac45167c7c6cd7195657bdf8e3fd5b0c"
+    },
+    {
+      "path": "/opt/ppa-cad/libexec/vvp",
+      "sha256": "e11e9b08b91018580da927edd9fb547822a7ea4f711da0cd6570e1d43096fb2a"
+    },
+    {
+      "path": "/opt/ppa-cad/lib/ivl/vvp.tgt",
+      "sha256": "b5373e03b943aeb1966b1538e48e28ce43c90e1fbaae485d844229af46616d4f"
+    }
+  ],
+  "task_hardware_initializers_added": false
+}

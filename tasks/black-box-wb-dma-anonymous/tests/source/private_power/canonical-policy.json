@@ -1,0 +1,100 @@
+{
+  "format": "chip-final-f-input-policy-v1",
+  "authority": "One trusted final-F canonical producer; not minted from a power workload or candidate output.",
+  "revision": "20261102-r1",
+  "scorer_contract_sha256": "fb2f3f4c3a84e57c202861736ffd5abcc3c07a86f52a76a2d0ec5459dd020e5e",
+  "normalization": "Use the already reviewed per-format dedup algorithms. Alternate transport encodings must reproduce their exact ordered input hash, never substitute a raw transport-file SHA.",
+  "wb_pin_cycles_v1": {
+    "context": "exact compact UTF8 JSON of reviewed configuration, insertion order retained",
+    "rows": "append exact compact JSON [row_index,drive_ps,sample_ps,rising_ps,falling_ps,all_nonclock_input_values_in_interface_order] for every row, including repetitions",
+    "timing_ps": [
+      0,
+      4000,
+      5000,
+      10000
+    ],
+    "gold": "not included in canonical input; full raw trusted golden container bound separately"
+  },
+  "adapters": {
+    "biriscv": {
+      "frozen_dedup_decoder_sha256": "4a5011d3e44362c629a97f2331ba3810aa9931121725f605462b11996b52c413",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "rsd": {
+      "frozen_dedup_decoder_sha256": "5b4c09e6a42045d66491723573289ff4500d2e5179c3cb1042330b51e25525ae",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "zipcpu": {
+      "frozen_dedup_decoder_sha256": "a5810587fc7afea5f1700443b887631a1f44a35cdc4e9133587a7e8b53c7d4a9",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "miaow": {
+      "frozen_dedup_decoder_sha256": "93a1319dc8a51ee689d07e55e46a97c8ada165f600e3016feff81a155d11a6a9",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "vortex": {
+      "frozen_dedup_decoder_sha256": "ece40fd484adde8dc42eddc208b4135bed56782d24140c34d46370a758b6cd20",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "hw": {
+      "frozen_dedup_decoder_sha256": "7ccaf4741506d5b03711779d57c5fdc8576ed97118625552a98a964ee9509be5",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "redmule": {
+      "frozen_dedup_decoder_sha256": "7c5c2c540cb712913e2870653ee7eccfa81a36fc09fd669f1e56704b8e619734",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "otbn": {
+      "frozen_dedup_decoder_sha256": "f76a3a8df31a90291e16ae3677f5bf8c06d7226625d13347c3f5af9187830f0e",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "adams_bridge": {
+      "frozen_dedup_decoder_sha256": "c5f544b6b39fc2c3efd9a7ef94be7cd3c2e4668b247b4f46fcd5e371845a1fae",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "corundum": {
+      "frozen_dedup_decoder_sha256": "c93f4a964ac57078408d9f2638db1bbda6326a2f846fe7c1ba0b4f11c27264f2",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "spinal_ohci": {
+      "frozen_dedup_decoder_sha256": "241b41caf52397d97a6bef2470bbd03ceed5d8a1687150728d8e71c221c9f50f",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "idma": {
+      "frozen_dedup_decoder_sha256": "d70456461543622d3a00644e2a629fc273a20ea754986f5622881cd61841709e",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "litedram": {
+      "frozen_dedup_decoder_sha256": "16a60068f7facfedc5d913ae7c446a235b29a0b2ab4161c020bd6e23d4aeb9c9",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "jpeg_decoder": {
+      "frozen_dedup_decoder_sha256": "298c8ebf50af54d1a56bcf3f057a21bf7d79539eb455798662570e1f37304dff",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "mini_isp": {
+      "frozen_dedup_decoder_sha256": "2a8693bbd9264768ee0621bd004dea8b6e3b0675c11695b94531069518c3967c",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "mjpeg_zero": {
+      "frozen_dedup_decoder_sha256": "df8aebc5e806b02dedd2643efebe5ac081a879c274b77daa6a028261dacf57a8",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "dvb_s2_encoder": {
+      "frozen_dedup_decoder_sha256": "5586a742c2801870aeac2997b8a4df4d89fdd1e45ec94c6395264534f922021d",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "vhdl_fft": {
+      "frozen_dedup_decoder_sha256": "02a7e81a76ce5ce4795110cf97476ab53fa334a461ad77b7dc93801d7f03dfed",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "pyrpl_dsp": {
+      "frozen_dedup_decoder_sha256": "0ca6552f5210ceed2a29e1b9ebaa84645c7e8070c125fc881bf2db7d29b8a662",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    },
+    "wb_dma": {
+      "frozen_dedup_decoder_sha256": "cc5dc1a05cba475b899010c1ec3d71001a9412f26bef265ffb9bf722fa88d014",
+      "normalization": "Existing reviewed full-input canonicalizer; input values, absolute drive/sample times, event order, repeated events, parameters, external data and fresh-state lifecycle are retained. Expected output bytes never enter the input hash."
+    }
+  }
+}

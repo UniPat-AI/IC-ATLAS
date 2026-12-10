@@ -1,0 +1,54 @@
+{
+  "alignment": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/alignment.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "execution": {
+    "path": "/logs/verifier/netlist/functional/cases/placeholder/case-execution.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "format": "chip-direct-netlist-event-power-case-v1",
+  "functional_case_id": "extension_fp_dynamic_frm_dependency",
+  "input_provenance": {
+    "comparator": {
+      "path": "/opt/circuit_verifier/binary_trace.py",
+      "sha256": "5c31e4ecf413683f55dda7146ce6d81c54b213e0ee4de9d0da50e3f18008ee86"
+    },
+    "dependency_sha256": {
+      "iverilog_binary_sim.py": "b047e80d54b94c4b782efcd7368716996f34785a92ade554a93a93a12d35a08d"
+    },
+    "event_alignment": {
+      "path": "/opt/chip/netlist_private/event_runtime/recorded_event_alignment.py",
+      "sha256": "3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906"
+    },
+    "event_runtime": {
+      "path": "/opt/chip/netlist_private/event_runtime/event_replay.py",
+      "sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab"
+    },
+    "gold": {
+      "path": "/opt/circuit_cases/traces/extension_fp_dynamic_frm_dependency.events.gz",
+      "sha256": "002f56f116067f02c2fa07fdf8b9c22b2b073df7d0dc0093299435c4a05a80bc"
+    },
+    "interface": {
+      "path": "/opt/circuit_private/interface.json",
+      "sha256": "f4cdcc383c0bf1f8ae6c0a8c9985275b2c7b874dae7b788c3bbb2a1a559228f9"
+    },
+    "original_case": {
+      "path": "/opt/chip/netlist_private/original-cases/extension_fp_dynamic_frm_dependency.json",
+      "sha256": "7e937456b28177af43f396ec5d68fdd638fd1ca3581bbea96dd11d82e90ad33d"
+    }
+  },
+  "original_stimulus": {
+    "path": "/opt/chip/netlist_private/power-stimuli/extension_fp_dynamic_frm_dependency.stim",
+    "sha256": "7ac10862cbc460fbc20d7048d374ed670fb145ce4eeb0aef3c31d6148662abd1"
+  },
+  "power_case_id": "extension_fp_dynamic_frm_dependency",
+  "replay_driver_sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab",
+  "scope": "cp_netlist_events/dut_inst",
+  "testcase_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "window_exact": {
+    "start_tick": 85000000,
+    "end_tick": 3490000000,
+    "time_unit_s": 1e-15
+  }
+}

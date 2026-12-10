@@ -1,0 +1,24 @@
+{
+  "asynchronous_clock_groups": [],
+  "clock_transition_ns": 0.05,
+  "clocks": [
+    {
+      "name": "clk",
+      "period_ns": 10.0,
+      "port": "clk",
+      "waveform_ns": [
+        0.0,
+        5.0
+      ]
+    }
+  ],
+  "default_io_clock": "clk",
+  "gating_policy": "propagate_characterized_cells",
+  "generated_clocks": [],
+  "input_delays": [],
+  "input_transition_ns": 0.05,
+  "output_delays": [],
+  "output_load_pf": 0.01,
+  "reference_period_ns": 10.0,
+  "related_clock_pairs": []
+}

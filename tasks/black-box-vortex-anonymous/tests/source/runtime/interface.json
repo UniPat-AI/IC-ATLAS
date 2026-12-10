@@ -1,0 +1,759 @@
+{
+  "top": "dut",
+  "ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 0
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 1
+    },
+    {
+      "name": "input0",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 2
+    },
+    {
+      "name": "input1",
+      "direction": "input",
+      "width": 1024,
+      "row_offset": 3
+    },
+    {
+      "name": "input2",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 1027
+    },
+    {
+      "name": "input3",
+      "direction": "input",
+      "width": 106,
+      "row_offset": 1029
+    },
+    {
+      "name": "input4",
+      "direction": "input",
+      "width": 2,
+      "row_offset": 1135
+    },
+    {
+      "name": "input5",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 1137
+    },
+    {
+      "name": "input6",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1138
+    },
+    {
+      "name": "input7",
+      "direction": "input",
+      "width": 12,
+      "row_offset": 1170
+    },
+    {
+      "name": "input8",
+      "direction": "input",
+      "width": 1,
+      "row_offset": 1182
+    },
+    {
+      "name": "output0",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 0
+    },
+    {
+      "name": "output1",
+      "direction": "output",
+      "width": 2,
+      "row_offset": 32
+    },
+    {
+      "name": "output2",
+      "direction": "output",
+      "width": 2,
+      "row_offset": 34
+    },
+    {
+      "name": "output3",
+      "direction": "output",
+      "width": 1024,
+      "row_offset": 36
+    },
+    {
+      "name": "output4",
+      "direction": "output",
+      "width": 106,
+      "row_offset": 1060
+    },
+    {
+      "name": "output5",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1166
+    },
+    {
+      "name": "output6",
+      "direction": "output",
+      "width": 52,
+      "row_offset": 1167
+    },
+    {
+      "name": "output7",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1219
+    },
+    {
+      "name": "output8",
+      "direction": "output",
+      "width": 2,
+      "row_offset": 1220
+    },
+    {
+      "name": "output9",
+      "direction": "output",
+      "width": 128,
+      "row_offset": 1222
+    },
+    {
+      "name": "sram0_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1350
+    },
+    {
+      "name": "sram0_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1351
+    },
+    {
+      "name": "sram0_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1352
+    },
+    {
+      "name": "sram0_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1358
+    },
+    {
+      "name": "sram0_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1183
+    },
+    {
+      "name": "sram1_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1390
+    },
+    {
+      "name": "sram1_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1391
+    },
+    {
+      "name": "sram1_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1392
+    },
+    {
+      "name": "sram1_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1398
+    },
+    {
+      "name": "sram1_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1215
+    },
+    {
+      "name": "sram2_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1430
+    },
+    {
+      "name": "sram2_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1431
+    },
+    {
+      "name": "sram2_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1432
+    },
+    {
+      "name": "sram2_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1438
+    },
+    {
+      "name": "sram2_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1247
+    },
+    {
+      "name": "sram3_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1470
+    },
+    {
+      "name": "sram3_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1471
+    },
+    {
+      "name": "sram3_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1472
+    },
+    {
+      "name": "sram3_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1478
+    },
+    {
+      "name": "sram3_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1279
+    },
+    {
+      "name": "sram4_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1510
+    },
+    {
+      "name": "sram4_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1511
+    },
+    {
+      "name": "sram4_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1512
+    },
+    {
+      "name": "sram4_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1518
+    },
+    {
+      "name": "sram4_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1311
+    },
+    {
+      "name": "sram5_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1550
+    },
+    {
+      "name": "sram5_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1551
+    },
+    {
+      "name": "sram5_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1552
+    },
+    {
+      "name": "sram5_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1558
+    },
+    {
+      "name": "sram5_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1343
+    },
+    {
+      "name": "sram6_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1590
+    },
+    {
+      "name": "sram6_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1591
+    },
+    {
+      "name": "sram6_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1592
+    },
+    {
+      "name": "sram6_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1598
+    },
+    {
+      "name": "sram6_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1375
+    },
+    {
+      "name": "sram7_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1630
+    },
+    {
+      "name": "sram7_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1631
+    },
+    {
+      "name": "sram7_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1632
+    },
+    {
+      "name": "sram7_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1638
+    },
+    {
+      "name": "sram7_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1407
+    },
+    {
+      "name": "sram8_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1670
+    },
+    {
+      "name": "sram8_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1671
+    },
+    {
+      "name": "sram8_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1672
+    },
+    {
+      "name": "sram8_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1678
+    },
+    {
+      "name": "sram8_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1439
+    },
+    {
+      "name": "sram9_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1710
+    },
+    {
+      "name": "sram9_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1711
+    },
+    {
+      "name": "sram9_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1712
+    },
+    {
+      "name": "sram9_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1718
+    },
+    {
+      "name": "sram9_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1471
+    },
+    {
+      "name": "sram10_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1750
+    },
+    {
+      "name": "sram10_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1751
+    },
+    {
+      "name": "sram10_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1752
+    },
+    {
+      "name": "sram10_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1758
+    },
+    {
+      "name": "sram10_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1503
+    },
+    {
+      "name": "sram11_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1790
+    },
+    {
+      "name": "sram11_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1791
+    },
+    {
+      "name": "sram11_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1792
+    },
+    {
+      "name": "sram11_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1798
+    },
+    {
+      "name": "sram11_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1535
+    },
+    {
+      "name": "sram12_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1830
+    },
+    {
+      "name": "sram12_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1831
+    },
+    {
+      "name": "sram12_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1832
+    },
+    {
+      "name": "sram12_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1838
+    },
+    {
+      "name": "sram12_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1567
+    },
+    {
+      "name": "sram13_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1870
+    },
+    {
+      "name": "sram13_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1871
+    },
+    {
+      "name": "sram13_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1872
+    },
+    {
+      "name": "sram13_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1878
+    },
+    {
+      "name": "sram13_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1599
+    },
+    {
+      "name": "sram14_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1910
+    },
+    {
+      "name": "sram14_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1911
+    },
+    {
+      "name": "sram14_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1912
+    },
+    {
+      "name": "sram14_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1918
+    },
+    {
+      "name": "sram14_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1631
+    },
+    {
+      "name": "sram15_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1950
+    },
+    {
+      "name": "sram15_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1951
+    },
+    {
+      "name": "sram15_addr",
+      "direction": "output",
+      "width": 6,
+      "row_offset": 1952
+    },
+    {
+      "name": "sram15_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 1958
+    },
+    {
+      "name": "sram15_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1663
+    },
+    {
+      "name": "sram16_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1990
+    },
+    {
+      "name": "sram16_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 1991
+    },
+    {
+      "name": "sram16_addr",
+      "direction": "output",
+      "width": 10,
+      "row_offset": 1992
+    },
+    {
+      "name": "sram16_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 2002
+    },
+    {
+      "name": "sram16_wmask",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 2034
+    },
+    {
+      "name": "sram16_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1695
+    },
+    {
+      "name": "sram17_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2038
+    },
+    {
+      "name": "sram17_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2039
+    },
+    {
+      "name": "sram17_addr",
+      "direction": "output",
+      "width": 10,
+      "row_offset": 2040
+    },
+    {
+      "name": "sram17_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 2050
+    },
+    {
+      "name": "sram17_wmask",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 2082
+    },
+    {
+      "name": "sram17_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1727
+    },
+    {
+      "name": "sram18_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2086
+    },
+    {
+      "name": "sram18_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2087
+    },
+    {
+      "name": "sram18_addr",
+      "direction": "output",
+      "width": 10,
+      "row_offset": 2088
+    },
+    {
+      "name": "sram18_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 2098
+    },
+    {
+      "name": "sram18_wmask",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 2130
+    },
+    {
+      "name": "sram18_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1759
+    },
+    {
+      "name": "sram19_we",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2134
+    },
+    {
+      "name": "sram19_re",
+      "direction": "output",
+      "width": 1,
+      "row_offset": 2135
+    },
+    {
+      "name": "sram19_addr",
+      "direction": "output",
+      "width": 10,
+      "row_offset": 2136
+    },
+    {
+      "name": "sram19_wdata",
+      "direction": "output",
+      "width": 32,
+      "row_offset": 2146
+    },
+    {
+      "name": "sram19_wmask",
+      "direction": "output",
+      "width": 4,
+      "row_offset": 2178
+    },
+    {
+      "name": "sram19_rdata",
+      "direction": "input",
+      "width": 32,
+      "row_offset": 1791
+    }
+  ],
+  "format": "chip-pin-interface-v1",
+  "parameters": {},
+  "input_bits": 1823,
+  "output_bits": 2182
+}

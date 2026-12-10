@@ -1,0 +1,31 @@
+{
+ "models": [
+  {
+   "argv": [
+    "iverilog",
+    "-g2012",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "pin_replay",
+    "-o",
+    "/work/model.vvp",
+    "/work/pin_model.sv",
+    "/work/oracle.v",
+    "/opt/chip/library/NangateOpenCellLibrary.v"
+   ],
+   "cwd": "/",
+   "output": "/work/model.vvp",
+   "inputs": {
+    "/work/pin_model.sv": "db822df41e47790fbe1957bf997c3b9fdc71ff2ee875c0cfb89b13c60542360b",
+    "/work/oracle.v": "8329c263ab2a94c091be81702950ac789daa934dbd9161cf686b7ca2d5133c3c",
+    "/opt/chip/library/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+   },
+   "label_base": {
+    "heap": "55558e4d2c20",
+    "mmap": "7f7ad4460018"
+   },
+   "sha256": "2ccc6d8bf32dc0d806b88465d8cdb32ec6d50057153366fbba93128d9e167a86"
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+  "capture_scheduler": {
+    "path": "/opt/chip/whole_pin_delay25/parallel_windows.py",
+    "sha256": "fa8a06978161a04a389c2817b9bd791b9fea7a5bebd7a405881045b66b5788c4"
+  },
+  "format": "chip-whole-pin-delay25-native-cost-v1",
+  "functional_settings": {
+    "path": "/opt/grader/functional-settings.json",
+    "sha256": "dc373ab4f42dc87e57db69f626eec48fcf356e3ab213db33c02b7b4cb6f6c0cd"
+  },
+  "max_parallel_captures": 32,
+  "parallel_budget_engine": {
+    "path": "/opt/chip/parallel_budget.py",
+    "sha256": "8771e43efeab73accbe9974f0b2c4e5fa5e511eb09d9430533ef169b4e167061"
+  },
+  "parallel_budget_policy": {
+    "path": "/opt/chip/parallel-budget.json",
+    "sha256": "a4301ee057e7f4c6d6b9905ac6407a8ddc37b850a9f7e8184d81966f26469b3a"
+  },
+  "power_capture_timeout_sec": 8192,
+  "power_plan": {
+    "path": "/opt/chip/ppa_private/workload-plan-native.json",
+    "sha256": "4b5749681a78c36d8e1ac6c4cbc9c2ec6b2c69690a72c8987fa5d8d76678f304"
+  },
+  "power_warm": {
+    "guard_module": {
+      "path": "/opt/chip/power-warm/warm_guard.py",
+      "sha256": "9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931"
+    },
+    "target_manifest": {
+      "path": "/opt/chip/power-warm/targets.json",
+      "sha256": "ae4db62b33850f84047bf4f3cb86cf3b4f43ce401a460600f730233f9ebe7442"
+    },
+    "validation_registry": {
+      "path": "/opt/chip/power-warm/validation-registry.json",
+      "sha256": "2f05c13ecfaece36847ccb4757cba25fb8299aba512c19b441ac85a95e80c085"
+    }
+  },
+  "production": {
+    "path": "/opt/chip/whole_pin_delay25/official_whole_pin.py",
+    "sha256": "c0de86acccc292f9100142e9c4511202393169e7dd07a5083066d2262b538bb6"
+  },
+  "production_inputs": {
+    "ad_config": {
+      "path": "/opt/chip/netlist-config.json",
+      "sha256": "de1b04f4f59e25b1070bb9054672e893c8505ad98fd604bb0c7f36c43b3fd8bd"
+    },
+    "ad_engine": {
+      "path": "/opt/chip/netlist_engine/direct_ad.py",
+      "sha256": "219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865"
+    },
+    "baseline_helpers": {
+      "path": "/opt/chip/whole_pin_delay25/baseline_helpers.py",
+      "sha256": "349fefc649c2b57f3549991a4f6809d0d58c9def0acca63609ec4832b7f70b80"
+    },
+    "binding_validator": {
+      "path": "/opt/chip/netlist_binding/functional_binding.py",
+      "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
+    },
+    "composer": {
+      "path": "/opt/chip/whole_pin_delay25/whole_pin_scoring.py",
+      "sha256": "a31a9f518e59920ab26a8b240e06f3f607c60e7f1ed85e15b776d9b71795b32e"
+    },
+    "expected_functional_case_ids": [
+      "corner-nested-divergence-4",
+      "integrated-simt-control-4-threads-seed-3",
+      "corner-dcache-80-lines-2-warps-capacity",
+      "corner-icache-68-lines-2-warps-capacity",
+      "corner-barrier-reuse-4-0",
+      "corner-compare-qnan-equal",
+      "corner-compare-qnan-less",
+      "corner-dcache-conflict-clean",
+      "corner-dcache-conflict-dirty-byte-merge",
+      "corner-dcache-conflict-dirty-word",
+      "corner-dcr-flush-dirty",
+      "corner-dcr-flush-idle",
+      "corner-dcr-flush-other-target",
+      "corner-dcr-mpm-read-sweep",
+      "corner-dcr-read-other-addresses",
+      "corner-divergence-stack-capacity",
+      "corner-divide-scoreboard-high-registers",
+      "corner-dynamic-round-up",
+      "corner-exact-subnormal-product",
+      "corner-fclass-all-ten-classes",
+      "corner-fcvt-nan-saturates",
+      "corner-fcvt-negative-infinity",
+      "corner-fcvt-negative-to-unsigned",
+      "corner-fflags-accumulate-and-clear",
+      "corner-fmadd-single-rounding",
+      "corner-fmsub-single-rounding",
+      "corner-fnmadd-single-rounding",
+      "corner-fnmsub-single-rounding",
+      "corner-global-line-end",
+      "corner-icache-set-conflicts",
+      "corner-infinity-div-infinity",
+      "corner-jalr-low-bit-and-return",
+      "corner-local-line-end",
+      "corner-max-signed-zero",
+      "corner-memory-hold-write",
+      "corner-memory-long-reads",
+      "corner-memory-long-ready",
+      "corner-min-quiet-nan",
+      "corner-min-signaling-nan",
+      "corner-min-signed-zero",
+      "corner-minimum-subnormal-add",
+      "corner-opposite-infinities",
+      "corner-overflow-nearest",
+      "corner-overflow-toward-zero",
+      "corner-qnan-add",
+      "corner-register-shift-count-masking",
+      "corner-relaunch-4-to-1",
+      "corner-reset-busy",
+      "corner-reset-data-pending",
+      "corner-reset-fetch-pending",
+      "corner-reset-write-stalled",
+      "corner-round-negative-down",
+      "corner-round-negative-nearest-away",
+      "corner-round-negative-nearest-even",
+      "corner-round-negative-toward-zero",
+      "corner-round-negative-up",
+      "corner-round-positive-down",
+      "corner-round-positive-nearest-away",
+      "corner-round-positive-nearest-even",
+      "corner-round-positive-toward-zero",
+      "corner-round-positive-up",
+      "corner-signed-division-remainder-signs",
+      "corner-single-bank-outstanding-pressure",
+      "corner-snan-add",
+      "corner-spawn-2-warps",
+      "corner-sqrt-negative",
+      "corner-sqrt-negative-zero",
+      "corner-subnormal-to-normal",
+      "corner-thread-mask-2-2",
+      "corner-underflow-round-up",
+      "corner-underflow-tie-even",
+      "corner-zero-div-zero",
+      "corner-zero-times-infinity",
+      "functional-add-wrap",
+      "functional-addi-max",
+      "functional-addi-min",
+      "functional-and",
+      "functional-andi-pattern",
+      "functional-beq",
+      "functional-bge",
+      "functional-bgeu",
+      "functional-blt",
+      "functional-bltu",
+      "functional-bne",
+      "functional-countdown",
+      "functional-czero-eqz",
+      "functional-czero-nez",
+      "functional-div-exceptional",
+      "functional-div-ordinary",
+      "functional-divu-exceptional",
+      "functional-divu-ordinary",
+      "functional-fadd",
+      "functional-fclass",
+      "functional-fcvt-s-w",
+      "functional-fcvt-w-s",
+      "functional-fdiv",
+      "functional-feq",
+      "functional-fle",
+      "functional-flt",
+      "functional-fmax",
+      "functional-fmin",
+      "functional-fmul",
+      "functional-forwarding-chain",
+      "functional-fsgnj",
+      "functional-fsgnjn",
+      "functional-fsgnjx",
+      "functional-fsqrt",
+      "functional-fsub",
+      "functional-global-memory-low-half-merge",
+      "functional-global-memory-negative-byte",
+      "functional-global-memory-negative-half",
+      "functional-global-memory-top-byte-merge",
+      "functional-global-memory-unsigned-byte",
+      "functional-global-memory-unsigned-half",
+      "functional-global-memory-word-load",
+      "functional-global-memory-word-overwrite",
+      "functional-lane-warp-compose",
+      "functional-local-memory-low-half-merge",
+      "functional-local-memory-negative-byte",
+      "functional-local-memory-negative-half",
+      "functional-local-memory-top-byte-merge",
+      "functional-local-memory-unsigned-byte",
+      "functional-local-memory-unsigned-half",
+      "functional-local-memory-word-load",
+      "functional-local-memory-word-overwrite",
+      "functional-mul-exceptional",
+      "functional-mul-ordinary",
+      "functional-mulh-exceptional",
+      "functional-mulh-ordinary",
+      "functional-mulhsu-exceptional",
+      "functional-mulhsu-ordinary",
+      "functional-mulhu-exceptional",
+      "functional-mulhu-ordinary",
+      "functional-or",
+      "functional-ori-pattern",
+      "functional-rem-exceptional",
+      "functional-rem-ordinary",
+      "functional-remu-exceptional",
+      "functional-remu-ordinary",
+      "functional-sll-31",
+      "functional-slli-zero",
+      "functional-slt-signed",
+      "functional-slti-negative",
+      "functional-sltiu-signextend",
+      "functional-sltu-highbit",
+      "functional-split-all-false",
+      "functional-split-all-true",
+      "functional-split-lane-parity",
+      "functional-split-lower-half-block",
+      "functional-sra-negative",
+      "functional-srai-max",
+      "functional-srl-31",
+      "functional-srli-max",
+      "functional-sub-borrow",
+      "functional-xor",
+      "functional-xori-invert",
+      "functional-zero-register",
+      "integrated-floating-4-threads-seed-3",
+      "integrated-global-memory-4-threads-seed-3",
+      "integrated-integer-4-threads-seed-3",
+      "integrated-integrated-4-threads-seed-3",
+      "integrated-local-memory-4-threads-seed-3",
+      "integrated-multiply-divide-4-threads-seed-3"
+    ],
+    "functional_workload_evidence": {
+      "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
+      "sha256": "308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc"
+    },
+    "input_validator": {
+      "path": "/opt/chip/whole_pin_delay25/native_case.py",
+      "sha256": "5696d026c60512b0a172d9205f881ad22f3124fbb50c33365a2c5c95a6cf1478"
+    },
+    "numeric_scheduler": {
+      "path": "/opt/chip/whole_pin_delay25/parallel_windows.py",
+      "sha256": "fa8a06978161a04a389c2817b9bd791b9fea7a5bebd7a405881045b66b5788c4"
+    },
+    "numeric_workers": 32,
+    "parallel_budget_engine": {
+      "path": "/opt/chip/parallel_budget.py",
+      "sha256": "8771e43efeab73accbe9974f0b2c4e5fa5e511eb09d9430533ef169b4e167061"
+    },
+    "parallel_budget_policy": {
+      "path": "/opt/chip/parallel-budget.json",
+      "sha256": "a4301ee057e7f4c6d6b9905ac6407a8ddc37b850a9f7e8184d81966f26469b3a"
+    },
+    "policy": {
+      "cost_metrics": [
+        "power",
+        "area",
+        "delay"
+      ],
+      "cost_normalization": "product",
+      "format": "chip-ppa-policy-v4",
+      "functional_weight": 0.5,
+      "optimization_mapping": "unbounded_reciprocal_cost",
+      "optimization_weight": 0.5
+    },
+    "power_adapter": {
+      "path": "/opt/chip/whole_pin_delay25/direct_power.py",
+      "sha256": "ff8ab71ad50661effb50397041cfcef7271a023e770899568dbc5a3004c6ae3a"
+    },
+    "power_config": {
+      "path": "/opt/chip/power-config.json",
+      "sha256": "f0edd28f464ebb57dc500b83692dd74abec648a01ffbbabb09fa87459801cfed"
+    },
+    "power_core": {
+      "path": "/opt/chip/power_core/power_core.py",
+      "sha256": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54"
+    },
+    "scorer": {
+      "path": "/opt/chip/scoring/ppa_scoring.py",
+      "sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
+    }
+  },
+  "source_power_plan": {
+    "path": "/opt/chip/source-plan.json",
+    "sha256": "1b0bf5a610836720205c5ece024aef06c1f59a98be05ad4afaf72fefbeece276"
+  }
+}

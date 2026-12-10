@@ -1,0 +1,2414 @@
+{
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "verilog_ethernet",
+  "configuration_id": "default",
+  "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
+  "context": {
+    "task_kind": "verilog_ethernet",
+    "configuration_id": "default",
+    "parameters": {
+      "ARP_CACHE_ADDR_WIDTH": 2,
+      "ARP_REQUEST_RETRY_COUNT": 4,
+      "ARP_REQUEST_RETRY_INTERVAL": 150,
+      "ARP_REQUEST_TIMEOUT": 400,
+      "UDP_CHECKSUM_GEN_ENABLE": 1,
+      "UDP_CHECKSUM_PAYLOAD_FIFO_DEPTH": 2048,
+      "UDP_CHECKSUM_HEADER_FIFO_DEPTH": 8
+    },
+    "defines": [],
+    "include_dirs": [],
+    "boundary_revision": "v2-upstream-sram-boundary-r1",
+    "input_format": "ethernet-v2-sram-rows-v1",
+    "inputs": [
+      [
+        "clk",
+        1
+      ],
+      [
+        "rst",
+        1
+      ],
+      [
+        "input14",
+        1
+      ],
+      [
+        "input18",
+        48
+      ],
+      [
+        "input20",
+        48
+      ],
+      [
+        "input32",
+        16
+      ],
+      [
+        "input38",
+        8
+      ],
+      [
+        "input31",
+        1
+      ],
+      [
+        "input27",
+        1
+      ],
+      [
+        "input10",
+        1
+      ],
+      [
+        "input33",
+        1
+      ],
+      [
+        "input12",
+        1
+      ],
+      [
+        "input0",
+        1
+      ],
+      [
+        "input35",
+        6
+      ],
+      [
+        "input19",
+        2
+      ],
+      [
+        "input16",
+        16
+      ],
+      [
+        "input37",
+        8
+      ],
+      [
+        "input17",
+        8
+      ],
+      [
+        "input8",
+        32
+      ],
+      [
+        "input39",
+        32
+      ],
+      [
+        "input24",
+        8
+      ],
+      [
+        "input43",
+        1
+      ],
+      [
+        "input40",
+        1
+      ],
+      [
+        "input41",
+        1
+      ],
+      [
+        "input34",
+        1
+      ],
+      [
+        "input30",
+        1
+      ],
+      [
+        "input6",
+        1
+      ],
+      [
+        "input42",
+        6
+      ],
+      [
+        "input7",
+        2
+      ],
+      [
+        "input29",
+        8
+      ],
+      [
+        "input1",
+        32
+      ],
+      [
+        "input4",
+        32
+      ],
+      [
+        "input9",
+        16
+      ],
+      [
+        "input26",
+        16
+      ],
+      [
+        "input22",
+        16
+      ],
+      [
+        "input3",
+        16
+      ],
+      [
+        "input13",
+        8
+      ],
+      [
+        "input11",
+        1
+      ],
+      [
+        "input15",
+        1
+      ],
+      [
+        "input23",
+        1
+      ],
+      [
+        "input28",
+        1
+      ],
+      [
+        "input21",
+        1
+      ],
+      [
+        "input2",
+        48
+      ],
+      [
+        "input5",
+        32
+      ],
+      [
+        "input36",
+        32
+      ],
+      [
+        "input44",
+        32
+      ],
+      [
+        "input25",
+        1
+      ],
+      [
+        "sram0_rdata",
+        10
+      ]
+    ],
+    "outputs": [
+      [
+        "output63",
+        1
+      ],
+      [
+        "output1",
+        1
+      ],
+      [
+        "output40",
+        1
+      ],
+      [
+        "output69",
+        48
+      ],
+      [
+        "output31",
+        48
+      ],
+      [
+        "output49",
+        16
+      ],
+      [
+        "output26",
+        8
+      ],
+      [
+        "output50",
+        1
+      ],
+      [
+        "output45",
+        1
+      ],
+      [
+        "output8",
+        1
+      ],
+      [
+        "output10",
+        1
+      ],
+      [
+        "output54",
+        1
+      ],
+      [
+        "output35",
+        1
+      ],
+      [
+        "output21",
+        48
+      ],
+      [
+        "output14",
+        48
+      ],
+      [
+        "output0",
+        16
+      ],
+      [
+        "output36",
+        4
+      ],
+      [
+        "output71",
+        4
+      ],
+      [
+        "output41",
+        6
+      ],
+      [
+        "output24",
+        2
+      ],
+      [
+        "output13",
+        16
+      ],
+      [
+        "output52",
+        16
+      ],
+      [
+        "output33",
+        3
+      ],
+      [
+        "output44",
+        13
+      ],
+      [
+        "output3",
+        8
+      ],
+      [
+        "output22",
+        8
+      ],
+      [
+        "output32",
+        16
+      ],
+      [
+        "output72",
+        32
+      ],
+      [
+        "output39",
+        32
+      ],
+      [
+        "output2",
+        8
+      ],
+      [
+        "output47",
+        1
+      ],
+      [
+        "output19",
+        1
+      ],
+      [
+        "output42",
+        1
+      ],
+      [
+        "output17",
+        1
+      ],
+      [
+        "output65",
+        1
+      ],
+      [
+        "output29",
+        1
+      ],
+      [
+        "output15",
+        48
+      ],
+      [
+        "output11",
+        48
+      ],
+      [
+        "output61",
+        16
+      ],
+      [
+        "output18",
+        4
+      ],
+      [
+        "output60",
+        4
+      ],
+      [
+        "output7",
+        6
+      ],
+      [
+        "output55",
+        2
+      ],
+      [
+        "output38",
+        16
+      ],
+      [
+        "output23",
+        16
+      ],
+      [
+        "output27",
+        3
+      ],
+      [
+        "output4",
+        13
+      ],
+      [
+        "output28",
+        8
+      ],
+      [
+        "output20",
+        8
+      ],
+      [
+        "output58",
+        16
+      ],
+      [
+        "output66",
+        32
+      ],
+      [
+        "output43",
+        32
+      ],
+      [
+        "output12",
+        16
+      ],
+      [
+        "output51",
+        16
+      ],
+      [
+        "output67",
+        16
+      ],
+      [
+        "output70",
+        16
+      ],
+      [
+        "output6",
+        8
+      ],
+      [
+        "output57",
+        1
+      ],
+      [
+        "output59",
+        1
+      ],
+      [
+        "output68",
+        1
+      ],
+      [
+        "output34",
+        1
+      ],
+      [
+        "output30",
+        1
+      ],
+      [
+        "output37",
+        1
+      ],
+      [
+        "output16",
+        1
+      ],
+      [
+        "output56",
+        1
+      ],
+      [
+        "output25",
+        1
+      ],
+      [
+        "output64",
+        1
+      ],
+      [
+        "output46",
+        1
+      ],
+      [
+        "output48",
+        1
+      ],
+      [
+        "output5",
+        1
+      ],
+      [
+        "output53",
+        1
+      ],
+      [
+        "output62",
+        1
+      ],
+      [
+        "output9",
+        1
+      ],
+      [
+        "sram0_we",
+        1
+      ],
+      [
+        "sram0_re",
+        1
+      ],
+      [
+        "sram0_waddr",
+        11
+      ],
+      [
+        "sram0_raddr",
+        11
+      ],
+      [
+        "sram0_wdata",
+        10
+      ]
+    ],
+    "columns": [
+      {
+        "name": "rst",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input14",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input18",
+        "width": 48,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input20",
+        "width": 48,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input32",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input38",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input31",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input27",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input10",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input33",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input12",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input0",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input35",
+        "width": 6,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input19",
+        "width": 2,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input16",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input37",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input17",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input8",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input39",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input24",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input43",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input40",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input41",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input34",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input30",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input6",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input42",
+        "width": 6,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input7",
+        "width": 2,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input29",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input1",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input4",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input9",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input26",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input22",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input3",
+        "width": 16,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input13",
+        "width": 8,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input11",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input15",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input23",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input28",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input21",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input2",
+        "width": 48,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input5",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input36",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input44",
+        "width": 32,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "input25",
+        "width": 1,
+        "encoding": "hexadecimal"
+      },
+      {
+        "name": "sram0_rdata",
+        "width": 10,
+        "encoding": "four-state-binary"
+      }
+    ],
+    "cycle_fs": 10000000,
+    "row_actions": [
+      {
+        "op": "drive",
+        "offset_fs": 0,
+        "assignments": [
+          [
+            "rst",
+            {
+              "column": "rst"
+            }
+          ],
+          [
+            "input14",
+            {
+              "column": "input14"
+            }
+          ],
+          [
+            "input18",
+            {
+              "column": "input18"
+            }
+          ],
+          [
+            "input20",
+            {
+              "column": "input20"
+            }
+          ],
+          [
+            "input32",
+            {
+              "column": "input32"
+            }
+          ],
+          [
+            "input38",
+            {
+              "column": "input38"
+            }
+          ],
+          [
+            "input31",
+            {
+              "column": "input31"
+            }
+          ],
+          [
+            "input27",
+            {
+              "column": "input27"
+            }
+          ],
+          [
+            "input10",
+            {
+              "column": "input10"
+            }
+          ],
+          [
+            "input33",
+            {
+              "column": "input33"
+            }
+          ],
+          [
+            "input12",
+            {
+              "column": "input12"
+            }
+          ],
+          [
+            "input0",
+            {
+              "column": "input0"
+            }
+          ],
+          [
+            "input35",
+            {
+              "column": "input35"
+            }
+          ],
+          [
+            "input19",
+            {
+              "column": "input19"
+            }
+          ],
+          [
+            "input16",
+            {
+              "column": "input16"
+            }
+          ],
+          [
+            "input37",
+            {
+              "column": "input37"
+            }
+          ],
+          [
+            "input17",
+            {
+              "column": "input17"
+            }
+          ],
+          [
+            "input8",
+            {
+              "column": "input8"
+            }
+          ],
+          [
+            "input39",
+            {
+              "column": "input39"
+            }
+          ],
+          [
+            "input24",
+            {
+              "column": "input24"
+            }
+          ],
+          [
+            "input43",
+            {
+              "column": "input43"
+            }
+          ],
+          [
+            "input40",
+            {
+              "column": "input40"
+            }
+          ],
+          [
+            "input41",
+            {
+              "column": "input41"
+            }
+          ],
+          [
+            "input34",
+            {
+              "column": "input34"
+            }
+          ],
+          [
+            "input30",
+            {
+              "column": "input30"
+            }
+          ],
+          [
+            "input6",
+            {
+              "column": "input6"
+            }
+          ],
+          [
+            "input42",
+            {
+              "column": "input42"
+            }
+          ],
+          [
+            "input7",
+            {
+              "column": "input7"
+            }
+          ],
+          [
+            "input29",
+            {
+              "column": "input29"
+            }
+          ],
+          [
+            "input1",
+            {
+              "column": "input1"
+            }
+          ],
+          [
+            "input4",
+            {
+              "column": "input4"
+            }
+          ],
+          [
+            "input9",
+            {
+              "column": "input9"
+            }
+          ],
+          [
+            "input26",
+            {
+              "column": "input26"
+            }
+          ],
+          [
+            "input22",
+            {
+              "column": "input22"
+            }
+          ],
+          [
+            "input3",
+            {
+              "column": "input3"
+            }
+          ],
+          [
+            "input13",
+            {
+              "column": "input13"
+            }
+          ],
+          [
+            "input11",
+            {
+              "column": "input11"
+            }
+          ],
+          [
+            "input15",
+            {
+              "column": "input15"
+            }
+          ],
+          [
+            "input23",
+            {
+              "column": "input23"
+            }
+          ],
+          [
+            "input28",
+            {
+              "column": "input28"
+            }
+          ],
+          [
+            "input21",
+            {
+              "column": "input21"
+            }
+          ],
+          [
+            "input2",
+            {
+              "column": "input2"
+            }
+          ],
+          [
+            "input5",
+            {
+              "column": "input5"
+            }
+          ],
+          [
+            "input36",
+            {
+              "column": "input36"
+            }
+          ],
+          [
+            "input44",
+            {
+              "column": "input44"
+            }
+          ],
+          [
+            "input25",
+            {
+              "column": "input25"
+            }
+          ]
+        ],
+        "scheduling_group": "same active group as prior row falling-clock assignment; single fscanf reads 47 fields in listed order (sram0_rdata into a holding register)"
+      },
+      {
+        "op": "evaluate",
+        "offset_fs": 4000000,
+        "barrier": "settle; latch the 4 ns samples of all 78 core outputs"
+      },
+      {
+        "op": "drive",
+        "offset_fs": 5000000,
+        "assignments": [
+          [
+            "clk",
+            "1"
+          ]
+        ]
+      },
+      {
+        "op": "drive",
+        "offset_fs": 6000000,
+        "assignments": [
+          [
+            "sram0_rdata",
+            {
+              "column": "sram0_rdata"
+            }
+          ]
+        ]
+      },
+      {
+        "op": "sample",
+        "offset_fs": 9000000,
+        "phase": "row record: 78 outputs latched at 4 ns, then the 5 SRAM requests at 9 ns",
+        "outputs": [
+          [
+            "output63",
+            1,
+            4000000
+          ],
+          [
+            "output1",
+            1,
+            4000000
+          ],
+          [
+            "output40",
+            1,
+            4000000
+          ],
+          [
+            "output69",
+            48,
+            4000000
+          ],
+          [
+            "output31",
+            48,
+            4000000
+          ],
+          [
+            "output49",
+            16,
+            4000000
+          ],
+          [
+            "output26",
+            8,
+            4000000
+          ],
+          [
+            "output50",
+            1,
+            4000000
+          ],
+          [
+            "output45",
+            1,
+            4000000
+          ],
+          [
+            "output8",
+            1,
+            4000000
+          ],
+          [
+            "output10",
+            1,
+            4000000
+          ],
+          [
+            "output54",
+            1,
+            4000000
+          ],
+          [
+            "output35",
+            1,
+            4000000
+          ],
+          [
+            "output21",
+            48,
+            4000000
+          ],
+          [
+            "output14",
+            48,
+            4000000
+          ],
+          [
+            "output0",
+            16,
+            4000000
+          ],
+          [
+            "output36",
+            4,
+            4000000
+          ],
+          [
+            "output71",
+            4,
+            4000000
+          ],
+          [
+            "output41",
+            6,
+            4000000
+          ],
+          [
+            "output24",
+            2,
+            4000000
+          ],
+          [
+            "output13",
+            16,
+            4000000
+          ],
+          [
+            "output52",
+            16,
+            4000000
+          ],
+          [
+            "output33",
+            3,
+            4000000
+          ],
+          [
+            "output44",
+            13,
+            4000000
+          ],
+          [
+            "output3",
+            8,
+            4000000
+          ],
+          [
+            "output22",
+            8,
+            4000000
+          ],
+          [
+            "output32",
+            16,
+            4000000
+          ],
+          [
+            "output72",
+            32,
+            4000000
+          ],
+          [
+            "output39",
+            32,
+            4000000
+          ],
+          [
+            "output2",
+            8,
+            4000000
+          ],
+          [
+            "output47",
+            1,
+            4000000
+          ],
+          [
+            "output19",
+            1,
+            4000000
+          ],
+          [
+            "output42",
+            1,
+            4000000
+          ],
+          [
+            "output17",
+            1,
+            4000000
+          ],
+          [
+            "output65",
+            1,
+            4000000
+          ],
+          [
+            "output29",
+            1,
+            4000000
+          ],
+          [
+            "output15",
+            48,
+            4000000
+          ],
+          [
+            "output11",
+            48,
+            4000000
+          ],
+          [
+            "output61",
+            16,
+            4000000
+          ],
+          [
+            "output18",
+            4,
+            4000000
+          ],
+          [
+            "output60",
+            4,
+            4000000
+          ],
+          [
+            "output7",
+            6,
+            4000000
+          ],
+          [
+            "output55",
+            2,
+            4000000
+          ],
+          [
+            "output38",
+            16,
+            4000000
+          ],
+          [
+            "output23",
+            16,
+            4000000
+          ],
+          [
+            "output27",
+            3,
+            4000000
+          ],
+          [
+            "output4",
+            13,
+            4000000
+          ],
+          [
+            "output28",
+            8,
+            4000000
+          ],
+          [
+            "output20",
+            8,
+            4000000
+          ],
+          [
+            "output58",
+            16,
+            4000000
+          ],
+          [
+            "output66",
+            32,
+            4000000
+          ],
+          [
+            "output43",
+            32,
+            4000000
+          ],
+          [
+            "output12",
+            16,
+            4000000
+          ],
+          [
+            "output51",
+            16,
+            4000000
+          ],
+          [
+            "output67",
+            16,
+            4000000
+          ],
+          [
+            "output70",
+            16,
+            4000000
+          ],
+          [
+            "output6",
+            8,
+            4000000
+          ],
+          [
+            "output57",
+            1,
+            4000000
+          ],
+          [
+            "output59",
+            1,
+            4000000
+          ],
+          [
+            "output68",
+            1,
+            4000000
+          ],
+          [
+            "output34",
+            1,
+            4000000
+          ],
+          [
+            "output30",
+            1,
+            4000000
+          ],
+          [
+            "output37",
+            1,
+            4000000
+          ],
+          [
+            "output16",
+            1,
+            4000000
+          ],
+          [
+            "output56",
+            1,
+            4000000
+          ],
+          [
+            "output25",
+            1,
+            4000000
+          ],
+          [
+            "output64",
+            1,
+            4000000
+          ],
+          [
+            "output46",
+            1,
+            4000000
+          ],
+          [
+            "output48",
+            1,
+            4000000
+          ],
+          [
+            "output5",
+            1,
+            4000000
+          ],
+          [
+            "output53",
+            1,
+            4000000
+          ],
+          [
+            "output62",
+            1,
+            4000000
+          ],
+          [
+            "output9",
+            1,
+            4000000
+          ],
+          [
+            "sram0_we",
+            1,
+            4000000
+          ],
+          [
+            "sram0_re",
+            1,
+            4000000
+          ],
+          [
+            "sram0_waddr",
+            11,
+            4000000
+          ],
+          [
+            "sram0_raddr",
+            11,
+            4000000
+          ],
+          [
+            "sram0_wdata",
+            10,
+            4000000
+          ],
+          [
+            "sram0_we@post",
+            1,
+            9000000
+          ],
+          [
+            "sram0_re@post",
+            1,
+            9000000
+          ],
+          [
+            "sram0_waddr@post",
+            11,
+            9000000
+          ],
+          [
+            "sram0_raddr@post",
+            11,
+            9000000
+          ],
+          [
+            "sram0_wdata@post",
+            10,
+            9000000
+          ]
+        ]
+      },
+      {
+        "op": "drive",
+        "offset_fs": 10000000,
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ]
+        ],
+        "scheduling_group": "same active group as following row fscanf/drive"
+      }
+    ],
+    "initial_events": [
+      {
+        "op": "static-declarations-before-initial-processes",
+        "time_fs": 0,
+        "assignments": [
+          [
+            "clk",
+            "0"
+          ],
+          [
+            "rst",
+            "0"
+          ],
+          [
+            "input14",
+            "0"
+          ],
+          [
+            "input18",
+            "000000000000000000000000000000000000000000000000"
+          ],
+          [
+            "input20",
+            "000000000000000000000000000000000000000000000000"
+          ],
+          [
+            "input32",
+            "0000000000000000"
+          ],
+          [
+            "input38",
+            "00000000"
+          ],
+          [
+            "input31",
+            "0"
+          ],
+          [
+            "input27",
+            "0"
+          ],
+          [
+            "input10",
+            "0"
+          ],
+          [
+            "input33",
+            "0"
+          ],
+          [
+            "input12",
+            "0"
+          ],
+          [
+            "input0",
+            "0"
+          ],
+          [
+            "input35",
+            "000000"
+          ],
+          [
+            "input19",
+            "00"
+          ],
+          [
+            "input16",
+            "0000000000000000"
+          ],
+          [
+            "input37",
+            "00000000"
+          ],
+          [
+            "input17",
+            "00000000"
+          ],
+          [
+            "input8",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input39",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input24",
+            "00000000"
+          ],
+          [
+            "input43",
+            "0"
+          ],
+          [
+            "input40",
+            "0"
+          ],
+          [
+            "input41",
+            "0"
+          ],
+          [
+            "input34",
+            "0"
+          ],
+          [
+            "input30",
+            "0"
+          ],
+          [
+            "input6",
+            "0"
+          ],
+          [
+            "input42",
+            "000000"
+          ],
+          [
+            "input7",
+            "00"
+          ],
+          [
+            "input29",
+            "00000000"
+          ],
+          [
+            "input1",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input4",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input9",
+            "0000000000000000"
+          ],
+          [
+            "input26",
+            "0000000000000000"
+          ],
+          [
+            "input22",
+            "0000000000000000"
+          ],
+          [
+            "input3",
+            "0000000000000000"
+          ],
+          [
+            "input13",
+            "00000000"
+          ],
+          [
+            "input11",
+            "0"
+          ],
+          [
+            "input15",
+            "0"
+          ],
+          [
+            "input23",
+            "0"
+          ],
+          [
+            "input28",
+            "0"
+          ],
+          [
+            "input21",
+            "0"
+          ],
+          [
+            "input2",
+            "000000000000000000000000000000000000000000000000"
+          ],
+          [
+            "input5",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input36",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input44",
+            "00000000000000000000000000000000"
+          ],
+          [
+            "input25",
+            "0"
+          ],
+          [
+            "sram0_rdata",
+            "0000000000"
+          ]
+        ]
+      }
+    ],
+    "end_policy": "after final row sample+rise+fall; next attempted fscanf returns EOF(-1/0), closes files and finishes at final fall timestamp; no additional sample, input drive, clock or physical tick; malformed partial row is fatal",
+    "state_lifecycle": {
+      "start": "fresh process/model per complete case at time0",
+      "static_initial_inputs": [
+        {
+          "port": "clk",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "rst",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input14",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input18",
+          "value": 0,
+          "width": 48
+        },
+        {
+          "port": "input20",
+          "value": 0,
+          "width": 48
+        },
+        {
+          "port": "input32",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input38",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input31",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input27",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input10",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input33",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input12",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input0",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input35",
+          "value": 0,
+          "width": 6
+        },
+        {
+          "port": "input19",
+          "value": 0,
+          "width": 2
+        },
+        {
+          "port": "input16",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input37",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input17",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input8",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input39",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input24",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input43",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input40",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input41",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input34",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input30",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input6",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input42",
+          "value": 0,
+          "width": 6
+        },
+        {
+          "port": "input7",
+          "value": 0,
+          "width": 2
+        },
+        {
+          "port": "input29",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input1",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input4",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input9",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input26",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input22",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input3",
+          "value": 0,
+          "width": 16
+        },
+        {
+          "port": "input13",
+          "value": 0,
+          "width": 8
+        },
+        {
+          "port": "input11",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input15",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input23",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input28",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input21",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "input2",
+          "value": 0,
+          "width": 48
+        },
+        {
+          "port": "input5",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input36",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input44",
+          "value": 0,
+          "width": 32
+        },
+        {
+          "port": "input25",
+          "value": 0,
+          "width": 1
+        },
+        {
+          "port": "sram0_rdata",
+          "value": 0,
+          "width": 10
+        }
+      ],
+      "extra_initial_drive": false,
+      "external_data": "the SRAM read data is an input column recorded from the closed-loop black box; no hidden data files or memory preload in open replay",
+      "internal_state": "unspecified standard-cell storage; established only by recorded public pin transactions; no INIT_Q or state override"
+    },
+    "reference_files": [
+      {
+        "path": "solution/hardware/submit.v",
+        "sha256": "5e15d33f7ced0fde728d458bb850b3fd2177736f673819f85183fbb6d23fdefd"
+      },
+      {
+        "path": "environment/sram/sram_dp.v",
+        "sha256": "f14db3ac0c4c2c64078d3437c2b5dcebeb44812072e3157d3025995a31d2f1cf"
+      },
+      {
+        "path": "environment/sram/chip.v",
+        "sha256": "c36cc98e83f4f960848ef1b5d87eaabbb68c07ccabbb1edd791443e12a9c3e65"
+      }
+    ],
+    "protocol_files": [
+      {
+        "path": "tests/private_power/boundary-contract/source-replay-tb.sv",
+        "sha256": "ff39b98cc9917757d1dbcc24cafcd6859647b0a8a4a6b06f345ce66bf4b0dc57"
+      },
+      {
+        "path": "tests/private_power/boundary-contract/source-trace-protocol.json",
+        "sha256": "cf39ec3c97e3d26d5541761bd08529900040445d0cca8953992b957080be191a"
+      }
+    ],
+    "gold_columns": [
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 4,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 4,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 6,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 2,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 3,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 13,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 32,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 32,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 48,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 4,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 4,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 6,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 2,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 3,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 13,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 32,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 32,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 16,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 8,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 11,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 11,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 10,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 1,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 11,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 11,
+        "encoding": "four-state-binary"
+      },
+      {
+        "kind": "output",
+        "width": 10,
+        "encoding": "four-state-binary"
+      }
+    ],
+    "samples_per_cycle": 1,
+    "defined_reference_symbols": "01",
+    "initialization_semantics": "natural fixed-cell startup; each complete rowfile explicitly includes its real external initialization sequence",
+    "cell_model_semantics": {
+      "kind": "official_Nangate_original_Verilog",
+      "model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+      "functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+      "no_model_text_patches": true
+    }
+  },
+  "configuration_context_sha256": "458b8784430bc684bfc16d4e45b8d130d904b13713ff81911154aee4a9d730c2"
+}

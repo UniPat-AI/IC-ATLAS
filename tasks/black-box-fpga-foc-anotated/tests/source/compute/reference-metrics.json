@@ -1,0 +1,190 @@
+{
+  "ad_context_id": "1b3793b09d45d024e9029346705ef5b8b31eb2aad3b96f5c7a115bdaf647455f",
+  "ad_sha256": "6dccfc02ad26853f8bc8c19e5e0925b7a8f347dd25a5d89f631449d6caad72ae",
+  "area": 30969.316000000003,
+  "configuration_sha256": "9c682d7d8a276345eeec3691aa1ce2d6453aa2bbd9e1236e5dcae3a8a18bb52a",
+  "delay": 5.14215612725538,
+  "delay_definition": "reference_period_ns * max_over_capture_domains(max(0, 1-worst_setup_slack/capture_period_ns)); explicit waveforms/generated clocks/async groups, characterized clock-cell propagation, fixed zero wire parasitics",
+  "delay_metric": "normalized_required_period_proxy",
+  "intake_sha256": "e5743ec32089d03975faae37238cce5d7d2a2b32e1cb2e385472e2308a2aa905",
+  "netlist_sha256": "8329c263ab2a94c091be81702950ac789daa934dbd9161cf686b7ca2d5133c3c",
+  "power": 0.001131536043249,
+  "power_cases": [
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/logs/verifier/power/model.vvp",
+          "+INPUT=/logs/verifier/power/positive-alpha/power-prefix.bits",
+          "+OUTPUT=/logs/verifier/power/positive-alpha/observed.bits",
+          "+WAVE=/logs/verifier/power/positive-alpha/own.vcd",
+          "+CAPTURE_START=600000",
+          "+CAPTURE_END=650000"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/logs/verifier/power/positive-alpha",
+        "elapsed_seconds": 7.793625868856907,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/logs/verifier/power/positive-alpha/capture.stdout.runtime.json",
+          "sha256": "6f2e5e4973b4d0e76cbcee6277d48cdb9abe7936a4118798536335501515b57b"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "59b5af9cbb019a56b56608a338ece17239f9ca86844237064bf47df614fdd4c0",
+        "timed_out": false
+      },
+      "duration_ns": 50000,
+      "energy_j": 5.519242258740001e-08,
+      "id": "positive-alpha",
+      "metric_sha256": "25d7dd86cd8cf37e6fc4a12babbcf07eb874c577e25595a3b34fc23b33d3d485",
+      "power_w": 0.001103848451748
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/logs/verifier/power/model.vvp",
+          "+INPUT=/logs/verifier/power/negative-beta/power-prefix.bits",
+          "+OUTPUT=/logs/verifier/power/negative-beta/observed.bits",
+          "+WAVE=/logs/verifier/power/negative-beta/own.vcd",
+          "+CAPTURE_START=600000",
+          "+CAPTURE_END=650000"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/logs/verifier/power/negative-beta",
+        "elapsed_seconds": 6.63906024210155,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/logs/verifier/power/negative-beta/capture.stdout.runtime.json",
+          "sha256": "c1bbba9f3ef22a981ba4f9f572ed4bb70aa7362258e51eb95f66f77d9a44c637"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "806b10be179e066c89e9251feee8242f0e5b27533409b8b36860f058d3e4bfac",
+        "timed_out": false
+      },
+      "duration_ns": 50000,
+      "energy_j": 5.4462376283500004e-08,
+      "id": "negative-beta",
+      "metric_sha256": "436a7eb674567d8d3c4632a8479c20450e2fb7a176f3a687fbd8c3f9dc3658e4",
+      "power_w": 0.00108924752567
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/logs/verifier/power/model.vvp",
+          "+INPUT=/logs/verifier/power/rotor-step-current-inversion/power-prefix.bits",
+          "+OUTPUT=/logs/verifier/power/rotor-step-current-inversion/observed.bits",
+          "+WAVE=/logs/verifier/power/rotor-step-current-inversion/own.vcd",
+          "+CAPTURE_START=1200000",
+          "+CAPTURE_END=1250000"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/logs/verifier/power/rotor-step-current-inversion",
+        "elapsed_seconds": 21.703176765004173,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/logs/verifier/power/rotor-step-current-inversion/capture.stdout.runtime.json",
+          "sha256": "4b8c43a2c5eea701464c0220efe04b141fe36a054e810e76a4324983f3174ef8"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "0a83d1263fe9d7517b6c054b1da8d9846ee9a9c49651f0f6fe1d604e9482d051",
+        "timed_out": false
+      },
+      "duration_ns": 50000,
+      "energy_j": 5.9054477605950003e-08,
+      "id": "rotor-step-current-inversion",
+      "metric_sha256": "d1d4677a594c89384c993e39c13b4ae6abaea39e881e7cefe365784b57a613ee",
+      "power_w": 0.001181089552119
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/logs/verifier/power/model.vvp",
+          "+INPUT=/logs/verifier/power/adc-extreme-step/power-prefix.bits",
+          "+OUTPUT=/logs/verifier/power/adc-extreme-step/observed.bits",
+          "+WAVE=/logs/verifier/power/adc-extreme-step/own.vcd",
+          "+CAPTURE_START=1200000",
+          "+CAPTURE_END=1250000"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/logs/verifier/power/adc-extreme-step",
+        "elapsed_seconds": 25.477327660191804,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/logs/verifier/power/adc-extreme-step/capture.stdout.runtime.json",
+          "sha256": "9df60c10567ff86b9f193ab9437e7a3388f51957417543d606b90fa9fe343c2b"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "ea7bad5c06019677f433284429fbf495748723f1f84298893f6df4b2db48bcac",
+        "timed_out": false
+      },
+      "duration_ns": 50000,
+      "energy_j": 5.790278082715001e-08,
+      "id": "adc-extreme-step",
+      "metric_sha256": "b4e799f54fa0497bc3dfb1d4494143d6dd3e248ef66691283390d9b92782c3bb",
+      "power_w": 0.001158055616543
+    },
+    {
+      "capture": {
+        "argv": [
+          "/opt/ppa-cad/bin/vvp",
+          "-n",
+          "/logs/verifier/power/model.vvp",
+          "+INPUT=/logs/verifier/power/native-reversal-with-current/power-prefix.bits",
+          "+OUTPUT=/logs/verifier/power/native-reversal-with-current/observed.bits",
+          "+WAVE=/logs/verifier/power/native-reversal-with-current/own.vcd",
+          "+CAPTURE_START=3600000",
+          "+CAPTURE_END=3650000"
+        ],
+        "cleanup_errors": [],
+        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
+        "compiler_uid": 1002,
+        "cwd": "/logs/verifier/power/native-reversal-with-current",
+        "elapsed_seconds": 51.900702197803184,
+        "exit_code": 0,
+        "owned_process_tree_reaped": true,
+        "runtime_receipt": {
+          "path": "/logs/verifier/power/native-reversal-with-current/capture.stdout.runtime.json",
+          "sha256": "89a6cb9be218c822e61e60d990c151754fb079f894e0d7031c2201060ff46708"
+        },
+        "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdin_policy": "DEVNULL",
+        "stdout_sha256": "8129dd7a354306af32497a2ee590da7c420a2e6c1d1b4b97a76f007a327b03e0",
+        "timed_out": false
+      },
+      "duration_ns": 50000,
+      "energy_j": 5.6271953508249994e-08,
+      "id": "native-reversal-with-current",
+      "metric_sha256": "530889b371cca816ca83a8ce91d5800d24cd8ae2705c6d8df130ff73733c09ed",
+      "power_w": 0.001125439070165
+    }
+  ],
+  "power_context_sha256": "30363398f70fabce7b75b91efd7c3460eb166b0c9e1f3fa1239baaab8e018380"
+}

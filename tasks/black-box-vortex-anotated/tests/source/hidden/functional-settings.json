@@ -1,0 +1,2293 @@
+{
+  "case_timeout_sec": 2048,
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "7c35bb2dc290a7560ba21c099402193420a2f51eb42a96299f8e88909afa9a73",
+      "gold": {
+        "path": "/opt/grader/cases/corner-nested-divergence-4/gold.bits.gz",
+        "sha256": "a63aab75b843f4b832ffde739e27e6765f939f03af0982deac8ea12dd29b511c"
+      },
+      "name": "corner-nested-divergence-4",
+      "oracle_defined_bits": 89290,
+      "samples": 1835,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-nested-divergence-4/stimulus.bits",
+        "sha256": "7c35bb2dc290a7560ba21c099402193420a2f51eb42a96299f8e88909afa9a73"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "2f27cd9cdb997259c002304d19ff6e75ee1b6f65371357535ee426d3b3adf85d",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-simt-control-4-threads-seed-3/gold.bits.gz",
+        "sha256": "0728c26c2cc2d7574cdff1ff72f135e789d7a997a02f191c1b4610211af11a7f"
+      },
+      "name": "integrated-simt-control-4-threads-seed-3",
+      "oracle_defined_bits": 119146,
+      "samples": 2311,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-simt-control-4-threads-seed-3/stimulus.bits",
+        "sha256": "2f27cd9cdb997259c002304d19ff6e75ee1b6f65371357535ee426d3b3adf85d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "872354bc7ad0682523ab53a43fed432edfbdff8376b8d5cc39ae4e7d6d43218b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcache-80-lines-2-warps-capacity/gold.bits.gz",
+        "sha256": "bc0656453d965ff4d4081706dd4774cc2122e712c6566aab9e81c60e7464abc2"
+      },
+      "name": "corner-dcache-80-lines-2-warps-capacity",
+      "oracle_defined_bits": 213562,
+      "samples": 4135,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcache-80-lines-2-warps-capacity/stimulus.bits",
+        "sha256": "872354bc7ad0682523ab53a43fed432edfbdff8376b8d5cc39ae4e7d6d43218b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "f07b1eff0bb5d1764f8f311c3619a56bfa19ab1f43d7a0432d36dfc924784dfc",
+      "gold": {
+        "path": "/opt/grader/cases/corner-icache-68-lines-2-warps-capacity/gold.bits.gz",
+        "sha256": "701ac3c18bd4cca30e20417f81b532e3b4b6b0a3a54f4ab28c4ef65769b46198"
+      },
+      "name": "corner-icache-68-lines-2-warps-capacity",
+      "oracle_defined_bits": 456210,
+      "samples": 7543,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-icache-68-lines-2-warps-capacity/stimulus.bits",
+        "sha256": "f07b1eff0bb5d1764f8f311c3619a56bfa19ab1f43d7a0432d36dfc924784dfc"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9afbd21f0f0a859d535b377446dacf816dfc6fdab7a8e1fa059bfd3fa3d28062",
+      "gold": {
+        "path": "/opt/grader/cases/corner-barrier-reuse-4-0/gold.bits.gz",
+        "sha256": "79d0cec69e612288b0501eb8344295e36761610dce94c2a335607fdb71631395"
+      },
+      "name": "corner-barrier-reuse-4-0",
+      "oracle_defined_bits": 148070,
+      "samples": 2965,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-barrier-reuse-4-0/stimulus.bits",
+        "sha256": "9afbd21f0f0a859d535b377446dacf816dfc6fdab7a8e1fa059bfd3fa3d28062"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "6d72e36e794a1eb4ba76b629dd9a629a4894faebe96d142ad055ae4faad2598e",
+      "gold": {
+        "path": "/opt/grader/cases/corner-compare-qnan-equal/gold.bits.gz",
+        "sha256": "0a5a327d7b0a4180adb9b55fb0d9068e4df56a25723dd3af45984660466b5999"
+      },
+      "name": "corner-compare-qnan-equal",
+      "oracle_defined_bits": 64750,
+      "samples": 1323,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-compare-qnan-equal/stimulus.bits",
+        "sha256": "6d72e36e794a1eb4ba76b629dd9a629a4894faebe96d142ad055ae4faad2598e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1b87beaa8ad756a7adb565595bc3641afa5d2c32e5449610f9c33de37e0c32d1",
+      "gold": {
+        "path": "/opt/grader/cases/corner-compare-qnan-less/gold.bits.gz",
+        "sha256": "4a12a484f38349ce73457c82f3ed552e2263a35f31f6265aa517a3e8ba0b681d"
+      },
+      "name": "corner-compare-qnan-less",
+      "oracle_defined_bits": 64750,
+      "samples": 1323,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-compare-qnan-less/stimulus.bits",
+        "sha256": "1b87beaa8ad756a7adb565595bc3641afa5d2c32e5449610f9c33de37e0c32d1"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a8d534620cbd1d5ecb194e553f1a61517c53e1b08bbb8c22ce7e2371d501647e",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-clean/gold.bits.gz",
+        "sha256": "b5e1d8af4c253f092a51b2f0482a7c152311065e60aeb8a0cb0d8253ebdde9c4"
+      },
+      "name": "corner-dcache-conflict-clean",
+      "oracle_defined_bits": 157922,
+      "samples": 3023,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-clean/stimulus.bits",
+        "sha256": "a8d534620cbd1d5ecb194e553f1a61517c53e1b08bbb8c22ce7e2371d501647e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "347c6a6bf2cfc00e916ed2ebaf17bfea798ef6b165447963946dd04e9caa9fbf",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-dirty-byte-merge/gold.bits.gz",
+        "sha256": "761de0362744251d38ae765c69996e52acf7b2b857613177c624f576c8698351"
+      },
+      "name": "corner-dcache-conflict-dirty-byte-merge",
+      "oracle_defined_bits": 187346,
+      "samples": 3305,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-dirty-byte-merge/stimulus.bits",
+        "sha256": "347c6a6bf2cfc00e916ed2ebaf17bfea798ef6b165447963946dd04e9caa9fbf"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "de50e8fd4491c471b1b6c98922d3b3a8329f7f1f596a149ac4eb70a848bf8935",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-dirty-word/gold.bits.gz",
+        "sha256": "fd499d4b6e2893261fb329a5878890c3627930a4303fa36c9baa0aebd2d7fc08"
+      },
+      "name": "corner-dcache-conflict-dirty-word",
+      "oracle_defined_bits": 187346,
+      "samples": 3305,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcache-conflict-dirty-word/stimulus.bits",
+        "sha256": "de50e8fd4491c471b1b6c98922d3b3a8329f7f1f596a149ac4eb70a848bf8935"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8348bb376a8b6574d10bccfe562cc71de40e3209e20bdfb3a11d772323d4a58b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcr-flush-dirty/gold.bits.gz",
+        "sha256": "76132a56d8df24b65b99248fb3716c323bd7d4c3e38b50a51d78e459b33b95b9"
+      },
+      "name": "corner-dcr-flush-dirty",
+      "oracle_defined_bits": 59846,
+      "samples": 1071,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcr-flush-dirty/stimulus.bits",
+        "sha256": "8348bb376a8b6574d10bccfe562cc71de40e3209e20bdfb3a11d772323d4a58b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a44ccd16133862f9074281e8004b6b3d82b4f20fe719270d8f97a3ed2655d4ca",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcr-flush-idle/gold.bits.gz",
+        "sha256": "3ff566469d23c68a8426751aeb0144720c65cdc8bf765dc6da71d51c84d6d554"
+      },
+      "name": "corner-dcr-flush-idle",
+      "oracle_defined_bits": 69682,
+      "samples": 1253,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcr-flush-idle/stimulus.bits",
+        "sha256": "a44ccd16133862f9074281e8004b6b3d82b4f20fe719270d8f97a3ed2655d4ca"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b1921c3e74f2741effddc118356ba6d6d619c03223ae40e4711231aa8892bf90",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcr-flush-other-target/gold.bits.gz",
+        "sha256": "90a757a7b3f14506d1b8d4db27e3cad721d1f60b443f0d05dfff591a4530bcd0"
+      },
+      "name": "corner-dcr-flush-other-target",
+      "oracle_defined_bits": 87630,
+      "samples": 1675,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcr-flush-other-target/stimulus.bits",
+        "sha256": "b1921c3e74f2741effddc118356ba6d6d619c03223ae40e4711231aa8892bf90"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "73c94a7e7b8db917595c68b3cd7c146374845ec839c1846dcb6b173fc6bb4e62",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcr-mpm-read-sweep/gold.bits.gz",
+        "sha256": "15d6c4aa4c8bc37f15e2cb7e7f8559c4ee449c737ca0e7da88d58566a6603ed6"
+      },
+      "name": "corner-dcr-mpm-read-sweep",
+      "oracle_defined_bits": 75970,
+      "samples": 1303,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcr-mpm-read-sweep/stimulus.bits",
+        "sha256": "73c94a7e7b8db917595c68b3cd7c146374845ec839c1846dcb6b173fc6bb4e62"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "f32b45b916d51e8b2d34a93245841f13ec8f32c7f3ba6916c6781c1753470a4b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dcr-read-other-addresses/gold.bits.gz",
+        "sha256": "6aeb655f13b5d0680562bbd72684960a77f00b79898f4b3efc2b2af4fab5cf61"
+      },
+      "name": "corner-dcr-read-other-addresses",
+      "oracle_defined_bits": 95558,
+      "samples": 1845,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dcr-read-other-addresses/stimulus.bits",
+        "sha256": "f32b45b916d51e8b2d34a93245841f13ec8f32c7f3ba6916c6781c1753470a4b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "65517c1543429372b6c474529d60ff0b11cce038016f4d4cb63f0a66a731309e",
+      "gold": {
+        "path": "/opt/grader/cases/corner-divergence-stack-capacity/gold.bits.gz",
+        "sha256": "9516fc364ab868fce415a0291fbfa73e558b7a8223ddc7f255d66b5ed01ccf30"
+      },
+      "name": "corner-divergence-stack-capacity",
+      "oracle_defined_bits": 90166,
+      "samples": 1833,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-divergence-stack-capacity/stimulus.bits",
+        "sha256": "65517c1543429372b6c474529d60ff0b11cce038016f4d4cb63f0a66a731309e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "0f204eb0d6f8017986f47fa54fccd3bd07b1b8299d6772399c13b5412c0fa62d",
+      "gold": {
+        "path": "/opt/grader/cases/corner-divide-scoreboard-high-registers/gold.bits.gz",
+        "sha256": "2a53946028ba135ef33ecc35bf65238bd445d962c60b021b0a2fb6e693777ed6"
+      },
+      "name": "corner-divide-scoreboard-high-registers",
+      "oracle_defined_bits": 63770,
+      "samples": 1343,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-divide-scoreboard-high-registers/stimulus.bits",
+        "sha256": "0f204eb0d6f8017986f47fa54fccd3bd07b1b8299d6772399c13b5412c0fa62d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "4439ba41835c4920efcd12139eb7d382038db21934adca6e77cbe2bdc040041b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-dynamic-round-up/gold.bits.gz",
+        "sha256": "f0a1581f63c03bdebf9d90ecc5c9898cf3889e4eed54e3c9d16d8a97802213ce"
+      },
+      "name": "corner-dynamic-round-up",
+      "oracle_defined_bits": 68686,
+      "samples": 1411,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-dynamic-round-up/stimulus.bits",
+        "sha256": "4439ba41835c4920efcd12139eb7d382038db21934adca6e77cbe2bdc040041b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9d9779382110b01e75a0564cfaa2110a2c2cc06ab1291ab3f4e53b9cd1ebc343",
+      "gold": {
+        "path": "/opt/grader/cases/corner-exact-subnormal-product/gold.bits.gz",
+        "sha256": "f35b6ce0a948776821c73704819c4d49ffa927a578ed54443f33a17b8d199298"
+      },
+      "name": "corner-exact-subnormal-product",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-exact-subnormal-product/stimulus.bits",
+        "sha256": "9d9779382110b01e75a0564cfaa2110a2c2cc06ab1291ab3f4e53b9cd1ebc343"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "dbc5b298f4f9fae5effa3e432d24aca467ee0eeacd8baf3776b1f971590c788f",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fclass-all-ten-classes/gold.bits.gz",
+        "sha256": "7790421ee12865db8ee3d4ecf99bd80e63a9556e4b288b7dfa0ef68bf300fc67"
+      },
+      "name": "corner-fclass-all-ten-classes",
+      "oracle_defined_bits": 106030,
+      "samples": 2085,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fclass-all-ten-classes/stimulus.bits",
+        "sha256": "dbc5b298f4f9fae5effa3e432d24aca467ee0eeacd8baf3776b1f971590c788f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "04dae5b20ffa925aa02ced039deb6aeaf503934034283c12dea459a24c70a2b4",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fcvt-nan-saturates/gold.bits.gz",
+        "sha256": "d0fb6b6d634fbf4701129d46d8358c7d23b495d1411c814b3f0702145caf663c"
+      },
+      "name": "corner-fcvt-nan-saturates",
+      "oracle_defined_bits": 60878,
+      "samples": 1273,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fcvt-nan-saturates/stimulus.bits",
+        "sha256": "04dae5b20ffa925aa02ced039deb6aeaf503934034283c12dea459a24c70a2b4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "38cbe95e3b2a6236b9a4b3bcaa035edb924d6279e56579bf9bf4ccb50752f772",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fcvt-negative-infinity/gold.bits.gz",
+        "sha256": "f2da9c18e7a0d84b1cfe11810ad6c2f5bf2fb596564c6e95e000eb77f06ff2b4"
+      },
+      "name": "corner-fcvt-negative-infinity",
+      "oracle_defined_bits": 60878,
+      "samples": 1273,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fcvt-negative-infinity/stimulus.bits",
+        "sha256": "38cbe95e3b2a6236b9a4b3bcaa035edb924d6279e56579bf9bf4ccb50752f772"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b511a13180af8a8e461ef04bbe98864c97dcda9b7bc1acea00e6bcf11bec8a3a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fcvt-negative-to-unsigned/gold.bits.gz",
+        "sha256": "617959084d2ddb68fe9ebfd53fb12a8bb62d7a5a72ea761962f72cda513ee1d7"
+      },
+      "name": "corner-fcvt-negative-to-unsigned",
+      "oracle_defined_bits": 60878,
+      "samples": 1273,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fcvt-negative-to-unsigned/stimulus.bits",
+        "sha256": "b511a13180af8a8e461ef04bbe98864c97dcda9b7bc1acea00e6bcf11bec8a3a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "85425db88d799c55dad8fc376e6b2265fb98baceac9da13cb8014dd9c77e29b2",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fflags-accumulate-and-clear/gold.bits.gz",
+        "sha256": "6e89b508dfc411646786372ff79db059713b0330e70b47c7ff17e775c5f6236c"
+      },
+      "name": "corner-fflags-accumulate-and-clear",
+      "oracle_defined_bits": 73642,
+      "samples": 1495,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fflags-accumulate-and-clear/stimulus.bits",
+        "sha256": "85425db88d799c55dad8fc376e6b2265fb98baceac9da13cb8014dd9c77e29b2"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5cff8d8351babae26b8b78935acb784ebe465562a5379b33008085068e2bc4af",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fmadd-single-rounding/gold.bits.gz",
+        "sha256": "3251ce5d09b903d901a7010974c1042d3e83a69ec61a7b5a81ca15726ff5124d"
+      },
+      "name": "corner-fmadd-single-rounding",
+      "oracle_defined_bits": 68686,
+      "samples": 1411,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fmadd-single-rounding/stimulus.bits",
+        "sha256": "5cff8d8351babae26b8b78935acb784ebe465562a5379b33008085068e2bc4af"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "011e6c15bb77e6499d292259901818efd933d64480880ccc0d50efc039fc6541",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fmsub-single-rounding/gold.bits.gz",
+        "sha256": "4e6869acebe81e4a5dc280660a36100ff152836eee63dd3326ab91cc9c18544b"
+      },
+      "name": "corner-fmsub-single-rounding",
+      "oracle_defined_bits": 68686,
+      "samples": 1411,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fmsub-single-rounding/stimulus.bits",
+        "sha256": "011e6c15bb77e6499d292259901818efd933d64480880ccc0d50efc039fc6541"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c5008280de02d583599535d7c3c6a8d78c274d355740a67fa79b8894b77b2d48",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fnmadd-single-rounding/gold.bits.gz",
+        "sha256": "7b8cb7b8985bf2bfea7584bf77b26c8367c5929a62ecf405a87ccc55e991f9d5"
+      },
+      "name": "corner-fnmadd-single-rounding",
+      "oracle_defined_bits": 68686,
+      "samples": 1411,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fnmadd-single-rounding/stimulus.bits",
+        "sha256": "c5008280de02d583599535d7c3c6a8d78c274d355740a67fa79b8894b77b2d48"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b97964d05d0db7bb55dd3df3369b645367e43c87fada74c25c7d7e6c71361f17",
+      "gold": {
+        "path": "/opt/grader/cases/corner-fnmsub-single-rounding/gold.bits.gz",
+        "sha256": "9d4759dac9bd147fe05ef01ed12e7eecda4cd31e5797b4400707e0a08d6bbb2d"
+      },
+      "name": "corner-fnmsub-single-rounding",
+      "oracle_defined_bits": 68686,
+      "samples": 1411,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-fnmsub-single-rounding/stimulus.bits",
+        "sha256": "b97964d05d0db7bb55dd3df3369b645367e43c87fada74c25c7d7e6c71361f17"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "06f2ecd53877e45fe03e96b9fd1faa8e386eb01de30e5e7132a650a5a56f4785",
+      "gold": {
+        "path": "/opt/grader/cases/corner-global-line-end/gold.bits.gz",
+        "sha256": "b21f4ca1d4703fd9ea6996cce061bc321dff8451c8c6f8ccf33457b8fddd652f"
+      },
+      "name": "corner-global-line-end",
+      "oracle_defined_bits": 72754,
+      "samples": 1455,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-global-line-end/stimulus.bits",
+        "sha256": "06f2ecd53877e45fe03e96b9fd1faa8e386eb01de30e5e7132a650a5a56f4785"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d187314760217ad5e4da04027db0582bc0495ef752a4d9a532a2d4c25b60c6ee",
+      "gold": {
+        "path": "/opt/grader/cases/corner-icache-set-conflicts/gold.bits.gz",
+        "sha256": "4c1d44208e38a3195758f2cb6f0d3d1325de401ccc36b83a562bf1437e78f825"
+      },
+      "name": "corner-icache-set-conflicts",
+      "oracle_defined_bits": 241562,
+      "samples": 4537,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-icache-set-conflicts/stimulus.bits",
+        "sha256": "d187314760217ad5e4da04027db0582bc0495ef752a4d9a532a2d4c25b60c6ee"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "348ef4a7cfb8984fc29c462e2595ec216edbb6cd578f00a0fe7bc8c17ed977ee",
+      "gold": {
+        "path": "/opt/grader/cases/corner-infinity-div-infinity/gold.bits.gz",
+        "sha256": "d4c08427df99d6dfb9ec035f25423d78b1d7348cb9301d8287f44d524cfc44e3"
+      },
+      "name": "corner-infinity-div-infinity",
+      "oracle_defined_bits": 66350,
+      "samples": 1361,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-infinity-div-infinity/stimulus.bits",
+        "sha256": "348ef4a7cfb8984fc29c462e2595ec216edbb6cd578f00a0fe7bc8c17ed977ee"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "4132ad8903fc40de9861fc3dd5e637d3852c11ebdc81658bd81cc0e8dc318cf8",
+      "gold": {
+        "path": "/opt/grader/cases/corner-jalr-low-bit-and-return/gold.bits.gz",
+        "sha256": "1af2b728c3d548b03ca3cce988d8960aa3f6016f77c08146d3877abeb9d268b0"
+      },
+      "name": "corner-jalr-low-bit-and-return",
+      "oracle_defined_bits": 62902,
+      "samples": 1317,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-jalr-low-bit-and-return/stimulus.bits",
+        "sha256": "4132ad8903fc40de9861fc3dd5e637d3852c11ebdc81658bd81cc0e8dc318cf8"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "331684107bd95f2d37d477101621bd7eb4f514bf941b724d3737da4ba27d1568",
+      "gold": {
+        "path": "/opt/grader/cases/corner-local-line-end/gold.bits.gz",
+        "sha256": "5a3a099880e50ea542e5b53d0368b2319157cec8fcb0ae06306af81022c529f1"
+      },
+      "name": "corner-local-line-end",
+      "oracle_defined_bits": 73726,
+      "samples": 1483,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-local-line-end/stimulus.bits",
+        "sha256": "331684107bd95f2d37d477101621bd7eb4f514bf941b724d3737da4ba27d1568"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3ee7e083bb884bc329f13795c0795cc2221449c3ace408be65f88d69038efe99",
+      "gold": {
+        "path": "/opt/grader/cases/corner-max-signed-zero/gold.bits.gz",
+        "sha256": "8aa154b9d71f6da282cf48dd86f4bf0927e072388c2c4e996f4ae2b52f4ce9fc"
+      },
+      "name": "corner-max-signed-zero",
+      "oracle_defined_bits": 66074,
+      "samples": 1355,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-max-signed-zero/stimulus.bits",
+        "sha256": "3ee7e083bb884bc329f13795c0795cc2221449c3ace408be65f88d69038efe99"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cfee68e0c3817073a622ccdb63cc49526664e188f062a47ef471589d07d13106",
+      "gold": {
+        "path": "/opt/grader/cases/corner-memory-hold-write/gold.bits.gz",
+        "sha256": "edd869c88c334af61e5475486dc98ccf7efc6bedf3bc006314a4b54ac930634b"
+      },
+      "name": "corner-memory-hold-write",
+      "oracle_defined_bits": 96002,
+      "samples": 1435,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-memory-hold-write/stimulus.bits",
+        "sha256": "cfee68e0c3817073a622ccdb63cc49526664e188f062a47ef471589d07d13106"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b11c5a9071e602e5115f5b137c360a87feccbfd474e89ee87a4d359650dc6bb7",
+      "gold": {
+        "path": "/opt/grader/cases/corner-memory-long-reads/gold.bits.gz",
+        "sha256": "988f53deee3fd272953be354634c67acfea15f4d3373c27bef8de69273b03cb2"
+      },
+      "name": "corner-memory-long-reads",
+      "oracle_defined_bits": 111650,
+      "samples": 2347,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-memory-long-reads/stimulus.bits",
+        "sha256": "b11c5a9071e602e5115f5b137c360a87feccbfd474e89ee87a4d359650dc6bb7"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "910167ccf7787b2e0bb37f9adfde56af33fcec0dd104c54797021caf753b0575",
+      "gold": {
+        "path": "/opt/grader/cases/corner-memory-long-ready/gold.bits.gz",
+        "sha256": "c2f74138c3d7615827b07fbc41cd33e20cc5d8753d9921c625664e7b55ac2ba9"
+      },
+      "name": "corner-memory-long-ready",
+      "oracle_defined_bits": 88454,
+      "samples": 1561,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-memory-long-ready/stimulus.bits",
+        "sha256": "910167ccf7787b2e0bb37f9adfde56af33fcec0dd104c54797021caf753b0575"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "55cc7db994452f9addf9f9c866bb40a075dd8fba9af526cc5a2827a9fac7dd6b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-min-quiet-nan/gold.bits.gz",
+        "sha256": "33edb251a92fcb7edb523bf235e03e43c24f7f8fa67059ac8eed4ac1b862dadd"
+      },
+      "name": "corner-min-quiet-nan",
+      "oracle_defined_bits": 66074,
+      "samples": 1355,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-min-quiet-nan/stimulus.bits",
+        "sha256": "55cc7db994452f9addf9f9c866bb40a075dd8fba9af526cc5a2827a9fac7dd6b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1250af72209f1be941c2dbe93f026dac7935addd5e9e6765560084ed012046bf",
+      "gold": {
+        "path": "/opt/grader/cases/corner-min-signaling-nan/gold.bits.gz",
+        "sha256": "6bcf90bc7507c4629efdc0d361fb2ad535a617d823c9ee9eaf0555aa09e450f0"
+      },
+      "name": "corner-min-signaling-nan",
+      "oracle_defined_bits": 66074,
+      "samples": 1355,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-min-signaling-nan/stimulus.bits",
+        "sha256": "1250af72209f1be941c2dbe93f026dac7935addd5e9e6765560084ed012046bf"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "72625ac40bf3c72296c0962ccd75c759bd0f87b7c1bc5abcf2f848577eed6d4e",
+      "gold": {
+        "path": "/opt/grader/cases/corner-min-signed-zero/gold.bits.gz",
+        "sha256": "8c71e05cf199ad19ded2ad29bd262c76d1031a28a4b086b4d4e1b6017ed71ac0"
+      },
+      "name": "corner-min-signed-zero",
+      "oracle_defined_bits": 66074,
+      "samples": 1355,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-min-signed-zero/stimulus.bits",
+        "sha256": "72625ac40bf3c72296c0962ccd75c759bd0f87b7c1bc5abcf2f848577eed6d4e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "955ea499f9ad519977fcddc959b206646f32259689621a36085391d862049e85",
+      "gold": {
+        "path": "/opt/grader/cases/corner-minimum-subnormal-add/gold.bits.gz",
+        "sha256": "522d46dd12d8602e5c7baafb9dbb08e32e27a303d3084bd38b53465ccfaeb64f"
+      },
+      "name": "corner-minimum-subnormal-add",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-minimum-subnormal-add/stimulus.bits",
+        "sha256": "955ea499f9ad519977fcddc959b206646f32259689621a36085391d862049e85"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1f74bf4296f2978d361f296f735f431801beeb4dba51b134aba3800cad14c535",
+      "gold": {
+        "path": "/opt/grader/cases/corner-opposite-infinities/gold.bits.gz",
+        "sha256": "ef0c7085974805f89701abf31deccf7d3519c1473df50c8d0fe5a21ef7a74502"
+      },
+      "name": "corner-opposite-infinities",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-opposite-infinities/stimulus.bits",
+        "sha256": "1f74bf4296f2978d361f296f735f431801beeb4dba51b134aba3800cad14c535"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8c50b3af75fa9a655841d67e125d0755e5d281a3d2e3ccb534813924983fa819",
+      "gold": {
+        "path": "/opt/grader/cases/corner-overflow-nearest/gold.bits.gz",
+        "sha256": "bbcb6bd30d24bdb55bc625b0885ebad54d0341da0c9b4504ab229de507d0c685"
+      },
+      "name": "corner-overflow-nearest",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-overflow-nearest/stimulus.bits",
+        "sha256": "8c50b3af75fa9a655841d67e125d0755e5d281a3d2e3ccb534813924983fa819"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "af3a7e52bfe94b16ee7192356b23ae30d3573ac2a54bd9fc031578911194fa24",
+      "gold": {
+        "path": "/opt/grader/cases/corner-overflow-toward-zero/gold.bits.gz",
+        "sha256": "72f7a1f4747046bdfdf45eff96688619d3b11cbe88b0939b858578ad953d74ee"
+      },
+      "name": "corner-overflow-toward-zero",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-overflow-toward-zero/stimulus.bits",
+        "sha256": "af3a7e52bfe94b16ee7192356b23ae30d3573ac2a54bd9fc031578911194fa24"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d6f2f9dd8db7baffa725329ffe5fd752ee993f9ba71e72b29f2cb4d2d86298e4",
+      "gold": {
+        "path": "/opt/grader/cases/corner-qnan-add/gold.bits.gz",
+        "sha256": "d7a4e2483efc8058a95563d4f2ccfcce476413bff0841bdc37ab250be909f075"
+      },
+      "name": "corner-qnan-add",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-qnan-add/stimulus.bits",
+        "sha256": "d6f2f9dd8db7baffa725329ffe5fd752ee993f9ba71e72b29f2cb4d2d86298e4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "4d670a2da9cf384dd16b16fa40ae619a980149b3a98e7f0163999ffad666aaf5",
+      "gold": {
+        "path": "/opt/grader/cases/corner-register-shift-count-masking/gold.bits.gz",
+        "sha256": "e416b9bf9f9f2d6a6b509110b4d13701ea0fe93b21427687d261a86734fb9be2"
+      },
+      "name": "corner-register-shift-count-masking",
+      "oracle_defined_bits": 81186,
+      "samples": 1611,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-register-shift-count-masking/stimulus.bits",
+        "sha256": "4d670a2da9cf384dd16b16fa40ae619a980149b3a98e7f0163999ffad666aaf5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5998bd61c8d7d2565f4f70b6c8f1598500c2c32e5d65598ecc11b04ca2ae6129",
+      "gold": {
+        "path": "/opt/grader/cases/corner-relaunch-4-to-1/gold.bits.gz",
+        "sha256": "3d0f1d32cd816ed80ee06200d191c7e3e02e7eb05e538fe2955cbf1b9d536c34"
+      },
+      "name": "corner-relaunch-4-to-1",
+      "oracle_defined_bits": 106298,
+      "samples": 2207,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-relaunch-4-to-1/stimulus.bits",
+        "sha256": "5998bd61c8d7d2565f4f70b6c8f1598500c2c32e5d65598ecc11b04ca2ae6129"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cb02437cf82d967a42f0d44bf2ca796ddb67761c887f02fd61f8a9b9b27963c4",
+      "gold": {
+        "path": "/opt/grader/cases/corner-reset-busy/gold.bits.gz",
+        "sha256": "42de30edf81a7501087d4c66a0863145c98e74eb64b99a00a68e6e7c01f88a57"
+      },
+      "name": "corner-reset-busy",
+      "oracle_defined_bits": 86994,
+      "samples": 1819,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-reset-busy/stimulus.bits",
+        "sha256": "cb02437cf82d967a42f0d44bf2ca796ddb67761c887f02fd61f8a9b9b27963c4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "37ee12fc8058099ba29e7411ddb239292158d6c80b48f6f48ae35c96bc4c4a9a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-reset-data-pending/gold.bits.gz",
+        "sha256": "30dc1b77062aa0bf2f46236776999e0491bda4b6b38f207798b77c368c94cdd4"
+      },
+      "name": "corner-reset-data-pending",
+      "oracle_defined_bits": 95258,
+      "samples": 1987,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-reset-data-pending/stimulus.bits",
+        "sha256": "37ee12fc8058099ba29e7411ddb239292158d6c80b48f6f48ae35c96bc4c4a9a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a54272ae2536a64668ef7febd46ff1a14f086863cfb94e930b573c94c30921d5",
+      "gold": {
+        "path": "/opt/grader/cases/corner-reset-fetch-pending/gold.bits.gz",
+        "sha256": "b00a5068c16d51ea3026c35b78ddb000f8fdd3e953df87075e39d3561e101b21"
+      },
+      "name": "corner-reset-fetch-pending",
+      "oracle_defined_bits": 72874,
+      "samples": 1539,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-reset-fetch-pending/stimulus.bits",
+        "sha256": "a54272ae2536a64668ef7febd46ff1a14f086863cfb94e930b573c94c30921d5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "fea9246623626c3418072413d171f775a870ad466cbec00638bec6fefcec6368",
+      "gold": {
+        "path": "/opt/grader/cases/corner-reset-write-stalled/gold.bits.gz",
+        "sha256": "e560a615f488347942acb86d3e29453aafcf898b481cfe7af617eccce920fbe9"
+      },
+      "name": "corner-reset-write-stalled",
+      "oracle_defined_bits": 87602,
+      "samples": 1795,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-reset-write-stalled/stimulus.bits",
+        "sha256": "fea9246623626c3418072413d171f775a870ad466cbec00638bec6fefcec6368"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cdf780c810ea776ca745c8ba6516a9e99b3bf43d09abe9578dec202fda001d5c",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-negative-down/gold.bits.gz",
+        "sha256": "81479a22e6184dce68a845f3f18c8d94332607a1af448a59f581194f73e2c767"
+      },
+      "name": "corner-round-negative-down",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-negative-down/stimulus.bits",
+        "sha256": "cdf780c810ea776ca745c8ba6516a9e99b3bf43d09abe9578dec202fda001d5c"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1841d8141e92972428892fbb078bb20bd6ec3b3d54520b1a1699a8db0bee4f5b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-negative-nearest-away/gold.bits.gz",
+        "sha256": "d666af6c9e357f78e75fd6caefa5d6b6ad5391a164a6e405e8177c83d124849e"
+      },
+      "name": "corner-round-negative-nearest-away",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-negative-nearest-away/stimulus.bits",
+        "sha256": "1841d8141e92972428892fbb078bb20bd6ec3b3d54520b1a1699a8db0bee4f5b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e288b7637924ef2aec4d03dadb10c806c2648159edf5a25c4c44a5a29d97fc1a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-negative-nearest-even/gold.bits.gz",
+        "sha256": "2b47a83d5f46770f85bdaf60f28159089b5729ba02f6f76b0afa9d81ea96aba5"
+      },
+      "name": "corner-round-negative-nearest-even",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-negative-nearest-even/stimulus.bits",
+        "sha256": "e288b7637924ef2aec4d03dadb10c806c2648159edf5a25c4c44a5a29d97fc1a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "97ba140a4d82abc1b32cd1f048a3dfcaaaaa0b81622a95548a0660e637466aee",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-negative-toward-zero/gold.bits.gz",
+        "sha256": "fa8851663d4a1ef14a4066f37c9dc18026e334fb29332e29ed983226c8e1ae47"
+      },
+      "name": "corner-round-negative-toward-zero",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-negative-toward-zero/stimulus.bits",
+        "sha256": "97ba140a4d82abc1b32cd1f048a3dfcaaaaa0b81622a95548a0660e637466aee"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "7b20b84fb97b03b8ece8734324bac5574b66293ae80d0c20ff712915f434ef83",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-negative-up/gold.bits.gz",
+        "sha256": "798a686910ee664db8dda13203b7ae0e0a464d008c228029614c488d7806e95f"
+      },
+      "name": "corner-round-negative-up",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-negative-up/stimulus.bits",
+        "sha256": "7b20b84fb97b03b8ece8734324bac5574b66293ae80d0c20ff712915f434ef83"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "2d18e54586ef9ca3d72b5289d17315429a6895374ea2411df710fafce0954c26",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-positive-down/gold.bits.gz",
+        "sha256": "d4099969e5908834d6cbe5dcccf1f01356dfb403a53d2f0cf673a1fdd9582f8d"
+      },
+      "name": "corner-round-positive-down",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-positive-down/stimulus.bits",
+        "sha256": "2d18e54586ef9ca3d72b5289d17315429a6895374ea2411df710fafce0954c26"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ffcadd91076af1f996b0582433cb23f5bcc03178dc9ea0bc3da0cbddd6ba3a1a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-positive-nearest-away/gold.bits.gz",
+        "sha256": "9fcfaf2254abf2da061835f2401d550bd99923d2ff52055ca724fbe9cf2c8db8"
+      },
+      "name": "corner-round-positive-nearest-away",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-positive-nearest-away/stimulus.bits",
+        "sha256": "ffcadd91076af1f996b0582433cb23f5bcc03178dc9ea0bc3da0cbddd6ba3a1a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "210632f1d35b1f57388fe5f29945ef62997226641e9dd29d81521226e11ede90",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-positive-nearest-even/gold.bits.gz",
+        "sha256": "927b828dc473b36ea6ffee2b5f126fb9df291a6b4e7c9ee4e3c28c92e4d5979f"
+      },
+      "name": "corner-round-positive-nearest-even",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-positive-nearest-even/stimulus.bits",
+        "sha256": "210632f1d35b1f57388fe5f29945ef62997226641e9dd29d81521226e11ede90"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3070f6d7e99ed416fb7c2d569ccb682e238ed70031b8ace39026aa8473d72ffd",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-positive-toward-zero/gold.bits.gz",
+        "sha256": "a65537c924f54bf30d7ae063384d1cb600daece198fdd1ccbe19247478fd429a"
+      },
+      "name": "corner-round-positive-toward-zero",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-positive-toward-zero/stimulus.bits",
+        "sha256": "3070f6d7e99ed416fb7c2d569ccb682e238ed70031b8ace39026aa8473d72ffd"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "fb91cf6d7e15d16bbc42e0e622a81530b036430efbe4f3fff6b2f081234b488a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-round-positive-up/gold.bits.gz",
+        "sha256": "858f24a95d3739ae69f39adae4222dcecd34b5ba56bbb815d9a2d61121d5e3b2"
+      },
+      "name": "corner-round-positive-up",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-round-positive-up/stimulus.bits",
+        "sha256": "fb91cf6d7e15d16bbc42e0e622a81530b036430efbe4f3fff6b2f081234b488a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b008453990004af4a703ce9ea2f63f3a8d1cddc09ce5a3511b5fd2d50561f963",
+      "gold": {
+        "path": "/opt/grader/cases/corner-signed-division-remainder-signs/gold.bits.gz",
+        "sha256": "01472b66428200db278445947577c4c55a63ca8e240a6538bdb8d2da8cd6c7ce"
+      },
+      "name": "corner-signed-division-remainder-signs",
+      "oracle_defined_bits": 90150,
+      "samples": 1837,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-signed-division-remainder-signs/stimulus.bits",
+        "sha256": "b008453990004af4a703ce9ea2f63f3a8d1cddc09ce5a3511b5fd2d50561f963"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ee684ddb2ddfc85bdfe5fd77629c96ec5e452270214209934a3a333d8a4e8f1f",
+      "gold": {
+        "path": "/opt/grader/cases/corner-single-bank-outstanding-pressure/gold.bits.gz",
+        "sha256": "6fbc9a491cda3a65376c0f8af50ea0977a50d8c952693346820d9b38911b2a28"
+      },
+      "name": "corner-single-bank-outstanding-pressure",
+      "oracle_defined_bits": 149782,
+      "samples": 3045,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-single-bank-outstanding-pressure/stimulus.bits",
+        "sha256": "ee684ddb2ddfc85bdfe5fd77629c96ec5e452270214209934a3a333d8a4e8f1f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d1e9fc4e863f4cf8c8ef978d48b5b2bf9992c49aee77f6659d976f2acd8a6807",
+      "gold": {
+        "path": "/opt/grader/cases/corner-snan-add/gold.bits.gz",
+        "sha256": "334245fe6c616343d4d735b39f7dabe0f283df011fcae036999a2cfd29a5931f"
+      },
+      "name": "corner-snan-add",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-snan-add/stimulus.bits",
+        "sha256": "d1e9fc4e863f4cf8c8ef978d48b5b2bf9992c49aee77f6659d976f2acd8a6807"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "14f66d0d57a0337e31d9eb8915b6ff7bd09b8de1df4ba3545f0b63bfd8df419b",
+      "gold": {
+        "path": "/opt/grader/cases/corner-spawn-2-warps/gold.bits.gz",
+        "sha256": "0f801d5568a184259f949647267e4b3b8b4bd511f43e55f1c991dfdb0d60367d"
+      },
+      "name": "corner-spawn-2-warps",
+      "oracle_defined_bits": 72310,
+      "samples": 1485,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-spawn-2-warps/stimulus.bits",
+        "sha256": "14f66d0d57a0337e31d9eb8915b6ff7bd09b8de1df4ba3545f0b63bfd8df419b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cb2c98621d81af22e0cb25b7a1f23f35f50a5a7914215af7d1e7a4fdae36168d",
+      "gold": {
+        "path": "/opt/grader/cases/corner-sqrt-negative/gold.bits.gz",
+        "sha256": "5049cce037aa89749e11e3885692602bfbe91f31f39495db07a6a7aaa48f93af"
+      },
+      "name": "corner-sqrt-negative",
+      "oracle_defined_bits": 62982,
+      "samples": 1315,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-sqrt-negative/stimulus.bits",
+        "sha256": "cb2c98621d81af22e0cb25b7a1f23f35f50a5a7914215af7d1e7a4fdae36168d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3bc242417ffae53b41c4c587d0ef5b5fecb352e26832e7f45af438a4601d6ad4",
+      "gold": {
+        "path": "/opt/grader/cases/corner-sqrt-negative-zero/gold.bits.gz",
+        "sha256": "dc550313ce1ce1096d5685e3bc4be0bfc69a09909218167ace04df8be3d25a9d"
+      },
+      "name": "corner-sqrt-negative-zero",
+      "oracle_defined_bits": 62982,
+      "samples": 1315,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-sqrt-negative-zero/stimulus.bits",
+        "sha256": "3bc242417ffae53b41c4c587d0ef5b5fecb352e26832e7f45af438a4601d6ad4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "77d59efdad563d6d9bd8cd7d0acc08515df272cd8e9405b23a8e212894db699e",
+      "gold": {
+        "path": "/opt/grader/cases/corner-subnormal-to-normal/gold.bits.gz",
+        "sha256": "3948982b0f9f7996df75a69f26a4925d222303661e4d479e93c8fc6c06f2d54f"
+      },
+      "name": "corner-subnormal-to-normal",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-subnormal-to-normal/stimulus.bits",
+        "sha256": "77d59efdad563d6d9bd8cd7d0acc08515df272cd8e9405b23a8e212894db699e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "7063aca9709a0d7964670fbcc4d81ab787707b141dbf85f366d4f6a55c05666c",
+      "gold": {
+        "path": "/opt/grader/cases/corner-thread-mask-2-2/gold.bits.gz",
+        "sha256": "32d58f52ba32e406e7e09ab8cda319b200acb88a56b25f587010cdd109d20833"
+      },
+      "name": "corner-thread-mask-2-2",
+      "oracle_defined_bits": 63810,
+      "samples": 1339,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-thread-mask-2-2/stimulus.bits",
+        "sha256": "7063aca9709a0d7964670fbcc4d81ab787707b141dbf85f366d4f6a55c05666c"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "7e4f81c796e37d597e270a1c462a6f8578dd65c9dc010d5c6b0d84340ff35321",
+      "gold": {
+        "path": "/opt/grader/cases/corner-underflow-round-up/gold.bits.gz",
+        "sha256": "7ec0e042a6790d6384f45fa776b0efe078207b3124f16c0d9ce0ae915287e59d"
+      },
+      "name": "corner-underflow-round-up",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-underflow-round-up/stimulus.bits",
+        "sha256": "7e4f81c796e37d597e270a1c462a6f8578dd65c9dc010d5c6b0d84340ff35321"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "f82a8e6638bc448fb421d90da99687f05fef596e8b22ac9be59291b7acf7ab47",
+      "gold": {
+        "path": "/opt/grader/cases/corner-underflow-tie-even/gold.bits.gz",
+        "sha256": "024a39924e9b1cd7d526f67cac659d1b7e34b2ed43946e49ac23e4ca28a69122"
+      },
+      "name": "corner-underflow-tie-even",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-underflow-tie-even/stimulus.bits",
+        "sha256": "f82a8e6638bc448fb421d90da99687f05fef596e8b22ac9be59291b7acf7ab47"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "87a102d025b11d5aa4853eabca95125797bfa777b6ab00284fb23130a58cee8a",
+      "gold": {
+        "path": "/opt/grader/cases/corner-zero-div-zero/gold.bits.gz",
+        "sha256": "6abb53a97b322c459d573bcf85ccce4bd633833d99d1b5982809b5699357eb04"
+      },
+      "name": "corner-zero-div-zero",
+      "oracle_defined_bits": 66350,
+      "samples": 1361,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-zero-div-zero/stimulus.bits",
+        "sha256": "87a102d025b11d5aa4853eabca95125797bfa777b6ab00284fb23130a58cee8a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "35be39b549d0afcdad05cd17247afaf92688976aa77cdd216623eae0a9db4e0c",
+      "gold": {
+        "path": "/opt/grader/cases/corner-zero-times-infinity/gold.bits.gz",
+        "sha256": "c7865389241af319728c1e1e0a51570c7eee5ae6dbee9ef766a3c71b1bdedac9"
+      },
+      "name": "corner-zero-times-infinity",
+      "oracle_defined_bits": 66166,
+      "samples": 1357,
+      "stimulus": {
+        "path": "/opt/grader/cases/corner-zero-times-infinity/stimulus.bits",
+        "sha256": "35be39b549d0afcdad05cd17247afaf92688976aa77cdd216623eae0a9db4e0c"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c2238746a316dd216feffba261423bdcfef82782aaa1ca783d4452c6f83d0814",
+      "gold": {
+        "path": "/opt/grader/cases/functional-add-wrap/gold.bits.gz",
+        "sha256": "2166edaed0e48875ea38f19bc947f4cad211709dd411081e66e0375d204bc9ef"
+      },
+      "name": "functional-add-wrap",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-add-wrap/stimulus.bits",
+        "sha256": "c2238746a316dd216feffba261423bdcfef82782aaa1ca783d4452c6f83d0814"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ebbe5e536e8212acfe1b3c81de2eb9ff0b634c0c6f56dd92a73bac19bd4648f4",
+      "gold": {
+        "path": "/opt/grader/cases/functional-addi-max/gold.bits.gz",
+        "sha256": "02f9da0118434257232d815e07bf0891bf9e854706eb92d407cb48d4a3ef07c4"
+      },
+      "name": "functional-addi-max",
+      "oracle_defined_bits": 47154,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-addi-max/stimulus.bits",
+        "sha256": "ebbe5e536e8212acfe1b3c81de2eb9ff0b634c0c6f56dd92a73bac19bd4648f4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3151499795eeaefef5ee94c42426d3b2f1fd045092a61b97537ce7fe5a2e7a6c",
+      "gold": {
+        "path": "/opt/grader/cases/functional-addi-min/gold.bits.gz",
+        "sha256": "0e6c2022688f1ae12386a685026a2c276880767ebcd18e31ea213bb8e184ace2"
+      },
+      "name": "functional-addi-min",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-addi-min/stimulus.bits",
+        "sha256": "3151499795eeaefef5ee94c42426d3b2f1fd045092a61b97537ce7fe5a2e7a6c"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "740748fca421df1acf421e9662512114d5e7f5100e4700b6550c4878ffcbb01a",
+      "gold": {
+        "path": "/opt/grader/cases/functional-and/gold.bits.gz",
+        "sha256": "07431572151f5be18f9811f30ccb369c1f339c0694c5da2910213749c92afffc"
+      },
+      "name": "functional-and",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-and/stimulus.bits",
+        "sha256": "740748fca421df1acf421e9662512114d5e7f5100e4700b6550c4878ffcbb01a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "22c084c744e5feff63408f1591e2cf0e67fb42f1681c5c3e9bc5664eb76a03cf",
+      "gold": {
+        "path": "/opt/grader/cases/functional-andi-pattern/gold.bits.gz",
+        "sha256": "69aabbab81952d722c2336eadf5417a7a2cc65432eaec298637605e8a17a3fa3"
+      },
+      "name": "functional-andi-pattern",
+      "oracle_defined_bits": 47282,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-andi-pattern/stimulus.bits",
+        "sha256": "22c084c744e5feff63408f1591e2cf0e67fb42f1681c5c3e9bc5664eb76a03cf"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "46896b6eb86ffeeef5c3de582f455b7e8c50573faa09ec1cdc6b48a06ae17aa0",
+      "gold": {
+        "path": "/opt/grader/cases/functional-beq/gold.bits.gz",
+        "sha256": "2078ac8b81cbf01bef174c327e69f0f7e16ffa034dfaf37c6d2c94ca0eb1ed04"
+      },
+      "name": "functional-beq",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-beq/stimulus.bits",
+        "sha256": "46896b6eb86ffeeef5c3de582f455b7e8c50573faa09ec1cdc6b48a06ae17aa0"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ff4925708cbbe5d47f793cdf140453571666e1759e03f55812f58da8c557f12c",
+      "gold": {
+        "path": "/opt/grader/cases/functional-bge/gold.bits.gz",
+        "sha256": "1f6a2c8b0df1491eaa62515b7ec31738213d1ae2136157890a43e01d73fbdab0"
+      },
+      "name": "functional-bge",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-bge/stimulus.bits",
+        "sha256": "ff4925708cbbe5d47f793cdf140453571666e1759e03f55812f58da8c557f12c"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "f6c9cbc79ee503efe4a7646558f7d98f0e0c1200fc1d584e10daf49eaa2eafff",
+      "gold": {
+        "path": "/opt/grader/cases/functional-bgeu/gold.bits.gz",
+        "sha256": "d48d1b4d28b70203f63f6299cf711a113c3ba6ffc816e050ce1b35515a2e2a4e"
+      },
+      "name": "functional-bgeu",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-bgeu/stimulus.bits",
+        "sha256": "f6c9cbc79ee503efe4a7646558f7d98f0e0c1200fc1d584e10daf49eaa2eafff"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "2f9ef481345c28bec611d5dd674f1926c35ba5af8ac2c2bdb5fd686c8e4f6295",
+      "gold": {
+        "path": "/opt/grader/cases/functional-blt/gold.bits.gz",
+        "sha256": "3131dcb9bfe01e0c145d7abc9900b01c21bcbcbd56b2cc1e95a89a6e182e1a7d"
+      },
+      "name": "functional-blt",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-blt/stimulus.bits",
+        "sha256": "2f9ef481345c28bec611d5dd674f1926c35ba5af8ac2c2bdb5fd686c8e4f6295"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "92644bd652d2c94cdc828c978641e3d39d1f133a8284ef1c6e5e547e7151f815",
+      "gold": {
+        "path": "/opt/grader/cases/functional-bltu/gold.bits.gz",
+        "sha256": "e1015db0a4df6aa09f46e52687d61c264403ce3b37e9f6a678b0721a9bfe21db"
+      },
+      "name": "functional-bltu",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-bltu/stimulus.bits",
+        "sha256": "92644bd652d2c94cdc828c978641e3d39d1f133a8284ef1c6e5e547e7151f815"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e6e95f6fec6a38c47893a19d787ae2aeac1b2f96ceacaf5c6c38269b112a6e58",
+      "gold": {
+        "path": "/opt/grader/cases/functional-bne/gold.bits.gz",
+        "sha256": "3efd9488800b6dc74bd219e2297cac90ae10f087a6c7a2468c180a4b3ad4387d"
+      },
+      "name": "functional-bne",
+      "oracle_defined_bits": 60882,
+      "samples": 1207,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-bne/stimulus.bits",
+        "sha256": "e6e95f6fec6a38c47893a19d787ae2aeac1b2f96ceacaf5c6c38269b112a6e58"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "dc5f425b04f25718f7dd411c400b2312ba5a738ec905c097717d32e7dacdb37f",
+      "gold": {
+        "path": "/opt/grader/cases/functional-countdown/gold.bits.gz",
+        "sha256": "d59e7b3ec50e6b6d224125e3860b7af45a0f8ba0a74a897815c59241f03e439a"
+      },
+      "name": "functional-countdown",
+      "oracle_defined_bits": 66270,
+      "samples": 1373,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-countdown/stimulus.bits",
+        "sha256": "dc5f425b04f25718f7dd411c400b2312ba5a738ec905c097717d32e7dacdb37f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "186855d2a822c229cd96c19fcc1e6cc780decba61735b458ccdc9a1514d0f3c4",
+      "gold": {
+        "path": "/opt/grader/cases/functional-czero-eqz/gold.bits.gz",
+        "sha256": "dffaf3be1399f974e4ae4febbb95e3b2416b92e067c787879fe5d59a57bacede"
+      },
+      "name": "functional-czero-eqz",
+      "oracle_defined_bits": 48134,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-czero-eqz/stimulus.bits",
+        "sha256": "186855d2a822c229cd96c19fcc1e6cc780decba61735b458ccdc9a1514d0f3c4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "03ab1718adccc7a219000a728e801aed98ebf1df401c2e480117ca5a614cb487",
+      "gold": {
+        "path": "/opt/grader/cases/functional-czero-nez/gold.bits.gz",
+        "sha256": "e8f2c0f13081bd3f8c21ba15297ae9b99cea6d4dcb2d45cfd7700c2247408452"
+      },
+      "name": "functional-czero-nez",
+      "oracle_defined_bits": 48134,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-czero-nez/stimulus.bits",
+        "sha256": "03ab1718adccc7a219000a728e801aed98ebf1df401c2e480117ca5a614cb487"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8547335dbf0dc744a853b60307134f8f4640d2cd0b562287128d8dde39b81377",
+      "gold": {
+        "path": "/opt/grader/cases/functional-div-exceptional/gold.bits.gz",
+        "sha256": "f8518f33ba0f3a1b29ff1eeda1514eeae66ddfbb6b2286ba8cb9ef3ed9bbe427"
+      },
+      "name": "functional-div-exceptional",
+      "oracle_defined_bits": 49350,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-div-exceptional/stimulus.bits",
+        "sha256": "8547335dbf0dc744a853b60307134f8f4640d2cd0b562287128d8dde39b81377"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "45604f7c31dd9f9ec8937cfa4b2aa8e57ea3ff494c5125ae044b922188692fa1",
+      "gold": {
+        "path": "/opt/grader/cases/functional-div-ordinary/gold.bits.gz",
+        "sha256": "a95352f071b5c9a9ab7703ccc489897b681eb8a8c2f5a8e0705e99a05b5558dc"
+      },
+      "name": "functional-div-ordinary",
+      "oracle_defined_bits": 49286,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-div-ordinary/stimulus.bits",
+        "sha256": "45604f7c31dd9f9ec8937cfa4b2aa8e57ea3ff494c5125ae044b922188692fa1"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d421d26b941337c946b9c55b24ca467bacaa2a3f51d9b1890b8205971cd1f24f",
+      "gold": {
+        "path": "/opt/grader/cases/functional-divu-exceptional/gold.bits.gz",
+        "sha256": "177fa8d96c3ee59a4d781580fee718832ffc4bbb5e041573a057fc8cc71974c1"
+      },
+      "name": "functional-divu-exceptional",
+      "oracle_defined_bits": 49350,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-divu-exceptional/stimulus.bits",
+        "sha256": "d421d26b941337c946b9c55b24ca467bacaa2a3f51d9b1890b8205971cd1f24f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3c3c53b31665bf114af7e4c0d3ea8ebe2ee56aee208bbe8b70119d4d4d87e970",
+      "gold": {
+        "path": "/opt/grader/cases/functional-divu-ordinary/gold.bits.gz",
+        "sha256": "1435ff727d2e77e041e779ca4f0d60e5c15b9f480c7af84061e7ac417519f340"
+      },
+      "name": "functional-divu-ordinary",
+      "oracle_defined_bits": 49286,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-divu-ordinary/stimulus.bits",
+        "sha256": "3c3c53b31665bf114af7e4c0d3ea8ebe2ee56aee208bbe8b70119d4d4d87e970"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e5349ccc752cda60ebea8f7f226f982197e636ca09acffb556e2da4a2b633e53",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fadd/gold.bits.gz",
+        "sha256": "ef2797cf56a42a18ebdbc5d7b30077c32424d64d5bc7ef5984b198527748aa5d"
+      },
+      "name": "functional-fadd",
+      "oracle_defined_bits": 42950,
+      "samples": 883,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fadd/stimulus.bits",
+        "sha256": "e5349ccc752cda60ebea8f7f226f982197e636ca09acffb556e2da4a2b633e53"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d6554115cac0c08c1bd2dab078b48897e52f5717d6514ebee175639f5e66c289",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fclass/gold.bits.gz",
+        "sha256": "576debb07509f27c736bbc94cd77e5233435e15c7b7ac97a0d643ea0c9ea491a"
+      },
+      "name": "functional-fclass",
+      "oracle_defined_bits": 45450,
+      "samples": 923,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fclass/stimulus.bits",
+        "sha256": "d6554115cac0c08c1bd2dab078b48897e52f5717d6514ebee175639f5e66c289"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "fa816a899f6b9f8046f25bccc44241bc6eb35c9151b844d85bb9352f0f408b09",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fcvt-s-w/gold.bits.gz",
+        "sha256": "e2c53e6484cba3743f7dd9dc9e3565be2e51b83dc19c548c25d5a56901ca90f5"
+      },
+      "name": "functional-fcvt-s-w",
+      "oracle_defined_bits": 45374,
+      "samples": 929,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fcvt-s-w/stimulus.bits",
+        "sha256": "fa816a899f6b9f8046f25bccc44241bc6eb35c9151b844d85bb9352f0f408b09"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "f135edd165012ed2af3263f703d66bebfe1c110d38d0a5e07efd7015a7b216d6",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fcvt-w-s/gold.bits.gz",
+        "sha256": "1045938d5377c95b8503777a1e90228ad89587def8ec48817594ce9917f03e1c"
+      },
+      "name": "functional-fcvt-w-s",
+      "oracle_defined_bits": 45374,
+      "samples": 929,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fcvt-w-s/stimulus.bits",
+        "sha256": "f135edd165012ed2af3263f703d66bebfe1c110d38d0a5e07efd7015a7b216d6"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c16791b7384c29bd72e0fc440c21ac70f8ea3dfbb00e030b552d023b61a4fd45",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fdiv/gold.bits.gz",
+        "sha256": "17a737631c51a1d10034e3d97c0847bde471fac433922378496ceef370f61104"
+      },
+      "name": "functional-fdiv",
+      "oracle_defined_bits": 49950,
+      "samples": 1025,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fdiv/stimulus.bits",
+        "sha256": "c16791b7384c29bd72e0fc440c21ac70f8ea3dfbb00e030b552d023b61a4fd45"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "0588e0c8629096957810d973023ec59c8ac58a4f7098272d431572bbcb9e8128",
+      "gold": {
+        "path": "/opt/grader/cases/functional-feq/gold.bits.gz",
+        "sha256": "3f349a047ff25332356d08d42c0035fc91213e9f745ed34a3d1fdb60fc401677"
+      },
+      "name": "functional-feq",
+      "oracle_defined_bits": 47654,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-feq/stimulus.bits",
+        "sha256": "0588e0c8629096957810d973023ec59c8ac58a4f7098272d431572bbcb9e8128"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "4664a6fee898ff1d5e00e22f2b47e56f65ef3597cb798be6c4e613ac03173d36",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fle/gold.bits.gz",
+        "sha256": "53b93326968bdb0851000be97fc51b67050a37c82aac7fd58aac1f63898cdc26"
+      },
+      "name": "functional-fle",
+      "oracle_defined_bits": 41206,
+      "samples": 853,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fle/stimulus.bits",
+        "sha256": "4664a6fee898ff1d5e00e22f2b47e56f65ef3597cb798be6c4e613ac03173d36"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e7ba4777e290fb545150650e55f2d1c0ea626ee731cdb4dc4eca97621310087f",
+      "gold": {
+        "path": "/opt/grader/cases/functional-flt/gold.bits.gz",
+        "sha256": "7e5ebe33e95d8c253c5d17907a06eae49d691b7713714525c5d2bf8abbbb4cac"
+      },
+      "name": "functional-flt",
+      "oracle_defined_bits": 47718,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-flt/stimulus.bits",
+        "sha256": "e7ba4777e290fb545150650e55f2d1c0ea626ee731cdb4dc4eca97621310087f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c788da1e9d16d6fbf6a6d9fcf039bfbc88e29a0ab1dc0584c21b8ce8408a4237",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fmax/gold.bits.gz",
+        "sha256": "713cbd4462f67e75304b83529fde31ec13abf3753b9a0125b843bd7029913ba4"
+      },
+      "name": "functional-fmax",
+      "oracle_defined_bits": 42046,
+      "samples": 871,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fmax/stimulus.bits",
+        "sha256": "c788da1e9d16d6fbf6a6d9fcf039bfbc88e29a0ab1dc0584c21b8ce8408a4237"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b01258493348f02748417f5358f9d9212676f86e22a1bddeb6c11720428bc41f",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fmin/gold.bits.gz",
+        "sha256": "6ed48fee09487f8d263f1b13de2fcda606ab813fa7e7997ff108d3cca4c43d1f"
+      },
+      "name": "functional-fmin",
+      "oracle_defined_bits": 42046,
+      "samples": 871,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fmin/stimulus.bits",
+        "sha256": "b01258493348f02748417f5358f9d9212676f86e22a1bddeb6c11720428bc41f"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9bc5d2a267e318ef1464173fc33cb745f6326d0718e3c6017a711fddecc82bb0",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fmul/gold.bits.gz",
+        "sha256": "8da2ae62688e1819c11d91e3428c79b78ba3e5584c4e26896e15865abaf9a34f"
+      },
+      "name": "functional-fmul",
+      "oracle_defined_bits": 49826,
+      "samples": 1007,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fmul/stimulus.bits",
+        "sha256": "9bc5d2a267e318ef1464173fc33cb745f6326d0718e3c6017a711fddecc82bb0"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "717dd109d01ed79b2625d60b2de593fa132c3f849deb3ec25fd940bcc6051d80",
+      "gold": {
+        "path": "/opt/grader/cases/functional-forwarding-chain/gold.bits.gz",
+        "sha256": "ae63cae1bb5588820a811c13b1dfab8413fe36bff4929dce11226f89b4c0f4b0"
+      },
+      "name": "functional-forwarding-chain",
+      "oracle_defined_bits": 48506,
+      "samples": 995,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-forwarding-chain/stimulus.bits",
+        "sha256": "717dd109d01ed79b2625d60b2de593fa132c3f849deb3ec25fd940bcc6051d80"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b0dec5030c46622cd6f16943ec0f0aa320b500e9ddcc858b73a5a9f1c7ed296e",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fsgnj/gold.bits.gz",
+        "sha256": "24d89c60c876505c527cb6cae46e1fde30fb5f8be6076b16cd2929338fc957bd"
+      },
+      "name": "functional-fsgnj",
+      "oracle_defined_bits": 42046,
+      "samples": 871,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fsgnj/stimulus.bits",
+        "sha256": "b0dec5030c46622cd6f16943ec0f0aa320b500e9ddcc858b73a5a9f1c7ed296e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ca61bfceda2146f2f3605b5bb8f9f6b0c9b7f1951ed4e8e6c96b9b2833a92ebe",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fsgnjn/gold.bits.gz",
+        "sha256": "ea580149d61873d6e4eaeafa40b2f145b8a2dce106da82a3d9a46b4befcff159"
+      },
+      "name": "functional-fsgnjn",
+      "oracle_defined_bits": 48690,
+      "samples": 999,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fsgnjn/stimulus.bits",
+        "sha256": "ca61bfceda2146f2f3605b5bb8f9f6b0c9b7f1951ed4e8e6c96b9b2833a92ebe"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9338ac0fbf36d5c6f28ffb796be433c450e6675186b03182004d6cf43b3308cc",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fsgnjx/gold.bits.gz",
+        "sha256": "f703a0c98b585918edf051ba0e0bd9683fc2afc0c96692832a4509c2657f40cd"
+      },
+      "name": "functional-fsgnjx",
+      "oracle_defined_bits": 48754,
+      "samples": 999,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fsgnjx/stimulus.bits",
+        "sha256": "9338ac0fbf36d5c6f28ffb796be433c450e6675186b03182004d6cf43b3308cc"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "4ac9cfe8b485d2fd1cabdb3a17d7adda791c7e2b503eacdf0f82e2f7f85d301d",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fsqrt/gold.bits.gz",
+        "sha256": "93c80fbd8f9ed2f72ab28de0062d5ea3f7a5ed64dc4ee40e3c91eb3085edf122"
+      },
+      "name": "functional-fsqrt",
+      "oracle_defined_bits": 47330,
+      "samples": 971,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fsqrt/stimulus.bits",
+        "sha256": "4ac9cfe8b485d2fd1cabdb3a17d7adda791c7e2b503eacdf0f82e2f7f85d301d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "920d485cfafcc4d0b4ec34e6da5bfca9ed0539cca846feaa9988535cb21395e1",
+      "gold": {
+        "path": "/opt/grader/cases/functional-fsub/gold.bits.gz",
+        "sha256": "df0a7b4eb6bd1fd189cc53318cd852aa2a3f503501fd26d902816b5c10ab1d44"
+      },
+      "name": "functional-fsub",
+      "oracle_defined_bits": 42950,
+      "samples": 883,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-fsub/stimulus.bits",
+        "sha256": "920d485cfafcc4d0b4ec34e6da5bfca9ed0539cca846feaa9988535cb21395e1"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3dcd9d00f689bf1df61fbd508cca42311b61ce05c7f1480c71edbdd91aceab2d",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-low-half-merge/gold.bits.gz",
+        "sha256": "1bb641e18504c046e2a88584413ae06015215b645abbfa81c10177727fe164cf"
+      },
+      "name": "functional-global-memory-low-half-merge",
+      "oracle_defined_bits": 55130,
+      "samples": 1039,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-low-half-merge/stimulus.bits",
+        "sha256": "3dcd9d00f689bf1df61fbd508cca42311b61ce05c7f1480c71edbdd91aceab2d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9b3526175a12c0728582679f0b0e84ed7fbd3a7ab05cc0f1b9322122ca372754",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-negative-byte/gold.bits.gz",
+        "sha256": "88b53fd079601aef81e53e2963c62f55a0197ab3d2aea61264d6405216aa4c49"
+      },
+      "name": "functional-global-memory-negative-byte",
+      "oracle_defined_bits": 41526,
+      "samples": 857,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-negative-byte/stimulus.bits",
+        "sha256": "9b3526175a12c0728582679f0b0e84ed7fbd3a7ab05cc0f1b9322122ca372754"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "692ee530e01b7a90945d04a23ac479c77bc0a5b679ba3eb1fb4d6120c47c88c8",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-negative-half/gold.bits.gz",
+        "sha256": "974326ea506de4684e8726d293399413eabb07de5cb32d1137b363220f7affb6"
+      },
+      "name": "functional-global-memory-negative-half",
+      "oracle_defined_bits": 48470,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-negative-half/stimulus.bits",
+        "sha256": "692ee530e01b7a90945d04a23ac479c77bc0a5b679ba3eb1fb4d6120c47c88c8"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "0d8f65a3fdf25432442d5746b5069b9f01aa5193c25e3f18e0ad48e2995cc557",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-top-byte-merge/gold.bits.gz",
+        "sha256": "1322b8177ba437fdca2a622402a915dfbf31ba6875cde102129d48831fc3313a"
+      },
+      "name": "functional-global-memory-top-byte-merge",
+      "oracle_defined_bits": 45462,
+      "samples": 913,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-top-byte-merge/stimulus.bits",
+        "sha256": "0d8f65a3fdf25432442d5746b5069b9f01aa5193c25e3f18e0ad48e2995cc557"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5898b4fdbe35c76f478e3e97602624aa1aa6e8b1ed44cfe43b047feb1551e3d5",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-unsigned-byte/gold.bits.gz",
+        "sha256": "f7835deb795717a373bd0f63d378e07d58cdd9c9583b54f410da51e2d032518e"
+      },
+      "name": "functional-global-memory-unsigned-byte",
+      "oracle_defined_bits": 48966,
+      "samples": 985,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-unsigned-byte/stimulus.bits",
+        "sha256": "5898b4fdbe35c76f478e3e97602624aa1aa6e8b1ed44cfe43b047feb1551e3d5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "bac8cac1ae8a69dd7b09811c1b27946ee61f394f519df5290f24318365f95280",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-unsigned-half/gold.bits.gz",
+        "sha256": "e604796c0470ddf75b75e6e78ade6e88a54097363df5bddea143aeec6275d628"
+      },
+      "name": "functional-global-memory-unsigned-half",
+      "oracle_defined_bits": 41526,
+      "samples": 857,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-unsigned-half/stimulus.bits",
+        "sha256": "bac8cac1ae8a69dd7b09811c1b27946ee61f394f519df5290f24318365f95280"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "22548d8d02e8646f5abf03185eaa6e6345477668383b479700950020ec9b6170",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-word-load/gold.bits.gz",
+        "sha256": "e656a5ab314b0887600228d93216b9b012e5c3eb86edd7f53d5cf208642545ce"
+      },
+      "name": "functional-global-memory-word-load",
+      "oracle_defined_bits": 41526,
+      "samples": 857,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-word-load/stimulus.bits",
+        "sha256": "22548d8d02e8646f5abf03185eaa6e6345477668383b479700950020ec9b6170"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "deb691502278aa662b601e1433fa23736d0fa6022586c9ea8c52203f6ed2a2d2",
+      "gold": {
+        "path": "/opt/grader/cases/functional-global-memory-word-overwrite/gold.bits.gz",
+        "sha256": "b7655bee4c626cec82c5359e1476c822c5411f173d9f2a60b073f58c712c8e33"
+      },
+      "name": "functional-global-memory-word-overwrite",
+      "oracle_defined_bits": 56666,
+      "samples": 1039,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-global-memory-word-overwrite/stimulus.bits",
+        "sha256": "deb691502278aa662b601e1433fa23736d0fa6022586c9ea8c52203f6ed2a2d2"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5f30a70959271e8ef06b2321988e7c3ffadc24459685b3e0154e699eef8c93fa",
+      "gold": {
+        "path": "/opt/grader/cases/functional-lane-warp-compose/gold.bits.gz",
+        "sha256": "5c1e48364964dee685f2657921c7e1f67294fcdf58b162fdf9f48ac6b74dce64"
+      },
+      "name": "functional-lane-warp-compose",
+      "oracle_defined_bits": 45098,
+      "samples": 923,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-lane-warp-compose/stimulus.bits",
+        "sha256": "5f30a70959271e8ef06b2321988e7c3ffadc24459685b3e0154e699eef8c93fa"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1f11ed9beef0d772b8c9a19c25fdcd4e952ba9e3f4f8d548332f6ec64239ccf0",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-low-half-merge/gold.bits.gz",
+        "sha256": "90a969caa048a670c65333b219780aa0064ecfb232d79d81f088c5d27e42a1ea"
+      },
+      "name": "functional-local-memory-low-half-merge",
+      "oracle_defined_bits": 56474,
+      "samples": 1121,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-low-half-merge/stimulus.bits",
+        "sha256": "1f11ed9beef0d772b8c9a19c25fdcd4e952ba9e3f4f8d548332f6ec64239ccf0"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "13a71f833ee3dda4e134ca0bf307d685452ef2db19e40cb25d291fea99526f17",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-negative-byte/gold.bits.gz",
+        "sha256": "d51decf87e42472f3bd756132b923b1b6a593a48c1529300d47bda048125050e"
+      },
+      "name": "functional-local-memory-negative-byte",
+      "oracle_defined_bits": 43274,
+      "samples": 895,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-negative-byte/stimulus.bits",
+        "sha256": "13a71f833ee3dda4e134ca0bf307d685452ef2db19e40cb25d291fea99526f17"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "499384ed2a5de26a6aa23d0f56108c3cdfe44df3a49552342f352572856ff15a",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-negative-half/gold.bits.gz",
+        "sha256": "d5b4199b1a91825e437e5eb65e6d9911e0fcf887fcfdc1e6f54a757130f7fbe7"
+      },
+      "name": "functional-local-memory-negative-half",
+      "oracle_defined_bits": 50330,
+      "samples": 1023,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-negative-half/stimulus.bits",
+        "sha256": "499384ed2a5de26a6aa23d0f56108c3cdfe44df3a49552342f352572856ff15a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "04ba532d4cbf24244589e34a0dd10e52b11aba73fb52776ef2699857a0a5d254",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-top-byte-merge/gold.bits.gz",
+        "sha256": "cccefd3c0f54425000cb5f7b78c04b8245993136935a67e35f8e5b8780c6bdc8"
+      },
+      "name": "functional-local-memory-top-byte-merge",
+      "oracle_defined_bits": 49066,
+      "samples": 989,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-top-byte-merge/stimulus.bits",
+        "sha256": "04ba532d4cbf24244589e34a0dd10e52b11aba73fb52776ef2699857a0a5d254"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a97da21e167d2a6327acd176d01ed3ccf5bc7ee82ed4531a10e8fd1c2bbc11f0",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-unsigned-byte/gold.bits.gz",
+        "sha256": "ccf891403699500108b851e4f4e3ed1cf0cc1487485d764d62c8f722f914851a"
+      },
+      "name": "functional-local-memory-unsigned-byte",
+      "oracle_defined_bits": 50830,
+      "samples": 1021,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-unsigned-byte/stimulus.bits",
+        "sha256": "a97da21e167d2a6327acd176d01ed3ccf5bc7ee82ed4531a10e8fd1c2bbc11f0"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "60a1d54e50b85d1d7ccf3631126a76704948b4042c3127d11570c7722e0cfe10",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-unsigned-half/gold.bits.gz",
+        "sha256": "f3041000180472af0c7dadadbca4b6d9090eda238d2f65fb59ccc6ff50350d67"
+      },
+      "name": "functional-local-memory-unsigned-half",
+      "oracle_defined_bits": 43274,
+      "samples": 895,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-unsigned-half/stimulus.bits",
+        "sha256": "60a1d54e50b85d1d7ccf3631126a76704948b4042c3127d11570c7722e0cfe10"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "add14fe25a1321e79f75b8cdeaa5683a971c27125675cab51de49dac1b3fa6d4",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-word-load/gold.bits.gz",
+        "sha256": "9785254c650c7041397e690e7c2b189b1af7b497bc35a2fbfaa70e3cc56f9010"
+      },
+      "name": "functional-local-memory-word-load",
+      "oracle_defined_bits": 43274,
+      "samples": 895,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-word-load/stimulus.bits",
+        "sha256": "add14fe25a1321e79f75b8cdeaa5683a971c27125675cab51de49dac1b3fa6d4"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "812f11f17657c7d926957c942fad698110af8f852146a32b82c36965ab871613",
+      "gold": {
+        "path": "/opt/grader/cases/functional-local-memory-word-overwrite/gold.bits.gz",
+        "sha256": "5a54b5f6506dbf901f60b2d8609764065652a66a17b75e5f76fb2200514548a1"
+      },
+      "name": "functional-local-memory-word-overwrite",
+      "oracle_defined_bits": 56678,
+      "samples": 1121,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-local-memory-word-overwrite/stimulus.bits",
+        "sha256": "812f11f17657c7d926957c942fad698110af8f852146a32b82c36965ab871613"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "2dab83fd135cbdeea165f24bc4a1e5ceb005729fc6e0e4b8d0ae8c741bbe7738",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mul-exceptional/gold.bits.gz",
+        "sha256": "86e13a94ee57f3b817a45e587fbf148e32e94d2e54b359fa316c18654635d477"
+      },
+      "name": "functional-mul-exceptional",
+      "oracle_defined_bits": 46866,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mul-exceptional/stimulus.bits",
+        "sha256": "2dab83fd135cbdeea165f24bc4a1e5ceb005729fc6e0e4b8d0ae8c741bbe7738"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "bcd40214b88598140aa80823eb3e2774431b1d312c93a4590e3e142d5a35c476",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mul-ordinary/gold.bits.gz",
+        "sha256": "3a8ac388382c7821a8b7ca4d74730b42348172b519e0654d4ad0bb3819ea70af"
+      },
+      "name": "functional-mul-ordinary",
+      "oracle_defined_bits": 46802,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mul-ordinary/stimulus.bits",
+        "sha256": "bcd40214b88598140aa80823eb3e2774431b1d312c93a4590e3e142d5a35c476"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5911e49f30f07dadab76444c604d04ebfbd899873f773b79519cb1cec220e6e0",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulh-exceptional/gold.bits.gz",
+        "sha256": "42332fa82256298a31b05d0e1f206fe172c7f293a259cf907f5043a35daabc67"
+      },
+      "name": "functional-mulh-exceptional",
+      "oracle_defined_bits": 46866,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulh-exceptional/stimulus.bits",
+        "sha256": "5911e49f30f07dadab76444c604d04ebfbd899873f773b79519cb1cec220e6e0"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "5dcbdda5c9b727081c9e50209207c91b10d9e2490a83a9781a469f51a22b0b83",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulh-ordinary/gold.bits.gz",
+        "sha256": "d0999ea26b68e2d5d7a3c69a4af82db30afc78b102fd4d6c42989052004e234f"
+      },
+      "name": "functional-mulh-ordinary",
+      "oracle_defined_bits": 46802,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulh-ordinary/stimulus.bits",
+        "sha256": "5dcbdda5c9b727081c9e50209207c91b10d9e2490a83a9781a469f51a22b0b83"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9ea050a787ff238a87a5d43cfa767f1e88695b8598504bfcc5abbc63a69b248b",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulhsu-exceptional/gold.bits.gz",
+        "sha256": "648fe7fb4779859b21fcd0827741a273f4e316770ec51f20258dd9a01ba3de99"
+      },
+      "name": "functional-mulhsu-exceptional",
+      "oracle_defined_bits": 46866,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulhsu-exceptional/stimulus.bits",
+        "sha256": "9ea050a787ff238a87a5d43cfa767f1e88695b8598504bfcc5abbc63a69b248b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b5175e67f511b752ad358a44c9ffd63b515c84088619fd3851f96dcf683afa1a",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulhsu-ordinary/gold.bits.gz",
+        "sha256": "640ad5b7326a5bcc4ae4c91e12f6dbf862d7c993e83640b4357a7415c364d233"
+      },
+      "name": "functional-mulhsu-ordinary",
+      "oracle_defined_bits": 46802,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulhsu-ordinary/stimulus.bits",
+        "sha256": "b5175e67f511b752ad358a44c9ffd63b515c84088619fd3851f96dcf683afa1a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "86891275773a1e43eca805ed892ffbb79f59a7ebe4e41649ed4ce138fe0ea5a5",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulhu-exceptional/gold.bits.gz",
+        "sha256": "4b78329d0817a9c4fff382eedbb2672f6a0e1b18ed6e9d92b05636f1a632387f"
+      },
+      "name": "functional-mulhu-exceptional",
+      "oracle_defined_bits": 46866,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulhu-exceptional/stimulus.bits",
+        "sha256": "86891275773a1e43eca805ed892ffbb79f59a7ebe4e41649ed4ce138fe0ea5a5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ed8bdfacfb077e5103409ac1b7f2391fef0c298ba74dfc755480e7c85d8fe2ef",
+      "gold": {
+        "path": "/opt/grader/cases/functional-mulhu-ordinary/gold.bits.gz",
+        "sha256": "09692167dfda709378cc8719c8cb27e3d21862c4b9668b381885dc40bcabedaa"
+      },
+      "name": "functional-mulhu-ordinary",
+      "oracle_defined_bits": 46802,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-mulhu-ordinary/stimulus.bits",
+        "sha256": "ed8bdfacfb077e5103409ac1b7f2391fef0c298ba74dfc755480e7c85d8fe2ef"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1d7455cc9d7623c17022cb31c23b06e0345c029b69a96178a87d60f221771c5d",
+      "gold": {
+        "path": "/opt/grader/cases/functional-or/gold.bits.gz",
+        "sha256": "3b47cf671323fabe2d3e44be2ea8435b1c77a00537b49f6fb1feda6ff7a2d13b"
+      },
+      "name": "functional-or",
+      "oracle_defined_bits": 47282,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-or/stimulus.bits",
+        "sha256": "1d7455cc9d7623c17022cb31c23b06e0345c029b69a96178a87d60f221771c5d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "690772b9f7336463d79a030a1f2f8535e80907eae98cf366a1b69dda694d475e",
+      "gold": {
+        "path": "/opt/grader/cases/functional-ori-pattern/gold.bits.gz",
+        "sha256": "9f3101010b2b0303067fa6fdc95c69d0d6b4f008bbaf769f5c2b8e34b25a5d82"
+      },
+      "name": "functional-ori-pattern",
+      "oracle_defined_bits": 47154,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-ori-pattern/stimulus.bits",
+        "sha256": "690772b9f7336463d79a030a1f2f8535e80907eae98cf366a1b69dda694d475e"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "094e8d5b71c3b2b590ee38cd961cbddc05fb10539a5b866ad67f9cbdec51a64b",
+      "gold": {
+        "path": "/opt/grader/cases/functional-rem-exceptional/gold.bits.gz",
+        "sha256": "b7900a527716571e6aa765eb64bb7b62c0e696fc8d866812328cf8f38c57bb62"
+      },
+      "name": "functional-rem-exceptional",
+      "oracle_defined_bits": 49350,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-rem-exceptional/stimulus.bits",
+        "sha256": "094e8d5b71c3b2b590ee38cd961cbddc05fb10539a5b866ad67f9cbdec51a64b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "b9309bac520f70f1491458f51ad6536a1e794ea08b79bea085bdfa7886100e45",
+      "gold": {
+        "path": "/opt/grader/cases/functional-rem-ordinary/gold.bits.gz",
+        "sha256": "7265b46f8ad1dccccd9c8b202bfe5cd571760f8e706eb7d7adfad4910f5114f2"
+      },
+      "name": "functional-rem-ordinary",
+      "oracle_defined_bits": 49286,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-rem-ordinary/stimulus.bits",
+        "sha256": "b9309bac520f70f1491458f51ad6536a1e794ea08b79bea085bdfa7886100e45"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "45805f2d6756875354939deadd3fdf503fd6382358acfff18b20c74542ec7a5d",
+      "gold": {
+        "path": "/opt/grader/cases/functional-remu-exceptional/gold.bits.gz",
+        "sha256": "8eaba77ffac25cd4e57983558b5e3e2fa60e804bf37dd79c9a5485fd617ee459"
+      },
+      "name": "functional-remu-exceptional",
+      "oracle_defined_bits": 49350,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-remu-exceptional/stimulus.bits",
+        "sha256": "45805f2d6756875354939deadd3fdf503fd6382358acfff18b20c74542ec7a5d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a8274fb9d35aee91c26ff98cf50d01d0770567120e3445ad31f59fe80983a79a",
+      "gold": {
+        "path": "/opt/grader/cases/functional-remu-ordinary/gold.bits.gz",
+        "sha256": "b5e24b1e2ebff5f83e8c53aca3201b94670c34249a1d3e66ed6d4243d824d05e"
+      },
+      "name": "functional-remu-ordinary",
+      "oracle_defined_bits": 49286,
+      "samples": 1013,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-remu-ordinary/stimulus.bits",
+        "sha256": "a8274fb9d35aee91c26ff98cf50d01d0770567120e3445ad31f59fe80983a79a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ed85cda2db1f6681dc02b59779b26593221c7f724f7f35a7737c795829176c8a",
+      "gold": {
+        "path": "/opt/grader/cases/functional-sll-31/gold.bits.gz",
+        "sha256": "afd23e75691fbb7689faa49ea0b6cb408dc9be615eee93461277a614b38e0f3f"
+      },
+      "name": "functional-sll-31",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-sll-31/stimulus.bits",
+        "sha256": "ed85cda2db1f6681dc02b59779b26593221c7f724f7f35a7737c795829176c8a"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "14309c1a7dbfa2fa71c1234310aa61d83cfd7c88e7b799e9e83e628d69f0c5b5",
+      "gold": {
+        "path": "/opt/grader/cases/functional-slli-zero/gold.bits.gz",
+        "sha256": "9ea7ff315ca4ba022b64fe07515a6427cc3aaf90fc43a5892944e197fadc383b"
+      },
+      "name": "functional-slli-zero",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-slli-zero/stimulus.bits",
+        "sha256": "14309c1a7dbfa2fa71c1234310aa61d83cfd7c88e7b799e9e83e628d69f0c5b5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c2f72242d4858241d6ed15a05120f7fb07b69e258e8e51acc6166fc9a69e70a3",
+      "gold": {
+        "path": "/opt/grader/cases/functional-slt-signed/gold.bits.gz",
+        "sha256": "683c4a6fd254653fe0d73bb3a6f5a7f4a720f78917ffaef9aa93d80141007b23"
+      },
+      "name": "functional-slt-signed",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-slt-signed/stimulus.bits",
+        "sha256": "c2f72242d4858241d6ed15a05120f7fb07b69e258e8e51acc6166fc9a69e70a3"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "43b1167202dedc82b5a3084d1a341ff54800e8755264324b0a89f60dd91e9a81",
+      "gold": {
+        "path": "/opt/grader/cases/functional-slti-negative/gold.bits.gz",
+        "sha256": "65af7a5174ed61823157d8c9f35f3a5ede5d102f076b613ecc52b2b5356e2399"
+      },
+      "name": "functional-slti-negative",
+      "oracle_defined_bits": 47282,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-slti-negative/stimulus.bits",
+        "sha256": "43b1167202dedc82b5a3084d1a341ff54800e8755264324b0a89f60dd91e9a81"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e29a0fab257c317e103733adfd3f8898455e01284ce4c3af1ec10445ffc9d253",
+      "gold": {
+        "path": "/opt/grader/cases/functional-sltiu-signextend/gold.bits.gz",
+        "sha256": "e5c992aa444fa5b93f9a9e44da7c2b18510442fcf000bcc8dd4e1db4084ad4f8"
+      },
+      "name": "functional-sltiu-signextend",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-sltiu-signextend/stimulus.bits",
+        "sha256": "e29a0fab257c317e103733adfd3f8898455e01284ce4c3af1ec10445ffc9d253"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d76fb751765f47bc70a905a8f49078aeca7ea2e54621691e703f76e1f95f90e5",
+      "gold": {
+        "path": "/opt/grader/cases/functional-sltu-highbit/gold.bits.gz",
+        "sha256": "82dc90d9b890aa5e9b4a0edd7ce86d80d9e6c2a4d4fd251e0c01a9b23ae91b81"
+      },
+      "name": "functional-sltu-highbit",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-sltu-highbit/stimulus.bits",
+        "sha256": "d76fb751765f47bc70a905a8f49078aeca7ea2e54621691e703f76e1f95f90e5"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "a658432beff2061a2c44f2f7d5766eab91a40baf44f556869c967f45ca214ffe",
+      "gold": {
+        "path": "/opt/grader/cases/functional-split-all-false/gold.bits.gz",
+        "sha256": "c6965f2727d0024784b4a031ba7097cd9dcc64b30051582bd98e5808a51401aa"
+      },
+      "name": "functional-split-all-false",
+      "oracle_defined_bits": 49102,
+      "samples": 1009,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-split-all-false/stimulus.bits",
+        "sha256": "a658432beff2061a2c44f2f7d5766eab91a40baf44f556869c967f45ca214ffe"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ca09e9862739c7c238df413f81dd056bd77d7d4f952266ae9c78b59d6b67d0f3",
+      "gold": {
+        "path": "/opt/grader/cases/functional-split-all-true/gold.bits.gz",
+        "sha256": "15d469c31955f83d1e63dc7987f951ef20dd3d3d1d0d90329bdcdb56e064d282"
+      },
+      "name": "functional-split-all-true",
+      "oracle_defined_bits": 51042,
+      "samples": 1043,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-split-all-true/stimulus.bits",
+        "sha256": "ca09e9862739c7c238df413f81dd056bd77d7d4f952266ae9c78b59d6b67d0f3"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "d57b88bb90740ee7968a98617853cdee224999e9345a337ac18581dc51804276",
+      "gold": {
+        "path": "/opt/grader/cases/functional-split-lane-parity/gold.bits.gz",
+        "sha256": "62805bdcc2409fbd9735f1957fd7401249350af798a558bdb91773e21ce52a36"
+      },
+      "name": "functional-split-lane-parity",
+      "oracle_defined_bits": 55290,
+      "samples": 1131,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-split-lane-parity/stimulus.bits",
+        "sha256": "d57b88bb90740ee7968a98617853cdee224999e9345a337ac18581dc51804276"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "6002dddec7cc4a3b7c707b0a261b0fd52f3b29cff814d1354a58701325db4fb7",
+      "gold": {
+        "path": "/opt/grader/cases/functional-split-lower-half-block/gold.bits.gz",
+        "sha256": "62a3387ebd98169aea8b8ee9a9664285c8eea9e91f2983b72b3190ecd23b8540"
+      },
+      "name": "functional-split-lower-half-block",
+      "oracle_defined_bits": 48834,
+      "samples": 993,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-split-lower-half-block/stimulus.bits",
+        "sha256": "6002dddec7cc4a3b7c707b0a261b0fd52f3b29cff814d1354a58701325db4fb7"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cb8137c334f82cff463f8ebef0f694e9e398e305378341a2bbb27d6d2bd90df6",
+      "gold": {
+        "path": "/opt/grader/cases/functional-sra-negative/gold.bits.gz",
+        "sha256": "2d7999b4d6db64d7f20aeba223506fd04f507ea8376ecd81be4c411166d0afc9"
+      },
+      "name": "functional-sra-negative",
+      "oracle_defined_bits": 47282,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-sra-negative/stimulus.bits",
+        "sha256": "cb8137c334f82cff463f8ebef0f694e9e398e305378341a2bbb27d6d2bd90df6"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "c190ca149f6ba3ab17fcc6fb306f502e519ff0710ba211d0d34979c2502f4c10",
+      "gold": {
+        "path": "/opt/grader/cases/functional-srai-max/gold.bits.gz",
+        "sha256": "7d9f954846486508aa7905e23df38c6e360abe4d2baa05a948c702f4ec60eb63"
+      },
+      "name": "functional-srai-max",
+      "oracle_defined_bits": 47154,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-srai-max/stimulus.bits",
+        "sha256": "c190ca149f6ba3ab17fcc6fb306f502e519ff0710ba211d0d34979c2502f4c10"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "42a33691f41e3000bea8b55bf371e17fa47d895436d074d8f7fd3fd3a768aa35",
+      "gold": {
+        "path": "/opt/grader/cases/functional-srl-31/gold.bits.gz",
+        "sha256": "0d72dea3ab44307c48ab423bd5dda9e1691d9f519c2bc1b9838520fffed429e6"
+      },
+      "name": "functional-srl-31",
+      "oracle_defined_bits": 47154,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-srl-31/stimulus.bits",
+        "sha256": "42a33691f41e3000bea8b55bf371e17fa47d895436d074d8f7fd3fd3a768aa35"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9108d3d0bf0b329d63f9585c21ea7e33f522a043991e299363fca5a890bda232",
+      "gold": {
+        "path": "/opt/grader/cases/functional-srli-max/gold.bits.gz",
+        "sha256": "44efe12a0bd9e3c4916e332ca8ed90630888e1d4d15eaad2d254d3abeed254fc"
+      },
+      "name": "functional-srli-max",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-srli-max/stimulus.bits",
+        "sha256": "9108d3d0bf0b329d63f9585c21ea7e33f522a043991e299363fca5a890bda232"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "81c383a71b57daf5bc1ac75482b638715ebbbdf10a04a236cbf6af9d755a8d4b",
+      "gold": {
+        "path": "/opt/grader/cases/functional-sub-borrow/gold.bits.gz",
+        "sha256": "749ee0cfc9506e6950d2d5c75c735accca3d8b0cb02b9465a676dddc8b0d4841"
+      },
+      "name": "functional-sub-borrow",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-sub-borrow/stimulus.bits",
+        "sha256": "81c383a71b57daf5bc1ac75482b638715ebbbdf10a04a236cbf6af9d755a8d4b"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "aad1c7aa11cb515ce0022670bec38efe1a999f21e59a4c0f62c92cc34feb8789",
+      "gold": {
+        "path": "/opt/grader/cases/functional-xor/gold.bits.gz",
+        "sha256": "c309e5bc5eb117ecb60b5f98091ab5ae587b5d8b242a55776c791bae59082848"
+      },
+      "name": "functional-xor",
+      "oracle_defined_bits": 47154,
+      "samples": 959,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-xor/stimulus.bits",
+        "sha256": "aad1c7aa11cb515ce0022670bec38efe1a999f21e59a4c0f62c92cc34feb8789"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "e32e3d02efbde7061d63b7ed304879dbffa3ad1fa3cbc6302e10b30671a4c60d",
+      "gold": {
+        "path": "/opt/grader/cases/functional-xori-invert/gold.bits.gz",
+        "sha256": "ba4395d76ea4114f2e834e825494e5d7172f1e1a05cb4fade0b6c2e2c490ad04"
+      },
+      "name": "functional-xori-invert",
+      "oracle_defined_bits": 40366,
+      "samples": 835,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-xori-invert/stimulus.bits",
+        "sha256": "e32e3d02efbde7061d63b7ed304879dbffa3ad1fa3cbc6302e10b30671a4c60d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "7d440174ee096300f1449fe6cb930088ed2c71cf760b53e2bd80f6b40dca06b7",
+      "gold": {
+        "path": "/opt/grader/cases/functional-zero-register/gold.bits.gz",
+        "sha256": "60337a7f692870f5e48b4b1096295d3de9fedf40ee7ef247e736b2969b7450e2"
+      },
+      "name": "functional-zero-register",
+      "oracle_defined_bits": 48134,
+      "samples": 977,
+      "stimulus": {
+        "path": "/opt/grader/cases/functional-zero-register/stimulus.bits",
+        "sha256": "7d440174ee096300f1449fe6cb930088ed2c71cf760b53e2bd80f6b40dca06b7"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "3b59a9e0cc0c2123465b27d1d8f6da9f23289508d91b76c70429e90e5985e954",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-floating-4-threads-seed-3/gold.bits.gz",
+        "sha256": "ece7e8fb98faeb778029b549d49ac464fa8fbeeb6f01cee1dafcc5822ef9e687"
+      },
+      "name": "integrated-floating-4-threads-seed-3",
+      "oracle_defined_bits": 120226,
+      "samples": 2183,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-floating-4-threads-seed-3/stimulus.bits",
+        "sha256": "3b59a9e0cc0c2123465b27d1d8f6da9f23289508d91b76c70429e90e5985e954"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "06e4aa1e972d0d0aa2fe834f8bf1fac6d2877210c9e3fc6bd4818a1861ee4f28",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-global-memory-4-threads-seed-3/gold.bits.gz",
+        "sha256": "b0118b2026d5a71ebbba424710bdb68a0ae326994f9e6314338809e51bcfb3ce"
+      },
+      "name": "integrated-global-memory-4-threads-seed-3",
+      "oracle_defined_bits": 98954,
+      "samples": 1795,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-global-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "06e4aa1e972d0d0aa2fe834f8bf1fac6d2877210c9e3fc6bd4818a1861ee4f28"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "ce28289851c7a50a91fdce824f376535aafb913c48c1c481444e138687ebef6d",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-integer-4-threads-seed-3/gold.bits.gz",
+        "sha256": "1e73cd97f92ca3701107b5382c7cf03d71febb29d4136c0ec03585b20a5a298c"
+      },
+      "name": "integrated-integer-4-threads-seed-3",
+      "oracle_defined_bits": 100222,
+      "samples": 1821,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-integer-4-threads-seed-3/stimulus.bits",
+        "sha256": "ce28289851c7a50a91fdce824f376535aafb913c48c1c481444e138687ebef6d"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "cb3960319f7e663df01bb082d82c696c3fae5c24f7e6bfe563169ca6d8c7a035",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-integrated-4-threads-seed-3/gold.bits.gz",
+        "sha256": "b3cc4a265b5fcb060cf629a2788c6d5b0096044a6e8308773c6db5035191dc40"
+      },
+      "name": "integrated-integrated-4-threads-seed-3",
+      "oracle_defined_bits": 162886,
+      "samples": 2933,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-integrated-4-threads-seed-3/stimulus.bits",
+        "sha256": "cb3960319f7e663df01bb082d82c696c3fae5c24f7e6bfe563169ca6d8c7a035"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "0ce06ba4d7a4396b097d949c19579ada123d82aa37ac8891cd346f5920280824",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-local-memory-4-threads-seed-3/gold.bits.gz",
+        "sha256": "8f10cb6ab79fc995794c80802630e3d2d33653b44b49af27c79d1d3540467d91"
+      },
+      "name": "integrated-local-memory-4-threads-seed-3",
+      "oracle_defined_bits": 95794,
+      "samples": 1775,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-local-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "0ce06ba4d7a4396b097d949c19579ada123d82aa37ac8891cd346f5920280824"
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "1e3f46fbc6b3890618b3faa542df5cf3e7eb9b49ceb5fb19f7119fa659f9e680",
+      "gold": {
+        "path": "/opt/grader/cases/integrated-multiply-divide-4-threads-seed-3/gold.bits.gz",
+        "sha256": "169def3248ea73fadf5ecfa005bb9d10182052c525bf90eeb73d48073cb01d83"
+      },
+      "name": "integrated-multiply-divide-4-threads-seed-3",
+      "oracle_defined_bits": 103858,
+      "samples": 2007,
+      "stimulus": {
+        "path": "/opt/grader/cases/integrated-multiply-divide-4-threads-seed-3/stimulus.bits",
+        "sha256": "1e3f46fbc6b3890618b3faa542df5cf3e7eb9b49ceb5fb19f7119fa659f9e680"
+      }
+    }
+  ],
+  "compile_timeout_sec": 600,
+  "intake_timeout_sec": 1024,
+  "package_limits": {
+    "max_bytes": 268435456
+  },
+  "workers": 32
+}

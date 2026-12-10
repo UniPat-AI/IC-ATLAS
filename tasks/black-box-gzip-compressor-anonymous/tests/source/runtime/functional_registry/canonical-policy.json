@@ -1,0 +1,16 @@
+{
+  "alphabet": "01xz",
+  "canonical_stimulus_digest": "SHA256 of complete already canonical byte stream",
+  "configuration": "fixed single configuration: 16384-byte blocks, 4096-entry hash table, dynamic codes for blocks of at least 4097 entries; ten SRAMs outside the core (every word and read-data register powers up 0)",
+  "driver_sha256": "7aa79ed50ce342f36b427c5bff4c389456c78cf84d944ebd6d4e84412bfb9913",
+  "external_memory": "every sram<k>_rdata is a frozen input column recorded from the closed-loop reference chip and replayed verbatim 1 ns after the row start; the ten SRAMs are outside the core",
+  "format": "chip-canonical-whole-pin-policy-v1",
+  "initial_inputs": "all0",
+  "initial_settle_ns": 1,
+  "interface_sha256": "47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6",
+  "lifecycle": "fresh native model process from t0 per case",
+  "rdata_drive_ns": 1,
+  "row_encoding": "ASCII complete packed row and LF",
+  "row_step_ns": 25,
+  "width": 222
+}

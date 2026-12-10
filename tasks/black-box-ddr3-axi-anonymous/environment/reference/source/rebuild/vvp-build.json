@@ -1,0 +1,32 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/cad/bin/iverilog",
+    "-g2012",
+    "-gno-strict-declaration",
+    "-gno-specify",
+    "-DTETRAMAX",
+    "-s",
+    "tb",
+    "-o",
+    "/opt/ref_replay/model/replay.vvp",
+    "/opt/oracle/submit.v",
+    "/opt/oracle/cells.v",
+    "/opt/ref_replay/driver.v"
+   ],
+   "cwd": "/",
+   "output": "/opt/ref_replay/model/replay.vvp",
+   "inputs": {
+    "/opt/oracle/submit.v": "0476e3455c8880448959b09b067a15ba69410729b0e7888fc63b48c48f732ccd",
+    "/opt/oracle/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/ref_replay/driver.v": "85d00e42c485c72dce51d0e89d774d5f38593f8740182571eeda8e5829644e2d"
+   },
+   "label_base": {
+    "heap": "55555926c640",
+    "mmap": "7fbf8b4b4018"
+   },
+   "sha256": "bd372595debe6e633ed1a0d12cd2f32777287bbdfa7e98518c834f5674f752b0"
+  }
+ ]
+}

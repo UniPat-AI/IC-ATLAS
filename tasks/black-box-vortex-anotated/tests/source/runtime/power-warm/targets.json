@@ -1,0 +1,460 @@
+{
+  "F_scoring_case_count": 163,
+  "actual_producer": {
+    "actual_uid": 1002,
+    "complete_actual_cases": 5,
+    "driver_sha256": "b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159",
+    "functional_compile_receipt_sha256": "b0a4d9c98d6a4aac8f8cbe3bf00492bb6bd3daaa0a41dd72a4d168ad7a6e4d01",
+    "functional_model_sha256": "a44fa1f7d31c418c92191cbeb20ebacdb73a3997f9951037eee48350e7f9e654",
+    "functional_netlist_sha256": "df719a5dcd353271c8ff148182b72cc88c3fc90cb85d5c1a49c668501dea6714",
+    "hardware_graph_sha256": "802abbb8782810f04007b72a3765ffff7c1d7a2566655bf3b50215b6a1c42496",
+    "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "physical_state_initialization": "official_unknown_until_real_pin_transactions"
+  },
+  "candidate_values_select_mask": false,
+  "cases": [
+    {
+      "actual_F_Q_audit": {
+        "DFF_Q_declarations": 118973,
+        "actual_F_window_VCD_sha256": "43f4c839981b00b05d09bcd4571c6935d088a8ccc6a25fbd677bd7e7071dfe02",
+        "complete": true,
+        "known_at_end": 113093,
+        "unknown_at_end": 5880,
+        "unknown_values_preserved": true
+      },
+      "actual_prefix_witness": {
+        "Icache_independent_read_path_excluded_from_scalar_bound": true,
+        "accepted_reads": 306,
+        "actual_enabled_literal_words": 360,
+        "actual_hart_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coalescer_scalar_read_upper_bound": 8,
+        "distinct_pressure_read_blocks_per_bank": [
+          16,
+          16
+        ],
+        "final_backpressured_requests": 0,
+        "final_live_reads": 0,
+        "literal_words_per_hart": [
+          90,
+          90,
+          90,
+          90
+        ],
+        "matched_reads": 306,
+        "passed": true,
+        "peak_distinct_live_pressure_reads_per_bank": [
+          8,
+          8
+        ],
+        "peaks_per_bank_reached_at_different_times": true,
+        "physical_MSHR_entries_per_bank": 16,
+        "real_clocked_reset_edges": 40,
+        "source_semantic_proof_sha256": "97aa7e7d152f62673c2113012c4f9d69cd204cffab27f25fd7736424c817de1d",
+        "whole16physicalMSHRslot_write_coverage_claimed": false
+      },
+      "author_canonical_actual_result_sha256": "67aaac5b3aca0c028c0b7e8cf99aadec691ba59b8f2556d45ec81b8bcb172fda",
+      "author_source_gate_full_bridge_sha256": "a7ce3c9c98feea19b552aa2a5f5f2d7724491b7e33cb1e83b8774983d7df5e11",
+      "canonical_stimulus_sha256": "f1c0f2173b2209f39c50b57d7fb0ef7438e08595f26eab297d43e5e9f644e96b",
+      "cold_first_two_input_controlled_known_bits": [
+        1,
+        1
+      ],
+      "cold_first_two_literal_known_bits": [
+        1,
+        1
+      ],
+      "cold_known_proof_sha256": "23bab64fabb63ed5ee37e86ea210a8cf07490cd29cf32784011c6dcff57ab876",
+      "gold": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-integer-4-threads-seed-3/gold.bits.gz",
+        "sha256": "17b089ca389920f2dacd18adde9d0d9db365d9c5b46fac4cd81d8f00ca9efb4f"
+      },
+      "gold_plain_sha256": "934689449e98e057206a08b9e76b28ccea2ad5eb7906d6f69f5c8401eae8ea62",
+      "id": "power-real-warm-integrated-integer-4-threads-seed-3",
+      "old_known_body_all_rows_compared": true,
+      "old_known_body_defined_bits": 100222,
+      "old_known_body_difference_count": 0,
+      "oracle_defined_bits": 1283688,
+      "parent_functional_case_id": "integrated-integer-4-threads-seed-3",
+      "parent_samples": 1821,
+      "parent_stimulus": {
+        "path": "/opt/grader/cases/integrated-integer-4-threads-seed-3/stimulus.bits",
+        "sha256": "ce28289851c7a50a91fdce824f376535aafb913c48c1c481444e138687ebef6d"
+      },
+      "samples": 20506,
+      "stimulus": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-integer-4-threads-seed-3/stimulus.bits",
+        "sha256": "f1c0f2173b2209f39c50b57d7fb0ef7438e08595f26eab297d43e5e9f644e96b"
+      },
+      "window_duration_ns": 20000,
+      "window_end_ns": 497126,
+      "window_start_ns": 477126
+    },
+    {
+      "actual_F_Q_audit": {
+        "DFF_Q_declarations": 118973,
+        "actual_F_window_VCD_sha256": "dd726d22a9b6a71cbbfb5640fd33534e5443bab8ebd99e90be98a4feeb3145fd",
+        "complete": true,
+        "known_at_end": 113093,
+        "unknown_at_end": 5880,
+        "unknown_values_preserved": true
+      },
+      "actual_prefix_witness": {
+        "Icache_independent_read_path_excluded_from_scalar_bound": true,
+        "accepted_reads": 306,
+        "actual_enabled_literal_words": 360,
+        "actual_hart_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coalescer_scalar_read_upper_bound": 8,
+        "distinct_pressure_read_blocks_per_bank": [
+          16,
+          16
+        ],
+        "final_backpressured_requests": 0,
+        "final_live_reads": 0,
+        "literal_words_per_hart": [
+          90,
+          90,
+          90,
+          90
+        ],
+        "matched_reads": 306,
+        "passed": true,
+        "peak_distinct_live_pressure_reads_per_bank": [
+          8,
+          8
+        ],
+        "peaks_per_bank_reached_at_different_times": true,
+        "physical_MSHR_entries_per_bank": 16,
+        "real_clocked_reset_edges": 40,
+        "source_semantic_proof_sha256": "97aa7e7d152f62673c2113012c4f9d69cd204cffab27f25fd7736424c817de1d",
+        "whole16physicalMSHRslot_write_coverage_claimed": false
+      },
+      "author_canonical_actual_result_sha256": "0bd3b542f6fc1c84fbc9150df0d88241fc8b9cbf835963eec5152bd11fd952ba",
+      "author_source_gate_full_bridge_sha256": "958a243d9560d4f6826e7a0a1d21c931bf44d929edf89182379ad82498b60aba",
+      "canonical_stimulus_sha256": "fe37a1b0e6b3dd1c8745e692821e6c56451d9886ae3a54ba52833de862a97955",
+      "cold_first_two_input_controlled_known_bits": [
+        1,
+        1
+      ],
+      "cold_first_two_literal_known_bits": [
+        1,
+        1
+      ],
+      "cold_known_proof_sha256": "23bab64fabb63ed5ee37e86ea210a8cf07490cd29cf32784011c6dcff57ab876",
+      "gold": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-floating-4-threads-seed-3/gold.bits.gz",
+        "sha256": "ed82743c7ed58806129d1048c58f7d6dab103f24fcf452b0a0584bf08829457b"
+      },
+      "gold_plain_sha256": "2a25f1b469ec559479c8c985609280d9eb2cb051800aa70c975791bd668a084c",
+      "id": "power-real-warm-integrated-floating-4-threads-seed-3",
+      "old_known_body_all_rows_compared": true,
+      "old_known_body_defined_bits": 120226,
+      "old_known_body_difference_count": 0,
+      "oracle_defined_bits": 1303692,
+      "parent_functional_case_id": "integrated-floating-4-threads-seed-3",
+      "parent_samples": 2183,
+      "parent_stimulus": {
+        "path": "/opt/grader/cases/integrated-floating-4-threads-seed-3/stimulus.bits",
+        "sha256": "3b59a9e0cc0c2123465b27d1d8f6da9f23289508d91b76c70429e90e5985e954"
+      },
+      "samples": 20868,
+      "stimulus": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-floating-4-threads-seed-3/stimulus.bits",
+        "sha256": "fe37a1b0e6b3dd1c8745e692821e6c56451d9886ae3a54ba52833de862a97955"
+      },
+      "window_duration_ns": 20000,
+      "window_end_ns": 497126,
+      "window_start_ns": 477126
+    },
+    {
+      "actual_F_Q_audit": {
+        "DFF_Q_declarations": 118973,
+        "actual_F_window_VCD_sha256": "47708f5081cc5fd565d107e1d3a80398e3986a1b773d6934a20bdd2d19055cd3",
+        "complete": true,
+        "known_at_end": 113093,
+        "unknown_at_end": 5880,
+        "unknown_values_preserved": true
+      },
+      "actual_prefix_witness": {
+        "Icache_independent_read_path_excluded_from_scalar_bound": true,
+        "accepted_reads": 306,
+        "actual_enabled_literal_words": 360,
+        "actual_hart_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coalescer_scalar_read_upper_bound": 8,
+        "distinct_pressure_read_blocks_per_bank": [
+          16,
+          16
+        ],
+        "final_backpressured_requests": 0,
+        "final_live_reads": 0,
+        "literal_words_per_hart": [
+          90,
+          90,
+          90,
+          90
+        ],
+        "matched_reads": 306,
+        "passed": true,
+        "peak_distinct_live_pressure_reads_per_bank": [
+          8,
+          8
+        ],
+        "peaks_per_bank_reached_at_different_times": true,
+        "physical_MSHR_entries_per_bank": 16,
+        "real_clocked_reset_edges": 40,
+        "source_semantic_proof_sha256": "97aa7e7d152f62673c2113012c4f9d69cd204cffab27f25fd7736424c817de1d",
+        "whole16physicalMSHRslot_write_coverage_claimed": false
+      },
+      "author_canonical_actual_result_sha256": "9a9bef5b2cd600b43622547e64bb5c09d27c4612a54730bd3b9123c353f0d06d",
+      "author_source_gate_full_bridge_sha256": "b4740cf5f87665472653facf4de8696d4280a2e5859bd504f8231c6b71bfb14f",
+      "canonical_stimulus_sha256": "f08bfb3c382e424c5b0202ef00d5f5a61531c7f1f5fe8ad90fb08c54d9f237b1",
+      "cold_first_two_input_controlled_known_bits": [
+        1,
+        1
+      ],
+      "cold_first_two_literal_known_bits": [
+        1,
+        1
+      ],
+      "cold_known_proof_sha256": "23bab64fabb63ed5ee37e86ea210a8cf07490cd29cf32784011c6dcff57ab876",
+      "gold": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-global-memory-4-threads-seed-3/gold.bits.gz",
+        "sha256": "21bd306629113432ca125ad65f037c07db77013d2e28037048ad44d8280a1276"
+      },
+      "gold_plain_sha256": "15b5744ec85235c370169117a5408b6f48baed16c64de92ff04dc688f65664bf",
+      "id": "power-real-warm-integrated-global-memory-4-threads-seed-3",
+      "old_known_body_all_rows_compared": true,
+      "old_known_body_defined_bits": 98954,
+      "old_known_body_difference_count": 0,
+      "oracle_defined_bits": 1282420,
+      "parent_functional_case_id": "integrated-global-memory-4-threads-seed-3",
+      "parent_samples": 1795,
+      "parent_stimulus": {
+        "path": "/opt/grader/cases/integrated-global-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "06e4aa1e972d0d0aa2fe834f8bf1fac6d2877210c9e3fc6bd4818a1861ee4f28"
+      },
+      "samples": 20480,
+      "stimulus": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-global-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "f08bfb3c382e424c5b0202ef00d5f5a61531c7f1f5fe8ad90fb08c54d9f237b1"
+      },
+      "window_duration_ns": 20000,
+      "window_end_ns": 497126,
+      "window_start_ns": 477126
+    },
+    {
+      "actual_F_Q_audit": {
+        "DFF_Q_declarations": 118973,
+        "actual_F_window_VCD_sha256": "a779da68263b65454774ddda801f1f3d3dc5792e5e068eb425bb166cd51c6e4a",
+        "complete": true,
+        "known_at_end": 113093,
+        "unknown_at_end": 5880,
+        "unknown_values_preserved": true
+      },
+      "actual_prefix_witness": {
+        "Icache_independent_read_path_excluded_from_scalar_bound": true,
+        "accepted_reads": 306,
+        "actual_enabled_literal_words": 360,
+        "actual_hart_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coalescer_scalar_read_upper_bound": 8,
+        "distinct_pressure_read_blocks_per_bank": [
+          16,
+          16
+        ],
+        "final_backpressured_requests": 0,
+        "final_live_reads": 0,
+        "literal_words_per_hart": [
+          90,
+          90,
+          90,
+          90
+        ],
+        "matched_reads": 306,
+        "passed": true,
+        "peak_distinct_live_pressure_reads_per_bank": [
+          8,
+          8
+        ],
+        "peaks_per_bank_reached_at_different_times": true,
+        "physical_MSHR_entries_per_bank": 16,
+        "real_clocked_reset_edges": 40,
+        "source_semantic_proof_sha256": "97aa7e7d152f62673c2113012c4f9d69cd204cffab27f25fd7736424c817de1d",
+        "whole16physicalMSHRslot_write_coverage_claimed": false
+      },
+      "author_canonical_actual_result_sha256": "93249fdec90657bcb444038b5f65f20e69aae663456442dd856659f178eb7e30",
+      "author_source_gate_full_bridge_sha256": "9460dbe330887d7ac3c0fef37512881243076f742f748888021a50256ea47562",
+      "canonical_stimulus_sha256": "75fabdf9c635a3fb0de2de33ea877777372b2c3dd19201fb8aceed057c8cd491",
+      "cold_first_two_input_controlled_known_bits": [
+        1,
+        1
+      ],
+      "cold_first_two_literal_known_bits": [
+        1,
+        1
+      ],
+      "cold_known_proof_sha256": "23bab64fabb63ed5ee37e86ea210a8cf07490cd29cf32784011c6dcff57ab876",
+      "gold": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-local-memory-4-threads-seed-3/gold.bits.gz",
+        "sha256": "b8785ef3ee0d747cc786d6b64e36a15142d67e9527e5fd5d2dd84a5bc1bacbed"
+      },
+      "gold_plain_sha256": "cdec8678c1065dd0d348bde66edfcca33429fbc1bbbcba3047a2895a598a6c72",
+      "id": "power-real-warm-integrated-local-memory-4-threads-seed-3",
+      "old_known_body_all_rows_compared": true,
+      "old_known_body_defined_bits": 95794,
+      "old_known_body_difference_count": 0,
+      "oracle_defined_bits": 1279260,
+      "parent_functional_case_id": "integrated-local-memory-4-threads-seed-3",
+      "parent_samples": 1775,
+      "parent_stimulus": {
+        "path": "/opt/grader/cases/integrated-local-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "0ce06ba4d7a4396b097d949c19579ada123d82aa37ac8891cd346f5920280824"
+      },
+      "samples": 20460,
+      "stimulus": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-local-memory-4-threads-seed-3/stimulus.bits",
+        "sha256": "75fabdf9c635a3fb0de2de33ea877777372b2c3dd19201fb8aceed057c8cd491"
+      },
+      "window_duration_ns": 20000,
+      "window_end_ns": 497126,
+      "window_start_ns": 477126
+    },
+    {
+      "actual_F_Q_audit": {
+        "DFF_Q_declarations": 118973,
+        "actual_F_window_VCD_sha256": "d13e145ff9d8baa6515be680f855b9250b6a041befa0b1dde1456b078e28ba64",
+        "complete": true,
+        "known_at_end": 113198,
+        "unknown_at_end": 5775,
+        "unknown_values_preserved": true
+      },
+      "actual_prefix_witness": {
+        "Icache_independent_read_path_excluded_from_scalar_bound": true,
+        "accepted_reads": 306,
+        "actual_enabled_literal_words": 360,
+        "actual_hart_ids": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "coalescer_scalar_read_upper_bound": 8,
+        "distinct_pressure_read_blocks_per_bank": [
+          16,
+          16
+        ],
+        "final_backpressured_requests": 0,
+        "final_live_reads": 0,
+        "literal_words_per_hart": [
+          90,
+          90,
+          90,
+          90
+        ],
+        "matched_reads": 306,
+        "passed": true,
+        "peak_distinct_live_pressure_reads_per_bank": [
+          8,
+          8
+        ],
+        "peaks_per_bank_reached_at_different_times": true,
+        "physical_MSHR_entries_per_bank": 16,
+        "real_clocked_reset_edges": 40,
+        "source_semantic_proof_sha256": "97aa7e7d152f62673c2113012c4f9d69cd204cffab27f25fd7736424c817de1d",
+        "whole16physicalMSHRslot_write_coverage_claimed": false
+      },
+      "author_canonical_actual_result_sha256": "78a8e98b0609d5498adb133d12e0dd53f2f85f7369b8e739be555a943b9ca5d2",
+      "author_source_gate_full_bridge_sha256": "4a33b855d7f05ca5d000ff81707c0ed51f294baec62c59ecc0fc4de1a7b8fec9",
+      "canonical_stimulus_sha256": "95c4da1500e9f116bbc6cce985076d9b69aede3de52a088aad008df1af7b1e31",
+      "cold_first_two_input_controlled_known_bits": [
+        1,
+        1
+      ],
+      "cold_first_two_literal_known_bits": [
+        1,
+        1
+      ],
+      "cold_known_proof_sha256": "23bab64fabb63ed5ee37e86ea210a8cf07490cd29cf32784011c6dcff57ab876",
+      "gold": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-simt-control-4-threads-seed-3/gold.bits.gz",
+        "sha256": "e9837e489c75dc7eaf512369163eaab8e3b68fcfb65e9b393fb1b600f120785d"
+      },
+      "gold_plain_sha256": "18e35251ada0cfab773e0a218f045627e33d9a469fa92b5e8dea9985460d4e8c",
+      "id": "power-real-warm-integrated-simt-control-4-threads-seed-3",
+      "old_known_body_all_rows_compared": true,
+      "old_known_body_defined_bits": 119146,
+      "old_known_body_difference_count": 0,
+      "oracle_defined_bits": 1302612,
+      "parent_functional_case_id": "integrated-simt-control-4-threads-seed-3",
+      "parent_samples": 2311,
+      "parent_stimulus": {
+        "path": "/opt/grader/cases/integrated-simt-control-4-threads-seed-3/stimulus.bits",
+        "sha256": "2f27cd9cdb997259c002304d19ff6e75ee1b6f65371357535ee426d3b3adf85d"
+      },
+      "samples": 20996,
+      "stimulus": {
+        "path": "/opt/grader/power-warm/cases/power-real-warm-integrated-simt-control-4-threads-seed-3/stimulus.bits",
+        "sha256": "95c4da1500e9f116bbc6cce985076d9b69aede3de52a088aad008df1af7b1e31"
+      },
+      "window_duration_ns": 20000,
+      "window_end_ns": 507126,
+      "window_start_ns": 487126
+    }
+  ],
+  "changes_F_scoring_inputs_gold_or_denominator": false,
+  "condition_source": "same_immutable_raw_oracle_output",
+  "external_arrays_persist_across_original_body_reset": true,
+  "format": "vortex-real-pin-P-warm-targets-v1",
+  "initial_settle_ns": 1,
+  "original_F_registry": {
+    "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
+    "sha256": "308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc"
+  },
+  "prefix_canonical_sha256": "93c2f00942f91ab9c50f0a3c79c952a974fedaa6e56b13c1050001b0ca84a925",
+  "prefix_program_sha256": "598b9675ff06e4c7f7f8c111d787020b3e29f0624b653f6052177e0d61435ba5",
+  "prefix_rows": 18685,
+  "qualifier_engine_sha256": "61714e486c8c40b812c00ccff65d1625be6734fe0edd3799c66d47fe2ae9b90f",
+  "qualifier_spec_sha256": "cba50f38ae38513dac01cea0e29081d5e6cd98eab5060d575ef2454957d8f514",
+  "recomputed_body_inputs": [
+    "sram0_rdata",
+    "sram1_rdata",
+    "sram2_rdata",
+    "sram3_rdata",
+    "sram4_rdata",
+    "sram5_rdata",
+    "sram6_rdata",
+    "sram7_rdata",
+    "sram8_rdata",
+    "sram9_rdata",
+    "sram10_rdata",
+    "sram11_rdata",
+    "sram12_rdata",
+    "sram13_rdata",
+    "sram14_rdata",
+    "sram15_rdata",
+    "sram16_rdata",
+    "sram17_rdata",
+    "sram18_rdata",
+    "sram19_rdata"
+  ],
+  "row_step_ns": 25,
+  "time_translation_ns": 467125
+}

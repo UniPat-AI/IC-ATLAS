@@ -1,0 +1,16 @@
+#!/usr/bin/python3
+"""Run a fresh fixed-cell model through the mechanical batch pin schedule."""
+import sys
+from gate_transport import replay
+
+try:
+    if len(sys.argv) != 3:
+        raise RuntimeError('two paths required')
+    cycles, samples, failure = replay(sys.argv[1], sys.argv[2])
+    if failure:
+        print(failure, file=sys.stderr, flush=True)
+        raise SystemExit(3)
+    print('cycles=%d samples=%d' % (cycles, samples), flush=True)
+except Exception:
+    print('mapped reference execution failed', file=sys.stderr, flush=True)
+    raise SystemExit(2)

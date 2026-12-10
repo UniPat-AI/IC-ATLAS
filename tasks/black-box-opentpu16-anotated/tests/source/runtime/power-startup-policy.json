@@ -1,0 +1,267 @@
+{
+  "drivers": [
+    {
+      "name": "clk",
+      "role": "clock",
+      "value": 0,
+      "width": 1
+    },
+    {
+      "name": "rst",
+      "role": "external_input",
+      "value": 0,
+      "width": 1
+    },
+    {
+      "name": "input0",
+      "role": "external_input",
+      "value": 0,
+      "width": 1
+    },
+    {
+      "name": "input1",
+      "role": "external_input",
+      "value": 0,
+      "width": 112
+    },
+    {
+      "name": "input2",
+      "role": "external_input",
+      "value": 0,
+      "width": 128
+    },
+    {
+      "name": "input3",
+      "role": "external_input",
+      "value": 0,
+      "width": 512
+    },
+    {
+      "name": "sram0_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 128
+    },
+    {
+      "name": "sram0_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 128
+    },
+    {
+      "name": "sram1_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram1_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram2_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram2_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram3_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram3_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram4_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram4_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram5_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram5_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram6_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram6_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram7_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram7_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram8_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram8_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram9_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram9_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram10_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram10_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram11_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram11_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram12_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram12_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram13_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram13_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram14_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram14_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram15_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram15_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram16_rdata0",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    },
+    {
+      "name": "sram16_rdata1",
+      "role": "external_storage_response",
+      "value": 0,
+      "width": 32
+    }
+  ],
+  "interface_sha256": "ce5c0e141ba2ada033bee5f3a8f1d6a1d05cb5620c7d793b26254886a48c6443",
+  "root_policy": {
+    "approval_state": "ROOT chosen implementation scope; per-task owners must validate exact driver behavior and report exceptions",
+    "change_scope": "P-only startup before the existing replayed input sequence; preserve F/probe/core/library/functional inputs/gold/A/D and window activity",
+    "clarification": "The task-specific pre-existing P runtime transformation is preserved: ITA already maps designated SRAM X/Z to zero, while other tasks may preserve Z. No new global X/Z rule is introduced.",
+    "excluded_tasks": [
+      "hw"
+    ],
+    "format": "chip-power-startup-policy-draft-v1",
+    "rules": [
+      "In the P-specific testbench, establish primary clock driver registers at their already-defined initial binary level using declaration initialization, before procedural stimulus. Do not infer polarity from names and do not default every clock to zero if the old driver specifies otherwise.",
+      "Promote existing deterministic initial values of external input driver registers to declaration initialization in the P-specific copy, retaining every original procedural assignment and timestamp.",
+      "For designated external-storage read responses already subject to a P-only unknown-to-zero rule, establish zero from time zero before the first scheduled response. Thereafter preserve the existing qualified P stimulus transformation byte-for-byte, including that task's existing handling of X and Z, and preserve all original event times. This migration does not broaden or narrow runtime input sanitization.",
+      "No internal force/deposit, no event suppression, no added clock cycles, no new reset, no global two-state simulation, no runtime replacement of internal X. Derived clocks and transparent latches retain vendor semantics.",
+      "Use the existing quiescent interval before the first scheduled edge to settle. Never silently delay, discard or reorder a real time-zero or later stimulus event. If a task has no valid interval and requires a phase shift, report a separate proposal before implementation.",
+      "Functional compile must remain byte-identical. Derive P testbench deterministically from the original plus explicit per-task driver inventory, independently regenerate it in verification, and bind source/transform/policy hashes into the power context.",
+      "A driver that already meets these conditions can retain exact prior P evidence. Any changed P semantics requires real new oracle P, symmetric candidate measurement, new context and baseline, and stock controls. Old numerical references must not be relabeled.",
+      "Public text describes deterministic P-only external initialization without revealing hidden reset sequences or internal signals. Do not claim this guarantees binary internal activity for every candidate."
+    ]
+  },
+  "root_policy_sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8",
+  "rule": "chip-power-external-driver-declaration-startup-v1",
+  "source_sha256": "8d8089f9b5ad56d4cd09188a51917954177ed4a773848bff377fbe764b1b14a0"
+}

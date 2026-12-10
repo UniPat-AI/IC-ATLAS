@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "canonical_stimulus_sha256": "1a66df8063f689f482d690ba12a28b79a70fd5e459e09273c577632987dc471e",
+      "functional_case_id": "long_natural_n1024",
+      "id": "long_natural_n1024",
+      "oracle_gold_sha256": "3528143de164ece9b419b92788e071da78069f190ab96c844f7f9ce128f705c5",
+      "stimulus_sha256": "6694abf4acb5b65226fd9c9ce8993c7cbae32ef99b35840ef87bbcc46fecb0e0",
+      "window": {
+        "end_tick": 31150,
+        "start_tick": 10680,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "9def5c932a647244bb998549bef572b8f993ed1255ce1c295c845ef32f248837",
+      "functional_case_id": "max_inverse_numeric",
+      "id": "max_inverse_numeric",
+      "oracle_gold_sha256": "5334342d3ec89c449c95c0e0cf0ebba0c2a233659833695eca7f2af997e4421f",
+      "stimulus_sha256": "9b91c2446ac936a69dc467793e988e4d1690f427fdef6d77fa663510df76ec79",
+      "window": {
+        "end_tick": 21010,
+        "start_tick": 10780,
+        "time_unit_s": 1e-09
+      }
+    },
+    {
+      "canonical_stimulus_sha256": "8dbe2bb04fc5ebcbe96926fadea69f9a2a70762acefb2c1ecbe093a5204043bf",
+      "functional_case_id": "max_reset_receive_half",
+      "id": "max_reset_receive_half",
+      "oracle_gold_sha256": "2f7b9efefb27db47f4a4140951e39bc38126d7c9d12846fe2421f01f078aa811",
+      "stimulus_sha256": "62faac1f1e17c8ae334f343391192c099356ba4858550c7192c1809d2b991c9d",
+      "window": {
+        "end_tick": 56800,
+        "start_tick": 36330,
+        "time_unit_s": 1e-09
+      }
+    }
+  ],
+  "configuration_id": "n1024_b0_d16_c18_h64",
+  "constraints_sha256": "5747ff655b50f4ef2018fa22fc7ad8aa4eb8a22515b883616636d30b7f1d92b3",
+  "direct_measurement_context": {
+    "constraints_sha256": "5747ff655b50f4ef2018fa22fc7ad8aa4eb8a22515b883616636d30b7f1d92b3",
+    "direct_runtime_sha256": {
+      "bounded_runtime": "a8b2ffc134d04db97428f42933adb7795054e7ff0b61ab1a1823905ba20fd34f",
+      "common": "3ab4271a8dbfdafa0b9ae2c93934e818f06d5fc5ec652b695929ba5f5429debd",
+      "direct_ad": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
+      "external_storage_policy": "a09cb43e91d19903206226a629d031a229a18c826709c4fe0850926f16c440b0",
+      "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
+      "native_case_validator": "f0a7501d1553dfbda88b9a4b70edd134b751cfde92cba2de3b7038dc71a9bfcc",
+      "native_power_initialization": "19566b943c79651e4edcc79967db7d1aa07c66bb48807d963e3208615967936a",
+      "native_power_preparation": "793d9e5c7eff556d0977987a6a27d10c0501eb31a02c2b9a04202a28cd58029b",
+      "observer_projection": "887f2514bbc94dc9d41a73b9327cf3cca5a6923a40ce70fb4c687a51319d36cd",
+      "observer_renderer": "ecddcad646fb58fb4e67dec43f4d275f5237206cdc0ccbb9754e5c6bf8140a2e",
+      "official_functional_profile": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+      "official_state_catalog": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+      "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
+      "power_initialization_rule": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+      "power_startup_policy": "60f12f624267d81160fd21b11b3d598c89baf1ec94d8462be5c9160c391c7887",
+      "power_startup_transform": "bb7380f92157091d202dcc0d05c8cd973333ffc2792badf08aa3e56e997013e7",
+      "scorer": "97af5589b5eb6dc994219ef02a73158e2cead4d9c3a2a2f716d9fc2246e04f0d"
+    },
+    "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "format": "chip-direct-netlist-power-context-v1",
+    "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
+    "power_config_sha256": "3daebdafd8b97e4eaa8e8755d45810fe6a48dc9f07ec0793792ad345efaf2110",
+    "scorer_sha256": "97af5589b5eb6dc994219ef02a73158e2cead4d9c3a2a2f716d9fc2246e04f0d",
+    "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
+  },
+  "expected_case_ids": [
+    "long_natural_n1024",
+    "max_inverse_numeric",
+    "max_reset_receive_half"
+  ],
+  "format": "chip-ppa-power-plan-v1",
+  "functional_workload_sha256": "f1a6b7b0b06e31d58e69e29d23fdbaa7791ec9652a6418b66c22d0496e25ed04",
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "power_context_id": "8eb52d5807ae04c44591afdf1977b719c8fc21bee61fdaef7427e946c7ffcd16",
+  "source_plan": {
+    "path": "/p3/source-power-plan.json",
+    "sha256": "a0f698c2c2cb36932763bca3066883e9d2090c07d7cb5aefeba361c805dcf4a7"
+  }
+}

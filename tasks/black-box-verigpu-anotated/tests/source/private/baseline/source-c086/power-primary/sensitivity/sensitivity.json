@@ -1,0 +1,888 @@
+{
+  "F_result": {
+    "path": "/logs/verifier/full-primary/result.json",
+    "sha256": "19d3cf0e8d6dd84baeafe58fc3b4d783e791035cf1ec5ceb9ac2c92f389a47ae"
+  },
+  "checks": [
+    {
+      "fill": "1",
+      "id": "alu-add-carry-chain",
+      "official_P0": 0.0002886644215323,
+      "passed": true,
+      "relative_difference": 0.00042990657609011363,
+      "seed": null,
+      "sensitivity_power": 0.0002887885202654
+    },
+    {
+      "fill": "1",
+      "id": "mul-dependent-reissue",
+      "official_P0": 0.0002982866135426,
+      "passed": true,
+      "relative_difference": 0.00038725540421718525,
+      "seed": null,
+      "sensitivity_power": 0.0002984021266457
+    },
+    {
+      "fill": "1",
+      "id": "divu-remu-dependent",
+      "official_P0": 0.000293711462291,
+      "passed": true,
+      "relative_difference": 0.00028805425038594797,
+      "seed": null,
+      "sensitivity_power": 0.0002937960671261
+    },
+    {
+      "fill": "1",
+      "id": "float-add-mul-dependency",
+      "official_P0": 0.000289832270937,
+      "passed": true,
+      "relative_difference": 0.00041019982735408464,
+      "seed": null,
+      "sensitivity_power": 0.0002899511600845
+    },
+    {
+      "fill": "1",
+      "id": "memory-highest-word",
+      "official_P0": 0.0003006223705597,
+      "passed": true,
+      "relative_difference": 0.00045617779157506954,
+      "seed": null,
+      "sensitivity_power": 0.0003007595078088
+    },
+    {
+      "fill": "1",
+      "id": "host-copy-last-word",
+      "official_P0": 0.0003473301185295,
+      "passed": true,
+      "relative_difference": 0.0012504428459551927,
+      "seed": null,
+      "sensitivity_power": 0.0003468958020676
+    },
+    {
+      "fill": "1",
+      "id": "launch-reset-abort-restart",
+      "official_P0": 0.0002875326317735,
+      "passed": true,
+      "relative_difference": 0.00016478490009200734,
+      "seed": null,
+      "sensitivity_power": 0.0002875800128095
+    },
+    {
+      "fill": "random",
+      "id": "alu-add-carry-chain",
+      "official_P0": 0.0002886644215323,
+      "passed": true,
+      "relative_difference": 0.00014810805804562683,
+      "seed": 20261107,
+      "sensitivity_power": 0.0002887071750592
+    },
+    {
+      "fill": "random",
+      "id": "mul-dependent-reissue",
+      "official_P0": 0.0002982866135426,
+      "passed": true,
+      "relative_difference": 0.0001460623179918272,
+      "seed": 20261107,
+      "sensitivity_power": 0.0002983301819768
+    },
+    {
+      "fill": "random",
+      "id": "divu-remu-dependent",
+      "official_P0": 0.000293711462291,
+      "passed": true,
+      "relative_difference": 7.719100821992761e-05,
+      "seed": 20261107,
+      "sensitivity_power": 0.0002937341341749
+    },
+    {
+      "fill": "random",
+      "id": "float-add-mul-dependency",
+      "official_P0": 0.000289832270937,
+      "passed": true,
+      "relative_difference": 0.00014851543329123202,
+      "seed": 20261107,
+      "sensitivity_power": 0.0002898753155023
+    },
+    {
+      "fill": "random",
+      "id": "memory-highest-word",
+      "official_P0": 0.0003006223705597,
+      "passed": true,
+      "relative_difference": 0.00016070779599677092,
+      "seed": 20261107,
+      "sensitivity_power": 0.0003006706829183
+    },
+    {
+      "fill": "random",
+      "id": "host-copy-last-word",
+      "official_P0": 0.0003473301185295,
+      "passed": true,
+      "relative_difference": 5.7146821830601115e-05,
+      "seed": 20261107,
+      "sensitivity_power": 0.0003473102697171
+    },
+    {
+      "fill": "random",
+      "id": "launch-reset-abort-restart",
+      "official_P0": 0.0002875326317735,
+      "passed": true,
+      "relative_difference": 5.90108089482346e-05,
+      "seed": 20261107,
+      "sensitivity_power": 0.0002875495993067
+    }
+  ],
+  "format": "chip-native-P-sensitivity-v1",
+  "modes": [
+    {
+      "fill": "0",
+      "job": {
+        "path": "/logs/verifier/power-primary/inputs/job.json",
+        "sha256": "f883e67360c61855849688c439f9e9e55eac7112e0059a6ef039906efa51ec41"
+      },
+      "measurements": [
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-0/analysis/native/annotated-activity.tsv",
+              "sha256": "9dabdac467c966c364795c12c5dd419d4ed2825bc7d6bf367a276e8f3d0d558a"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-0/analysis/native/consumed-activity.tsv",
+              "sha256": "219088c0014e5247b60df02215495c62a01d603a01eb3e877e29abb7eaa7eaa5"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-0/analysis/native/activity.json",
+              "sha256": "45c5a7034c85f3a88a73877e6c150ab6a92213a03e79275c7e194588641bf1f4"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-0/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/alu-add-carry-chain.case.json",
+            "sha256": "6841a6e5304a934cb5049650f42548016707ec6b2dd27f81f33925bd31acfbc0"
+          },
+          "id": "alu-add-carry-chain",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "alu-add-carry-chain",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/alu-add-carry-chain.samples",
+              "sha256": "5f812b4f5cc028258d4120f4bf26ab05bb9f8d4284936148364aa2e8cddc1eeb"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/alu-add-carry-chain.json",
+              "sha256": "982e8d7d2057247e4b75519fe4424757a29d05d619a6a79dcd6f674cefddedcd"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/alu-add-carry-chain.cycles",
+              "sha256": "6c37c28d380ee75caec82d1eb0d5cb79708448bd8b65be9b665880174a9b93b0"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-0/analysis/manifest.json",
+            "sha256": "ada058f9f22eace51cd6cb2ce7ee153c56af29c935315d764d8e66006073f546"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-0/native-power.json",
+            "sha256": "f6233c991ff7dcb00a756cf805e786a5d08ef0d010b73ad1b3d5ea880ff6e264"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-0/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-1/analysis/native/annotated-activity.tsv",
+              "sha256": "7df049787b23034accf07a97b551199ad88efb07fa59a00b938f810a62eb6949"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-1/analysis/native/consumed-activity.tsv",
+              "sha256": "740e956a83a348c02c81a85aac1016f614a01192af28e047c39c94978a55156d"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-1/analysis/native/activity.json",
+              "sha256": "80675984fedbfbcfb039b51fc9fcc819da0b2cbf2911788a330882baee6c4bbe"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-1/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/mul-dependent-reissue.case.json",
+            "sha256": "55051cee2f91c6a046bc9efbd5b64d1f54c212eecf19e899b80e10d1add64fb9"
+          },
+          "id": "mul-dependent-reissue",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "mul-dependent-reissue",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/mul-dependent-reissue.samples",
+              "sha256": "d5a64462cd1333df7a8e08c688dce37617df5ee30285c974e189a5afc5c081b3"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/mul-dependent-reissue.json",
+              "sha256": "5214227af971f7ff4492dc394a6e85358f7302c4b468505751b7b99415dade76"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/mul-dependent-reissue.cycles",
+              "sha256": "180bf822f6a08fd74bf86c788ad8ca62c71a0ef88f839dd6a76ec345053c7bd9"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-1/analysis/manifest.json",
+            "sha256": "502a8862cc19dc0dfce77a3cd2fde0ecf862829fb2cd3ab224c90d72d68d38d1"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-1/native-power.json",
+            "sha256": "8e4bab15aeb6bb9a8fa3a6d1f8ba29bd342779a0c8a92d495185fcca1d25ddc3"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-1/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-2/analysis/native/annotated-activity.tsv",
+              "sha256": "616cca76af7b780b278a2feabdf038a28d9b9ac52b7930550ad6b337989c5ba9"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-2/analysis/native/consumed-activity.tsv",
+              "sha256": "45fd58488a96cf4c7a1d7dbb5a2f1e65f78d141b2efa89a94b6bf4370862edab"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-2/analysis/native/activity.json",
+              "sha256": "43dd102f6c3ede5a3f36e85a9abf3046172fe9a21b51c698127bfab45e01a5ba"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-2/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/divu-remu-dependent.case.json",
+            "sha256": "f582af52fdcb1a3c1634225d8ade5a820f882a794d23f933b8250f69e4627ce2"
+          },
+          "id": "divu-remu-dependent",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "divu-remu-dependent",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/divu-remu-dependent.samples",
+              "sha256": "32a56a271ac05de062d36464f8b1f3e49a50cf36aaf1567be21d6296cac6e850"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/divu-remu-dependent.json",
+              "sha256": "c4f1a99e89f054f405e567c9297f731b22a9820b46c4d587d24302567d5655a6"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/divu-remu-dependent.cycles",
+              "sha256": "634dad196c95e9f5929a550011faac5f941da252a0a804d55dde78b1a2863d56"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-2/analysis/manifest.json",
+            "sha256": "8755ce29c696be889bfdce884dec9b4176f3f2a010129ef033565ffe923ffcb8"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-2/native-power.json",
+            "sha256": "714583ed098d2a07147dd039a11d53588a10091b2abf928d915e08cc6d21fc04"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-2/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-3/analysis/native/annotated-activity.tsv",
+              "sha256": "ea0d87906759766ef0f4647d2d3301fc00ce1b427d9cc597c5fc124e6fb35e35"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-3/analysis/native/consumed-activity.tsv",
+              "sha256": "d55707bb1c870c7d12eb882a95b2e0cf18828d0953a2451045bf1b0de9588581"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-3/analysis/native/activity.json",
+              "sha256": "6a30f13da2593db67be94b0878f2c9f8938bb1ac76837a191cba76a6ca60a226"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-3/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/float-add-mul-dependency.case.json",
+            "sha256": "111c238bb013ef87b42fb174c9fc1c7711f586bdb09d8148c38f3d3bda88a2e8"
+          },
+          "id": "float-add-mul-dependency",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "float-add-mul-dependency",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/float-add-mul-dependency.samples",
+              "sha256": "5488a8fc5c59434512f985e6cf9513afb956befe227eb563506d044c84c0a67e"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/float-add-mul-dependency.json",
+              "sha256": "98a7f340658641b71597df6992a81135129d56dc521c24bbe50cb0908fd745f6"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/float-add-mul-dependency.cycles",
+              "sha256": "f6799b05260f36c7e0113e8da5a7648acc3ba943546507297c7459d278358961"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-3/analysis/manifest.json",
+            "sha256": "4a23db2a9600000ff05ec6af3271a0a8c79698f9941288c064c05728428004d3"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-3/native-power.json",
+            "sha256": "297820ce15180568cc9200e4c0dd1b8adb0af5b02d9892fd34304649e91281f9"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-3/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-4/analysis/native/annotated-activity.tsv",
+              "sha256": "f0ac3f99f982cb0c195dfbe9bdb94ee8d35a39f4e5c2444e963526f889ee2e07"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-4/analysis/native/consumed-activity.tsv",
+              "sha256": "6e2df4bfa7e2e2827c4350ac731a3867765c69b65509653cafdd607da6382128"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-4/analysis/native/activity.json",
+              "sha256": "443b62921d3bb63d3b4c18a8b01edbadf95cb06edb62384652745e19cc66a76a"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-4/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/memory-highest-word.case.json",
+            "sha256": "c9c7c1e7b9de01567eba7a0392563a988a2dbb498f2a792d80f0eff2bb2e3257"
+          },
+          "id": "memory-highest-word",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "memory-highest-word",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/memory-highest-word.samples",
+              "sha256": "8c6915ef183332a775f276abe8619fd40fe15b0bcfc7fe99bcca5cd91b292a45"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/memory-highest-word.json",
+              "sha256": "07c4ba94f28bf5c3411a15453d7daad2c29a47f5c7d0e6be5055fb75281f0f18"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/memory-highest-word.cycles",
+              "sha256": "5485f93146d7f441653bb71b3a4034cbc95d7a124e052402b5d734c5af8a2b94"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-4/analysis/manifest.json",
+            "sha256": "fa38aa88b8e95c4c15b453f94c45880749a3fc2f2ee5f926403c7e970e5691a4"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-4/native-power.json",
+            "sha256": "109ebac6b5eb7684f29a17df8482673c5338da8d0c62b4734112c6e70e056778"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-4/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-5/analysis/native/annotated-activity.tsv",
+              "sha256": "d519be067dd08606184d5f1d67adf95a0523c49997c3dfdc543ddfe9cee81ab4"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-5/analysis/native/consumed-activity.tsv",
+              "sha256": "31240bcc5a5674789d9aa53faa963749ac0c0c608cdaea722fec2991d9ad02bb"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-5/analysis/native/activity.json",
+              "sha256": "547d3c499a5c94370b2bbafabd18709fd8a5964cd8cace456ebb080d88ccd9b0"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-5/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/host-copy-last-word.case.json",
+            "sha256": "4469ef19583cc7bb0d4e91f8dc0cb66f41785423379d4dca2b82fcdec97eb981"
+          },
+          "id": "host-copy-last-word",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "host-copy-last-word",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/host-copy-last-word.samples",
+              "sha256": "4b6314e64cab72f1927f4c5642133e60258bd7f10dd039394bf9c65342cba525"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/host-copy-last-word.json",
+              "sha256": "f530809539cb434c4c931231af441565c5df29ec1cfdb88361684dc21c3b7d6e"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/host-copy-last-word.cycles",
+              "sha256": "cbe8cfa14bd8985c2cec8bfdf45b612b62d0f2ef2dac480a186930074f88b9cf"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-5/analysis/manifest.json",
+            "sha256": "d3b19e81715f5e5bde2b63b6745c44a0301b5f35d04f4d412cd87f18e7c8bea5"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-5/native-power.json",
+            "sha256": "69a82397e2b3063335e3af039c0fea7738506a3c5448624675a5086b2136ff22"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-5/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        },
+        {
+          "activity_artifacts": {
+            "annotation_snapshot": {
+              "path": "/logs/verifier/power-primary/power-6/analysis/native/annotated-activity.tsv",
+              "sha256": "516052ec22be4e17335fb9df75fb4b816f21b3fa9454113185228366be4728b8"
+            },
+            "consumed_activity": {
+              "path": "/logs/verifier/power-primary/power-6/analysis/native/consumed-activity.tsv",
+              "sha256": "ee0bae56318876d0ae5124c688c187630a91e3c320ead194ab82a313afe89801"
+            },
+            "independent_vcd_activity": {
+              "path": "/logs/verifier/power-primary/power-6/analysis/native/activity.json",
+              "sha256": "c28b9c8c4ffabd545e9f366fb872953e8082f146bc128ad0334e5e5cac653c93"
+            },
+            "physical_pin_inventory": {
+              "path": "/logs/verifier/power-primary/power-6/analysis/native/pins.tsv",
+              "sha256": "297b118f50da51d815274080c8827595b1d3df0c5b8420648a6572b5d29439d4"
+            }
+          },
+          "case_record": {
+            "path": "/logs/verifier/power-primary/inputs/launch-reset-abort-restart.case.json",
+            "sha256": "0c805e83a6cc7e289b29df29e0a381da8c3dcf4f27ecd6b55cb66950bff9b8e8"
+          },
+          "id": "launch-reset-abort-restart",
+          "input_provenance": {
+            "codec": {
+              "path": "/opt/circuit_verifier/trace_codec.py",
+              "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
+            },
+            "codec_dependency": {
+              "path": "/opt/circuit_verifier/chipprobe.py",
+              "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
+            },
+            "comparator": {
+              "path": "/opt/circuit_verifier/case_comparison.py",
+              "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+            },
+            "event_runtime": {
+              "path": "/opt/circuit_verifier/event_driver/event_replay.py",
+              "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+            },
+            "format": "chip-static-firstD-raw-event-provenance-v1",
+            "functional_case_id": "launch-reset-abort-restart",
+            "gold": {
+              "path": "/opt/circuit_cases/traces/launch-reset-abort-restart.samples",
+              "sha256": "45025b68e71441e9700fa9e4e01363d43a4582bb5998ecdb7bfc9c4d8e9bf01a"
+            },
+            "interface": {
+              "path": "/opt/circuit_verifier/interface.json",
+              "sha256": "0b459b37a2a5c9727f960094f15375cdec06f4b88225e11f8e1e06f477346907"
+            },
+            "model_profile": {
+              "path": "/logs/verifier/power-primary/inputs/power-compile/model-profile.json",
+              "sha256": "99b9d2f22edb00704499a802262458db96a63d488c30d01e6bb7227724bb008e"
+            },
+            "original_case": {
+              "path": "/opt/circuit_private/power-cases/launch-reset-abort-restart.json",
+              "sha256": "f1abcbc73a994839547e02cc35c0deede30df76615051bd9dbcb023c1e0ac8df"
+            },
+            "original_registry": {
+              "path": "/opt/circuit_cases/full-corpus.json",
+              "sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b"
+            },
+            "original_stimulus": {
+              "path": "/opt/circuit_cases/traces/launch-reset-abort-restart.cycles",
+              "sha256": "fd275d9737feb7044ebcafa489da32f445490399ddf7a8165a38f31af805fcab"
+            }
+          },
+          "native_manifest": {
+            "path": "/logs/verifier/power-primary/power-6/analysis/manifest.json",
+            "sha256": "2617b5904409fd921bb69a9f51b2a44b81c509f7aa6d568b2fcf81093df31d98"
+          },
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/power-6/native-power.json",
+            "sha256": "4f8211bbcaf3786943fc065707ee28f7cb5d0c8e0257b903e87d7d7606a57bf5"
+          },
+          "sta_header": {
+            "path": "/logs/verifier/power-primary/power-6/analysis/header/header.tcl",
+            "sha256": "6aca8b886f991cd76f51966f56e26848d580b788454ac3646f1700c37e47626b"
+          }
+        }
+      ],
+      "seed": null
+    },
+    {
+      "fill": "1",
+      "job": {
+        "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/job.json",
+        "sha256": "a5293980c0d879a1285856f11bdbd4231892b2212aa3872dca726dedf6199e93"
+      },
+      "measurements": [
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/alu-add-carry-chain.case.json",
+            "sha256": "f6f0ab106d638c8bb994423ebeac066c909c059babe617627b55815720badd6f"
+          },
+          "id": "alu-add-carry-chain",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-0/native-power.json",
+            "sha256": "cd95547fc963fa9ef4d273f8619acb53cc38e37d1ab7c7b9483dda52289964eb"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/mul-dependent-reissue.case.json",
+            "sha256": "35b2d4e73e4aa6f668ea8c7d1737178297c0f2877ef5c137c41839b09ef5c90b"
+          },
+          "id": "mul-dependent-reissue",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-1/native-power.json",
+            "sha256": "1fa9d96d80632736b3da1c31337bbde62f5725f0bfb21a2574b4877ee2b06675"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/divu-remu-dependent.case.json",
+            "sha256": "8d13801cecdaebd2a3998751e0828b5f1839df42effc5307a6ce1988672cb20f"
+          },
+          "id": "divu-remu-dependent",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-2/native-power.json",
+            "sha256": "e9a7ff7db3dabf4c8e40bff636d6626a5a5da6ff63b914741107e402db925583"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/float-add-mul-dependency.case.json",
+            "sha256": "a263a9dfe1250768ceaec7ca7dd24cb2c6b65c0d825968758e857a5c209e0f0f"
+          },
+          "id": "float-add-mul-dependency",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-3/native-power.json",
+            "sha256": "3f3fa16c80e2f4bc22aeb800783f5fc0c1a56bbccc3b5ec87a8225d1e3dccb59"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/memory-highest-word.case.json",
+            "sha256": "e1c2690836d0c04f7d67d355b3cc08a367d0652c99b33449345cd201a666afa8"
+          },
+          "id": "memory-highest-word",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-4/native-power.json",
+            "sha256": "c0cda75584929670b8a2f99a034a882cf6912135aa26d39ad7992dc60332bb43"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/host-copy-last-word.case.json",
+            "sha256": "e788c42953a32b2ab0fd3930c14ead1dc0f93cca7f435234e45a3b69d3876da1"
+          },
+          "id": "host-copy-last-word",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-5/native-power.json",
+            "sha256": "cbe409e94e741d5df117f000d82039578728dfd9173f1f43a4eadb5ef88c4f17"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/inputs/launch-reset-abort-restart.case.json",
+            "sha256": "897283b350361b1115d9acaa5fe47ba0aea7a8472545336607c73c45814ce5fe"
+          },
+          "id": "launch-reset-abort-restart",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-1/window-6/native-power.json",
+            "sha256": "def534dad557fa5e55c78fd19f2e35cf0ddb360254d620b3a8cd04fdbd28d419"
+          }
+        }
+      ],
+      "seed": null
+    },
+    {
+      "fill": "random",
+      "job": {
+        "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/job.json",
+        "sha256": "fd8f61902bba0201e085f82ef7241a750378e650db5930cb58e270e3d47d05d9"
+      },
+      "measurements": [
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/alu-add-carry-chain.case.json",
+            "sha256": "a6ec8212227231b1eec8d84ff756844086ed39e53d26889f40ab3e6daf37ae6b"
+          },
+          "id": "alu-add-carry-chain",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-0/native-power.json",
+            "sha256": "77b5df9ff7d99aad1b1f3829ae6c61d0c662da98344f37a1a987b415d5ef618f"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/mul-dependent-reissue.case.json",
+            "sha256": "0c1c4d76da9fef65db3bbb6e360edba870f7939d499d7187335cec9d075aea32"
+          },
+          "id": "mul-dependent-reissue",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-1/native-power.json",
+            "sha256": "7c587589341590d2ae53f82b6f47e12d65a599086ceaf68d08e83f50f9897db4"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/divu-remu-dependent.case.json",
+            "sha256": "e7c42bfe7c9e06739a9b19667a7999876b5d7ade85cf5ba0f33a35013bc0f136"
+          },
+          "id": "divu-remu-dependent",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-2/native-power.json",
+            "sha256": "12312eac813c670543d71772034954deca42c9b9c83f87edcdc28df72cc3b979"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/float-add-mul-dependency.case.json",
+            "sha256": "a398ad0c6f96506207cbf89cb03a316dc3fa114b9e8cae9ce1c6a2026eac80b8"
+          },
+          "id": "float-add-mul-dependency",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-3/native-power.json",
+            "sha256": "b7fb46c3a4939d9d8ee87c1df6feaad68682d84e438949d82cb24458ad15a512"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/memory-highest-word.case.json",
+            "sha256": "1171742841e1a95799a47eee3247595a23c71fafa6ea36fe122d28ba024e07c2"
+          },
+          "id": "memory-highest-word",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-4/native-power.json",
+            "sha256": "705c8809fd8a123811d81652fcc62fb8526f2bac5ee559631c380a134b313e4d"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/host-copy-last-word.case.json",
+            "sha256": "f9f9638318970b64a091b085f69dca65d1e94720f08570bd7206fcebab0f0d4c"
+          },
+          "id": "host-copy-last-word",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-5/native-power.json",
+            "sha256": "3830d8c70741dbe719d289c1fb216d577369b1122431b53c19e1268768ff54da"
+          }
+        },
+        {
+          "case_record": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/inputs/launch-reset-abort-restart.case.json",
+            "sha256": "e65a4b108b04e11678144fe7605413d6c594abf227c4551df6dfc7df6f8e1887"
+          },
+          "id": "launch-reset-abort-restart",
+          "native_metrics": {
+            "path": "/logs/verifier/power-primary/sensitivity/mode-random/window-6/native-power.json",
+            "sha256": "6352e5632ea2d3915105237305de4e20072bdaef9d8881d4e72ed21a66c376bc"
+          }
+        }
+      ],
+      "seed": 20261107
+    }
+  ]
+}

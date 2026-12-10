@@ -1,0 +1,17 @@
+{
+  "cycles": 2340,
+  "expected": "traces/alu-add-carry-chain.samples",
+  "expected_sha256": "5f812b4f5cc028258d4120f4bf26ab05bb9f8d4284936148364aa2e8cddc1eeb",
+  "family": "integer",
+  "input": "traces/alu-add-carry-chain.cycles",
+  "input_sha256": "6c37c28d380ee75caec82d1eb0d5cb79708448bd8b65be9b665880174a9b93b0",
+  "kind": "program",
+  "name": "alu-add-carry-chain",
+  "program_rewrite": "normal sequential RAM result stores; illegal instruction termination",
+  "real_initialization_prefix_cycles": 245,
+  "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
+  "samples": 4680,
+  "semantic_result_count": 1,
+  "source_case_gold_sha256": "454a0868d52cd6b4495d533cd3b5136cbc3aba2083137e85e63e3b448e3a4984",
+  "source_case_input_sha256": "42495aad12490326eca8bdb23d27cfe6401fab94934dbdc2af31231eb81ab2c8"
+}

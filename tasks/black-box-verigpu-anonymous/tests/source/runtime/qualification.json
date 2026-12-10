@@ -1,0 +1,102 @@
+{
+  "format": "clx-output-qualify-spec-v1",
+  "outputs": [
+    [
+      "output0",
+      1
+    ],
+    [
+      "output1",
+      32
+    ],
+    [
+      "output2",
+      1
+    ],
+    [
+      "output3",
+      32
+    ],
+    [
+      "output4",
+      32
+    ],
+    [
+      "output5",
+      1
+    ],
+    [
+      "output6",
+      1
+    ],
+    [
+      "output7",
+      32
+    ],
+    [
+      "output8",
+      32
+    ],
+    [
+      "output9",
+      32
+    ],
+    [
+      "output10",
+      1
+    ],
+    [
+      "output11",
+      1
+    ],
+    [
+      "output12",
+      32
+    ],
+    [
+      "output13",
+      32
+    ]
+  ],
+  "groups": [
+    {
+      "id": "g0",
+      "kind": "valid-pair",
+      "data": [
+        "output4"
+      ],
+      "qualifier": "output2 | output0",
+      "basis": "core write-out path: the data word is only meaningful on the cycle one of the two public emit indications is 1 (audit pairs[0], user_decide answered A)"
+    },
+    {
+      "id": "g1",
+      "kind": "valid-pair",
+      "data": [
+        "output8"
+      ],
+      "qualifier": "output5",
+      "basis": "host read data qualified by its acknowledge (audit pairs[1])"
+    },
+    {
+      "id": "g2",
+      "kind": "mem-port",
+      "data": [
+        "output13",
+        "output3"
+      ],
+      "qualifier": "output10",
+      "basis": "external main-memory write port 0: address and data only matter when the write enable is 1 (audit mem_ports[0]; read addresses stay compared per G5)"
+    },
+    {
+      "id": "g3",
+      "kind": "mem-port",
+      "data": [
+        "output12",
+        "output7"
+      ],
+      "qualifier": "output11",
+      "basis": "external main-memory write port 1 (audit mem_ports[1]); mem_wdata_1 is the only masked field with many nonzero reference values while disabled (2,516,315 row fields)"
+    }
+  ],
+  "unknown_qualifier_policy": "preserve original data; mask only if qualifier evaluates exactly to 0"
+}

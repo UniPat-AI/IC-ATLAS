@@ -12,7 +12,6 @@ timeout_sec = 16384.0
 collect = []
 
 [environment]
-docker_image = "ic-atlas-local/nvdla-agent-anotated:20261211"
 cpus = 4
 memory_mb = 8192
 network_mode = "no-network"
@@ -26,7 +25,6 @@ interval_sec = 10.0
 timeout_sec = 600.0
 
 [verifier.environment]
-docker_image = "ic-atlas-local/nvdla-verifier:20261211"
 cpus = 32
 memory_mb = 102400
 network_mode = "no-network"

@@ -1,0 +1,37 @@
+{
+ "models": [
+  {
+   "argv": [
+    "/opt/cad/bin/iverilog",
+    "-B",
+    "t/runtime/icarus-target-profile",
+    "-g2012",
+    "-DTETRAMAX",
+    "-gno-specify",
+    "-s",
+    "tb",
+    "-o",
+    "/opt/oracle/model/functional.vvp",
+    "/opt/oracle/model/dut.v",
+    "/opt/oracle/model/chip.v",
+    "/opt/oracle/model/sram_dp.v",
+    "/opt/oracle/model/cells.v",
+    "/opt/oracle/model/chip_replay.sv"
+   ],
+   "cwd": "/",
+   "output": "/opt/oracle/model/functional.vvp",
+   "inputs": {
+    "/opt/oracle/model/dut.v": "45c2c98b682f4eb225f30e2c0360d5d88210bd554cbb37caa5760fe28d5895af",
+    "/opt/oracle/model/chip.v": "a7471232b9d570c90c645ace52f4dd8f9ca2da2ba6ecdee332b24bf4032ec717",
+    "/opt/oracle/model/sram_dp.v": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62",
+    "/opt/oracle/model/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
+    "/opt/oracle/model/chip_replay.sv": "f258f48b0b9d7b59e61555d20439113351404e9fd9e493c914fa2732e2be252a"
+   },
+   "label_base": {
+    "heap": "55557b5ad530",
+    "mmap": "7f3c43e13018"
+   },
+   "sha256": "789af8a24d6cdf5b666f8a64379860c9fb329d821caa4d7f1d281a4431853cd1"
+  }
+ ]
+}
