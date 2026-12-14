@@ -2,10 +2,7 @@
 
 IC-ATLAS is a benchmark for chip design agents. Agents turn circuit specifications into layouts or reconstruct a working chip by probing its pins. The collection has [69 Harbor tasks](tasks/INDEX.json).
 
-<p align="center">
-  <img src="docs/media/tasks-and-evaluation-preview.webp" width="720" alt="Animated overview of Spec-to-GDS and black-box reconstruction"><br>
-  <a href="https://github.com/UniPat-AI/IC-ATLAS/raw/refs/heads/main/docs/media/IC-Atlas-Tasks-and-Evaluation-v5.mp4">Download the overview (MP4, 1:06)</a>
-</p>
+https://github.com/user-attachments/assets/37ab770f-7fc8-46f5-b21b-497322abc1c5
 
 | Track | Tasks | Task format |
 | --- | ---: | --- |
