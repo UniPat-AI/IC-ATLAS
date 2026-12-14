@@ -14,7 +14,7 @@ Spec-to-GDS scores the delivered layout against a reference and tracks how early
 
 ## Quickstart
 
-Run the packaged GCD reference with Harbor 0.21.0. It needs Linux amd64, Python 3.12+, Docker with BuildKit and Compose, 16 CPUs and 24 GiB of RAM. The first build downloads its dependencies.
+Use Linux amd64, Python 3.12+ and Docker with BuildKit and Compose. Set up Harbor 0.21.0 once, then choose a reference design below. The first build downloads its dependencies.
 
 ```sh
 git clone https://github.com/UniPat-AI/IC-ATLAS.git
@@ -24,16 +24,36 @@ python3.12 -m venv ../ic-atlas-venv
 python -m pip install 'harbor==0.21.0'
 export PYTHONPATH="$PWD/adapters${PYTHONPATH:+:$PYTHONPATH}"
 export PYTHONDONTWRITEBYTECODE=1 LITELLM_LOCAL_MODEL_COST_MAP=True
+```
 
+**Digital Spec-to-GDS: GCD** (16 CPUs, 24 GiB)
+
+```sh
 harbor trials start -p tasks/spec2gds/digital/gcd \
   --env ic_atlas_harbor.digital:GuardedDockerEnvironment \
   -a ic_atlas_harbor.digital:GuardedOracle \
   --trials-dir ../ic-atlas-results --trial-name gcd-oracle
 ```
 
-The expected reward is `1.0` in `../ic-atlas-results/gcd-oracle/result.json`. For an empty submission, use `GuardedNop` and a fresh trial name. Its expected reward is `0.0`.
+**Analog Spec-to-GDS: Bandgap reference**
 
-[Run an analog task](adapters/README.md#analog-oracle-and-no-op) · [Run a black-box task](adapters/README.md#black-box-tasks) · [Run a model](adapters/README.md#model-trials)
+```sh
+harbor trials start -p tasks/spec2gds/analog/bandgap-reference \
+  --env ic_atlas_harbor.analog.agents.analog_environment:AnalogOfflineEnvironment \
+  -a ic_atlas_harbor.analog.agents.offline:OfflineOracle \
+  --trials-dir ../ic-atlas-results --trial-name bandgap-oracle
+```
+
+**Black-box reconstruction: NVDLA** (32 CPUs, 100 GiB for the verifier)
+
+```sh
+harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
+  --trials-dir ../ic-atlas-results --trial-name nvdla-oracle
+```
+
+Read `verifier_result.rewards` in `../ic-atlas-results/<trial-name>/result.json`. The expected reference score is `1.0` under `reward` for GCD and NVDLA, and `final_score` for Bandgap. For an empty GCD submission, use `GuardedNop` and a fresh trial name. Its expected reward is `0.0`.
+
+[Run a model](adapters/README.md#model-trials)
 
 To watch the overview with playback controls, open `docs/media/overview.html` in a browser after cloning.
 
