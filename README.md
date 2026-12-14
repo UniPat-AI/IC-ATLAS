@@ -3,15 +3,15 @@
 IC-ATLAS is a benchmark for chip design agents. Agents turn circuit specifications into layouts or reconstruct a working chip by probing its pins. The collection has [69 Harbor tasks](tasks/INDEX.json).
 
 <p align="center">
-  <a href="tasks/spec2gds/digital/jpeg/instruction.md"><img src="docs/images/jpeg-signal-routes.webp" width="440" alt="Signal routing in the JPEG encoder layout"></a><br>
-  <em>Signal routing in the JPEG encoder.</em>
+  <a href="docs/media/IC-Atlas-Tasks-and-Evaluation-v5.mp4"><img src="docs/media/tasks-and-evaluation-preview.webp" width="720" alt="Video overview of Spec-to-GDS and black-box reconstruction"></a><br>
+  <a href="docs/media/IC-Atlas-Tasks-and-Evaluation-v5.mp4">Watch the IC-ATLAS tasks and evaluation overview (1:06)</a>
 </p>
 
-| Track | Tasks | What the agent builds |
+| Track | Tasks | Task format |
 | --- | ---: | --- |
-| [Digital Spec-to-GDS](tasks/spec2gds/digital) | 24 | Write RTL and take it through synthesis, placement and routing on SKY130. [JPEG encoder](tasks/spec2gds/digital/jpeg/instruction.md) |
-| [Analog Spec-to-GDS](tasks/spec2gds/analog) | 9 | Choose the topology, size the devices and draw a layout that meets its electrical specs after extraction. [High-bandwidth op-amp](tasks/spec2gds/analog/opamp-high-gbw/instruction.md) |
-| [Black-box reconstruction](tasks/black-box) | 36 | Probe one of 18 circuits and reproduce its behavior cycle by cycle in a Nangate45 netlist. Each circuit comes with anonymous or annotated pins. [1,024-point FFT](tasks/black-box/fft-anonymous/instruction.md) |
+| [Digital Spec-to-GDS](tasks/spec2gds/digital) | 24 | Implement the specified behavior and interface in RTL. Synthesize, place and route it on SKY130, then submit the routed OpenDB database. |
+| [Analog Spec-to-GDS](tasks/spec2gds/analog) | 9 | Choose a topology and size the devices to meet the electrical specification. Submit a GDS layout for extraction and post-layout simulation. |
+| [Black-box reconstruction](tasks/black-box) | 36 | Probe one of 18 reference circuits through anonymous or annotated pins. Submit a Nangate45 netlist that reproduces its outputs bit for bit and cycle for cycle. |
 
 Spec-to-GDS scores the delivered layout against a reference and tracks how early the agent finds better verified checkpoints. Black-box tasks check hidden traces before scoring the netlist's power, delay and area.
 
