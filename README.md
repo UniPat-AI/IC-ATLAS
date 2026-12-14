@@ -51,12 +51,6 @@ harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
   --trials-dir ../ic-atlas-results --trial-name nvdla-oracle
 ```
 
-Read `verifier_result.rewards` in `../ic-atlas-results/<trial-name>/result.json`. The expected reference score is `1.0` under `reward` for GCD and NVDLA, and `final_score` for Bandgap. For an empty GCD submission, use `GuardedNop` and a fresh trial name. Its expected reward is `0.0`.
-
-[Run a model](adapters/README.md#model-trials)
-
-To watch the overview with playback controls, open `docs/media/overview.html` in a browser after cloning.
-
 ## Leaderboards
 
 ### Spec-to-GDS
