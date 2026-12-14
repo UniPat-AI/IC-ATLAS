@@ -2,7 +2,7 @@
 
 IC-ATLAS is a benchmark for chip design agents. Agents turn circuit specifications into layouts or reconstruct a working chip by probing its pins. The collection has [69 Harbor tasks](tasks/INDEX.json).
 
-https://github.com/user-attachments/assets/37ab770f-7fc8-46f5-b21b-497322abc1c5
+https://github.com/user-attachments/assets/196f5a46-95a4-4c48-aac0-931abd74b1d5
 
 | Track | Tasks | Task format |
 | --- | ---: | --- |
