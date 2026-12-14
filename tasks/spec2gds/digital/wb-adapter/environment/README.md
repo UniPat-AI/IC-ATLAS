@@ -61,7 +61,7 @@ reserving time to rebuild and check the final design. Actual CPU work is
 recorded from agent start to termination for OTQ, with no independent
 CPU cutoff. Container tools have no external network access. The
 trusted host-side agent provides model access through the shared repository
-adapter in `adapters/`. See [launch instructions](../../../adapters/README.md).
+adapter in `adapters/`. See [launch instructions](../../../../../adapters/README.md).
 
 ## Backend flow policy
 

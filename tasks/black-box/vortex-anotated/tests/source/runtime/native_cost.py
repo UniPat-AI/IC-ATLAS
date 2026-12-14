@@ -9,8 +9,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 # clx-tpl2-B-v1: the fixed power cases and windows come from the pinned source plan
-PRODUCTION_SHA = 'c0de86acccc292f9100142e9c4511202393169e7dd07a5083066d2262b538bb6'
-INPUT_READER_SHA = '5696d026c60512b0a172d9205f881ad22f3124fbb50c33365a2c5c95a6cf1478'
+PRODUCTION_SHA = '192a53358c8939868d932541e9aca68c44b5ffca5ef9767b9ac73e823efe0ae8'
+INPUT_READER_SHA = '66736619e2f05242e3521ea6ee5d3e514d05f054fbe2c2126bd2a333c235bf71'
 WARM_DIGESTS = {'guard_module': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'target_manifest': 'ae4db62b33850f84047bf4f3cb86cf3b4f43ce401a460600f730233f9ebe7442', 'validation_registry': '2f05c13ecfaece36847ccb4757cba25fb8299aba512c19b441ac85a95e80c085'}
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 BUDGET_SHA = '8771e43efeab73accbe9974f0b2c4e5fa5e511eb09d9430533ef169b4e167061'

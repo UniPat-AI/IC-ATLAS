@@ -1,11 +1,11 @@
 {
   "actual_measurement_power_plan": {
     "path": "/opt/chip/private_inputs/power-plan.json",
-    "sha256": "30b15de0ac8575bc2e8eff4e6c2170e5c39a4ed21ade43e70f6300ce3140431b"
+    "sha256": "7b60a9c76907ee85eeadd55bff8938ab724f9162b5a85eeac2bce687476cf0fe"
   },
-  "ad_config_sha256": "3d1b440a49b6f6ab588c2e2fffb2f93acb38d7761ac347ac5f85cfbfc56c6aa6",
+  "ad_config_sha256": "e029d11e550f25e9844980aab3cc2b3f26fffba3fb55ff42c8bccb44d96adb82",
   "ad_constraints_sha256": "51071c5207d1045d173f926cb27282f2560126d2c78f9494cf5ad42d53058ac4",
-  "ad_context_id": "26e9e6892c589da146f7cbe7a92a941ee6ecebc41ec9cff6d4819bc9c64c7b01",
+  "ad_context_id": "722c2d9ba6bd68a79bfa8af5f2df3942f8a3314087b3abf4366ecdb19cb57207",
   "ad_engine_sha256": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "ad_measurement_id": "00bfd2dd4d08813ccfac046cdeb380d1aa8c88623a285b3ab0bd0e41ea4e75c6",
@@ -92,7 +92,7 @@
     "XNOR2_X1": 384,
     "XOR2_X1": 234
   },
-  "composition_code_sha256": "add8266802314f18539ea300869753326655c1547bf1600a5056621587810ec2",
+  "composition_code_sha256": "483536071baa1d401c2ce370f8e0bd023d2e77f5661bdeed94e160c3454755a3",
   "composition_manifest_sha256": "39d4e5032a1a8b5c9ff2287a00682461dad3ef70d0e9752b4065d661742efc42",
   "composition_scope": "Read-only original typed-cycle receipts; unchanged product-v5 reducer.",
   "configuration_id": "default",
@@ -324,7 +324,7 @@
       },
       "memory_policy": "map_to_ff",
       "model_contract": {
-        "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+        "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
       },
       "pinned_files": [
         {
@@ -3532,7 +3532,7 @@
           "sha256": "acd8eb06b84bbd67c9a6cf2cb62df65f6311ae3d9e74f53bf9bfab18dff9d2ed"
         },
         {
-          "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+          "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
         },
         {
           "sha256": "58f22e82f35940d11fec8ff60130ce182408ca7fafa6c19715fe0e875fa6ca50"
@@ -5449,7 +5449,7 @@
           "sha256": "e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c"
         },
         {
-          "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+          "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
         },
         {
           "sha256": "38b2dbcd851807d976821af9ce2f6c8b0ea0e0866717200003f03b3af827b361"
@@ -5476,7 +5476,7 @@
           "sha256": "7ea9c90f3642ce9118f30f9026faa9ade11b96c61b3aef5527fac6ecf9f5c077"
         },
         {
-          "sha256": "5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6"
+          "sha256": "9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099"
         },
         {
           "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
@@ -5485,7 +5485,7 @@
           "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
         },
         {
-          "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+          "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
         },
         {
           "sha256": "bda35661d099a3ca1d4d60bbd099e85def6809977a435cbab53c2dc0b3e6c1b5"
@@ -5621,7 +5621,7 @@
       "structural_verilog.py": "7cf882320e9690a8739652b7821fa145b0c7f7bd6f4fed27f01ca36ad8b486a3"
     }
   },
-  "context_id": "26e9e6892c589da146f7cbe7a92a941ee6ecebc41ec9cff6d4819bc9c64c7b01",
+  "context_id": "722c2d9ba6bd68a79bfa8af5f2df3942f8a3314087b3abf4366ecdb19cb57207",
   "context_only_migration": false,
   "coverage": {
     "async_post_cut_verified": true,
@@ -5672,17 +5672,17 @@
   "mapped_json_sha256": "65653301d5cbe5b290a093c7e11f63cf9c2ca0919ee51acee1bd1dc690143d80",
   "mapped_netlist_sha256": "455a43f1b035e808a5c059380c3f5915cd75d8f11b870e366a99039aec4f4c8c",
   "mapping_executed": false,
-  "measurement_id": "e0b5633f2c806d2353308571d930ae627cbceb66b8c276b0f058d9b755426e03",
+  "measurement_id": "9c65abdfd3b746c36ca7a4f6670b941fef0564fb515a698210e7ec0ef1e7466d",
   "memory_policy": "No implicit memories or uncharacterized cells; submitted explicit standard cells only.",
   "power": 0.00186728074082325,
   "power_case_count": 3,
-  "power_context_id": "2c73b97bd4b2945733d02319e5a1cf33d139a4e5b6515cbfe900a3197ed64b86",
+  "power_context_id": "ccdcf6dba2869ed1d0684779dbb9f6151bb10b11e6c5d2d0d17a85f31db77fe2",
   "power_duration_s": 0.00011200000000000001,
   "power_energy_j": 2.0913544297220402e-07,
   "power_evidence": {
-    "ad_config_sha256": "3d1b440a49b6f6ab588c2e2fffb2f93acb38d7761ac347ac5f85cfbfc56c6aa6",
+    "ad_config_sha256": "e029d11e550f25e9844980aab3cc2b3f26fffba3fb55ff42c8bccb44d96adb82",
     "ad_constraints_sha256": "51071c5207d1045d173f926cb27282f2560126d2c78f9494cf5ad42d53058ac4",
-    "ad_context_id": "26e9e6892c589da146f7cbe7a92a941ee6ecebc41ec9cff6d4819bc9c64c7b01",
+    "ad_context_id": "722c2d9ba6bd68a79bfa8af5f2df3942f8a3314087b3abf4366ecdb19cb57207",
     "ad_engine_sha256": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "ad_measurement_id": "00bfd2dd4d08813ccfac046cdeb380d1aa8c88623a285b3ab0bd0e41ea4e75c6",
@@ -5721,11 +5721,11 @@
             "sha256": "d3be3555ed40fac764fb4e10af3fcd6fdb3dba41fdd1ca17c860574836f90cae"
           },
           "author_protocol_identity_sha256": "670d757486a3792b8f39827f03c4bb4fb71592552005413609c6459be9ada871",
-          "checker_sha256": "7f63e4d65a9572c57bcb1cf28f2b9f05671ac973e04a9eab14fb3d303d6d9ac4",
+          "checker_sha256": "fd4ba37486a92ee17baafe279dcdda569091aeac8cf0edf52833140bad6f9674",
           "compiled_testbench_sha256": "bd562ba8e3acda80225b66a7c947c3d95c89b4cb35e4869ab7999319bc23688c",
           "cycle_runtime": {
             "path": "/opt/chip/netlist_runtime/cycle_replay.py",
-            "sha256": "2be04aec354f502c549f78194565833ad271e496ae8fe3e2b7cda095c6295026"
+            "sha256": "7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -5805,7 +5805,7 @@
           },
           "trusted_protocol_release": {
             "path": "/opt/chip/private_inputs/runtime-release.json",
-            "sha256": "b56ae92e322bf972dc9cbbc016046e786c0b5364d826834d7587ed0285cca042"
+            "sha256": "a5b83a706913eda60e40d4b4201b7b0173a880f4497da82f5ae3a3b6d1a17341"
           }
         },
         "ad_metric_sha256": "be4321647790b2d4b72952eba3dd84e529ac6671db4122d3927765c289c1e9c1",
@@ -5844,7 +5844,7 @@
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "ce5d0a8211ab836fb291c539310ff9f3c4be0ebd69ad2b6ccc575bddf1c7faf6",
           "power_view_sha256": "39098eb17f4f4cd91adbbaa97d41aa21cdd92b76b48b93ba8cbc83d130321778",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 8807
@@ -5900,11 +5900,11 @@
             "sha256": "cebee0918d6281b69ff838b06061500988d7906d164d4b10834894809b561d8e"
           },
           "author_protocol_identity_sha256": "670d757486a3792b8f39827f03c4bb4fb71592552005413609c6459be9ada871",
-          "checker_sha256": "7f63e4d65a9572c57bcb1cf28f2b9f05671ac973e04a9eab14fb3d303d6d9ac4",
+          "checker_sha256": "fd4ba37486a92ee17baafe279dcdda569091aeac8cf0edf52833140bad6f9674",
           "compiled_testbench_sha256": "bd562ba8e3acda80225b66a7c947c3d95c89b4cb35e4869ab7999319bc23688c",
           "cycle_runtime": {
             "path": "/opt/chip/netlist_runtime/cycle_replay.py",
-            "sha256": "2be04aec354f502c549f78194565833ad271e496ae8fe3e2b7cda095c6295026"
+            "sha256": "7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -5984,7 +5984,7 @@
           },
           "trusted_protocol_release": {
             "path": "/opt/chip/private_inputs/runtime-release.json",
-            "sha256": "b56ae92e322bf972dc9cbbc016046e786c0b5364d826834d7587ed0285cca042"
+            "sha256": "a5b83a706913eda60e40d4b4201b7b0173a880f4497da82f5ae3a3b6d1a17341"
           }
         },
         "ad_metric_sha256": "be4321647790b2d4b72952eba3dd84e529ac6671db4122d3927765c289c1e9c1",
@@ -6023,7 +6023,7 @@
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "ce5d0a8211ab836fb291c539310ff9f3c4be0ebd69ad2b6ccc575bddf1c7faf6",
           "power_view_sha256": "39098eb17f4f4cd91adbbaa97d41aa21cdd92b76b48b93ba8cbc83d130321778",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 8807
@@ -6079,11 +6079,11 @@
             "sha256": "dfb7f9f6f95a397378c668ce811e29fcf2abf2b98e2bfc1693fd8053630ddebb"
           },
           "author_protocol_identity_sha256": "670d757486a3792b8f39827f03c4bb4fb71592552005413609c6459be9ada871",
-          "checker_sha256": "7f63e4d65a9572c57bcb1cf28f2b9f05671ac973e04a9eab14fb3d303d6d9ac4",
+          "checker_sha256": "fd4ba37486a92ee17baafe279dcdda569091aeac8cf0edf52833140bad6f9674",
           "compiled_testbench_sha256": "bd562ba8e3acda80225b66a7c947c3d95c89b4cb35e4869ab7999319bc23688c",
           "cycle_runtime": {
             "path": "/opt/chip/netlist_runtime/cycle_replay.py",
-            "sha256": "2be04aec354f502c549f78194565833ad271e496ae8fe3e2b7cda095c6295026"
+            "sha256": "7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -6163,7 +6163,7 @@
           },
           "trusted_protocol_release": {
             "path": "/opt/chip/private_inputs/runtime-release.json",
-            "sha256": "b56ae92e322bf972dc9cbbc016046e786c0b5364d826834d7587ed0285cca042"
+            "sha256": "a5b83a706913eda60e40d4b4201b7b0173a880f4497da82f5ae3a3b6d1a17341"
           }
         },
         "ad_metric_sha256": "be4321647790b2d4b72952eba3dd84e529ac6671db4122d3927765c289c1e9c1",
@@ -6202,7 +6202,7 @@
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "ce5d0a8211ab836fb291c539310ff9f3c4be0ebd69ad2b6ccc575bddf1c7faf6",
           "power_view_sha256": "39098eb17f4f4cd91adbbaa97d41aa21cdd92b76b48b93ba8cbc83d130321778",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 8807
@@ -6275,5 +6275,5 @@
     }
   ],
   "warnings": [],
-  "workload_sha256": "8ab8d1714981c54d9b6db27a8730139ed537c4626e63ac22b6792a875abf2072"
+  "workload_sha256": "290f7cd1fadd27039c6a09c573ce09e24ddcd90f23fbbc91d6085a49db165308"
 }

@@ -1,6 +1,4 @@
 #!/bin/bash
-# camellia crypto rebuild, step 3/3: strip the nine outputs into /out/rootfs (scripts/stage-image.py of 2026-11-14:
-# copy, strip --strip-unneeded, chmod) and report how each compares with the binaries of the original image.
 set -euo pipefail
 H=/work/camellia-crypto
 mkdir -p /out/rootfs

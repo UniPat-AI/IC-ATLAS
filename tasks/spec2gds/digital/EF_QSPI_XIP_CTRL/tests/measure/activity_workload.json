@@ -7,7 +7,7 @@
   "source_tb_sha256": "f19cfa06dbd97520418e91c02e012128ae071ec8376f5a33fa6c181a08f4b1de",
   "task_id": "EF_QSPI_XIP_CTRL-opt",
   "expected_period_ns": 2.8,
-  "marker_prefix": "EDABENCH_POWER_WINDOW=",
+  "marker_prefix": "POWER_WINDOW=",
   "id": "EF_QSPI_XIP_CTRL_opt_power_v2",
   "instrumenter": "public_gate_replay_v2",
   "tb_top": "cf_public_tb",
@@ -61,7 +61,7 @@
   "driver_sha256": {
     "profile.json": "48245006bfc9cc9e54b5fd34da70370357291a649511e45559c4a21ec1c37b32",
     "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "a8b07cc0c4e24a35af80292b8cf5f90690b2a72d5978cc65e1107cfa295e3c8a",
+    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
     "workload.py": "06571f2bfdab0349b32e0dc51fe3d6b8a069274724e2aeb3c22e70a33136eb49"
   }
 }

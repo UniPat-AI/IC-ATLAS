@@ -1,0 +1,27 @@
+{
+  "actual_checks": [
+    {
+      "argv": [
+        "toolchain/bin/sta",
+        "-version"
+      ],
+      "exit": 0,
+      "stdout": "3.1.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "toolchain/bin/sta",
+        "-no_init",
+        "-exit",
+        "external-evidence/028c3a420dbfafb08b623e6d"
+      ],
+      "exit": 0,
+      "stdout": "OpenSTA 3.1.0 GITDIR-NOT Copyright (c) 2026, Parallax Software, Inc.\nLicense GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>\n\nThis is free software, and you are free to change and redistribute it\nunder certain conditions; type `show_copying' for details. \nThis program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.\nCAP read_liberty 1\nCAP read_verilog 1\nCAP link_design 1\nCAP read_sdc 1\nCAP check_setup 1\nCAP report_checks 1\nCAP report_power 1\nCAP set_power_activity 1\nCAP read_vcd 1\nCAP read_saif 1\nCAP report_activity_annotation 1\nread_vcd [-scope scope] [-mode mode_name] [-begin_time begin_time]\n   [-end_time end_time] filename \n  The read_vcd command reads a VCD (Value Change Dump) file from a Verilog\n  simulation and extracts activities and duty cycles for use in power\n  estimation. A VCD name that matches a net annotates the pins connected to the\n  net. A pin named by its own VCD variable keeps that variable's activity.\n  Files compressed with gzip are supported. Annotated activities are propagated\n  to the fanout of the annotated pins.\n  -scope  The VCD scope of the current design to extract simulation data.\n    Typically the test bench name and design under test instance name. Scope\n    levels are separated with '/'.\n  -mode  Mode to annotate activities.\n  -begin_time  Ignore VCD activity before this time.\n  -end_time  Ignore VCD activity after this time.\nreport_activity_annotation [-report_unannotated] [-report_annotated]  \n  Report a summary of pins that are annotated by read_vcd, read_saif or\n  set_power_activity. Sequential internal pins and hierarchical pins are\n  ignored.\n  -report_unannotated  Report unannotated pins.\n  -report_annotated  Report annotated pins.\n",
+      "stderr": ""
+    }
+  ],
+  "resource_limit": "1CPU2GiB20s per non-circuit CLI check",
+  "native_vcd_commands_present": true,
+  "power_semantics_validated": false
+}

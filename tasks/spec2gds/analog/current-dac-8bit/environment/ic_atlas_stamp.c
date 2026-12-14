@@ -1,7 +1,7 @@
 /*
  * ic_atlas_stamp -- root-owned work-clock stamper for IC-Atlas checkpoints.
  *
- *   ic_atlas_stamp <path>    Stamp one archived routed database: bind its
+ *   ic_atlas_stamp <path>    Stamp one archived layout: bind its
  *                            SHA-256 to the container's CPU work clock, append
  *                            ONE JSON line to the root-owned ledger
  *                            /var/lib/ic_atlas/stamps.jsonl, print that line.
@@ -17,7 +17,7 @@
  *     - the stamped file must be a REGULAR file OWNED BY THE AGENT (uid 2000)
  *       whose canonical path lies under /logs/agent/checkpoint_inputs/ -- the
  *       archive ic_atlas_checkpoint writes and grade time re-measures;
- *     - the stamp carries the file's SHA-256, so a stamp taken on one database
+ *     - the stamp carries the file's SHA-256, so a stamp taken on one layout
  *       cannot be re-attached to another: grade time joins checkpoint records
  *       to stamps by that digest and drops what does not match.
  *
@@ -313,7 +313,7 @@ int main(int argc, char **argv)
      * fails the prefix test; O_NOFOLLOW below closes the swap-in-a-symlink race
      * between that resolution and the open. The character rule keeps the JSON
      * line valid without an escaper: the legitimate path is
-     * iter_NNN/out/6_final.odb and needs nothing outside [A-Za-z0-9._/-]. */
+     * iter_NNN/layout.gds and needs nothing outside [A-Za-z0-9._/-]. */
     if (realpath(argv[1], canon) == NULL)
         return fail(EXIT_REJECTED, "cannot resolve path", 1);
     if (strncmp(canon, PREFIX, strlen(PREFIX)) != 0 || canon[strlen(PREFIX)] == '\0')

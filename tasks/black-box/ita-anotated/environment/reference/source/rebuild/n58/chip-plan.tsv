@@ -2,7 +2,7 @@ opt/chip	d	0o755	0	-
 opt/chip/technology	d	0o755	0	-
 opt/chip/technology-power	d	0o755	0	-
 opt/chip/technology-power-v34	d	0o755	0	-
-opt/chip/technology-power-v34/README.md	f	0o644	5077	eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc
+opt/chip/technology-power-v34/README.md	f	0o644	3474	4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db
 opt/chip/technology-power-v34/bin	d	0o755	0	-
 opt/chip/technology-power-v34/bin/sta	f	0o755	286	58f22e82f35940d11fec8ff60130ce182408ca7fafa6c19715fe0e875fa6ca50
 opt/chip/technology-power-v34/install	d	0o755	0	-
@@ -703,7 +703,7 @@ opt/chip/technology-power-v34/rootfs/usr/share/tcltk/tcl8.6/tclAppInit.c	f	0o644
 opt/chip/technology-power-v34/rootfs/usr/share/tcltk/tcl8.6/tclIndex	f	0o644	7347	e7620c3c29c497f6c0119b63b27d95df9da4d7d3a478bef138fb45b1a39452a3
 opt/chip/technology-power-v34/rootfs/usr/share/tcltk/tcl8.6/tm.tcl	f	0o644	11899	f130d9551795956e63acdf196c9bf1fec08e9a82b119e8ed3446f5209ea502b0
 opt/chip/technology-power-v34/rootfs/usr/share/tcltk/tcl8.6/word.tcl	f	0o644	4897	f18e8ae29aa8ed2be2cbb5568b4243f654f7fb0aa2066e16977863ee1415b9bc
-opt/chip/technology-power-v34/runtime-pins.json	f	0o644	136088	5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6
+opt/chip/technology-power-v34/runtime-pins.json	f	0o644	136087	9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099
 opt/chip/technology-power-v34/sources	d	0o755	0	-
 opt/chip/technology-power-v34/sources/CUDD-f54f533303640afd5dbe47a05ebeabb3066f2a25.tar.gz	f	0o644	1172209	dbe6b90f8745bf1f755953b76f1c639e07f7ee079f4abf18c871ae878f47431d
 opt/chip/technology-power-v34/sources/OpenSTA-f2f431abf02a409f3e46aa8d95557353ef6f6a3a.tar.gz	f	0o644	95589663	c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0
@@ -720,7 +720,7 @@ opt/chip/technology-power-v34/sources/actual-build-evidence/os-release	f	0o644	4
 opt/chip/technology-power-v34/sources/actual-build-evidence/sta-base-version.txt	f	0o644	6	b2f44d3b6e29f8b1b73ea4735f006affc4d198e1fd9c7d50e736159b1ef636c6
 opt/chip/technology-power-v34/sources/actual-build-evidence/swig-version.txt	f	0o644	164	2fe5e07174dfa4748d47c87b4ba7be47e311ebac4467733ff32a2346e0f81f07
 opt/chip/technology-power-v34/sources/actual-build-evidence/tcl8.6-dev-copyright	f	0o644	7062	e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c
-opt/chip/technology-power-v34/sources/actual-build-execution.json	f	0o644	1356	03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee
+opt/chip/technology-power-v34/sources/actual-build-execution.json	f	0o644	347	71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6
 opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch	f	0o644	3230	38b2dbcd851807d976821af9ce2f6c8b0ea0e0866717200003f03b3af827b361
 opt/chip/technology-power-v34/sources/build-requirements.lock	f	0o644	418	454250cb69e56c79605663ff2afda7f3a8f6b7588d065e9b9b75579770b6a416
 opt/chip/technology-power-v34/sources/build-source.sh	f	0o644	732	195558abfa707b2cd7c7e57eaf3ce3e6b03e59b274e52c253c792ba1605a7f56
@@ -742,7 +742,7 @@ opt/chip/technology-power/licenses/Eigen3.Ubuntu.copyright	f	0o644	21189	d86a438
 opt/chip/technology-power/licenses/Nangate45.LICENSE	f	0o644	10174	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
 opt/chip/technology-power/licenses/Nangate45.README.md	f	0o644	613	0e3c8a8cbe5429552764c6531dc454d64f6aa7c1f7128175b5f06070a3de578d
 opt/chip/technology-power/licenses/OpenSTA.GPL-3.txt	f	0o644	35149	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
-opt/chip/technology-power/pins.json	f	0o644	236274	91b98646f3ddf261fa82c8836344825963c920c6b475bd18bf51f888719cb76b
+opt/chip/technology-power/pins.json	f	0o644	133524	b87776c28f77fc5006858a3b189941e71946605257e6e623d4600953b56adb78
 opt/chip/technology-power/rootfs	d	0o755	0	-
 opt/chip/technology-power/rootfs/bin	l	0o777	0	usr/bin
 opt/chip/technology-power/rootfs/boot	d	0o755	0	-

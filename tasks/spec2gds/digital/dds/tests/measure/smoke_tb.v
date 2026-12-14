@@ -612,7 +612,7 @@ module smoke_tb;
         $display("IC_ATLAS_METRIC=total_op_cycles=%0d", total_op_cycles);
         $display("IC_ATLAS_METRIC=op_count=%0d", op_count);
         if (errors == 0)
-            $display("smoke_tb: all %0d checks passed (this is the PUBLIC smoke suite, not the scoring suite)", total);
+            $display("smoke_tb: all %0d supplemental checks passed", total);
         else
             $display("smoke_tb: %0d of %0d checks FAILED", errors, total);
         $finish;

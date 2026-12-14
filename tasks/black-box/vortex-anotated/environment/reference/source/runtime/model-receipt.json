@@ -4,19 +4,19 @@
   "core_sha256": "a5693246662689d1143281a7a48c95bf3d7c61e39641d9c113243752aad271d9",
   "chip_components": [
     {
-      "path": "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/public/sram/chip.v",
+      "path": "environment/public/sram/chip.v",
       "sha256": "842216086a39febe84f97171e69939c0a977a685365a27aa67738c6a5f770e6e"
     },
     {
-      "path": "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/buf96_nogate/candidate.v",
+      "path": "external-evidence/40dc08171cc07b0e68888474",
       "sha256": "a5693246662689d1143281a7a48c95bf3d7c61e39641d9c113243752aad271d9"
     },
     {
-      "path": "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/public/sram/sram_sp.v",
+      "path": "environment/public/sram/sram_sp.v",
       "sha256": "614cf34d0e376ceaf0a3c16b3fbb382ac74157b6403fd9d985035e48286be654"
     },
     {
-      "path": "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/public/sram/sram_sp_mask.v",
+      "path": "environment/public/sram/sram_sp_mask.v",
       "sha256": "ebd66292f913022f7086ae87e4cb2220b2685bd5dba1a2db16705bab055b3884"
     }
   ],
@@ -39,10 +39,10 @@
         "--entrypoint",
         "/opt/ppa-cad/bin/iverilog",
         "-v",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference:/input:ro",
+        "environment/reference:/input:ro",
         "-v",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/runtime:/output",
-        "127.0.0.1:5000/chiprogrambench/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+        "environment/reference/runtime:/output",
+        "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
         "-B",
         "/opt/ppa-cad/lib/ivl",
         "-g2012",
@@ -71,13 +71,13 @@
         "/input/hardware/chip_model.v",
         "/input/hardware/NangateOpenCellLibrary.v"
       ],
-      "compiler_image": "127.0.0.1:5000/chiprogrambench/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+      "compiler_image": "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
       "exit_code": 0,
       "seconds": 41.136183850001544,
       "inputs": {
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/runtime/chip_replay.v": "1d722e873f89388b766ee8a4ac1dc1608c969c30b44635bef966a762407ce202",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+        "environment/reference/runtime/chip_replay.v": "1d722e873f89388b766ee8a4ac1dc1608c969c30b44635bef966a762407ce202",
+        "environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
+        "environment/reference/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
       },
       "inputs_unchanged": true,
       "model_sha256": "3d89566e77666614ef318e2628c4fc87149bc52fa1cdab3606ed6b8652daf3d0"
@@ -100,10 +100,10 @@
         "--entrypoint",
         "/opt/ppa-cad/bin/iverilog",
         "-v",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference:/input:ro",
+        "environment/reference:/input:ro",
         "-v",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/runtime:/output",
-        "127.0.0.1:5000/chiprogrambench/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+        "environment/reference/runtime:/output",
+        "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
         "-B",
         "/opt/ppa-cad/lib/ivl",
         "-g2012",
@@ -132,13 +132,13 @@
         "/input/hardware/chip_model.v",
         "/input/hardware/NangateOpenCellLibrary.v"
       ],
-      "compiler_image": "127.0.0.1:5000/chiprogrambench/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+      "compiler_image": "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
       "exit_code": 0,
       "seconds": 37.270498079946265,
       "inputs": {
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/runtime/chip_session.v": "f63a5e3411848494d5e328233619ae50f9b0c475b4af8fb18dd73bfc1acd3ff5",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
-        "/data/chiprogrambench/work/v2-core-opt-20261114/vortex/Task/environment/reference/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
+        "environment/reference/runtime/chip_session.v": "f63a5e3411848494d5e328233619ae50f9b0c475b4af8fb18dd73bfc1acd3ff5",
+        "environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
+        "environment/reference/hardware/NangateOpenCellLibrary.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
       },
       "inputs_unchanged": true,
       "model_sha256": "2cadd0ddd49145ac2421bdd42c92239203ba16c7537d81bac74c9e4a77bc11b8"

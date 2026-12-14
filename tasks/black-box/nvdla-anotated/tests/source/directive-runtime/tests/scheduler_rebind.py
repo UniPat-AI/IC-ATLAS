@@ -13,11 +13,11 @@ import gold_production as gold
 FORMAT = 'chip-independent-window-scheduler-reference-v1'
 SCHEDULES = {
     '/opt/chip/native_cost.py': (
-        '288ca623b98e5314abc65855fa8311d2a784247c63919ff5fa38884ba4b0fcac',
-        '6b00a227c374f8f32ecb93d73f4e6f938aaefb6db6bbbd1247afa8214e02ffae'),
+        'dac997fbf2e378f84283a0b85e31f086cc48eae0596155f8eeeb6e160a3102a8',
+        'b1f93349a1cd1fbcffd449c5939496c184c5a6a09ed902097436c39ed1a5ae39'),
     '/opt/chip/whole_pin_delay25/official_whole_pin.py': (
-        'e069c9f208c0f2c877d4c61fbc59063e9bf864f12a8139e6a9fcebfed400e2c2',
-        'ff9860819a05ee75dfa51beef91d41dbb8b6dbc334d06ea9641450ef91260eec'),
+        'ccbc0e44333b2fbcf01ffc4ae62ed359a84decc30291b5e0a622ae20242b9376',
+        '2630929ca0143d7cc2d590b8f0559e45415bdb2ada77ad9784402b1fc8b6f047'),
 }
 
 
@@ -26,11 +26,11 @@ def validate(packet, api):
                  packet.get('role') == 'reference_only', 'exact scheduler reference required')
     source, target = packet['source'], packet['target']
     gold.require(source['metrics_ref']['sha256'] ==
-                 '4763e352a6e7b3f50b5ec30fce2e1c2a882d6d4aebfc2e22bcb3438833ab1d53' and
+                 'd26d3f8d8da43a2c74ada0576bcfcc326ad92094c8585040f64443e8f7dc4a8b' and
                  source['power_config']['sha256'] ==
-                 'b4c5e1fcd0d3affb9847879c58854a4daf9f67967b77f811db6ac78a817360a6' and
+                 '77379487fab32baccdda0925ee55040dad768e53ced6926316988c61c9eed7ee' and
                  source['power_plan']['sha256'] ==
-                 '604cf9d3460575241cf1474e5b44dea18f59e1685b97816cac5be6bc674beb33',
+                 '97b551d0b053ee43ca5c709a51a45a6796b127ae8acfaf4f9efec30dac4152b5',
                  'only the exact actual five-window baseline is inheritable')
     metric = base._doc(source['metrics_ref'])
     gold.require(metric == source['metrics'], 'original measured metric changed')

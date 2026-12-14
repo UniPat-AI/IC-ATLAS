@@ -196,7 +196,7 @@
     },
     "power_capture": {
       "path": "/opt/circuit_verifier/power_init/official_capture.py",
-      "sha256": "dd59d42367505d5fe1c4c55e527e7845979c3bce193c7786a6f8bd445730770f"
+      "sha256": "cef6bead92ae3a3949b98dab9b1326d92d7c1024c7e61f42ea519d9c853709ae"
     },
     "power_core": {
       "path": "/opt/circuit_verifier/power_core/power_core.py",
@@ -204,7 +204,7 @@
     },
     "power_init": {
       "path": "/opt/circuit_verifier/power_init/official_power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     "runtime_composition": {
       "path": "/opt/circuit_verifier/static_power_nohard/runtime_composition.py",
@@ -256,7 +256,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/opt/circuit_verifier/official_cells/catalog.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "pinned_files": [
     {
@@ -593,11 +593,11 @@
     },
     {
       "path": "/opt/circuit_verifier/official_cells/catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -3153,7 +3153,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -3189,7 +3189,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/runtime-pins.json",
-      "sha256": "5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6"
+      "sha256": "9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099"
     },
     {
       "path": "/opt/circuit_verifier/power_core/power_core.py",
@@ -3281,11 +3281,11 @@
     },
     {
       "path": "/opt/circuit_verifier/power_init/official_power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     {
       "path": "/opt/circuit_verifier/power_init/official_capture.py",
-      "sha256": "dd59d42367505d5fe1c4c55e527e7845979c3bce193c7786a6f8bd445730770f"
+      "sha256": "cef6bead92ae3a3949b98dab9b1326d92d7c1024c7e61f42ea519d9c853709ae"
     }
   ],
   "plan_sealer": {

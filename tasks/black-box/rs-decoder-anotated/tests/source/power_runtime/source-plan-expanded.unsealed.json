@@ -45,11 +45,11 @@
     "mixed_stream_0"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "3e9363caf9bc9ae83edd742dd06deafac2693f446408b053000128b2c83fc142",
+  "functional_workload_sha256": "4bd7fcd320c21a7c4cd4d3712685e5730c9081053e82e926ab7393d4e7aa4bc2",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "power_context_id": "e9c5989fbc2f2bb926b965d9544f35991d5ab9a54f038b303ca53d246eeecab4",
   "source_proposal": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/rs_decoder/power-window-proposal-v4.json",
+    "path": "external-evidence/773f0ae4c604798b02902f44",
     "sha256": "1beb8f5adda5f1aa46cf5cabcba5dc4a68fd398b073dc5c1c02705c0dd61a6f2"
   },
   "unsealed_direct_context": true,
@@ -95,7 +95,7 @@
     "date": "2026-11-13",
     "rule": "owner 2026-11-13: power windows must be functional workload (v2all/WINDOW-FIX.md)",
     "window_metrics": {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/WINDOW-METRICS-R3.json",
+      "path": "external-evidence/6ed2bd7299fbc83bb8a4ad1a",
       "sha256": "28e9bcea9290bd56452977bb6cba6af347756fa43d9446b32e55642baa025838"
     }
   },

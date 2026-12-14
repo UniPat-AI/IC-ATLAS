@@ -74,7 +74,7 @@ def report_total(text):
 def original(logs, family, tests):
     """(F, candidate metrics, reference metrics, original reward) as consumed by the original scorer."""
     reward = float((logs / 'reward.txt').read_text())
-    if family == 'codex':
+    if family == 'harbor_entry':
         h = json.loads((logs / 'harbor-entry.json').read_text())
         f = h.get('functional_score')
         si = h.get('scoring_inputs') or {}

@@ -198,7 +198,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
     view_helper=load(support['power_view'],'_native_checked_power_view')
     view_helper.verify(case['power_binding'],{'path':str(binding_path),'sha256':sha(binding_path)},power_binding['compiler_receipt'],case['observer_source'],support['observer_renderer'],case['scope'],case['original_testbench'],support['functional_binding'])
     projection = load(support['observer_projection'], '_chip_native_observer_projection')
-    if support['observer_projection']['sha256'] != '70f1a8263bf8523127eee613e6609caa5b5d3010fe1bca25f209cb3e19df3f23':
+    if support['observer_projection']['sha256'] != 'ddd64e1126f49d03d12bbd830d08cfe89fdd74b93b7ace17eeba0a24befadbc0':
         raise ValueError('qualified exact observer-only compile projection required')
     compile_projection = projection.verify_compile_projection(
         binding['compiler_receipt'], power_binding['compiler_receipt'], case['observer_source'],
@@ -210,7 +210,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
         raise ValueError('waveform was not made by the actual observer-compiled model')
     if checked(execution['compile_receipt']) != checked(power_binding['compiler_receipt']):
         raise ValueError('waveform refers to another actual observer compilation')
-    if support['native_case_validator']['sha256'] not in {'2914933d18f7c9467026d466b1cb6c9c092703d691b568533f0076591e333788'}:
+    if support['native_case_validator']['sha256'] not in {'91cc603c18e9a8f3737096a6e2db63b5a987aaba130bca0a93fee6f2bbfc7eab'}:
         raise ValueError('native original-case source profile is not independently admitted')
     input_checker = load(support['native_case_validator'], '_chip_native_original_case_checker')
     input_proof = input_checker.verify_native_case(case['execution'], case['input_provenance'])

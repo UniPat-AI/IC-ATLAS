@@ -3,7 +3,7 @@
     "capture_script_sha256": "2fd15a87ce72683d5a404e3837d9a731d7746a08f952da5e03f3dc1aa0f67ed8",
     "kind": "verified_new_oracle_public_gate_replay",
     "public147_receipt_sha256": "4228783568e085e04ea8c96c78fdd7fce77023cbece104826581cb3f8528c77c",
-    "reference_image": "127.0.0.1:5000/chiprogrambench/verigpu-reference-c086@sha256:3d5dde7b2b84eeb1394a9b8389b767ffffdb0c24e11e44bb3203b717fcbafd7d",
+    "reference_image": "127.0.0.1:5000/black-box/verigpu-reference-c086@sha256:3d5dde7b2b84eeb1394a9b8389b767ffffdb0c24e11e44bb3203b717fcbafd7d",
     "reference_netlist_sha256": "d16cc1ea56ef969ceb52e5166f0f573383d79e06afa9ad289997669986df4cb5"
   },
   "cases": [
@@ -2491,7 +2491,7 @@
     },
     {
       "author_receipt": {
-        "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/capture/new/native-int-output-word-stream/RESULT.json",
+        "path": "external-evidence/b8eeae873ef7be69163ac965",
         "sha256": "2f1251df072fcaadf307bcc99c9c391d75ec07a207b42c8efe67c3ee20434a8a"
       },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
@@ -2510,7 +2510,7 @@
     },
     {
       "author_receipt": {
-        "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/capture/new/native-float-output-bit-patterns/RESULT.json",
+        "path": "external-evidence/ee1d7c350498f583ae12232b",
         "sha256": "385f411b1fa55fd376b7a3cc2ce58f3a13cb78258eec051a5fe51722d7457dee"
       },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
@@ -2529,7 +2529,7 @@
     },
     {
       "author_receipt": {
-        "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/capture/new/native-output-kind-switch/RESULT.json",
+        "path": "external-evidence/c946a124c440394349bf37c2",
         "sha256": "5f894b044f2202139992d2cec98b7f6c3180d514d3ad7141be577fdeb97c01dd"
       },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
@@ -2548,7 +2548,7 @@
     },
     {
       "author_receipt": {
-        "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/capture/new/native-halt-store-stops-following-write/RESULT.json",
+        "path": "external-evidence/80b7570d0a3c1d0b1f6a1f5c",
         "sha256": "c32287703f5fe016336b229c535d3cb51d6cd150dac9e531cc74dea33c1da085"
       },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
@@ -2567,7 +2567,7 @@
     },
     {
       "author_receipt": {
-        "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/capture/new/nearby-address-remains-normal-memory/RESULT.json",
+        "path": "external-evidence/4e927fb2d9cef665ec5b4e57",
         "sha256": "13eda74e2729e701a2542154edc8fc4ebbd99bc5d68fd898f2778da2b07d3388"
       },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",

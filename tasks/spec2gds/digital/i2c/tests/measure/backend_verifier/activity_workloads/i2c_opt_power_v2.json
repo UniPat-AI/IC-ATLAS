@@ -7,7 +7,7 @@
   "source_tb_sha256": "cf88ced50ea51208b35c61ced356fa5aa4cf7ea5b05bcfba5ce4aaf4a85b1995",
   "task_id": "i2c-opt",
   "expected_period_ns": 10.0,
-  "marker_prefix": "EDABENCH_POWER_WINDOW=",
+  "marker_prefix": "POWER_WINDOW=",
   "id": "i2c_opt_power_v2",
   "instrumenter": "public_gate_replay_v2",
   "tb_top": "cf_public_tb",
@@ -67,7 +67,7 @@
   "driver_sha256": {
     "profile.json": "f3be4d2e67f98da774a29009e8d715b122de2324b7e56d704c68bb2467031807",
     "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "a8b07cc0c4e24a35af80292b8cf5f90690b2a72d5978cc65e1107cfa295e3c8a",
+    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
     "workload.py": "346712d84dbac41a5626d9b423387da0cb06c52c9baf7bd502f650be606708ac"
   }
 }

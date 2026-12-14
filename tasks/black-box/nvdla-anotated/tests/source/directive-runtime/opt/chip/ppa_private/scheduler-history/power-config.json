@@ -145,7 +145,7 @@
     },
     "native_case_validator": {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "7d8bb5a351ad9e40bf9f0df25c3b7a1892730b81d4224281614d698965b4246d"
+      "sha256": "e7d4b73ecb6f71dac656c23e2abb9aaad94121d1b4f38a76252c6f2e38f9b850"
     },
     "power_core": {
       "path": "/opt/chip/power_core/power_core.py",
@@ -185,11 +185,11 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/opt/chip/fixed-cells/catalog.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "native_power_adapter": {
     "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-    "sha256": "e59ace0f4f49c4a33d3c39f9d67f5da19bad43b13c87e184663712518fc19667"
+    "sha256": "aafab81e3959f04f9273005696b417b02f419dfa4811a02be34bcfe55f3d017f"
   },
   "pinned_files": [
     {
@@ -206,7 +206,7 @@
     },
     {
       "path": "/opt/chip/fixed-cells/catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/opt/chip/fixed-cells/simulation.json",
@@ -214,11 +214,11 @@
     },
     {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "160a16d2becd852f6430e163fabbfac3248a03094f4d0bb9f339a9692374daab"
+      "sha256": "dce15b68cae74adf4f4e64b2b3946c882eb2bb63a973c9059c42cc0261c63e9f"
     },
     {
       "path": "/opt/chip/functional_registry/reference-source-qualification.json",
-      "sha256": "88ef0d60f8d58ea5906cc6eb32bcc09b9402038aa9a48faedb474c3a8369acf8"
+      "sha256": "19502f3efaebecf877940797dcba97422e9c93b6c60b3c9cb6cce72edd602266"
     },
     {
       "path": "/opt/chip/interface.json",
@@ -226,7 +226,7 @@
     },
     {
       "path": "/opt/chip/native_cost.py",
-      "sha256": "288ca623b98e5314abc65855fa8311d2a784247c63919ff5fa38884ba4b0fcac"
+      "sha256": "dac997fbf2e378f84283a0b85e31f086cc48eae0596155f8eeeb6e160a3102a8"
     },
     {
       "path": "/opt/chip/netlist_binding/functional_binding.py",
@@ -298,11 +298,11 @@
     },
     {
       "path": "/opt/chip/source-plan.json",
-      "sha256": "6bcbe09175e744efb2425c3a7c10adddd7c4e8f6d6d41a5a04df4f7024a2aa7b"
+      "sha256": "715ce71f818c421e553f480ca041b147a03e7c94a043cc1094f1b120004affd4"
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -2858,7 +2858,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -2910,19 +2910,19 @@
     },
     {
       "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-      "sha256": "e59ace0f4f49c4a33d3c39f9d67f5da19bad43b13c87e184663712518fc19667"
+      "sha256": "aafab81e3959f04f9273005696b417b02f419dfa4811a02be34bcfe55f3d017f"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "7d8bb5a351ad9e40bf9f0df25c3b7a1892730b81d4224281614d698965b4246d"
+      "sha256": "e7d4b73ecb6f71dac656c23e2abb9aaad94121d1b4f38a76252c6f2e38f9b850"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/native_window_worker.py",
-      "sha256": "1ac40ae310caa4507a80612f0ddb89d16d755c7ab4b5addfa234a8e32baee24c"
+      "sha256": "dbb87243ad7d295f84adea8871c548695262274a801ad62177c2f0eea8dc96d2"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/official_whole_pin.py",
-      "sha256": "e069c9f208c0f2c877d4c61fbc59063e9bf864f12a8139e6a9fcebfed400e2c2"
+      "sha256": "ccbc0e44333b2fbcf01ffc4ae62ed359a84decc30291b5e0a622ae20242b9376"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/parallel_windows.py",
@@ -2930,7 +2930,7 @@
     },
     {
       "path": "/opt/chip/whole_pin_delay25/whole_pin_scoring.py",
-      "sha256": "2fdd2445fb3ceef4231f54d09ac9abf4e6e1f3dbaaed7938a92d21f008e78bb5"
+      "sha256": "c79c603e792484d02cd284b8e85972aa0f3143ee9ea22341c76a831fa64ed533"
     },
     {
       "path": "/opt/ppa-cad/README",

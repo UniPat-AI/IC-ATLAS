@@ -393,7 +393,7 @@
     },
     "native_case_validator": {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "a54e74a90dcd4ff7d892368660a1d8c2d4db5347d6b9c51b6e4da8d2f6e626d9"
+      "sha256": "41519dff0d267e6dd89558c7ba4d6dc7e90c2727f0ff249ad4447ec514914092"
     },
     "power_core": {
       "path": "/opt/chip/power_core/power_core.py",
@@ -401,7 +401,7 @@
     },
     "power_init": {
       "path": "/opt/chip/power_init/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     "scorer": {
       "path": "/opt/chip/scoring/ppa_scoring.py",
@@ -441,11 +441,11 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/opt/chip/fixed-cells/model-contract.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "native_power_adapter": {
     "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-    "sha256": "eec2e9ec0008553955ff4a3f13234a06ecb81afe6f6e3d2aa3c772f20cc91491"
+    "sha256": "bda77e76bc56d80dd54f7ba05f7c08e366e49e2ea5702bdb76fe9a278edac727"
   },
   "pinned_files": [
     {
@@ -458,7 +458,7 @@
     },
     {
       "path": "/opt/chip/fixed-cells/model-contract.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/opt/chip/fixed-cells/simulation.json",
@@ -530,7 +530,7 @@
     },
     {
       "path": "/opt/chip/pin_functional.py",
-      "sha256": "cb4346dfc3ce36f2c5f359cd19544bb925094fd9b154dd54b9248620473eb85c"
+      "sha256": "ceb9871cba83f6005e7c04aa37327b6f933f5486cd5d722c0ba0e94e8caea156"
     },
     {
       "path": "/opt/chip/pin_replay.v",
@@ -546,7 +546,7 @@
     },
     {
       "path": "/opt/chip/power_init/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     {
       "path": "/opt/chip/power_plan/direct_plan.py",
@@ -566,7 +566,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -3122,7 +3122,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -3170,11 +3170,11 @@
     },
     {
       "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-      "sha256": "eec2e9ec0008553955ff4a3f13234a06ecb81afe6f6e3d2aa3c772f20cc91491"
+      "sha256": "bda77e76bc56d80dd54f7ba05f7c08e366e49e2ea5702bdb76fe9a278edac727"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "a54e74a90dcd4ff7d892368660a1d8c2d4db5347d6b9c51b6e4da8d2f6e626d9"
+      "sha256": "41519dff0d267e6dd89558c7ba4d6dc7e90c2727f0ff249ad4447ec514914092"
     },
     {
       "path": "/opt/ppa-cad/README",

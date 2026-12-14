@@ -65,7 +65,7 @@
   "id": "reset_while_valid_before_next_edge",
   "official_cells_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
   "oracle_defined_bits": 455466,
-  "production_evidence": "/data/chiprogrambench/work/v3-rgt1-oracle-20261117/rs_decoder/async-author/RESULT.json",
+  "production_evidence": "external-evidence/8200f419880b1ba72d617265",
   "rows": 6713,
   "scope": "Check main outputs before next rising edge during reset after live decoded output; includes one real reset clock before sampling. No state injection."
 }

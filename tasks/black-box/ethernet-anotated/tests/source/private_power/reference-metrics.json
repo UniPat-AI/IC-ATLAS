@@ -1,11 +1,11 @@
 {
   "actual_measurement_power_plan": {
     "path": "/opt/private_power/direct-power-plan.json",
-    "sha256": "f4463d365129b57d1b4650adc1dffe4da2429de5d8cdb6511281344f455e6385"
+    "sha256": "4d9b2c190e26488b30282b4013280a46272fbf12e184bcd0f2b2f6bf1cfbbc85"
   },
-  "ad_config_sha256": "63db08996e1d84c3af9ee34597d28e964487b9fef75bcb138f0ff046f22009bb",
+  "ad_config_sha256": "0a62c41a0bce2786c4ee93413d27b497a75457d80432373ff441add4c645ba2b",
   "ad_constraints_sha256": "ac8a166c64eff47d912094fb7a63472dd7a2d7be8a4aa51293f74a4780f92b64",
-  "ad_context_id": "735239b930b725e55248a36b839899aedd73ce276e7523476e7c459d15366ca8",
+  "ad_context_id": "b1e9f8aa740c1fcb56fc7100d0930dff152de1e113915ecdfb5764205fa5474b",
   "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "ad_measurement_id": "273d17d8868704df3c1dd227779a45cf91b04c50a7075be98a53220fb59b426b",
@@ -92,7 +92,7 @@
     "XNOR2_X1": 317,
     "XOR2_X1": 214
   },
-  "composition_code_sha256": "dc72400fe0b4197111d520ab4cc9edfec3f160b83d76bef53a22514994fafd42",
+  "composition_code_sha256": "e07bcfbd82e1eee207d23b70e3326aa046bc0f27a60d8ca95929e69de6f9fcb1",
   "composition_manifest_sha256": "7937e34124be5b62059677271d4bd28572eebfeba5c0901aeb02bd549b09cc52",
   "composition_scope": "Read-only original typed-cycle receipts; unchanged product-v5 reducer.",
   "configuration_id": "default",
@@ -526,7 +526,7 @@
         },
         "cycle_runtime": {
           "path": "/opt/chip/typed_cycle/cycle_replay.py",
-          "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+          "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
         },
         "direct_ad": {
           "path": "/opt/chip/netlist_engine/direct_ad.py",
@@ -538,7 +538,7 @@
         },
         "power_capture": {
           "path": "/opt/chip/netlist_helpers/typed_power_capture.py",
-          "sha256": "cd6a91b20b227f8aa51d887c383c5896151a9c1084fbe0addb2718535a7a76e4"
+          "sha256": "72e402c7d9d4e5b59e63982b954bc1e6f998806395c2cad865b4d93f1d79fdbd"
         },
         "power_core": {
           "path": "/opt/chip/netlist_helpers/power_core.py",
@@ -546,7 +546,7 @@
         },
         "power_init": {
           "path": "/opt/chip/netlist_helpers/official_power_init.py",
-          "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+          "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
         },
         "power_stimulus": {
           "path": "/opt/chip/netlist_helpers/power_stimulus.py",
@@ -562,7 +562,7 @@
         },
         "typed_input_validator": {
           "path": "/opt/chip/typed_cycle/input_binding.py",
-          "sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d"
+          "sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce"
         },
         "typed_transport_profile": {
           "path": "/opt/private_power/typed-transport-profile.json",
@@ -588,7 +588,7 @@
       },
       "memory_policy": "map_to_ff",
       "model_contract": {
-        "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+        "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
       },
       "pinned_files": [
         {
@@ -598,7 +598,7 @@
           "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
         },
         {
-          "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+          "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
         },
         {
           "sha256": "c5df30d690ddb04490f16c00621506a526b77a79878615928ba5c221e408817f"
@@ -628,10 +628,10 @@
           "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
         },
         {
-          "sha256": "31d2f380c823467ae728f03f0af979625fcb207afd0fb1335550fab3de4a7d07"
+          "sha256": "a79d90e207008b3a1926c8d1ba781e19822a0cfdf1786badbeb2bed738c81a68"
         },
         {
-          "sha256": "dc72400fe0b4197111d520ab4cc9edfec3f160b83d76bef53a22514994fafd42"
+          "sha256": "e07bcfbd82e1eee207d23b70e3326aa046bc0f27a60d8ca95929e69de6f9fcb1"
         },
         {
           "sha256": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f"
@@ -640,7 +640,7 @@
           "sha256": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff"
         },
         {
-          "sha256": "125a7dd4d371c85727b1548535c9b6fdccba74859974f4183aab0dd949bbcc8b"
+          "sha256": "c47437170242bdf3a9f267f2d02e1f8fe48ef4d03c782faa5c742145df4164b6"
         },
         {
           "sha256": "90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821"
@@ -658,7 +658,7 @@
           "sha256": "f957c00f03a27b9270b02e00ca5d40d3cb1dd364568f111dda4e33631eca2f05"
         },
         {
-          "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+          "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
         },
         {
           "sha256": "58f22e82f35940d11fec8ff60130ce182408ca7fafa6c19715fe0e875fa6ca50"
@@ -2533,7 +2533,7 @@
           "sha256": "f18e8ae29aa8ed2be2cbb5568b4243f654f7fb0aa2066e16977863ee1415b9bc"
         },
         {
-          "sha256": "5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6"
+          "sha256": "9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099"
         },
         {
           "sha256": "dbe6b90f8745bf1f755953b76f1c639e07f7ee079f4abf18c871ae878f47431d"
@@ -2578,7 +2578,7 @@
           "sha256": "e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c"
         },
         {
-          "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+          "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
         },
         {
           "sha256": "38b2dbcd851807d976821af9ce2f6c8b0ea0e0866717200003f03b3af827b361"
@@ -2608,10 +2608,10 @@
           "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
         },
         {
-          "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+          "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
         },
         {
-          "sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d"
+          "sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce"
         },
         {
           "sha256": "c35ccac0e5427651fdb0d5f4f7072046cbc90f86f3a1da471834f01b1d20c7d8"
@@ -5824,10 +5824,10 @@
           "sha256": "77331d5f1b3b177c8d132fc6a13cbe3b30d651d88c06af1a46f6a8a0684b5829"
         },
         {
-          "sha256": "cd6a91b20b227f8aa51d887c383c5896151a9c1084fbe0addb2718535a7a76e4"
+          "sha256": "72e402c7d9d4e5b59e63982b954bc1e6f998806395c2cad865b4d93f1d79fdbd"
         },
         {
-          "sha256": "7a53a4b55025a35932f10100638fb4e1a0651e5a3aa128b751021a068fa3df08"
+          "sha256": "6f2364f20821fd4a30d6c3c62d4677c901f2f8e67826346876580cc593906e08"
         },
         {
           "sha256": "2aad0862addea46086418825e90341beaaf4831e8296361f50452a4c13266f66"
@@ -5842,16 +5842,16 @@
           "sha256": "82fe034d02e001734eaf4c015600d7302d0d7617c2ab5b31a3abcc73b4db045f"
         },
         {
-          "sha256": "84d1a9f4e7bc156edd8c8b86620d0b92dc2b71d8be2fa1fb4bd4e02988a0f5d9"
+          "sha256": "38622df13cda3fa0e266e9b3ee5e496f3444a8393c863d21d07cdd019e5c3dde"
         },
         {
-          "sha256": "5bb00c4dcd7be416d0ded6ba45fa241695c14c3852fc61a0a814ba98c232b4fa"
+          "sha256": "6163f3873df8a8bbc641be5488b801e94b14b958994d0d3146cfc5d8b3efda5a"
         },
         {
           "sha256": "40705fce3c4be397547f1c671432aee6c015e5d22698de568c99dcfcfeadc43d"
         },
         {
-          "sha256": "2d7716acaceadce2d16184161cb0f94b6da100247acf4490b8927b634d700138"
+          "sha256": "87338fe584326a527feb45c25cfc366aa24b32955273b895a3dfe0c0cac01b99"
         },
         {
           "sha256": "7a892a2205687386dfa67d050277f2408867148373430ed5b01e2964b136cc56"
@@ -5860,7 +5860,7 @@
           "sha256": "cd66bb442b09f04258c740af50418d2d450d779eb028e3519f4644256793ea6e"
         },
         {
-          "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+          "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
         },
         {
           "sha256": "8c8f012e36e9695db2a7197fb2916d6f7004628123534ac65fa126cf845d1e3e"
@@ -6537,7 +6537,7 @@
       "structural_verilog.py": "592900608cfe18f821667f5420ace3df1f9660d9727cb4112e1c6187394a9eef"
     }
   },
-  "context_id": "735239b930b725e55248a36b839899aedd73ce276e7523476e7c459d15366ca8",
+  "context_id": "b1e9f8aa740c1fcb56fc7100d0930dff152de1e113915ecdfb5764205fa5474b",
   "context_only_migration": false,
   "coverage": {
     "async_post_cut_verified": true,
@@ -6571,8 +6571,8 @@
   "functional_model_sha256": "54ba45c93972ce7f997a1f5bca7e7a43942913abdcd7c78933f7d6fcb4954d47",
   "functional_netlist_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
   "functional_sim_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
-  "functional_workload_evidence_sha256": "2d7716acaceadce2d16184161cb0f94b6da100247acf4490b8927b634d700138",
-  "functional_workload_sha256": "6d5792e8ee0bb551feebec42b50ebc0bee6c81bf17654190630c7ae8e5842685",
+  "functional_workload_evidence_sha256": "87338fe584326a527feb45c25cfc366aa24b32955273b895a3dfe0c0cac01b99",
+  "functional_workload_sha256": "046dc417817eae4b6320df8239adf29a7a03c1879bdef796dc3764c15fc6a494",
   "hardware_graph_format": "json",
   "hardware_graph_sha256": "c070f5439f25b51e72e975c42ef0c13793ce6d2970498e3afc8ded9c936fc9df",
   "hardware_sim_binding_sha256": "9c0f8c4987389281d3a69d9322d3583d71b5799904e1c85ecc7ad6d44b951b33",
@@ -6588,17 +6588,17 @@
   "mapped_json_sha256": "c070f5439f25b51e72e975c42ef0c13793ce6d2970498e3afc8ded9c936fc9df",
   "mapped_netlist_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
   "mapping_executed": false,
-  "measurement_id": "0a2e9bb70fb82a9d0bd9dda26e58a205f52c48ce032c84e416d51fc87901d8ae",
+  "measurement_id": "b75a9a11f7f2a068e7224d86b751e364ae1e3094ab321407dd78fd568086ce5d",
   "memory_policy": "No implicit memories or uncharacterized cells; submitted explicit standard cells only.",
   "power": 0.000718860412854723,
   "power_case_count": 4,
-  "power_context_id": "729d8ca4bbb09e4ef6012f2cce1030e807d8167ae60ea6e45b504a8ee3018336",
+  "power_context_id": "399ad81217fd83705065fd8554a6d753df7b5123c687e376292af0d6897224b2",
   "power_duration_s": 6.25e-05,
   "power_energy_j": 4.492877580342019e-08,
   "power_evidence": {
-    "ad_config_sha256": "63db08996e1d84c3af9ee34597d28e964487b9fef75bcb138f0ff046f22009bb",
+    "ad_config_sha256": "0a62c41a0bce2786c4ee93413d27b497a75457d80432373ff441add4c645ba2b",
     "ad_constraints_sha256": "ac8a166c64eff47d912094fb7a63472dd7a2d7be8a4aa51293f74a4780f92b64",
-    "ad_context_id": "735239b930b725e55248a36b839899aedd73ce276e7523476e7c459d15366ca8",
+    "ad_context_id": "b1e9f8aa740c1fcb56fc7100d0930dff152de1e113915ecdfb5764205fa5474b",
     "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "ad_measurement_id": "273d17d8868704df3c1dd227779a45cf91b04c50a7075be98a53220fb59b426b",
@@ -6714,11 +6714,11 @@
             "path": "/logs/verifier/native-power-capture/cases/frontdoor_full_capacity_active/replay/stimulus.rows",
             "sha256": "6719bd20a7abe858e29a362a80961f92287c572732c1e420460ea13fad25f77a"
           },
-          "checker_sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d",
+          "checker_sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
           "compiled_testbench_sha256": "1a4800da0be123af32c6025f4a093bd1ad051746d3a4a51499675f3b21927a44",
           "cycle_runtime": {
             "path": "/opt/chip/typed_cycle/cycle_replay.py",
-            "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+            "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -6880,12 +6880,12 @@
           "external_storage_model": "boundary_replayed_storage_responses_x_to_0",
           "format": "chip-official-udp-power-initial-state-estimation-v1",
           "functional_view_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
-          "helper_sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+          "helper_sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
           "notifier_assignments": 0,
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "c6bdee23b90344ad1e7ebfac04375e91d557383433b085e0409d529275e50500",
           "power_view_sha256": "2087eee43bd2dea29e464cd9a38a0fbc0f4ae129a835211ebcdd55c0122fd03c",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 4231
@@ -7017,11 +7017,11 @@
             "path": "/logs/verifier/native-power-capture/cases/native_cache_collide_01/replay/stimulus.rows",
             "sha256": "3c44df8bbabe451363d25c5390faeab5dcb7180a3c49853e61211f19fb08ec51"
           },
-          "checker_sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d",
+          "checker_sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
           "compiled_testbench_sha256": "1a4800da0be123af32c6025f4a093bd1ad051746d3a4a51499675f3b21927a44",
           "cycle_runtime": {
             "path": "/opt/chip/typed_cycle/cycle_replay.py",
-            "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+            "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -7183,12 +7183,12 @@
           "external_storage_model": "boundary_replayed_storage_responses_x_to_0",
           "format": "chip-official-udp-power-initial-state-estimation-v1",
           "functional_view_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
-          "helper_sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+          "helper_sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
           "notifier_assignments": 0,
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "c6bdee23b90344ad1e7ebfac04375e91d557383433b085e0409d529275e50500",
           "power_view_sha256": "2087eee43bd2dea29e464cd9a38a0fbc0f4ae129a835211ebcdd55c0122fd03c",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 4231
@@ -7320,11 +7320,11 @@
             "path": "/logs/verifier/native-power-capture/cases/native_udp_long_tx_02/replay/stimulus.rows",
             "sha256": "68687a49321b1cd0f768edbb23a4cf8aeff78a16b7018059a4e5e27211a70e0c"
           },
-          "checker_sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d",
+          "checker_sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
           "compiled_testbench_sha256": "1a4800da0be123af32c6025f4a093bd1ad051746d3a4a51499675f3b21927a44",
           "cycle_runtime": {
             "path": "/opt/chip/typed_cycle/cycle_replay.py",
-            "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+            "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -7486,12 +7486,12 @@
           "external_storage_model": "boundary_replayed_storage_responses_x_to_0",
           "format": "chip-official-udp-power-initial-state-estimation-v1",
           "functional_view_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
-          "helper_sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+          "helper_sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
           "notifier_assignments": 0,
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "c6bdee23b90344ad1e7ebfac04375e91d557383433b085e0409d529275e50500",
           "power_view_sha256": "2087eee43bd2dea29e464cd9a38a0fbc0f4ae129a835211ebcdd55c0122fd03c",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 4231
@@ -7623,11 +7623,11 @@
             "path": "/logs/verifier/native-power-capture/cases/native_udp_long_rx_01/replay/stimulus.rows",
             "sha256": "fa0f17322faae9aef0b432bdf9df30bcdb01e12d39ad3f943b9da3619f47344d"
           },
-          "checker_sha256": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d",
+          "checker_sha256": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
           "compiled_testbench_sha256": "1a4800da0be123af32c6025f4a093bd1ad051746d3a4a51499675f3b21927a44",
           "cycle_runtime": {
             "path": "/opt/chip/typed_cycle/cycle_replay.py",
-            "sha256": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833"
+            "sha256": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea"
           },
           "fall_boundary_policy": "same_active_group_as_following_row_input_assignment",
           "format": "chip-direct-netlist-typed-cycle-input-binding-v1",
@@ -7789,12 +7789,12 @@
           "external_storage_model": "boundary_replayed_storage_responses_x_to_0",
           "format": "chip-official-udp-power-initial-state-estimation-v1",
           "functional_view_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
-          "helper_sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+          "helper_sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
           "notifier_assignments": 0,
           "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
           "power_cells_sha256": "c6bdee23b90344ad1e7ebfac04375e91d557383433b085e0409d529275e50500",
           "power_view_sha256": "2087eee43bd2dea29e464cd9a38a0fbc0f4ae129a835211ebcdd55c0122fd03c",
-          "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+          "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
           "reused_functional_compilation": false,
           "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
           "udp_initial_values": 4231
@@ -7867,5 +7867,5 @@
     }
   ],
   "warnings": [],
-  "workload_sha256": "5cce62f173ed76ab2dcd68d1c04c322382d9b0b9843585dc56ba1e4f7b95adb3"
+  "workload_sha256": "57be6b5ce691d3e82cc679fb153605d203170e38189614f31ab33baeac33c35b"
 }

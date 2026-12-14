@@ -155,14 +155,14 @@
       "direct_ad": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
       "direct_power": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0",
       "event_alignment": "22e72debf012b367262f1639498c37679f1b67615a6bab1b7550eb3a3b5e516d",
-      "event_input_validator": "565cf9c72d740cd3af06003e2d7ca5bc31d31733fc2bf7aff7abd656500286b3",
-      "event_runtime": "bf73699c24d464736ac86f95efbf103ce601e7f945f6cbed572b5adcec29b0fb",
+      "event_input_validator": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7",
+      "event_runtime": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
       "power_compile_relation": "7d3c3c8de2c66ad4f6d1b8eea91fadddb269162f1a28180f66963960c710e0cf",
       "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
-      "power_init": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
-      "power_startup": "ed226be37c8cb1f693591e6c6626ae89b64745322730894167c6de2d83c82d2e",
-      "power_startup_inventory": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532",
+      "power_init": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
+      "power_startup": "e1863f400df1708d179cdf59d174d564c9bda5f8680c8e6b5447fc961a8b411a",
+      "power_startup_inventory": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87",
       "power_startup_policy": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
     },
@@ -170,7 +170,7 @@
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "8df9512719fd2c57cc29da2125109973b20dd2775ba60e407c92e91a6905ef31",
+    "power_config_sha256": "3c27ec9dd0831c6c18a94d3fbad1b3af84ddb0dbfd2859c68aca08669e7239d1",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -191,14 +191,14 @@
   "format": "chip-ppa-power-plan-v1",
   "functional_workload_sha256": "d2ac46e6e95b944929db4194232aec6d8e1c096d7af0c61fb233c92eca2557a4",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "077fa47472c36b34b51b164448c7d30621dca5ff437de4b24883b64f042a7f6d",
+  "power_context_id": "c0e3cc20ca1909c06db2d7447886e0e3b16f957f5b4e40e5124998c270b3a3d3",
   "selection_ancestor": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v1/redmule/tests/netlist_runtime/source-fixed-plan.json",
+    "path": "tests/netlist_runtime/source-fixed-plan.json",
     "sha256": "370fe331c4a748c842f6fbec10677c77c522f57f7f4c8c8f4c80346fe8dec4cc"
   },
   "source_plan": {
     "path": "/run/pilot/source-fixed-plan.json",
-    "sha256": "3c1466ef2f163a676156a5d4276f5cae539cab77edebd2d5928cc131c743b772"
+    "sha256": "ed7370879216b0bdd2ff37d6c0c8de870496024f6c88fd97c3a603d6383182e7"
   },
   "source_plan_change": {
     "kind": "v2-core-arrays-inside",

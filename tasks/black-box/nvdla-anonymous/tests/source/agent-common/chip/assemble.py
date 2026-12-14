@@ -1,4 +1,4 @@
-"""Assemble /opt/chip of agent-common 20261107-r1 from its inputs, by content hash.
+"""Assemble the public toolchain from its content-addressed inputs.
 plan.tsv lists every entry of the original tree (path, type, mode, size, sha256 or link target). Each regular file is
 taken from the first input pool holding identical bytes; the build fails if any file has no source, and the finished
 tree is verified against the plan (paths, types, modes, sizes, sha256, link targets).

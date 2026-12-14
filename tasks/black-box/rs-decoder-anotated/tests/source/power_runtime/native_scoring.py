@@ -17,7 +17,7 @@ BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
-POWER_SHA = 'e224a562be3f58253b524a96ce6c75917a8cc2b544832b672c520a44e305c41a'
+POWER_SHA = '6da4c2d2e4779e59d8252eb2fc4f12fc0b72509e63e31feb441a6acef0f9c3ec'
 RUNTIME_SHA = 'bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 
 
@@ -126,8 +126,8 @@ def validate_compile_projection(projection, binding):
     change = view.get('change', {})
     require(change.get('rule') == 'chip-power-only-official-udp-initial-state-estimate-v1'
             and change.get('fill') == '0' and change.get('scoring_rule_view') is True
-            and change.get('private_catalog_sha256') == '760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd'
-            and change.get('helper_sha256') == 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f'
+            and change.get('private_catalog_sha256') == '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe'
+            and change.get('helper_sha256') == '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
             and change.get('official_model_sha256') == binding['fixed_cell_model_sha256']
             and change.get('power_cells_sha256') == view.get('power_cells', {}).get('sha256')
             and projection.get('private_power_cells') == view.get('power_cells')

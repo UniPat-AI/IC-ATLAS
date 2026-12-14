@@ -8,7 +8,7 @@
         "complete_input_sha256": "db47ebbbdc8601e462288768b37932c313f603fc6f6b633513bebc6dde8a3b6a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_dec_128"
@@ -21,7 +21,7 @@
         "complete_input_sha256": "4fbe09f0de5d4161bf623fd4a776b6b2b1efa8109863d3c1ff6e0a8a81c65c83",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_dec_192"
@@ -34,7 +34,7 @@
         "complete_input_sha256": "5ffe48929d7c508d7efc1bd9341dcedb33698b3b59df2285e232fe34c7fcb719",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_dec_256"
@@ -47,7 +47,7 @@
         "complete_input_sha256": "ff8b5c7e732e237aeac7e9ac1244e72be822d782a84c153cecc78fd36fda2e7f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_enc_128"
@@ -60,7 +60,7 @@
         "complete_input_sha256": "e319f6f2b89808127e1551c9aafc8b94de0574a50be35d2c9a4199e433a9af05",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_enc_192"
@@ -73,7 +73,7 @@
         "complete_input_sha256": "598563a86bbc246383faddeb2b41763ca428bdbcfa2eb1c14f25f60f1d925c28",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_ones_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/all_ones_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_ones_enc_256"
@@ -86,7 +86,7 @@
         "complete_input_sha256": "9c701da294d5c8fb548241b0fb49ee144f7101e6a606ec084f4328cf7651636a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_dec_128"
@@ -99,7 +99,7 @@
         "complete_input_sha256": "ceb4fd5898fae0b561cd82a5d46e5d00fe1920e4c2fc6ffa8fb050135d596e85",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_dec_192"
@@ -112,7 +112,7 @@
         "complete_input_sha256": "89f76d3a4346538e6bf61b9e3e6bb3317c809bfd0872c6649972c27b16d0b6e8",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_dec_256"
@@ -125,7 +125,7 @@
         "complete_input_sha256": "e648e30a49b039e03efc7906c7db3f6480f7860ae7d1f2de8d37cf10d84aeed1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_enc_128"
@@ -138,7 +138,7 @@
         "complete_input_sha256": "a25664c2d9c7e3417e0184eeeab0dee6c47c70fe2e90079bd72acde422154529",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_enc_192"
@@ -151,7 +151,7 @@
         "complete_input_sha256": "4244aa5e5bb9fbd069f47879ea63bd8e1e4d6f60b3a980433f3069271efb1036",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/all_zero_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/all_zero_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "all_zero_enc_256"
@@ -164,7 +164,7 @@
         "complete_input_sha256": "acb4965aa926003a32daa75f21464da91a50f16ff5979147bf98d979ea29353a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/clock_pause_high/stimulus.bits",
+        "source": "tests/hidden/cases/clock_pause_high/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "clock_pause_high"
@@ -177,7 +177,7 @@
         "complete_input_sha256": "1960e5c0acbb1c7de60ee2548e09fd5b88687e1ab470ace6c8ae2770e4c00e19",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/clock_pause_low/stimulus.bits",
+        "source": "tests/hidden/cases/clock_pause_low/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "clock_pause_low"
@@ -190,7 +190,7 @@
         "complete_input_sha256": "4f4728a0170aabe29fc46e79ed83cb659528816f0f3f8ed6d2bbbf4b577dff05",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/degenerate_key_right_equals_left_256/stimulus.bits",
+        "source": "tests/hidden/cases/degenerate_key_right_equals_left_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "degenerate_key_right_equals_left_256"
@@ -203,7 +203,7 @@
         "complete_input_sha256": "739990a1c9ee7dac8ffe245b3c295baf0e118957d454846a4a87f4e53aeef30c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/degenerate_key_right_ones_256/stimulus.bits",
+        "source": "tests/hidden/cases/degenerate_key_right_ones_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "degenerate_key_right_ones_256"
@@ -216,7 +216,7 @@
         "complete_input_sha256": "6bc48e73402870a7395df5afc0c0e5e226be4df15314184ed0391c98f970356c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/degenerate_key_right_zero_256/stimulus.bits",
+        "source": "tests/hidden/cases/degenerate_key_right_zero_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "degenerate_key_right_zero_256"
@@ -229,7 +229,7 @@
         "complete_input_sha256": "7028d388fd01076bec553912ac10ee9b44076d48512c544ad9a24db22a7a7abf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/degenerate_key_upper_right_complement_192/stimulus.bits",
+        "source": "tests/hidden/cases/degenerate_key_upper_right_complement_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "degenerate_key_upper_right_complement_192"
@@ -242,7 +242,7 @@
         "complete_input_sha256": "f391422135b8cf1cdb87eec059d6d78812275ef91872fc9a499e0bab390fdbcc",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/direction_toggle_128/stimulus.bits",
+        "source": "tests/hidden/cases/direction_toggle_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "direction_toggle_128"
@@ -255,7 +255,7 @@
         "complete_input_sha256": "b92f0ecb00268ed4db9fe31cdc795479657326600fa0da63211fd98457c847f2",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/direction_toggle_192/stimulus.bits",
+        "source": "tests/hidden/cases/direction_toggle_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "direction_toggle_192"
@@ -268,7 +268,7 @@
         "complete_input_sha256": "a9b209ab6d19936b339b1874c6ba6db1e5fb977272a8e30a8a4065368238f478",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/direction_toggle_256/stimulus.bits",
+        "source": "tests/hidden/cases/direction_toggle_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "direction_toggle_256"
@@ -281,7 +281,7 @@
         "complete_input_sha256": "f00cea06bf707eda767bcdac54075123a9b71be5eac0a4d4d49fe6cc1da6ac9c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/first_edge_after_reset_release/stimulus.bits",
+        "source": "tests/hidden/cases/first_edge_after_reset_release/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "first_edge_after_reset_release"
@@ -294,7 +294,7 @@
         "complete_input_sha256": "0cd3c0f4a2dc83c0200899be23b769c7d7fb64cd5c8dc227fb4f0fedc07e9dea",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/inputs_change_during_high_phase/stimulus.bits",
+        "source": "tests/hidden/cases/inputs_change_during_high_phase/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "inputs_change_during_high_phase"
@@ -307,7 +307,7 @@
         "complete_input_sha256": "81c88351007b7566c5d351a72471dd8c0be2baa472cda7841eebcbeaa3e86822",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/kat_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_dec_128"
@@ -320,7 +320,7 @@
         "complete_input_sha256": "2ce35e37519a8460902e679a364951c8f1b71435ff05dbaf6113a2ac7be5b87c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_dec_128_code01/stimulus.bits",
+        "source": "tests/hidden/cases/kat_dec_128_code01/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_dec_128_code01"
@@ -333,7 +333,7 @@
         "complete_input_sha256": "f166349a3f490add700ce56d125b3c425233c27f441c681f3b8a0072120488e1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/kat_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_dec_192"
@@ -346,7 +346,7 @@
         "complete_input_sha256": "1e3a75317c0f321be73a4afb6134a46a09b3198b91fefb867b5c37974e468c4d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/kat_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_dec_256"
@@ -359,7 +359,7 @@
         "complete_input_sha256": "121a035282dfac7fc3e61e086c203081b50e54f2fe017a3fdd15b40e67c26e01",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/kat_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_enc_128"
@@ -372,7 +372,7 @@
         "complete_input_sha256": "2ba46ce5b97959ae61f13801f47d54719f38ed16230731c7de42a414b7beea39",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_enc_128_code01/stimulus.bits",
+        "source": "tests/hidden/cases/kat_enc_128_code01/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_enc_128_code01"
@@ -385,7 +385,7 @@
         "complete_input_sha256": "40713d85bae814cac18bed6451eb56faaa608530d140669252d474000764a606",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/kat_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_enc_192"
@@ -398,7 +398,7 @@
         "complete_input_sha256": "72f9ee48e34eb5aee2413d6277ea46ed670358a2cce67c7e8887e09ac382d73c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/kat_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/kat_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "kat_enc_256"
@@ -411,7 +411,7 @@
         "complete_input_sha256": "5f024332a028d11ea1c90b2030ffbf603d672588f6d6bd9547ff8a38c6207f3d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_dec_128"
@@ -424,7 +424,7 @@
         "complete_input_sha256": "343ca389233ebf063d97192fd217d29b51ceff2fc1da0f718b691e1962b34c1d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_dec_192"
@@ -437,7 +437,7 @@
         "complete_input_sha256": "8f2fcc67c154bc2c887faf0f222e27133ae410fa4c8014a6e786dcfeb4563344",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_dec_256"
@@ -450,7 +450,7 @@
         "complete_input_sha256": "9363a96b3c525c6f649ed062dd235767c27babbec5e59c194242939775570295",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_enc_128"
@@ -463,7 +463,7 @@
         "complete_input_sha256": "517066490737f94817515538627b79502bc8fbc08cfa975f26c88e70ceaddca2",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_enc_192"
@@ -476,7 +476,7 @@
         "complete_input_sha256": "13e5bac9ca38bbe5305ceaaccb7896534fea1857a5d67a7b7a65a59557f10628",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_agility_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/key_agility_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_agility_enc_256"
@@ -489,7 +489,7 @@
         "complete_input_sha256": "12e491ad2ffe2345e5f2bb09bef8bc3d457aefb35f3247d45158236ec5a953e6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_length_toggle_dec/stimulus.bits",
+        "source": "tests/hidden/cases/key_length_toggle_dec/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_length_toggle_dec"
@@ -502,7 +502,7 @@
         "complete_input_sha256": "3e861de4788175c7f89f61fd3574da4207e6b4b2cdcd4ab0249a4e4f3fc4af6a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/key_length_toggle_enc/stimulus.bits",
+        "source": "tests/hidden/cases/key_length_toggle_enc/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "key_length_toggle_enc"
@@ -515,7 +515,7 @@
         "complete_input_sha256": "0dea388261bd06ae169e1d557b4a52659c3e1a7f2390377fbd28e1bfe2e28c39",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/mixed_random_full_rate/stimulus.bits",
+        "source": "tests/hidden/cases/mixed_random_full_rate/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "mixed_random_full_rate"
@@ -528,7 +528,7 @@
         "complete_input_sha256": "b3ff9b001e798efa63334b2927ec2a47cfc7dba0d74da4ff262f110238a11158",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/mixed_soak_0/stimulus.bits",
+        "source": "tests/hidden/cases/mixed_soak_0/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "mixed_soak_0"
@@ -541,7 +541,7 @@
         "complete_input_sha256": "8cd9bcffecfdda314220f7ba70be7645eee4fa1b73c198c32a0e32854ea7544d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/mixed_soak_1/stimulus.bits",
+        "source": "tests/hidden/cases/mixed_soak_1/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "mixed_soak_1"
@@ -554,7 +554,7 @@
         "complete_input_sha256": "ac50f7df67b94756c5db985859f5f9bc45d274245d7f7178df9af7a1932ef945",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/repeated_resets/stimulus.bits",
+        "source": "tests/hidden/cases/repeated_resets/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "repeated_resets"
@@ -567,7 +567,7 @@
         "complete_input_sha256": "11f39742727b7038f4329ccc4008574cc3d1740e9202180d4af8b676dff3180f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_async_during_high_phase/stimulus.bits",
+        "source": "tests/hidden/cases/reset_async_during_high_phase/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_async_during_high_phase"
@@ -580,7 +580,7 @@
         "complete_input_sha256": "4358fb43a254d67b305e21fcfcdc80d82d404165e3c0431968b7c72d0a024024",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_async_during_low_phase/stimulus.bits",
+        "source": "tests/hidden/cases/reset_async_during_low_phase/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_async_during_low_phase"
@@ -593,7 +593,7 @@
         "complete_input_sha256": "f2df3d68539ab5fb2f21644e1ccc960304c4b5e1fb00a0f83435a4049f69164f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_at_first_output/stimulus.bits",
+        "source": "tests/hidden/cases/reset_at_first_output/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_at_first_output"
@@ -606,7 +606,7 @@
         "complete_input_sha256": "1620bfdb48019af9615b0aa5ea76bc43cab358dbfae495aaf1594cfb3e1ae8f4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_dec_192"
@@ -619,7 +619,7 @@
         "complete_input_sha256": "e68616b26be261e3e25355bdb4b08f9604fb6c606bcc203e7aecfa39cbdd9096",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_dec_256"
@@ -632,7 +632,7 @@
         "complete_input_sha256": "b71d0c69703dc410443cdd0cdcebc8072782550f46053e68c619d95fc6733b93",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth01/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth01/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth01"
@@ -645,7 +645,7 @@
         "complete_input_sha256": "7e0c3f20b794bb70e73413be49da27d87a37074a81dbaf074f0dc60f2cc3b48f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth02/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth02/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth02"
@@ -658,7 +658,7 @@
         "complete_input_sha256": "8a11d295707a46da6f09e09367422241876865dbba955df962e45f693238df06",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth05/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth05/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth05"
@@ -671,7 +671,7 @@
         "complete_input_sha256": "f6d6d065063e0ef917a5abaa5ea448739251ed9cc2aa8cc1cb89a0008336c98d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth06/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth06/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth06"
@@ -684,7 +684,7 @@
         "complete_input_sha256": "5689050c31abaf9faa86b3437979429efe201f8ccaac76a5fb902e4f95ef5c51",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth07/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth07/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth07"
@@ -697,7 +697,7 @@
         "complete_input_sha256": "803682ca8f1b13a5a3678624cd4f379b61c1683f61e2fa1879589a5fc1f1aea7",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth12/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth12/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth12"
@@ -710,7 +710,7 @@
         "complete_input_sha256": "aff3a5af4620a31cb9815767dd6529ef9c47328c94bc0d570a99660813a8dbf6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth13/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth13/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth13"
@@ -723,7 +723,7 @@
         "complete_input_sha256": "0ed5f624730f7cdc496e384b138be5bac990034abdf540b009ab98f4070c894c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth18/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth18/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth18"
@@ -736,7 +736,7 @@
         "complete_input_sha256": "c8a386f8e206b462eb99303fa52186cc7e08aa32ac12a538446e94f06c6e8705",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth19/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth19/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth19"
@@ -749,7 +749,7 @@
         "complete_input_sha256": "ed055e0702cc8e7be030dff78db6c24f41e8a2a8b96ec2581e0a8937ea3bda3c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth24/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth24/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth24"
@@ -762,7 +762,7 @@
         "complete_input_sha256": "2b37fce9ea27a759167d3277c92b0cf767b3d2011bd5905eef0cafd8d2333e85",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth25/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth25/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth25"
@@ -775,7 +775,7 @@
         "complete_input_sha256": "b1a6cf6c5ab3a0495d343672ba7f72653fe8f2b7ec4fe6e9a37055a6dde0120d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth30/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth30/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth30"
@@ -788,7 +788,7 @@
         "complete_input_sha256": "89fd8c820b388a5fa29add2125b4cfda7250d9485769e58247d098af2d7d9f93",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth31/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth31/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth31"
@@ -801,7 +801,7 @@
         "complete_input_sha256": "bd2d6ae2231f2ec942ec8e409d49d5d76a46b458ef154cb2cbd2cf3e68cddb66",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_inflight_depth33/stimulus.bits",
+        "source": "tests/hidden/cases/reset_inflight_depth33/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_inflight_depth33"
@@ -814,7 +814,7 @@
         "complete_input_sha256": "abe9159139710807f9a2f5e631f01ea64bf0242fea522dbc8fcec5f7fec54b03",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_long_assertion/stimulus.bits",
+        "source": "tests/hidden/cases/reset_long_assertion/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_long_assertion"
@@ -827,7 +827,7 @@
         "complete_input_sha256": "ac77b4bf7134396043d3e3411d65e4036166435a414352bb8f87f661a5547a55",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/reset_with_valid_held/stimulus.bits",
+        "source": "tests/hidden/cases/reset_with_valid_held/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "reset_with_valid_held"
@@ -840,7 +840,7 @@
         "complete_input_sha256": "351425729ff65428b00cad572e8740643b2e8f99b9cb676673cd1b7703cf3b40",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/round_trip_128/stimulus.bits",
+        "source": "tests/hidden/cases/round_trip_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "round_trip_128"
@@ -853,7 +853,7 @@
         "complete_input_sha256": "252025251757cbc9fbb5578c49a9e37238f87953854d97c74ecc7352884ed5e9",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/round_trip_192/stimulus.bits",
+        "source": "tests/hidden/cases/round_trip_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "round_trip_192"
@@ -866,7 +866,7 @@
         "complete_input_sha256": "8f3357b99bd60d3964b91a2ceccbfcfc7861ffd4a13942b8208bc92f81240fd6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/round_trip_256/stimulus.bits",
+        "source": "tests/hidden/cases/round_trip_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "round_trip_256"
@@ -879,7 +879,7 @@
         "complete_input_sha256": "c9b4cb76600044b2b8418e3dd0696cc42f614d1f743011e2adda672ead6538a6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code00_dec/stimulus.bits",
+        "source": "tests/hidden/cases/single_code00_dec/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code00_dec"
@@ -892,7 +892,7 @@
         "complete_input_sha256": "b32db1d53a359528509651438d81dce69cc4b442ba3189ee665102038c431955",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code00_enc/stimulus.bits",
+        "source": "tests/hidden/cases/single_code00_enc/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code00_enc"
@@ -905,7 +905,7 @@
         "complete_input_sha256": "437bb0153b20a1f5d9206970e043c972ad7f4187921a36b37a91c7947b90d15e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code01_dec/stimulus.bits",
+        "source": "tests/hidden/cases/single_code01_dec/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code01_dec"
@@ -918,7 +918,7 @@
         "complete_input_sha256": "2180ced6f9bf280ad35aabd77e0d68749170734fe04a5ceb69716855b084bd63",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code01_enc/stimulus.bits",
+        "source": "tests/hidden/cases/single_code01_enc/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code01_enc"
@@ -931,7 +931,7 @@
         "complete_input_sha256": "7f5d4a3f88f453932bcf0a6cf073fc02c7f36aa884c1f56e613b2426b123d406",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code10_dec/stimulus.bits",
+        "source": "tests/hidden/cases/single_code10_dec/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code10_dec"
@@ -944,7 +944,7 @@
         "complete_input_sha256": "1fe00906b60050ddf41a2f3c16e917809f016a2ebe632d1e18f615251fa22e6f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code10_enc/stimulus.bits",
+        "source": "tests/hidden/cases/single_code10_enc/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code10_enc"
@@ -957,7 +957,7 @@
         "complete_input_sha256": "1a153e4003ff156acae3d62f14569383e6e285c01c276f39c71d4d4b50bedcbe",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code11_dec/stimulus.bits",
+        "source": "tests/hidden/cases/single_code11_dec/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code11_dec"
@@ -970,7 +970,7 @@
         "complete_input_sha256": "c883179a1c4313b86cddfdcad848cd7695795faf4f66232fe3221e7c6e53822d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/single_code11_enc/stimulus.bits",
+        "source": "tests/hidden/cases/single_code11_enc/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "single_code11_enc"
@@ -983,7 +983,7 @@
         "complete_input_sha256": "c1656b9571a175f2bda790b0faa1788e6c62a897a40d19d91526456aa95104a1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_dec_128"
@@ -996,7 +996,7 @@
         "complete_input_sha256": "fd103fe0ec5ed86499b64b91fb8f71a0682bcd73002ffc491d9a3902de7c8eca",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_dec_192"
@@ -1009,7 +1009,7 @@
         "complete_input_sha256": "2cc13d83d19947922b81b01acc4b36026f61e115e48ab10b8f0138133b94d732",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_dec_256"
@@ -1022,7 +1022,7 @@
         "complete_input_sha256": "0db2c09ecb7715af9b1df36c80692724a1c34a31ab1b01ea0f624490496eeb4b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_enc_128"
@@ -1035,7 +1035,7 @@
         "complete_input_sha256": "5712e12bef23f6144ba0c2450ee5002bc98d7f83cb32ce7658f48159146dc9c1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_enc_192"
@@ -1048,7 +1048,7 @@
         "complete_input_sha256": "7df3844054a505d01dbe8f3948d8407535bc1902f00b7ee217bb6cb01bfe72b9",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_full_rate_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/stream_full_rate_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_full_rate_enc_256"
@@ -1061,7 +1061,7 @@
         "complete_input_sha256": "97ebc4e2dbef9239c1c4683dd055f38712bcf18d2c7fea75d21b5e4af2fec4cf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_dec_128"
@@ -1074,7 +1074,7 @@
         "complete_input_sha256": "8de4ab8f02531e4f41a91c2ecd600231a6270dcf1d29577beb3fc68f8a4f60b0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_dec_192"
@@ -1087,7 +1087,7 @@
         "complete_input_sha256": "2d8f4ebd732308a3064bc1dec4c51bbffb9d710b4be771912b6f54ec5e1eb686",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_dec_256/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_dec_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_dec_256"
@@ -1100,7 +1100,7 @@
         "complete_input_sha256": "ec871c9fbe66a7626c4c69b50623fe81900437bb110c8baa825ed226b3243df4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_enc_128"
@@ -1113,7 +1113,7 @@
         "complete_input_sha256": "f9b5dd1d5e42e3d6a86f5479878ec15d9f91c523406299594934ea91080235e2",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_enc_192"
@@ -1126,7 +1126,7 @@
         "complete_input_sha256": "4769229555d91c7f07e7d8b7bf9d93eb0641cfaf14efa5df01498dc057e596c0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/stream_gaps_enc_256/stimulus.bits",
+        "source": "tests/hidden/cases/stream_gaps_enc_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "stream_gaps_enc_256"
@@ -1139,7 +1139,7 @@
         "complete_input_sha256": "8f252ef38b8eda8a44b95e3bdc7a2a3ef86a47cfa8a09518b80ed48980444d84",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/unused_key_bits_dec_128/stimulus.bits",
+        "source": "tests/hidden/cases/unused_key_bits_dec_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "unused_key_bits_dec_128"
@@ -1152,7 +1152,7 @@
         "complete_input_sha256": "e168900f35f1d066e71b08c34f9a89f7e7d1328e0f3ded6eabb994811a38ae5a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/unused_key_bits_dec_192/stimulus.bits",
+        "source": "tests/hidden/cases/unused_key_bits_dec_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "unused_key_bits_dec_192"
@@ -1165,7 +1165,7 @@
         "complete_input_sha256": "b79c3cc5866e8da16a5a8b21a7a91cadecc145f8c3ddd1482309f1b4b51d6012",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/unused_key_bits_enc_128/stimulus.bits",
+        "source": "tests/hidden/cases/unused_key_bits_enc_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "unused_key_bits_enc_128"
@@ -1178,7 +1178,7 @@
         "complete_input_sha256": "da736b232d172e265e1c58e3b6e96d900041598701b17ff7fff0b77894a1a407",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/unused_key_bits_enc_192/stimulus.bits",
+        "source": "tests/hidden/cases/unused_key_bits_enc_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "unused_key_bits_enc_192"
@@ -1191,7 +1191,7 @@
         "complete_input_sha256": "8c3c7bdcb9d804a313b395902f4724a579ce2293401be84ec4882160b77a1f69",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/valid_only_during_high_phase/stimulus.bits",
+        "source": "tests/hidden/cases/valid_only_during_high_phase/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "valid_only_during_high_phase"
@@ -1204,7 +1204,7 @@
         "complete_input_sha256": "9424d4b22e7a96b5ad5ee4fd91be207fdab71d90d589a277b36fff9ba2aa6c11",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte00/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte00/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte00"
@@ -1217,7 +1217,7 @@
         "complete_input_sha256": "3b7ac8e2a8b280a62f57de1dc3f9eef6316bfb32dd704067d62ca736ec931e14",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte01/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte01/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte01"
@@ -1230,7 +1230,7 @@
         "complete_input_sha256": "36dc481fe1379033ed812e5875e81e0bcdeaa3d993ef8bfd47dda4628395f843",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte02/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte02/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte02"
@@ -1243,7 +1243,7 @@
         "complete_input_sha256": "cd6bd9d8c6e71fc75038f1d43098e2b507d51e73bcc9516b7df8f3eadade856c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte03/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte03/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte03"
@@ -1256,7 +1256,7 @@
         "complete_input_sha256": "6e374e85a5e60adfb25e3cdf8b06883617a2138a409dbb8ba54a7ca80c332c7c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte04/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte04/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte04"
@@ -1269,7 +1269,7 @@
         "complete_input_sha256": "8e6e1b773454a1098e1aadbab3a7dcc0381170d7f320f13a43287d0242cb0fbf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte05/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte05/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte05"
@@ -1282,7 +1282,7 @@
         "complete_input_sha256": "4a8d801394f5c928148b6bcddadafdb135d229ec15940f69ba3bea37f699182b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte06/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte06/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte06"
@@ -1295,7 +1295,7 @@
         "complete_input_sha256": "040ddce9b501b66e820ffe76bd7e9ec81112b66b4b00c95e46ae69d31c16e939",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte07/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte07/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte07"
@@ -1308,7 +1308,7 @@
         "complete_input_sha256": "658cf43c0997bc3e4713968ea2431e287e49061d0c24af0c2e51442d6c75f475",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte08/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte08/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte08"
@@ -1321,7 +1321,7 @@
         "complete_input_sha256": "cf49515d80327865a8c5bcf14676f162920aa8619fb0c5f1c1c95e4ede00bfd0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte09/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte09/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte09"
@@ -1334,7 +1334,7 @@
         "complete_input_sha256": "e32462a56e65d40e58eabad7bbda620cb242a01a94a0296aa422e421d0036f14",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte10/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte10/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte10"
@@ -1347,7 +1347,7 @@
         "complete_input_sha256": "797760080db5bf5b89d1a9bfa77c6aee4303f6a749c9da150f2710a6fa427fff",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte11/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte11/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte11"
@@ -1360,7 +1360,7 @@
         "complete_input_sha256": "eb33b759ef29cb2d99943a1c4b29cae559daadd0bd05235d03d8a011d00dc0fe",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte12/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte12/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte12"
@@ -1373,7 +1373,7 @@
         "complete_input_sha256": "a95dfd00b4125c64bcb6679852f962a0a15a420a38f98e12e832c88d5879dc72",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte13/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte13/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte13"
@@ -1386,7 +1386,7 @@
         "complete_input_sha256": "2eb3ead1bef886c32a1d1fda32bb7af5b5105f67c6f35ea7e3a174ee04933ad3",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte14/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte14/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte14"
@@ -1399,7 +1399,7 @@
         "complete_input_sha256": "cae55cbca54889ed6b8a486b5c7ec65896f500dceaf927cac0599ef44988b94b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_data_byte15/stimulus.bits",
+        "source": "tests/hidden/cases/walking_data_byte15/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_data_byte15"
@@ -1412,7 +1412,7 @@
         "complete_input_sha256": "27576c43a00fdd37891ca5390d5d7b9e5624dbb411d02506e823b95a20ccd011",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word0_128/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word0_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word0_128"
@@ -1425,7 +1425,7 @@
         "complete_input_sha256": "560f3b5aa9c98d91851e19adac00a0e8c6424369f4d0eec1b434bcf7bb1c2f13",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word0_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word0_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word0_256"
@@ -1438,7 +1438,7 @@
         "complete_input_sha256": "67fea5491d70343e44df681a380ef58da391e91462eb80521c336ac577dc8281",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word1_128/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word1_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word1_128"
@@ -1451,7 +1451,7 @@
         "complete_input_sha256": "fed11f6b5310dd9dfde1becd9c19f8fc93218edda7e89f0b9a73d2a2022166b6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word1_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word1_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word1_256"
@@ -1464,7 +1464,7 @@
         "complete_input_sha256": "a691d2b0fd7eefe8b7bba638a31dacb08bcc8e2cb75a13b41251e0940cf4a493",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word2_128/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word2_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word2_128"
@@ -1477,7 +1477,7 @@
         "complete_input_sha256": "772330c6a35c579e7cfbb37efab9b18abe521c15ad255af048ba8928b55645bd",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word2_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word2_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word2_256"
@@ -1490,7 +1490,7 @@
         "complete_input_sha256": "d6eca56057c4c26d249647276f558af006f990a3aa91cf9f09917ef3657e42f4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word3_128/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word3_128/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word3_128"
@@ -1503,7 +1503,7 @@
         "complete_input_sha256": "3238c67b5491d4a5899a6334d61212971881b90dbe8c85e2eb69fb7b550e8b56",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word3_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word3_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word3_256"
@@ -1516,7 +1516,7 @@
         "complete_input_sha256": "39279c7df7c9e2bad3e73c5243653c870758340f725b8b819ba09c4bfde9f492",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word4_192/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word4_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word4_192"
@@ -1529,7 +1529,7 @@
         "complete_input_sha256": "5910ea268b9484309703b969a6f61dd86a387e72a66773c9469818825301597e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word4_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word4_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word4_256"
@@ -1542,7 +1542,7 @@
         "complete_input_sha256": "7bc60904f136a26dff1ce882a2a2d3204e85410a5f9274c2dcae202eb525f1ed",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word5_192/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word5_192/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word5_192"
@@ -1555,7 +1555,7 @@
         "complete_input_sha256": "8e14ff1bbb57752902516bd5dc9594c4785feada5ea28986fd46d6f4407b0ff6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word5_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word5_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word5_256"
@@ -1568,7 +1568,7 @@
         "complete_input_sha256": "f1889d11571eb1e97e7db28d4ab7b358ce7ed5fc6fd8a445917dc15ff75b0209",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word6_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word6_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word6_256"
@@ -1581,7 +1581,7 @@
         "complete_input_sha256": "456f800fb24755bf332a1bc580fa9728d4c62cb3a50d13b743a3a7aa4ab9c31b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v1/camellia/tests/hidden/cases/walking_key_word7_256/stimulus.bits",
+        "source": "tests/hidden/cases/walking_key_word7_256/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "walking_key_word7_256"
@@ -1594,7 +1594,7 @@
         "complete_input_sha256": "34090c7c2f325419ba2be679854d7c1bedbacccfe0a1434428695396832cc653",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/work/camellia-cold-start-coverage-20261109/cases/cold_start_no_reset_128/stimulus.bits",
+        "source": "external-evidence/6a329845e6e797ed70b7b91c",
         "zero_edge_case": false
       },
       "id": "cold_start_no_reset_128"
@@ -1607,7 +1607,7 @@
         "complete_input_sha256": "714220ea3a167e47db686a078c627d9b8df6d490929df0c579d4270a17616305",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/work/camellia-cold-start-coverage-20261109/cases/cold_start_no_reset_192/stimulus.bits",
+        "source": "external-evidence/02d9e204f2fc0cd0ea03d72e",
         "zero_edge_case": false
       },
       "id": "cold_start_no_reset_192"
@@ -1620,7 +1620,7 @@
         "complete_input_sha256": "1bc98e37beaffd690a1ee7d467e36c5ae983b2198845dad0828e96bddb90695f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/work/camellia-cold-start-coverage-20261109/cases/cold_start_sparse_valid_256/stimulus.bits",
+        "source": "external-evidence/7530da3609c38babf815292a",
         "zero_edge_case": false
       },
       "id": "cold_start_sparse_valid_256"
@@ -1633,14 +1633,14 @@
   "optimization_weight": 0.5,
   "predecessor": {
     "bytes": 69379,
-    "path": "/data/chiprogrambench/work/cycle-weighted-score-20261109/weights/camellia.json",
+    "path": "external-evidence/0653e9e1e6795d768a667a08",
     "sha256": "af9e49b1e019e865550e2c385ef3ea3f2fa3651240142b0ca4a7921792eaf3d0"
   },
   "scope": "125 fixed complete cases. Original122 cycle weights unchanged; three ROOT-reviewed cold-start cases appended.",
   "source_entry_sha256": "db927532aa93c2a88a1758c0fba07b4a4a7994ecf740f47285d387fb1a368464",
   "source_registry": {
     "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-    "sha256": "0a1cf0d6a9b00d0b36355e9583a341280b26f65e012a29052dc39952e917c643"
+    "sha256": "9ab9d25f45886c93be70566d288a314bd3588880d6b4de9cd019d73368b45c94"
   },
   "task": "camellia",
   "total_cycles": 8799,

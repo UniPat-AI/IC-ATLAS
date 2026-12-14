@@ -1,6 +1,6 @@
 {
   "format": "cpb-v2opt-redmule-probe-compile-v1",
-  "image": "127.0.0.1:5000/chiprogrambench/redmule-v2-reference-base@sha256:0346e672ee2cdab8c5ed4bf1bc6c6e10ba7d6bb474ff4e5463baee070dde721f",
+  "image": "127.0.0.1:5000/black-box/redmule-v2-reference-base@sha256:0346e672ee2cdab8c5ed4bf1bc6c6e10ba7d6bb474ff4e5463baee070dde721f",
   "command": [
     "docker",
     "run",
@@ -14,14 +14,14 @@
     "--name",
     "cpb-v2opt-redmule-probe-compile",
     "-v",
-    "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/redmule/Task-r2/environment/reference/tools:/opt/native_tools:ro",
+    "external-evidence/5c848ee9258cecbede3b3afa:/opt/native_tools:ro",
     "-v",
-    "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/producer-c3/src:/src:ro",
+    "external-evidence/430e1e5a4c2a6c63b8e7e6c0:/src:ro",
     "-v",
-    "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/producer-c3/reference:/out",
+    "external-evidence/2eaea7837aa7bc385487c071:/out",
     "--entrypoint",
     "/opt/native_tools/bin/iverilog",
-    "127.0.0.1:5000/chiprogrambench/redmule-v2-reference-base@sha256:0346e672ee2cdab8c5ed4bf1bc6c6e10ba7d6bb474ff4e5463baee070dde721f",
+    "127.0.0.1:5000/black-box/redmule-v2-reference-base@sha256:0346e672ee2cdab8c5ed4bf1bc6c6e10ba7d6bb474ff4e5463baee070dde721f",
     "-g2012",
     "-gno-specify",
     "-DTETRAMAX",
@@ -48,27 +48,27 @@
   "inputs": [
     {
       "path": "oracle.v",
-      "source": "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/c3/core.v",
+      "source": "external-evidence/aca20a88de26c0afa6a3a4a3",
       "sha256": "a2335b305cef458a7a044bcccbc3e334c9e12fcb9ca5cde8181ce10fb0ecf293"
     },
     {
       "path": "chip.v",
-      "source": "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/Task/environment/reference/model-source/chip.v",
+      "source": "environment/reference/model-source/chip.v",
       "sha256": "2ce971732eb1d4dbe8011db1611cc7c66e27858e15f39beceeca6184441daad1"
     },
     {
       "path": "cells.v",
-      "source": "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/Task/tests/netlist_runtime/model/cells.v",
+      "source": "tests/netlist_runtime/model/cells.v",
       "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
     },
     {
       "path": "tb_stream.sv",
-      "source": "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/Task/environment/reference/model-source/tb_stream.sv",
+      "source": "environment/reference/model-source/tb_stream.sv",
       "sha256": "6a20b110b51f123b411e4d1101095bb2da8185d44d7a689853319e7e183021bf"
     }
   ],
   "model": {
-    "path": "/data/chiprogrambench/work/v2-core-opt-20261114/redmule/producer-c3/reference/model.vvp",
+    "path": "external-evidence/1408b3dc73be2e63da5f6ebc",
     "sha256": "0278d83d0f6c3a4135e5a607f42784fa31cb13c6f440462f9fd9b2fc87e77c4f"
   }
 }

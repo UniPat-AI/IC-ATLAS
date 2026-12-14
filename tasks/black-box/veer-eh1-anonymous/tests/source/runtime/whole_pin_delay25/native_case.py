@@ -25,7 +25,7 @@ PINS = {
     'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd',
     'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1',
     'reference_source_qualification': '33321469c21c274f8c8660263d02dd6dd8149c62cd24d9eaaa5ae88cc5bb2fc4',
-    'power_init': 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f',
+    'power_init': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8',
 }
 PLAN_WINDOWS = {'return_stack_overflow': (7601, 17876), 'midrun_reset_iccm_persist': (10101, 30101), 'pic_eight_sources_priority': (15101, 35101), 'icache_way_eviction': (5101, 25101), 'iccm_exec_branch_mix': (10101, 30101)}
 
@@ -202,7 +202,7 @@ def _power_model(r, provenance, b):
              r.path(pm['rule_module'], PINS['power_init']))
     rule = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(rule)
-    catalog = r.path(pm['private_catalog'], '760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd')
+    catalog = r.path(pm['private_catalog'], '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe')
     view, cells, state_path = r.path(pm['power_view']), r.path(pm['power_cells']), r.path(pm['power_initial_state'])
     expected = rule.verify(r.path(b['functional_simulation']),
         r.path(provenance['fixed_cells'], PINS['fixed_cells']), view, cells, state_path,

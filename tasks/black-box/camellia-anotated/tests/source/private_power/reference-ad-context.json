@@ -294,7 +294,7 @@
       "mapping_hierarchy_policy": "preserve",
       "memory_policy": "map_to_ff",
       "model_contract": {
-        "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+        "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
       },
       "pinned_files": [
         {
@@ -3502,7 +3502,7 @@
           "sha256": "acd8eb06b84bbd67c9a6cf2cb62df65f6311ae3d9e74f53bf9bfab18dff9d2ed"
         },
         {
-          "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+          "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
         },
         {
           "sha256": "58f22e82f35940d11fec8ff60130ce182408ca7fafa6c19715fe0e875fa6ca50"
@@ -5419,7 +5419,7 @@
           "sha256": "e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c"
         },
         {
-          "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+          "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
         },
         {
           "sha256": "38b2dbcd851807d976821af9ce2f6c8b0ea0e0866717200003f03b3af827b361"
@@ -5449,13 +5449,13 @@
           "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
         },
         {
-          "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+          "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
         },
         {
           "sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15"
         },
         {
-          "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+          "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
         },
         {
           "sha256": "9e167205600971d53dde0557fce088633961d404547e1c272f384db66a5216e7"
@@ -6591,7 +6591,7 @@
       "structural_verilog.py": "f6787052c430d3215e0262fe6fff2f2679e132d928185c13a60ae162c51936e8"
     }
   },
-  "context_id": "6cfa32507f80bc7cca0205235d06fa76fcd2eb397b1b412f42a45a09c7ea1f88",
+  "context_id": "02a80ad80bdb7e5d434e9c2b9187e6e32b13234885521bd850d75e3dacfe18d0",
   "context_only_migration": true,
   "coverage": {
     "async_post_cut_verified": true,
@@ -6637,7 +6637,7 @@
   "mapped_json_sha256": "e14eddfc8bb77e2f965eca12a0deeb3616470d806d5fee6be86cdccff1810f16",
   "mapped_netlist_sha256": "45f32286ecccfe0dfbe9877ec0e00a85778c761b39331cc8acc0811ed1526af4",
   "mapping_executed": false,
-  "measurement_id": "43031017b45aec1372bf31fa2d3f5ae8db8342080268f33b9045f1f6b6ca17ae",
+  "measurement_id": "3de4c71bdf934186a012604e8b636460afe5fa165ae11b62f2a42092b772924e",
   "memory_policy": "No implicit memories or uncharacterized cells; submitted explicit standard cells only.",
   "native_hierarchy_leaf_count_verified": true,
   "power": {
@@ -6658,22 +6658,22 @@
     "reason": "Four inert directives accepted; only grammar source identity in AD context changes. Procfs lifecycle fix does not change numerical work.",
     "reference_only": true,
     "same_graph_proof": {
-      "path": "/data/chiprogrambench/work/camellia-runtime-directives-20261109/new-intake/intake.json",
+      "path": "external-evidence/b4e28eb6e40b31b59b620057",
       "sha256": "6cee78af9c525d1b7edb109fc09f918dbaaddcdf9c5a791ba0990bfa8d51f630"
     },
     "source_ad": {
       "path": "/opt/chip/ppa_private/provenance-source/ad-metrics.json",
-      "sha256": "fa1daf2c8b980cfcf250897ef30a4db175e069dae186fc18982a8362e4271c6f"
+      "sha256": "3f105568b4996f3680f0d505a9ae3f0778ac65227200c55fe358e7b8c6caafc6"
     },
-    "source_ad_measurement_id": "7de1b90f9586b520304426384b315b9cc14dd3ba2c2e76632dd64a959a36f565",
-    "source_measurement_id": "7ec21b41937314f8454962ab49b69205f1d18fb0edd5684fb3f7988162cfe919",
+    "source_ad_measurement_id": "c139c6c1eb1a148c941934c91a8d646a0a3c579a016b2b1b651961b5c5bfb143",
+    "source_measurement_id": "9d2f7c954ec716ca41cff1e87d3a5cb949352893c8785cfc7a3d1f6063c0d941",
     "source_metrics": {
       "path": "/opt/chip/ppa_private/provenance-source/reference-metrics.json",
-      "sha256": "b42cf1afa8176a4c82c242c0a6ded862e17972569976ae804920578ccd0f53ac"
+      "sha256": "691f6c933da1ca120417fa1dee42e23a52168b292939dfa1b0141f69899c46cd"
     },
     "source_power_plan": {
       "path": "/opt/chip/ppa_private/provenance-source/power-plan.json",
-      "sha256": "d135f9630acbf1d3672ced9928476d739bba6a6381687144989f508acfbab81f"
+      "sha256": "8cfe0101a8a3532b6462851d7c90b410e21d482b9ab4fdb017badc5964f7d67d"
     }
   },
   "stage": "post_synthesis",

@@ -88,7 +88,7 @@ def _level(rows, column, start, stop, lower, upper, reasons, label, relative_to=
 
 def reset_outputs_function(path):
     """All three loaded reset outputs, with the existing POR stable windows."""
-    # Keep the legacy three-column trace separately for unchanged porb checks.
+    # Keep the three-column trace for the porb checks.
     rows = read_trace(path, 5, 0.004)  # time, porb, avdd, por, porb_h
     reference = _crossings(rows, lambda row: row[1] - 0.9)
     por = _crossings(rows, lambda row: row[3] - 0.9)

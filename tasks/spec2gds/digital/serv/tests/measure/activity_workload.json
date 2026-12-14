@@ -7,7 +7,7 @@
   "source_tb_sha256": "66f2cadcf9c17be8f72a3c1001f32536d7fa5e035c1f5dfbe7a67e52e8228c97",
   "task_id": "serv-opt",
   "expected_period_ns": 4.0,
-  "marker_prefix": "EDABENCH_POWER_WINDOW=",
+  "marker_prefix": "POWER_WINDOW=",
   "id": "serv_opt_power_v2",
   "instrumenter": "public_gate_replay_v2",
   "tb_top": "cf_public_tb",
@@ -66,7 +66,7 @@
   "driver_sha256": {
     "profile.json": "8deb7d5f7b91adfc57b08af1c0039178e919c4dae7e334a96db30f542b87c4fe",
     "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "a8b07cc0c4e24a35af80292b8cf5f90690b2a72d5978cc65e1107cfa295e3c8a",
+    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
     "workload.py": "ffd9c93a47c413703481300ef86e60f199d1a708daa33625a0f7d40c70fd2679"
   }
 }

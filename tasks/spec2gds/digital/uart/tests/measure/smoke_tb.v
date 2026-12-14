@@ -1,5 +1,5 @@
 //======================================================================
-// smoke_tb.v — PUBLIC iteration testbench for the `uart` task.
+// smoke_tb.v — supplemental functional testbench for the `uart` task.
 //
 // Both this suite and reference_tb.v participate in functional grading.
 // Passing this suite alone is not sufficient. The specification is the contract.
@@ -17,7 +17,7 @@
 //     into the bit, LSB first, one start bit, one stop bit — the upstream
 //     public endpoint model tb/uart_ep.py:69-86 (source) and :135-160
 //     (sink), and README.md:24-30.
-// Nothing here is drawn from the graded suite's vector set.
+// This suite uses independently sourced UART vectors.
 //
 // Sampling / driving discipline
 //   Every stimulus change and every check happens at a clk NEGEDGE, one
@@ -39,7 +39,7 @@
 //     rising edge that accepts the byte on the AXI-Stream input
 //     (s_axis_tvalid & s_axis_tready both high) up to and including the
 //     edge after which s_axis_tready reads 1 again. Ops are measured in
-//     section F ONLY, at prescale = 2 — the graded suite measures its ops
+//     section F ONLY, at prescale = 2 — the primary suite measures its ops
 //     at prescale = 2 as well, so for an implementation whose timing is
 //     proportional to prescale the two averages agree exactly.
 //   The scored performance figure is the effective clock period the
@@ -47,11 +47,6 @@
 //   are fixed by the line protocol and by `prescale`
 //   (/app/spec/functional.md §8), so they are reported but not scored.
 //
-// Usage:
-//   RTL:        iverilog -g2012 -o /tmp/rtl.vvp /app/tb/smoke_tb.v /app/src/*.v
-//               vvp /tmp/rtl.vvp
-//   gate-level: add -DFUNCTIONAL -DUNIT_DELAY='#0' and compile your
-//               netlist together with $IC_ATLAS_GLSIM_LIB.
 //======================================================================
 
 `timescale 1ns/1ps

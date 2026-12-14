@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""vvp_build.py SPEC.json -- regenerate Icarus .vvp models byte-identically (WP-B, 2026-11-26).
+"""vvp_build.py SPEC.json -- regenerate Icarus .vvp models byte-identically (public build).
 
 SPEC.json: {"models": [{"argv": [...], "cwd": "/", "output": "/x/model.vvp", "inputs": {"/path": "sha256", ...},
                         "label_base": {"heap": "55558fe43c20", "mmap": "7f3c43e13018"}, "sha256": "<expected>"}]}

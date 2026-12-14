@@ -1,17 +1,10 @@
 // ---------------------------------------------------------------------------
-// smoke_tb.v — public smoke test for the 4-input AXI4-Stream arbitrated
+// smoke_tb.v — supplemental functional test for the 4-input AXI4-Stream arbitrated
 //              multiplexer described by /app/spec/functional.md and
 //              /app/spec/interface.md.
 //
 // Both this suite and reference_tb.v participate in functional grading.
 // Passing this suite alone is not sufficient. The specification is the contract.
-//
-// How to run it:
-//     iverilog -g2012 -o smoke.vvp <your source files> /app/tb/smoke_tb.v
-//     vvp smoke.vvp
-// The testbench instantiates the top module by the name frozen in
-// /app/spec/interface.md and connects it by port name, so it compiles against
-// any conforming source.
 //
 // Vector provenance
 //   Every stimulus pattern below is taken from the public cocotb testbench that
@@ -29,7 +22,7 @@
 //   TLAST section 2.3.2) and from the frames this testbench itself decided to
 //   send. No expected value is ever read back out of the design.
 //
-// Timing definitions (identical, word for word, in the public smoke testbench
+// Timing definitions (identical, word for word, in the supplemental functional testbench
 // and in this suite)
 //   * `cyc` is a free-running cycle counter incremented on every rising edge of
 //     clk; cycle N is the cycle that begins at the rising edge which set

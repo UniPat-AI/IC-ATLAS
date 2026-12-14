@@ -15,11 +15,11 @@ from contextlib import contextmanager
 import signal
 import threading
 
-COMPOSER_SHA = 'da8ee56679e20225658758de6cd6b285311340bddd9aba8f9dae97898a48c1a6'
+COMPOSER_SHA = 'db7b2f66d51a2c6c45ae730f79d2dd53240b96287c28c148a9eea72a635af36b'
 RUNTIME_SHAS = {'bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638',
                 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'}
 PLAN_SHA = 'fb9fbc226b4fd36c6f6e23c12dd78eead3c6e1b48533b90a695ce1e40fae12ea'
-POWER_SHA = '334bd637b28e27ed716b1dc0cd6f79b2f736f1a5317f6d5a99f329745a33fbc0'
+POWER_SHA = '72e88faf22abc2369305b4d170d8e2fd70a589ac4c303ff498a39d11af0fd5b8'
 SCORER_SHA = 'e83930c2ef3dd8cee99ff47f783ef0e0a5d4a017fdd41be32023460ce9f30b2a'
 
 

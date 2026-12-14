@@ -11,9 +11,9 @@ from pathlib import Path
 
 FORMAT='chip-official-udp-power-only-initialization-binding-v1'
 RULE='chip-power-only-official-udp-initial-state-estimate-v1'
-RULE_SHA='f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f'
+RULE_SHA='0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 CATALOG=Path(__file__).resolve().parents[1]/'official_cells/catalog.json'
-CATALOG_SHA='760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd'
+CATALOG_SHA='280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe'
 MODEL_SHA='7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363'
 FLAGS=['-g2012','-gno-specify','-DTETRAMAX']
 RECEIPT_KEYS=('format','rule','fill','seed','functional_view_sha256','power_view_sha256','official_model_sha256',

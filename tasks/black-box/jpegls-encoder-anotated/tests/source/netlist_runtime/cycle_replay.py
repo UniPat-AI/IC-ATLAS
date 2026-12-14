@@ -228,7 +228,7 @@ def compile_model(functional_netlist,cell_model,interface,work,*,compiler,vvp,pl
     inputs=[{'path':str(p),'argv_path':str(p),'sha256_before':before[str(p)],'sha256_after':sha(p)} for p in sources]
     receipt.update(format='chip-direct-netlist-functional-compile-v1',inputs=inputs,inputs_unchanged=all(x['sha256_before']==x['sha256_after'] for x in inputs),tools=tools,runtime_dependencies=[dict(plugin)])
     receipt.update(input_formats=input_formats,input_format_order=list(input_formats),stimulus_transport='original_typed_rowfile_copy2_v1')
-    receipt['official_cell_profile']={'model_sha256':'7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363','functional_profile_sha256':'ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0','flags':['-g2012','-gno-specify','-DTETRAMAX'],'NTC':False,'RECREM':False,'SDF':False}
+    receipt['official_cell_profile']={'model_sha256':'7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363','functional_profile_sha256':'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81','flags':['-g2012','-gno-specify','-DTETRAMAX'],'NTC':False,'RECREM':False,'SDF':False}
     if binary.is_file():receipt['model']={'path':str(binary),'argv_path':str(binary),'sha256':sha(binary)}
     path=work/'functional-compile-receipt.json';dump(path,receipt)
     if receipt['exit_code'] or receipt['timed_out'] or not receipt['inputs_unchanged'] or 'model' not in receipt:raise RuntimeError('submitted netlist simulation compilation failed: '+str(path))

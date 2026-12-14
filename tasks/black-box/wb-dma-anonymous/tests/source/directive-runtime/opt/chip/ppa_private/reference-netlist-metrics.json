@@ -1,7 +1,7 @@
 {
-  "ad_config_sha256": "38659aef46d7f6e50ec534df806e43276bde9d73153c78613e07812c272be1f8",
+  "ad_config_sha256": "3dbcfc00bdadddb55c8c674422063cd133d526ba14a03dc3fdb81950dd595f96",
   "ad_constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
-  "ad_context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+  "ad_context_id": "9d5f5ab85d9049bfd7a61f509a9dd45378e01edc0eef5c9c06de205a1acb404d",
   "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "ad_measurement_id": "4f27c7dcdd79bd01d656ea5527ad6b9fe565a30b769ea5f61832cdd7a46c4008",
@@ -9,8 +9,8 @@
   "area": 110010.68400000001,
   "area_unit": "um^2",
   "constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
-  "context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
-  "context_migration_id": "232851901b655e18990b9bf23aeaa6a382564020d9fe163c1952235f10513a77",
+  "context_id": "9d5f5ab85d9049bfd7a61f509a9dd45378e01edc0eef5c9c06de205a1acb404d",
+  "context_migration_id": "01d4cb86883ef249d83cad0cf62fe6dfc482defd719dda10f4eaea4df5f3e117",
   "context_only_migration": true,
   "delay": 1.0984459999999996,
   "delay_unit": "ns",
@@ -24,17 +24,17 @@
     "new_EDA_measurements_claimed": false,
     "new_power_plan": {
       "bytes": 7268,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/successor/Task/tests/private_power/direct-power-plan.json",
+      "path": "tests/private_power/direct-power-plan.json",
       "sha256": "34a155d189c373a5ac3bcf36868df65f3a663d964981135f0ee346f2f1ed2524"
     },
     "original_power_plan": {
       "bytes": 7268,
-      "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/direct-power-plan.json",
+      "path": "tests/private_power/direct-power-plan.json",
       "sha256": "96c3415aaee65b33f76e408ac349dddc6089e7e379c12d394ac391ed3c0a3394"
     },
     "parent_actual_metric": {
       "bytes": 42571,
-      "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/reference-netlist-metrics.json",
+      "path": "tests/private_power/reference-netlist-metrics.json",
       "sha256": "2f0e46d9e6a1f5e0b76e4c54199b6dde26b08e7d44768e2ddf87c39a62644d90"
     },
     "parent_measurement_id": "0673b95a58cf23c74f8bf1e2709ece8c7a3d95de492603856c57acf989fe2fe0",
@@ -51,11 +51,11 @@
   "mapped_netlist_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
   "measurement_id": "0673b95a58cf23c74f8bf1e2709ece8c7a3d95de492603856c57acf989fe2fe0",
   "power": 0.009858651531080226,
-  "power_context_id": "69ae1f4e6c25d02bf77aaabd3c9270317c82b358a1c7be094237e0fe33c45ce5",
+  "power_context_id": "b99dc5bf46a89625cf03ccff1096db6802a62d8fe0aaa590f974e4a0ac37ce46",
   "power_evidence": {
-    "ad_config_sha256": "38659aef46d7f6e50ec534df806e43276bde9d73153c78613e07812c272be1f8",
+    "ad_config_sha256": "3dbcfc00bdadddb55c8c674422063cd133d526ba14a03dc3fdb81950dd595f96",
     "ad_constraints_sha256": "d2353a15e8f09a43955a4324e59f8b6310ecd65651be4a02af99450631d514d2",
-    "ad_context_id": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
+    "ad_context_id": "9d5f5ab85d9049bfd7a61f509a9dd45378e01edc0eef5c9c06de205a1acb404d",
     "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "ad_measurement_id": "4f27c7dcdd79bd01d656ea5527ad6b9fe565a30b769ea5f61832cdd7a46c4008",
@@ -753,13 +753,13 @@
     "source_AD_context": "b1f2a4f074dda094d169f11d5928b9d0016e74b78215691e587df45d88935e60",
     "source_AD_context_rebuilt": "legacy schema without context_document: source AD context rebuilt by the unchanged engine from the original configuration; its canonical hash equals the recorded ad_context_id",
     "source_P_context": "e8017ea3e8b9e60c30589b2296c7a0c2e6aec8937c79e5d964adc1c43de81694",
-    "target_AD_context": "f2187974a252c5268eff5b73f17e06b2655c42f9000cb851d03ad44665578fdb",
-    "target_P_context": "69ae1f4e6c25d02bf77aaabd3c9270317c82b358a1c7be094237e0fe33c45ce5"
+    "target_AD_context": "9d5f5ab85d9049bfd7a61f509a9dd45378e01edc0eef5c9c06de205a1acb404d",
+    "target_P_context": "b99dc5bf46a89625cf03ccff1096db6802a62d8fe0aaa590f974e4a0ac37ce46"
   },
   "reference_only": true,
   "source_actual_composition_manifest_sha256": "2965177bd7b59cb507090b7057991b081daf5d0c9f3c79aeaaedff1dac6bf0ad",
   "source_actual_metric_sha256": "db857b1c8a7996055dd8238a3648e64bb51d18ea8ff37ad1e75b856b4add6d2b",
   "stage": "post_synthesis",
   "status": "measured",
-  "workload_sha256": "3b65e5960a30ec71670fa45a56bb8ebb9460f017df2327d177fad4f0c5fee9aa"
+  "workload_sha256": "226c467d1e762e0894132f384f246a0a53e0df36c3d3bf7e20d266d4bd84e94e"
 }

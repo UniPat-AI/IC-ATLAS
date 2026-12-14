@@ -1,9 +1,4 @@
 #!/bin/bash
-# camellia crypto rebuild, step 2/3: the effective final build recipe of 2026-11-14, replayed in one pass.
-# Original: scripts/build-deps.sh + resume-deps.sh (nettle, libgcrypt, krb5, GnuTLS incl. the manual
-# config.status --recheck / autoheader / config.status fix-up), final-openssl-3.0.13.sh, build-jitter-final-ssl.sh.
-# Every original script ran from the builder's WORKDIR /app, which dpkg-buildflags writes into -ffile-prefix-map.
-# SOURCE_DATE_EPOCH pins the OpenSSL "built on" stamps to the original builds (buildinf.h of the first configure).
 set -euxo pipefail
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 cd /app
@@ -13,8 +8,6 @@ deps() (
   export CFLAGS="$(dpkg-buildflags --get CFLAGS)" CPPFLAGS="$(dpkg-buildflags --get CPPFLAGS)" LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"
   cd /work/build
   mkdir -p out-nettle out-gcrypt out-krb5 out-gnutls
-  # nettle ran three times in the original (build-deps.sh and its two re-runs). The first make regenerates config.h.in
-  # (autoheader, patched configure.ac) and config.h after the objects were compiled; the second recompiles them.
   for pass in 1 2 3; do
     cd /work/build/out-nettle
     ../nettle-3.9.1/configure --prefix=/usr --libdir=/usr/lib/x86_64-linux-gnu --enable-fat
@@ -46,8 +39,6 @@ deps() (
   export CPPFLAGS="$CPPFLAGS $NETTLE_CFLAGS"
   export LDFLAGS="$LDFLAGS -L/work/build/nettle-stage/usr/lib/x86_64-linux-gnu"
   ../gnutls28-3.8.3/configure --prefix=/usr --libdir=/usr/lib/x86_64-linux-gnu --enable-ld-version-script --enable-cxx --disable-rpath --enable-libdane --without-tpm --enable-openssl-compatibility --disable-silent-rules --with-unbound-root-key-file=/usr/share/dns/root.key --with-default-trust-store-file=/etc/ssl/certs/ca-certificates.crt --with-packager=Debian --with-packager-version=3.8.3-1.1ubuntu3.6 --with-default-priority-string='NORMAL:-VERS-ALL:+VERS-TLS1.3:+VERS-TLS1.2:+VERS-DTLS1.2:%PROFILE_MEDIUM' --disable-doc --disable-gtk-doc
-  # first pass regenerates the autotools files (Ubuntu patches touch configure.ac) and stops on GNUTLSDOMAIN,
-  # because config.h.in predates the patched configure.ac; the original fixed it with autoheader + config.status
   make -j4 -C gl
   make -j4 -C lib || true
   /bin/bash ./config.status --recheck
@@ -69,14 +60,11 @@ openssl_3013() (
 )
 
 openssl_355() (
-  # build-openssl-ubuntu-3.5.5.sh installed libzstd-dev at this point
   DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends $(grep '^libzstd-dev=' /work/camellia-crypto/packages.txt)
   mkdir -p /work/build/ubuntu-3.5.5/out && cd /work/build/ubuntu-3.5.5/out
   export DEB_BUILD_MAINT_OPTIONS='hardening=+all future=+lfs optimize=-lto'
   export CFLAGS="$(dpkg-buildflags --get CFLAGS)" CPPFLAGS="$(dpkg-buildflags --get CPPFLAGS)" LDFLAGS="$(dpkg-buildflags --get LDFLAGS)"
   export SOURCE_DATE_EPOCH=1794644044   # Sat Nov 14 08:14:04 2026 UTC
-  # crypto/buildinf.h (compiler-flags string) dates from the earlier resume-openssl-ubuntu-3.5.5.sh configuration;
-  # it depends only on mkbuildinf.pl, so the final re-configure kept it
   ../openssl-3.5.5/Configure shared --prefix=/usr --openssldir=/usr/lib/ssl --libdir=lib/x86_64-linux-gnu no-idea no-mdc2 no-rc5 zlib enable-zstd no-ssl3 no-ssl3-method enable-rfc3779 enable-cms no-capieng no-rdrand enable-ec_nistp_64_gcc_128 no-camellia debian-amd64
   make crypto/buildinf.h
   (cd /work/build/jitterentropy-library-3.6.3 && env -u CFLAGS -u CPPFLAGS -u LDFLAGS -u DEB_BUILD_MAINT_OPTIONS -u SOURCE_DATE_EPOCH make -j4 libjitterentropy.a)

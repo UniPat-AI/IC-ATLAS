@@ -2,7 +2,7 @@
 import hashlib,importlib.util,json,re
 from pathlib import Path
 
-RELEASE_SHA256 = '5bb00c4dcd7be416d0ded6ba45fa241695c14c3852fc61a0a814ba98c232b4fa'
+RELEASE_SHA256 = '6163f3873df8a8bbc641be5488b801e94b14b958994d0d3146cfc5d8b3efda5a'
 
 def sha(path):
     with Path(path).open('rb') as stream:

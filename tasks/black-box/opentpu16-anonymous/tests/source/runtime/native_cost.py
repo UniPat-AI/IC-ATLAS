@@ -9,7 +9,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 # clx-tpl2-B-v1: the fixed power cases and windows come from the pinned source plan
-PRODUCTION_SHA = 'eb1e7ac0b30045b22a3543311a3ec5725a0826474b6d1439985f556e358b8adf'
+PRODUCTION_SHA = 'e08d21ac34f812cccdc478e89cc6600ec59a66e4d5a458484348b5fd770b220c'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 

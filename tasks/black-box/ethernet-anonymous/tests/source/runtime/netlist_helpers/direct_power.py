@@ -16,7 +16,7 @@ from types import SimpleNamespace
 CORE_SHA = '90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 BINDING_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
-POWER_INIT_SHA = 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f'
+POWER_INIT_SHA = '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_SHA = 'cd66bb442b09f04258c740af50418d2d450d779eb028e3519f4644256793ea6e'
 POWER_STIMULUS_RULE = 'chip-power-only-boundary-storage-x-to-0-v1'

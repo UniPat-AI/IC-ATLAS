@@ -30,7 +30,7 @@
     {
       "path": "functional-workload-evidence.json",
       "scope": "ppa_private",
-      "sha256": "83dc508fdad73d7b9752971bb469e5777601be845e79d1d4c914c61cf396e3d4"
+      "sha256": "f262ba1c25e01598d6c5d07d0725bd5d65ee5507b61d4b6268c10a1ddd4b4beb"
     }
   ],
   "format": "chip-pin-runtime-release-v1",
@@ -41,13 +41,13 @@
     "P_initialization_used": false,
     "actual_public_replay": {
       "bytes": 1385,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/public-newcases/RESULT.json",
+      "path": "external-evidence/7553604126c0542ce3b6d92e",
       "sha256": "49971ad6faae9e642ea4d3579dd8411d1a80ff63aa2d67636333b834e82d247f"
     },
     "added_case_count": 2,
     "added_producer": {
       "bytes": 3036,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/additions/VALIDATION.json",
+      "path": "external-evidence/5b9aef2c788d6bf8311c6f91",
       "sha256": "8a1b0b8767c40bd3f877eabdc5917bcf24ea34c82609f2eb522df2d3cff086bc"
     },
     "case_count": 158,
@@ -67,7 +67,7 @@
       "format": "chip-combinational-remap-qualified-official-fixed-cell-gold-v1",
       "hardware_graph_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
       "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-      "official_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+      "official_functional_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
       "oracle_netlist_sha256": "cf46db33553414f6a8673458c155914aa3d337582717cb64016fd308799b64b5",
       "predecessor_gold_producer": {
         "P_initialization_used": false,
@@ -80,7 +80,7 @@
         "format": "chip-source-qualified-official-fixed-cell-gold-v1",
         "initial_state_sha256": "c5f9abd6c4b98834b4582289d2515fb62a8867e93bc7858261368d7518c5032e",
         "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-        "official_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+        "official_functional_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
         "oracle_netlist_sha256": "d7c397d301048a5e328f139d6459c4984b4548bf63a7b447e91b55803f5b3506",
         "previous_C4_gate_qualification_sha256": "bdf33808c8573e443914a74d4edfbf5ec4a2f42ef8c82e879a4292605bb91339",
         "sample_count": 45867,

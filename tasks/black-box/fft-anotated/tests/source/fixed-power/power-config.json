@@ -172,7 +172,7 @@
     },
     "external_storage_policy": {
       "path": "/p3/external-storage-policy.json",
-      "sha256": "a09cb43e91d19903206226a629d031a229a18c826709c4fe0850926f16c440b0"
+      "sha256": "0bd19949c504ffa2822f1c316265e6ef4b9e2bd7132a0feb5323e6470d2a98e3"
     },
     "functional_binding": {
       "path": "/runtime/functional_binding.py",
@@ -180,11 +180,11 @@
     },
     "native_case_validator": {
       "path": "/reader/native_case.py",
-      "sha256": "f0a7501d1553dfbda88b9a4b70edd134b751cfde92cba2de3b7038dc71a9bfcc"
+      "sha256": "d22679901b9d93c4b1f0dd280cc369073248cf826da53d8f85a15de888775669"
     },
     "native_power_initialization": {
       "path": "/p3/native_power_init.py",
-      "sha256": "19566b943c79651e4edcc79967db7d1aa07c66bb48807d963e3208615967936a"
+      "sha256": "31e551db39594cc96bd469f41f39a50b52c6164e917db6b9253bb6c882f2daf6"
     },
     "native_power_preparation": {
       "path": "/opt/grader/production/power_stage.py",
@@ -200,11 +200,11 @@
     },
     "official_functional_profile": {
       "path": "/p3/official-functional-profile.json",
-      "sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0"
+      "sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81"
     },
     "official_state_catalog": {
       "path": "/p3/official-state-catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     "power_core": {
       "path": "/p3/power_core.py",
@@ -212,7 +212,7 @@
     },
     "power_initialization_rule": {
       "path": "/p3/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     "power_startup_policy": {
       "path": "/p3/power-startup-policy.json",
@@ -250,7 +250,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/runtime/model-contract.json",
-    "sha256": "a9c827cb14c7677ce825b12e3d0b0c0fb890864bc7ef6b03c56b45a04580059b"
+    "sha256": "d9f6226e96960bca56109b26758680321ba8078606c0b8fd1772cecdf62f62a2"
   },
   "pinned_files": [
     {
@@ -267,7 +267,7 @@
     },
     {
       "path": "/canonical/functional-workload-evidence.json",
-      "sha256": "3efcca0ae2b2afe898c501197d7452160fe33fcabcb7a02dbf378b1f1f2b5358"
+      "sha256": "71a40e6b1529d3ab284b896d3849a301783a1d5ee8fcf305b23e56722295be6c"
     },
     {
       "path": "/case-support/comparator.py",
@@ -723,7 +723,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -3223,7 +3223,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/runtime-pins.json",
-      "sha256": "5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6"
+      "sha256": "9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/CUDD-f54f533303640afd5dbe47a05ebeabb3066f2a25.tar.gz",
@@ -3283,7 +3283,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -8319,7 +8319,7 @@
     },
     {
       "path": "/p3/current-gold-settings.json",
-      "sha256": "3a33efe7e10293e442d88f1bc6842c1cb87a1deb1c3c0cd3faccd7e4c87a3ad7"
+      "sha256": "6d488a63a1613df8cc44cb6449b5cfe10dd1298f0efc3521cf0a341b27e57eac"
     },
     {
       "path": "/p3/current_scoring.py",
@@ -8335,11 +8335,11 @@
     },
     {
       "path": "/p3/direct_power.py",
-      "sha256": "b26c764a7c913154188e27febfd782d0434b9e4c8e2456b71b6f912441037829"
+      "sha256": "e3e5724cca5657cadd9f5d87157936dac20cefd7cdf191cb849f96af617467ee"
     },
     {
       "path": "/p3/external-storage-policy.json",
-      "sha256": "a09cb43e91d19903206226a629d031a229a18c826709c4fe0850926f16c440b0"
+      "sha256": "0bd19949c504ffa2822f1c316265e6ef4b9e2bd7132a0feb5323e6470d2a98e3"
     },
     {
       "path": "/p3/gold_production.py",
@@ -8355,7 +8355,7 @@
     },
     {
       "path": "/p3/native_power_init.py",
-      "sha256": "19566b943c79651e4edcc79967db7d1aa07c66bb48807d963e3208615967936a"
+      "sha256": "31e551db39594cc96bd469f41f39a50b52c6164e917db6b9253bb6c882f2daf6"
     },
     {
       "path": "/p3/netlist_intake.py",
@@ -8363,11 +8363,11 @@
     },
     {
       "path": "/p3/official-functional-profile.json",
-      "sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0"
+      "sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81"
     },
     {
       "path": "/p3/official-state-catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/p3/power-startup-policy.json",
@@ -8379,7 +8379,7 @@
     },
     {
       "path": "/p3/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     {
       "path": "/p3/power_startup.py",
@@ -8395,7 +8395,7 @@
     },
     {
       "path": "/reader/native_case.py",
-      "sha256": "f0a7501d1553dfbda88b9a4b70edd134b751cfde92cba2de3b7038dc71a9bfcc"
+      "sha256": "d22679901b9d93c4b1f0dd280cc369073248cf826da53d8f85a15de888775669"
     },
     {
       "path": "/reader/profile.json",
@@ -8431,7 +8431,7 @@
     },
     {
       "path": "/runtime/model-contract.json",
-      "sha256": "a9c827cb14c7677ce825b12e3d0b0c0fb890864bc7ef6b03c56b45a04580059b"
+      "sha256": "d9f6226e96960bca56109b26758680321ba8078606c0b8fd1772cecdf62f62a2"
     },
     {
       "path": "/runtime/netlist_intake.py",

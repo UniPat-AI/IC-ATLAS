@@ -1592,17 +1592,17 @@
   "functional_suite_extension": {
     "actual_agent_public_probe": {
       "bytes": 1385,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/public-newcases/RESULT.json",
+      "path": "external-evidence/7553604126c0542ce3b6d92e",
       "sha256": "49971ad6faae9e642ea4d3579dd8411d1a80ff63aa2d67636333b834e82d247f"
     },
     "actual_oracle_replay_and_upstream_differential": {
       "bytes": 5995,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/BOUNDARY-RESULTS.json",
+      "path": "external-evidence/3cff765e5ea1eca696d8228c",
       "sha256": "ea9720c42391f1ece4997e383b2b36e09dc630b1ed68b21db4514ea5c74b068b"
     },
     "case_gold_packet_validation": {
       "bytes": 3036,
-      "path": "/data/chiprogrambench/work/wb-dma-c092-quality-review-20261110/additions/VALIDATION.json",
+      "path": "external-evidence/5b9aef2c788d6bf8311c6f91",
       "sha256": "8a1b0b8767c40bd3f877eabdc5917bcf24ea34c82609f2eb522df2d3cff086bc"
     },
     "current_oracle_sha256": "cf46db33553414f6a8673458c155914aa3d337582717cb64016fd308799b64b5",
@@ -1613,7 +1613,7 @@
     ],
     "parent_registry": {
       "bytes": 66112,
-      "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/functional-workload-evidence.json",
+      "path": "tests/private_power/functional-workload-evidence.json",
       "sha256": "44e4db756f0dc44806397bd49946108412f6aedb44519191fec76c907c01e3e1"
     },
     "preserved_old_case_count": 156,
@@ -1621,7 +1621,7 @@
   },
   "metadata_producer_scope": "Actual unmodified official fixed-cell complete156-case replay with the pinned functional profile, unchanged original inputs/samples and all source-qualified defined bits; all generated compressed gold bytes equal the retained complete release.",
   "official_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-  "official_functional_profile_sha256": "ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0",
+  "official_functional_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
   "official_model_source_edited": false,
   "oracle_comparator_sha256": "3a92b72af6bfd062eca2c8617477d98e48d1f6710f947b887fa049261f148121",
   "oracle_gate_gold_producer_sha256": "1d60153a5b1f8dd473ed000878cc6280458dada960369644231c5b176bbf3f32",

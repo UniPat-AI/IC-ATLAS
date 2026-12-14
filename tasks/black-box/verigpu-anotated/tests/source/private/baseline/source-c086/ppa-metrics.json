@@ -1,15 +1,15 @@
 {
   "actual_measurement_power_plan": {
     "path": "/opt/circuit_private/power-plan.sealed.json",
-    "sha256": "2fefb7dec545f40f656bd4e778aea6bcea409bc7b524e03b9f9ca17790c850ae"
+    "sha256": "11fbc34dd972f3112019137d61ad4b07004e95fa503a6eaa33ed5bed5fb3146d"
   },
   "ad_config_sha256": "614da96dfe209eed02b29928a3051bb45591fdfa679612468305651dd06ff438",
   "ad_constraints_sha256": "7c3c600d8cb059554d744b144bc122c518b2665ff05e87b292620901e1157730",
-  "ad_context_id": "45722d02ec09c906bd92b1e6f54bb6196902de88c105f42c58efb3cefb5e0ea9",
+  "ad_context_id": "569aa37ef73e36107bf00e8d386d665d4339996cc986d441f2a9d7490053e962",
   "ad_engine_sha256": "c72c94825fc5963f3f132fc44b11e20cf6508d9bd4cd7038ecb3142c6468b148",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "ad_measurement_id": "2e3f77e2a1b6185505adf88eff5fec97ab614545cc10cd669f99098503ff52f6",
-  "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+  "ad_measurement_id": "ad2ca9eb31ce2f8e4e0aff683eaa1ff42b1fa11c42db6f4d01b1a8b8ffe1d06e",
+  "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
   "area": 10462.046,
   "area_definition": "Exact fixed-Liberty area sum over every expanded submitted leaf instance; no remapping.",
   "area_unit": "um^2",
@@ -690,7 +690,7 @@
   },
   "compilation_relation": "native_F_model_and_separate_P_only_initial_state_estimate",
   "composition_code_sha256": "d63acd7da43bd3c15fdbeb4022796bb33f69ba1de4f4ed92c8489ceacf323e1c",
-  "composition_manifest_sha256": "2b9f881d9e61819fa0290e5cc4dc6d3a1f07061540a8d9204970773c2412358d",
+  "composition_manifest_sha256": "3daeb2987a5937e67a50623976396fb3de0e69588a10f6ea3d2b032d35a8a479",
   "composition_scope": "Read-only original measurements; unchanged product-v5 reducer.",
   "configuration_id": "default",
   "constraints": {
@@ -1066,7 +1066,7 @@
       },
       "memory_policy": "map_to_ff",
       "model_contract": {
-        "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+        "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
       },
       "pinned_files": [
         {
@@ -3032,7 +3032,7 @@
           "sha256": "2fe5e07174dfa4748d47c87b4ba7be47e311ebac4467733ff32a2346e0f81f07"
         },
         {
-          "sha256": "8e3664f6a8a00a8225e1eb1fa7265bb30084d17ddda84db1279d846ef0c89f2c"
+          "sha256": "c0e35a394480e7188b7db0bfe4b312ce6b639860840c1212c473770b3dcf0e4f"
         },
         {
           "sha256": "5fdaf21dc00072c533d3818ebc81722f9c0f7db6958cbd65ff413ec9a673a1b5"
@@ -3119,7 +3119,7 @@
           "sha256": "c2b8b5b1189eae5583f1bd19444734c688fad93e5126cd75d8ad2c59d243841e"
         },
         {
-          "sha256": "653cdec7d681f6a9b09b56f34dd99eda7cbadf9b593c17acd3410fa93f5d0fc2"
+          "sha256": "be0e73b881947cec2d5bbd8568c41bc5f174bbdfdc1a877ac7665b639b215ac7"
         },
         {
           "sha256": "5fdaf21dc00072c533d3818ebc81722f9c0f7db6958cbd65ff413ec9a673a1b5"
@@ -3209,7 +3209,7 @@
           "sha256": "58cff002f62b9d2444e01e75f4929b9fbe6e55718681cbd0f7978cd10559e61c"
         },
         {
-          "sha256": "d8a7a4a33410b0a31b2817015025115292e6af924076f8923d48c539faa209c0"
+          "sha256": "9d1fa0493127f75b560275e7cbdbd3c35101ad0d3f44d38849e0dca41a63cecd"
         },
         {
           "sha256": "37361968ee869f52da2c520a5881b6e86d0c044cd093df223a0c6176058b9325"
@@ -3233,10 +3233,10 @@
           "sha256": "315daf8a17a47c574d34c314c4386f802f21208c41b754ca5ef680a32f70de79"
         },
         {
-          "sha256": "8da876ba9831ad3c63a8fe9af90f79e0023fc4950f62e530f4d7ebba2a6c79a7"
+          "sha256": "8e03e8654c360251e090e30f61baea60e0aeba1230f4244efa4e82e1f669a2b5"
         },
         {
-          "sha256": "c3deae07984e9b5c7728d42b3d588bcfc1e8cd92eea8492715ceff00dcb7a6e2"
+          "sha256": "2aaa10ea2dfd492e00fc7fa62fdb1ffb858cd54ba69430711344cf229a861826"
         },
         {
           "sha256": "61f11263c3b35767b1f03a5f0c197278140ce040d7a1ce5ca6b73ec2b9c867fd"
@@ -3251,7 +3251,7 @@
           "sha256": "72a521b727b6c3b2eda2e4b3b338f921fa9f9cfeda195202ed8a03a594ad2b79"
         },
         {
-          "sha256": "91b98646f3ddf261fa82c8836344825963c920c6b475bd18bf51f888719cb76b"
+          "sha256": "b87776c28f77fc5006858a3b189941e71946605257e6e623d4600953b56adb78"
         },
         {
           "sha256": "245cc34664f11ba9f7f34bfdffd68ac1b09cd1888b1227e30776da56da291980"
@@ -3287,7 +3287,7 @@
       "structural_verilog.py": "b31b3d39c5932ced64e5182ef88068721ae443154f512b958b55c923d454f7e0"
     }
   },
-  "context_id": "45722d02ec09c906bd92b1e6f54bb6196902de88c105f42c58efb3cefb5e0ea9",
+  "context_id": "569aa37ef73e36107bf00e8d386d665d4339996cc986d441f2a9d7490053e962",
   "context_only_migration": false,
   "coverage": {
     "async_post_cut_verified": true,
@@ -3321,15 +3321,15 @@
   "functional_model_sha256": "73e976bf7c25bcd0ff0ccd5d1d1c0262c1402d7cc1a0cce611b46fe5ee377066",
   "functional_netlist_sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b",
   "functional_sim_sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b",
-  "functional_workload_evidence_sha256": "9587a43174274037d689d1ef24ba3c46db7b3fb9c3966616f754e283ba49d7f8",
-  "functional_workload_sha256": "ad76b89bf16f395671351d4bfe42e49dd2015cc39faa55bd55b799848977a820",
+  "functional_workload_evidence_sha256": "68fb2ed0fe3f155ac459eda081a911a178e0ee3e4e6119f72a3abf25b8bd9ee1",
+  "functional_workload_sha256": "d761781ba893c6c538878a5f4cb641086962e501b7ddac0432ffeed98ecd989d",
   "hardware_graph_format": "json",
   "hardware_graph_sha256": "9491ef01eef7f0b85e50b8c8ff1e9ff06dd195e07b7825d2ac4ea75d7bad59f7",
   "hardware_sim_binding_sha256": "b6cbc4b20da664fd6be9fef829784c7e66e3267a93aa8b8dea7f2d4490792517",
   "hierarchy_flattened": false,
   "initial_state_sensitivity": {
     "path": "/logs/verifier/power-primary/sensitivity/sensitivity.json",
-    "sha256": "6b5e08dec01deb3deea5acec20392f44e1c772b5b3ced3bb4bb5bf983d6826db"
+    "sha256": "2e285a4bb1a557cafcd360e82f2951a165a2b01c634202125c9d7f4bdda1c1b9"
   },
   "initial_state_sensitivity_result": {
     "actual_modes": 3,
@@ -3478,7 +3478,7 @@
   "mapped_json_sha256": "9491ef01eef7f0b85e50b8c8ff1e9ff06dd195e07b7825d2ac4ea75d7bad59f7",
   "mapped_netlist_sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b",
   "mapping_executed": false,
-  "measurement_id": "c6cb63bb8e09602e646a053862d69cddf4ad06432decc268cf7a154e6d0b48f3",
+  "measurement_id": "55f3f86215492ac7689904bd6bfa32fc4f11acd9ec99cd2e88481efbface3b71",
   "memory_policy": "No implicit memories or uncharacterized cells; submitted explicit standard cells only.",
   "native_hierarchy_leaf_count_verified": true,
   "power": 0.00029250230537275604,
@@ -3487,17 +3487,17 @@
     "sha256": "3467c24ff23d4a2e5b8f04f4c7540202c1535ab55569a1d3e572c1ba66aee93e"
   },
   "power_case_count": 7,
-  "power_context_id": "94e40f045dae4d5da86d36d23ec2baec270809af3ca49094574bd031a6d074c9",
+  "power_context_id": "4bd5cab2c0a96ea56882f65bfd322fa22e641c3d0de2268156ff761e24807306",
   "power_duration_s": 1.576e-05,
   "power_energy_j": 4.6098363326746354e-09,
   "power_evidence": {
     "ad_config_sha256": "614da96dfe209eed02b29928a3051bb45591fdfa679612468305651dd06ff438",
     "ad_constraints_sha256": "7c3c600d8cb059554d744b144bc122c518b2665ff05e87b292620901e1157730",
-    "ad_context_id": "45722d02ec09c906bd92b1e6f54bb6196902de88c105f42c58efb3cefb5e0ea9",
+    "ad_context_id": "569aa37ef73e36107bf00e8d386d665d4339996cc986d441f2a9d7490053e962",
     "ad_engine_sha256": "c72c94825fc5963f3f132fc44b11e20cf6508d9bd4cd7038ecb3142c6468b148",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-    "ad_measurement_id": "2e3f77e2a1b6185505adf88eff5fec97ab614545cc10cd669f99098503ff52f6",
-    "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+    "ad_measurement_id": "ad2ca9eb31ce2f8e4e0aff683eaa1ff42b1fa11c42db6f4d01b1a8b8ffe1d06e",
+    "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
     "cases": [
       {
         "actual_complete_input_proof": {
@@ -3538,7 +3538,7 @@
           "samples": 4680,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 1.5100000000000002e-06,
         "energy_j": 4.3588327651377305e-10,
         "id": "alu-add-carry-chain",
@@ -3607,7 +3607,7 @@
           "samples": 4682,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 1.94e-06,
         "energy_j": 5.78676030272644e-10,
         "id": "mul-dependent-reissue",
@@ -3676,7 +3676,7 @@
           "samples": 4956,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 3.0300000000000002e-06,
         "energy_j": 8.899457307417301e-10,
         "id": "divu-remu-dependent",
@@ -3745,7 +3745,7 @@
           "samples": 4682,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 1.9e-06,
         "energy_j": 5.506813147803e-10,
         "id": "float-add-mul-dependency",
@@ -3814,7 +3814,7 @@
           "samples": 4688,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 1.4900000000000001e-06,
         "energy_j": 4.4792733213395307e-10,
         "id": "memory-highest-word",
@@ -3883,7 +3883,7 @@
           "samples": 534,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 2.2e-07,
         "energy_j": 7.641262607649e-11,
         "id": "host-copy-last-word",
@@ -3952,7 +3952,7 @@
           "samples": 5652,
           "scope": "Read-only exact static firstD TB/compiler/argv/full original raw-source event reconstruction and unchanged complete gold comparison. No new compile, hardware replay or power arithmetic. A diagnostic functional-only proof is never P-qualified."
         },
-        "ad_metric_sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f",
+        "ad_metric_sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f",
         "duration_s": 5.670000000000001e-06,
         "energy_j": 1.6303100221557452e-09,
         "id": "launch-reset-abort-restart",
@@ -4013,12 +4013,12 @@
       ]
     },
     "functional_view_sha256": "afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b",
-    "helper_sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+    "helper_sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
     "notifier_assignments": 0,
     "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "power_cells_sha256": "89cc6f6af07bf266a688c5a1ba76f0c9d3dd1bf1388657d90a0159a0483c3a7a",
     "power_view_sha256": "1d654d9112fe1163e28be6eaf8ebd04698acc456fcc314f7a1291bf4d8dca3e1",
-    "private_catalog_sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+    "private_catalog_sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
     "reused_functional_compilation": false,
     "rule": "chip-power-only-official-udp-initial-state-estimate-v1",
     "seed": null,
@@ -4076,5 +4076,5 @@
     }
   ],
   "warnings": [],
-  "workload_sha256": "2f6394a79a29c87271427839741e90e4eee881d74e981202080ffe4f5e163139"
+  "workload_sha256": "66879ab47d38f96b3f094938f7919e7ecf542c8cd1138c380099cb4e85779553"
 }

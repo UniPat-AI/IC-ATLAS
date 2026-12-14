@@ -3,22 +3,21 @@
 import copy
 import difflib
 import gzip
-import importlib.util
 import json
 from pathlib import Path
 import tempfile
 import unittest
 
+from backend_verifier import checkpoint_checks as c
+
 HERE = Path(__file__).resolve().parent
-SPEC = importlib.util.spec_from_file_location("checkpoint_checks", HERE / "backend_verifier/checkpoint_checks.py")
-c = importlib.util.module_from_spec(SPEC)
-SPEC.loader.exec_module(c)
 
 
 class FunctionalProtocolTests(unittest.TestCase):
     def setUp(self):
         self.policy = c.load_policy(HERE / "grading_checks.json")
-        self.keys = [(g["id"], member) for g in self.policy["functional"] for member in g["members"]]
+        primary = c.private_regression.primary_policy(self.policy)
+        self.keys = [(g["id"], member) for g in primary["functional"] for member in g["members"]]
 
     def log(self, failed=()):
         lines = [c.FUNCTIONAL_PREFIX + json.dumps({"group_id": group, "check_id": member,
@@ -67,8 +66,11 @@ class FunctionalProtocolTests(unittest.TestCase):
         self.assertNoCredit(self.log().replace("A_reset_state:0", "foreign_assertion", 1))
 
     def test_terminal_and_original_counts_must_match(self):
-        self.assertNoCredit(self.log().replace('"check_count": 296', '"check_count": 295'))
-        self.assertNoCredit(self.log().replace("pass_count=296", "pass_count=295"))
+        count = len(self.keys)
+        log = self.log()
+        for pattern in ('"check_count": {}', "pass_count={}"):
+            self.assertIn(pattern.format(count), log)
+            self.assertNoCredit(log.replace(pattern.format(count), pattern.format(count - 1), 1))
 
     def test_duplicate_json_or_untyped_boolean(self):
         self.assertNoCredit(self.log().replace('"passed": true', '"passed": true, "passed": false', 1))

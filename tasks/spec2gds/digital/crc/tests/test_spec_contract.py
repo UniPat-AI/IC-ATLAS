@@ -1,7 +1,6 @@
 import json
 import os
 from pathlib import Path
-import re
 import shutil
 import subprocess
 import sys
@@ -53,7 +52,7 @@ endmodule
 
 
 class SpecContractTests(unittest.TestCase):
-    def simulate(self, suite, *, model=None, defines=(), wrap=False, tag=""):
+    def simulate(self, suite, *, model=None, defines=(), tag=""):
         if not shutil.which("iverilog") or not shutil.which("vvp"):
             self.skipTest("host Icarus is required")
         with tempfile.TemporaryDirectory(prefix="spec-contract-") as directory:
@@ -61,15 +60,7 @@ class SpecContractTests(unittest.TestCase):
             timescale = temporary / "timescale.v"
             timescale.write_text("`timescale 1ns/1ps\n")
             source_root = PACKAGE / "solution/reference_src"
-            sources = sorted(source_root.glob("*.v")) if model is None or wrap else []
-            if wrap:
-                original = source_root / "jpeg_encoder.v"
-                renamed = temporary / "jpeg_baseline.v"
-                text = original.read_text()
-                changed, count = re.subn(r"\bmodule jpeg_encoder\(", "module jpeg_baseline(", text)
-                self.assertEqual(count, 1)
-                renamed.write_text(changed)
-                sources = [source for source in sources if source != original] + [renamed]
+            sources = sorted(source_root.glob("*.v")) if model is None else []
             if model is not None:
                 candidate = temporary / "model.v"
                 candidate.write_text(model)

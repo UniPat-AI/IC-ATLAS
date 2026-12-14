@@ -56,23 +56,23 @@
     "direct_runtime_sha256": {
       "bounded_runtime": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638",
       "common": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
-      "cycle_runtime": "8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833",
+      "cycle_runtime": "21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea",
       "direct_ad": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "power_capture": "cd6a91b20b227f8aa51d887c383c5896151a9c1084fbe0addb2718535a7a76e4",
+      "power_capture": "72e402c7d9d4e5b59e63982b954bc1e6f998806395c2cad865b4d93f1d79fdbd",
       "power_core": "90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821",
-      "power_init": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
+      "power_init": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
       "power_stimulus": "cd66bb442b09f04258c740af50418d2d450d779eb028e3519f4644256793ea6e",
       "power_warmup": "8c8f012e36e9695db2a7197fb2916d6f7004628123534ac65fa126cf845d1e3e",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
-      "typed_input_validator": "a56384abc6b3ba09e0de1a89fd5a2a690e7af4e20ee4cd93c06d0de6066d397d",
+      "typed_input_validator": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
       "typed_transport_profile": "77331d5f1b3b177c8d132fc6a13cbe3b30d651d88c06af1a46f6a8a0684b5829"
     },
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "63db08996e1d84c3af9ee34597d28e964487b9fef75bcb138f0ff046f22009bb",
+    "power_config_sha256": "0a62c41a0bce2786c4ee93413d27b497a75457d80432373ff441add4c645ba2b",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -83,11 +83,11 @@
     "native_udp_long_rx_01"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "6d5792e8ee0bb551feebec42b50ebc0bee6c81bf17654190630c7ae8e5842685",
+  "functional_workload_sha256": "046dc417817eae4b6320df8239adf29a7a03c1879bdef796dc3764c15fc6a494",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "729d8ca4bbb09e4ef6012f2cce1030e807d8167ae60ea6e45b504a8ee3018336",
+  "power_context_id": "399ad81217fd83705065fd8554a6d753df7b5123c687e376292af0d6897224b2",
   "source_plan": {
     "path": "/opt/private_power/native-source-power-plan.json",
-    "sha256": "895fb32c8441a8bbeefe7768afae506589ae1f198cba20a66c419741756b5b11"
+    "sha256": "0acc73e866405792bb05445ba17e825d0336a15545313d3b05bd22f279a2b097"
   }
 }

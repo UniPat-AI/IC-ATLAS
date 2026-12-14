@@ -1,7 +1,7 @@
-This IC Atlas adaptation reports two independent rewards: `otq_score` and
+This IC-Atlas task reports two independent rewards: `otq_score` and
 `final_score`. Reward descriptions below refer to the current `final_score`.
 See `instruction.md` for the CPU-end trajectory, 50 checkpoints and offline policy.
-Use the shared [Harbor 0.21.0 adapter](../../adapters/README.md) to record trusted
+Use the shared [Harbor 0.21.0 adapter](../../../../adapters/README.md) to record trusted
 CPU time and switch to the declared verifier resources after the agent exits.
 
 # power-on-reset (spec → GDS)
@@ -34,4 +34,3 @@ integration. Agent limit: 21600 s (6 hours). Resource allocations and verifier l
 
 Source and license notices: [NOTICE](environment/licenses/NOTICE) and
 [SOURCE_ATTRIBUTION.txt](environment/licenses/SOURCE_ATTRIBUTION.txt).
-Paths quoted in these notices are relative to the task root.

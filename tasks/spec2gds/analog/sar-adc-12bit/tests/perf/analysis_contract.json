@@ -1152,7 +1152,7 @@
     "gate": "adc_multi_boundary.code_monotonic_pass = 1 only if nominal function and order pass, every probed level is bracketed and no probed carry shows code c-1 low with code c high at one input"
   },
   "hold_isolation": {
-    "purpose": "adc_hold function: after it rises, a later adc_in change must not affect the decision. Step timing and polarity published in TESTING.md (round 6); the inputs stay private.",
+    "purpose": "adc_hold function: after it rises, a later adc_in change must not affect the decision. Step timing and polarity published in TESTING.md; the inputs stay private.",
     "steps": [
       {
         "input_index": 2,

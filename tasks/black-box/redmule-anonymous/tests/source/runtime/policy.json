@@ -1,6 +1,6 @@
 {
   "comparator": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/redmule/production-comparator-v1/binary_trace.py",
+    "path": "external-evidence/7e40b698c80f3b96d1eb1c75",
     "sha256": "e62f6b4c789ff5604405bc73d7ea2feb5eb49236aad82e9587e887f3c29d25e7"
   },
   "comparator_byte_identical_to_original": true,
@@ -11,18 +11,18 @@
   },
   "format": "redmule-external-ram-production-comparator-binding-v1",
   "interface": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/redmule/production-comparator-v1/interface.json",
+    "path": "external-evidence/b6ec6edaf977e2dca9a1f174",
     "sha256": "2e1d085a23b5cb3ea688b676656dd4a9ea5b22540e9949bd52965d0bf4cb3340"
   },
   "new_gate_netlist_F_actual": false,
   "output_bits_per_R": 4853,
   "planned_candidate_transport": "common event-replay-v2 7f61 + recorded_event_alignment 18db; comparator-import simulation class is replaced only by shared recorded-observation adapter; old VPI startup runner is never executed",
   "source_RTL_complete_155": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/redmule/qualification/actual-r4/result.json",
+    "path": "external-evidence/f0fdde66bfc05fdb14662e7a",
     "sha256": "aedb0d8a3b5f95bd01b996958ee5dbee5b6479cef91bef43e4e314c5d718a8dd"
   },
   "source_corpus": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/redmule/qualification/actual-r4/corpus/full-corpus.json",
+    "path": "external-evidence/d20c27571ef08cbe0e245e5c",
     "sha256": "b8c2bce01fc2e15cfcb607a4274e1db6f757ec868d01da82a978432093ecab0e"
   },
   "validity_mask": null

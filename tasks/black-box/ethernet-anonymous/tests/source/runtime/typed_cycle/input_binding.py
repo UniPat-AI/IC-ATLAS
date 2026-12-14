@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import re
 
-CYCLE_SHA = '8b2734354e677b49cd502d6b8d8c1830272dd7f7056a2a9b40b26018b8d35833'
+CYCLE_SHA = '21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea'
 RUNTIME_SHA='bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 
 

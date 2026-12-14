@@ -2,7 +2,7 @@ The circuit under test is extracted only from the submitted GDS.
 interface.json defines the explicit external fixture binding.
 There are no target schematics or supplied internal devices.
 input_audit.json documents observer-only current and energy diagnostics; these are not qualified new gates.
-Revision 2.2.0: 40 ordered OP codes cover all fifteen 16-code carries; 216 codes remain untested.
+The 40 ordered OP codes cover all fifteen 16-code carries; 216 codes remain untested.
 Zero current abs <= 0.01 uA, effective span >= 500 uA and select-input current <= 1 nA are functional gates.
 Endpoint-fit INL and sampled DNL (derived in measurement.py) are separate scored axes; no E0 gate is imposed.
 Process corners: tb_code_sweep_{ss,ff,fs} chains run concurrently with the nominal deck (sf omitted: impractically slow OPs). Each chain takes a TT

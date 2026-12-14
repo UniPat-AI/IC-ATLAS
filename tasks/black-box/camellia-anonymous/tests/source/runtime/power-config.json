@@ -134,11 +134,11 @@
     },
     "native_case_validator": {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "f9f653bee1caafa1907cfb897d3cb960d7d17bf98394f5a5721efab4d7697b6b"
+      "sha256": "a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614"
     },
     "power_capture_producer": {
       "path": "/opt/chip/native_cost.py",
-      "sha256": "27ad7401182ccd4ee9ea6a4d06c0a0b070c386770c6a80cd7e71b92af86912b6"
+      "sha256": "5cfb01c3731db23921f05a52149147a1302b492e345555253e93568e62190daf"
     },
     "power_compile_producer": {
       "path": "/opt/chip/pin_functional.py",
@@ -197,11 +197,11 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/opt/chip/fixed-cells/catalog.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "native_power_adapter": {
     "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-    "sha256": "2153a35ca662088c30623912bd5b254daaa60488efb4558767d060ae1850ff92"
+    "sha256": "4e5258790a51e5ec2e4ccc25df41e23fba882d56a8ef7cea1ccaa2a33b1b0c4c"
   },
   "pinned_files": [
     {
@@ -4478,7 +4478,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -7034,7 +7034,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -7078,11 +7078,11 @@
     },
     {
       "path": "/opt/chip/fixed-cells/catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "0a1cf0d6a9b00d0b36355e9583a341280b26f65e012a29052dc39952e917c643"
+      "sha256": "9ab9d25f45886c93be70566d288a314bd3588880d6b4de9cd019d73368b45c94"
     },
     {
       "path": "/opt/chip/netlist_binding/functional_binding.py",
@@ -7138,7 +7138,7 @@
     },
     {
       "path": "/opt/chip/source-plan.json",
-      "sha256": "c07435870ffcdae98d02e22c0b5c8c8c0e47fcd0283b5f89a4e474e9284b540b"
+      "sha256": "f2c6a05c5ceccb9466101461a0053f03219e18e519a1489d5d008ce0680419db"
     },
     {
       "path": "/opt/chip/technology/cells.lib",
@@ -7154,11 +7154,11 @@
     },
     {
       "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-      "sha256": "2153a35ca662088c30623912bd5b254daaa60488efb4558767d060ae1850ff92"
+      "sha256": "4e5258790a51e5ec2e4ccc25df41e23fba882d56a8ef7cea1ccaa2a33b1b0c4c"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "f9f653bee1caafa1907cfb897d3cb960d7d17bf98394f5a5721efab4d7697b6b"
+      "sha256": "a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614"
     },
     {
       "path": "/opt/chip/power_init/power_init.py",
@@ -7166,7 +7166,7 @@
     },
     {
       "path": "/opt/chip/power_init/private-catalog.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/opt/chip/fixed-cells/simulation.json",
@@ -7174,7 +7174,7 @@
     },
     {
       "path": "/opt/chip/power_init/official_power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     {
       "path": "/opt/ppa-cad/lib/ivl-functional/blif-s.conf",
@@ -7362,7 +7362,7 @@
     },
     {
       "path": "/opt/chip/native_cost.py",
-      "sha256": "27ad7401182ccd4ee9ea6a4d06c0a0b070c386770c6a80cd7e71b92af86912b6"
+      "sha256": "5cfb01c3731db23921f05a52149147a1302b492e345555253e93568e62190daf"
     }
   ],
   "ports": {

@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import re
 
-CYCLE_SHA = '2be04aec354f502c549f78194565833ad271e496ae8fe3e2b7cda095c6295026'
+CYCLE_SHA = '7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce'
 RUNTIME_SHA='bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 STARTUP_SHA='914682a55962016b6eddb77eb98b528b4e68467fd0c6c95ed90752448bd14699'
 
@@ -71,7 +71,7 @@ def verify_typed_input(execution_ref,binding_ref,interface_ref,original_stimulus
         raise ValueError('trusted typed original clock/input/order protocol differs')
     formats={pin:profile['input_formats'][pin]for pin in pins}
     cycle.format_schema(interface,clock,formats)
-    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'b56ae92e322bf972dc9cbbc016046e786c0b5364d826834d7587ed0285cca042'}
+    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'a5b83a706913eda60e40d4b4201b7b0173a880f4497da82f5ae3a3b6d1a17341'}
     release=document(release_ref)
     if release.get('format')!='chip-official-nangate-scoring-release-v1' or release['transport_profile']['sha256']!=transport_profile_ref['sha256']:
         raise ValueError('released transport identity differs')
@@ -91,7 +91,7 @@ def verify_typed_input(execution_ref,binding_ref,interface_ref,original_stimulus
         if checked(execution[name])!=checked(binding[other]) or execution[name]['sha256']!=binding[other]['sha256']:
             raise ValueError('typed execution uses another actual model/compilation')
     compiler=document(binding['compiler_receipt'])
-    official={'model_sha256':'7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363','functional_profile_sha256':'ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0','flags':['-g2012','-gno-specify','-DTETRAMAX'],'NTC':False,'RECREM':False,'SDF':False}
+    official={'model_sha256':'7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363','functional_profile_sha256':'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81','flags':['-g2012','-gno-specify','-DTETRAMAX'],'NTC':False,'RECREM':False,'SDF':False}
     if compiler.get('official_cell_profile')!=official or release.get('official_cell_profile')!=official:
         raise ValueError('actual compile and released official functional profile differ')
     for step in compiler.get('steps',[compiler]):

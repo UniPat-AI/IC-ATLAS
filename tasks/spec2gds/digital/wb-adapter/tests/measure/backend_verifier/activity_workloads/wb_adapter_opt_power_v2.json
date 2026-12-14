@@ -7,7 +7,7 @@
   "source_tb_sha256": "54c67dc80a1d58c4ed2ee5ff65a12147ec6352f0e185ded92bd8fe82f1d5e813",
   "task_id": "wb-adapter-opt",
   "expected_period_ns": 1.6,
-  "marker_prefix": "EDABENCH_POWER_WINDOW=",
+  "marker_prefix": "POWER_WINDOW=",
   "id": "wb_adapter_opt_power_v2",
   "instrumenter": "public_gate_replay_v2",
   "tb_top": "cf_public_tb",
@@ -70,7 +70,7 @@
   "driver_sha256": {
     "profile.json": "7547b84667007cdddd353290440afddf5f1a96bd218582b2fb5a3f5cfb44c981",
     "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "a8b07cc0c4e24a35af80292b8cf5f90690b2a72d5978cc65e1107cfa295e3c8a",
+    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
     "workload.py": "a1906cdfeda8037c23cca943824c7ff8f1f8c4dc31cf525a4ca9285315994586"
   }
 }

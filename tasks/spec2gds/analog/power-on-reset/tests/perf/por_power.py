@@ -1,6 +1,6 @@
 """Both POR power observations from the same completed supply transient.
 
-The legacy two-rail metric uses nominal voltage weights, not instantaneous
+The two-rail diagnostic uses nominal voltage weights, not instantaneous
 V(t)*I(t). The separate all-terminal metric remains in port_audit.py.
 """
 import math

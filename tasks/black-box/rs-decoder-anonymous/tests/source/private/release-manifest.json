@@ -11,7 +11,7 @@
     },
     {
       "path": "/metadata/functional-workload-evidence.json",
-      "sha256": "2bd71cdb2fa8e478e57dca15148d639ef684e34f3901e36e4f1e4cba7e289996"
+      "sha256": "a985c4774ac45725b55baed9d3a1664f0a8926c4069595c4aefee25b8f8b5ff6"
     },
     {
       "path": "/metadata/canonical-configuration.json",
@@ -31,11 +31,11 @@
     },
     {
       "path": "/opt/grader/configs/direct-config.json",
-      "sha256": "58f310dffdf3f5c1f11c58e01f4c40452b26fa9daf3777a3d5db5efc838722c1"
+      "sha256": "a8c617f621291d05329ecc14c8f35ae60c96a7d1cf335d5f81cf254482ae272d"
     },
     {
       "path": "/opt/grader/configs/netlist-profile.json",
-      "sha256": "e78dbd348f10121e1d4f79ad014d3f2ce207273a6b3dce01f5d241ffe65f8464"
+      "sha256": "7120413c79ff5d3f6a08018655631322b8c91fb1d1a0fd61d33b48dae7f438cb"
     },
     {
       "path": "/opt/chip/constraints/timing.json",
@@ -55,7 +55,7 @@
     },
     {
       "path": "/fixed-model/model-contract.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/fixed-model/cells.v",
@@ -71,7 +71,7 @@
     },
     {
       "path": "/opt/grader/auxiliary_inputs/case.json",
-      "sha256": "73234fd50654bab70d6c9b557ccf5718801675652bad170cd2c143200bafb917"
+      "sha256": "9961d61c6957887ec43029af22e652b6345db4f65860c3e60be0eef4d29cb3d2"
     },
     {
       "path": "/opt/grader/auxiliary_inputs/chip.v",
@@ -96,39 +96,39 @@
   ],
   "author_production_proof": [
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/core.v",
+      "path": "external-evidence/39ad87a65a4dc7a81bba5ab8",
       "sha256": "1b29425764e29b3e742cca8aebf9acfe59dbb150be0bfa38767abe6619922bbe"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/chip.v",
+      "path": "external-evidence/002fe7a91e0ebc55624ef4a4",
       "sha256": "61265e7f699301d7152bb8f0a6ae236f03d9efacd29cba9f05250b2e1c43390c"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/sram_dp.v",
+      "path": "external-evidence/3daf9c54d48062fb70731ac3",
       "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/tb_gen.v",
+      "path": "external-evidence/1a36646959c5ac08da42ad58",
       "sha256": "7931cf1d6fb4520c8b76df03f063a3d35ad94405202bc866ff3b390671ba0d19"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/tb_core.v",
+      "path": "external-evidence/b7099c5acb8f281093f099ea",
       "sha256": "5a8da4ee0e651901bfb576813f5aafa6304409d513d0cb99eecc673aed40b379"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/qualify.py",
+      "path": "external-evidence/00e7c54a069307d5fecd212c",
       "sha256": "0a4f229f69f2aeee0c1bf088bf6c17cc27139e04bc96e1841f62261147488b6d"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK.json",
+      "path": "external-evidence/37dcc70e34ca68497d9ff367",
       "sha256": "c5731e662df0b7d566324f05ff08fe52fd50c8df81244f7fa321c03957e3499f"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/GOLD-CHECK-R2.json",
+      "path": "external-evidence/c26e9ae15ff574b3e1cefa36",
       "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
     },
     {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/R2-ANALYSIS.json",
+      "path": "external-evidence/ae9bf94c8b05231b46e4f4d7",
       "sha256": "2e29d3325ca7b9b69da9aec7a41541d3b9172631a839ff00c744bc49e30d2275"
     }
   ],
@@ -1186,7 +1186,7 @@
     1
   ],
   "predecessor_release": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v1/rs_decoder/tests/private/release-manifest.json",
+    "path": "tests/private/release-manifest.json",
     "sha256": "7eac76b95cd38a56b807d5f07f1ae24bbe57fd860ea4684e37a957482a192c80"
   },
   "rows": 879389,

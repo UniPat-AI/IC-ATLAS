@@ -69,7 +69,7 @@
     "format": "chip-v2-sram-closed-loop-target-binding-v1",
     "functional_registry": {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "894847f3fb24cb2c29dee4e018e1f2e02a1732421697e53249a25450389cffb1"
+      "sha256": "f23610f22cd89a00a278e227f975ea6d40011661ecdff960d424e82de2d4f835"
     },
     "gold_origin": "closed-loop black box (reference core plus 17 SRAM models), published qualification masks"
   },
@@ -80,7 +80,7 @@
     "mlp_d3_n200_9"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "9d5e2f10f6fe735d9e1c0dddc57c3f01bdff5c82f7b7a374a6a6ebfe5d453cb7",
+  "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "measurement_revision": {
     "absolute_shift_ns": 116900,
@@ -89,7 +89,7 @@
     "original_source_context_retained": true,
     "original_source_plan": {
       "path": "/opt/chip/power-warmup-original-plan.json",
-      "sha256": "ec0eb52a112015569be8812f95483d3eceb58133dc2eb4db95043d864e44ee9e"
+      "sha256": "0fb54cf69f0dba19edc9efe3e041a535800cff353fd5f11e484640a03ab2f9d6"
     },
     "policy": {
       "path": "/opt/chip/power-warmup-policy.json",
@@ -97,7 +97,7 @@
     },
     "prefix_rows": 4676
   },
-  "power_context_id": "fa717084a5c800309001c2c72a5ee9fd7d16fdde977d96d270966982fc9efd8e",
+  "power_context_id": "8aeef44375ceb66f189066a508b5f00597a8a1f7b111ea1911cc79af19d2b3b6",
   "source_context": {
     "cases": [
       {
@@ -164,7 +164,7 @@
     "constraints_sha256": "8ed42a29cf95c342631452f87e2711855d653bfcfe03fcb40b64afa4661f3585",
     "driver_sha256": "8d8089f9b5ad56d4cd09188a51917954177ed4a773848bff377fbe764b1b14a0",
     "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
-    "functional_workload_sha256": "9d5e2f10f6fe735d9e1c0dddc57c3f01bdff5c82f7b7a374a6a6ebfe5d453cb7",
+    "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
     "interface_sha256": "ce5c0e141ba2ada033bee5f3a8f1d6a1d05cb5620c7d793b26254886a48c6443",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
   },

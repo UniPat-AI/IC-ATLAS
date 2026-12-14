@@ -1743,11 +1743,11 @@
     "oracle_rtl_sha256": "9f408d4a80e8ddc203d3299a30fe35ef8d5d087d59e4ed4588abf6b22c17b67b",
     "registry": {
       "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-      "sha256": "1d0aef9534b70bec9308a6b0bfcf253fc0907aebb07a0fa63741d6ca9e4a5941"
+      "sha256": "0df38993dc8881bd4a1611a88313c56169d0bf5aaa44bac021e91a4736321e92"
     }
   },
   "mapped_qualification_receipt": {
-    "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2all/gzip_compressor/package/evidence/stage-A-CHECK.json",
+    "path": "external-evidence/65fb139530c70d337d4ee7e2",
     "sha256": "3754ef79d8941abec524967d04ae68c95c4997bd44522da4709f060414d813e1"
   },
   "oracle_comparator_sha256": "e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf",
@@ -1776,7 +1776,7 @@
   "qualification_scope": "v2 gold: closed-loop trace of the black box (core + 10 SRAM models, every word and read register 0 at power-up) for the v1 functional inputs, masked; the open-loop core replay reproduces the raw trace byte for byte; strong check against v1 gold on the functional outputs: 0 value changes, 0 x-only, 0 defined-only.",
   "retired_case_ids": [],
   "source_qualification_receipt": {
-    "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2all/gzip_compressor/package/evidence/stage-A-CHECK.json",
+    "path": "external-evidence/65fb139530c70d337d4ee7e2",
     "sha256": "3754ef79d8941abec524967d04ae68c95c4997bd44522da4709f060414d813e1"
   }
 }

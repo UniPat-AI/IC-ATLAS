@@ -1,4 +1,4 @@
-"""Submission normalisation run by /tests/test.sh before the sealed verifier (ChiprogramBench, 2026-11-10).
+"""Submission normalisation run by /tests/test.sh before the sealed verifier.
 
 1. Directives. `timescale, `default_nettype, `celldefine and `endcelldefine are overwritten with spaces of the same
    length. The directive-accepting reader (directive_lexer.py, sha256 f6787052...) drops these tokens exactly as it

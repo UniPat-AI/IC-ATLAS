@@ -1270,10 +1270,10 @@
   "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
   "optimization_requires": "every_case_passed",
   "optimization_weight": 0.5,
-  "source_entry_sha256": "e2484cfc1dce7abf5ce21921d49684d73ba4ae1af3f7c3c288a63eeccd85a049",
+  "source_entry_sha256": "449e6244c0ad9645030ee9ac1896abd9a3b6d380b1c09df420ee45c161d851b4",
   "source_registry": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v1/wb_dma/tests/private_power/functional-workload-evidence.json",
-    "sha256": "83dc508fdad73d7b9752971bb469e5777601be845e79d1d4c914c61cf396e3d4"
+    "path": "tests/private_power/functional-workload-evidence.json",
+    "sha256": "f262ba1c25e01598d6c5d07d0725bd5d65ee5507b61d4b6268c10a1ddd4b4beb"
   },
   "task": "wb_dma",
   "total_cycles": 46053,

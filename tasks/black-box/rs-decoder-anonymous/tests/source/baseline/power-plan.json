@@ -46,23 +46,23 @@
       "common": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
       "direct_ad": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "e0d644a6057d5ad9d6ddefc42bd96df2e1e02a2159eb0a7c103b92f2a05d0e2a",
-      "native_initial_state": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f",
-      "native_initialization_catalog": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd",
+      "native_case_validator": "258ce240e84f1e8763afdb44f2264f19bcc434527b3bcbd32628c4105a42b949",
+      "native_initial_state": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
+      "native_initialization_catalog": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe",
       "native_power_preparation": "f4e10e0bb621048b15535da31fab97aa16a84a5c6071628c8e7c014f20197349",
       "observer_projection": "9ac0651a60ae52d5fa411bcd34af13fc813432acd7f2ee25ca92b0b5488942c5",
       "observer_renderer": "ecddcad646fb58fb4e67dec43f4d275f5237206cdc0ccbb9754e5c6bf8140a2e",
       "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
       "power_startup_policy": "267596b9729fd96b3a1edc8062e76990dc0eb83889de55a2e9beed6dc876f225",
       "power_startup_transform": "bb7380f92157091d202dcc0d05c8cd973333ffc2792badf08aa3e56e997013e7",
-      "power_view": "8f997f24251d376c94a052118d0551add25780035af8e44cf0a6ccb0b81ecf76",
+      "power_view": "f2d6a6bcba3a64add8ad0b1ded9dd0222785d72d7f501245fb2c5742dab0e026",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529"
     },
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "bfbbc040577702f5b27018e13f7dedb84588d683ecba7962c8f30b1546c6ca00",
+    "power_config_sha256": "d9770d053f9164878af5f2cee14ed633fb30707b8dc8747212d1cc6b8ec58fdd",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -72,15 +72,15 @@
     "mixed_stream_0"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "3e9363caf9bc9ae83edd742dd06deafac2693f446408b053000128b2c83fc142",
+  "functional_workload_sha256": "4bd7fcd320c21a7c4cd4d3712685e5730c9081053e82e926ab7393d4e7aa4bc2",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "a64fc7e00fb3a330eb1706dce94feb5dbaf7d71a529fad83f627c7baad15ac8e",
+  "power_context_id": "d80f85ae13887cdcb19cb56c483d5895f439c5a32372b8d6a3cfe129e3fd0719",
   "source_plan": {
     "path": "/P-inputs/source-plan-expanded.unsealed.json",
-    "sha256": "211350d2e4c83159fbf604b021a8c0c1465fa714b788dc30df9611afaadc5a2d"
+    "sha256": "8c58b388db827c6e5cb200aff109ba02a05eececdf482930ab52cd5861b585b4"
   },
   "source_proposal": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/rs_decoder/power-window-proposal-v4.json",
+    "path": "external-evidence/773f0ae4c604798b02902f44",
     "sha256": "1beb8f5adda5f1aa46cf5cabcba5dc4a68fd398b073dc5c1c02705c0dd61a6f2"
   },
   "unsealed_direct_context": true,
@@ -126,7 +126,7 @@
     "date": "2026-11-13",
     "rule": "owner 2026-11-13: power windows must be functional workload (v2all/WINDOW-FIX.md)",
     "window_metrics": {
-      "path": "/data/chiprogrambench/work/by-owner/claude_extra/openram-v2-20261112/v2pilot/rs_decoder/package/WINDOW-METRICS-R3.json",
+      "path": "external-evidence/6ed2bd7299fbc83bb8a4ad1a",
       "sha256": "28e9bcea9290bd56452977bb6cba6af347756fa43d9446b32e55642baa025838"
     }
   },

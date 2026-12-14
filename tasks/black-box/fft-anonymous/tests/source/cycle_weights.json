@@ -3,8 +3,8 @@
   "task": "fft",
   "source_entry_sha256": "bc9332efc9db6f6aad8a1c96c11bbcf85e669020253831e05ea094db7a020d1e",
   "source_registry": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v2-pilot/fft/tests/canonical-input/functional-workload-evidence.json",
-    "sha256": "3efcca0ae2b2afe898c501197d7452160fe33fcabcb7a02dbf378b1f1f2b5358"
+    "path": "tests/canonical-input/functional-workload-evidence.json",
+    "sha256": "71a40e6b1529d3ab284b896d3849a301783a1d5ee8fcf305b23e56722295be6c"
   },
   "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
   "functional_weight": 0.5,

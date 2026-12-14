@@ -1,4 +1,4 @@
-"""Assemble the payload of a ChiprogramBench verifier image from its inputs, by content hash, and verify it (WP-D, 2026-11-26).
+"""Assemble the payload of a black-box verifier image from its inputs, by content hash, and verify it against its pinned build plan.
 
 usage: python3 -I -B assemble.py PLAN.tsv DEST POOL [POOL ...]
 

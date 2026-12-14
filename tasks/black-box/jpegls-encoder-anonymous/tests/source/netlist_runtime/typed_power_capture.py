@@ -10,7 +10,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-RULE_SHA = 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f'
+RULE_SHA = '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 STIMULUS_RULE = 'chip-power-only-boundary-storage-estimate-v2'
 ROLE = 'power_only_official_udp_initial_state_estimate'

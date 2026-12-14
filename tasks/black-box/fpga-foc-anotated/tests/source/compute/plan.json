@@ -1,7 +1,7 @@
 {
   "ad_config": {
     "path": "/opt/chip/compute/ad-config.json",
-    "sha256": "6b5ec6b2ab1184ba9ad6c28218b6013b1d289c57005d81c898f1cdadb8c8e606"
+    "sha256": "17ceae3f77605b33096dbb80c7fdf7d7b91473addcddf55dc00d3ead5a2b931e"
   },
   "case_timeout_sec": 2400,
   "cases": [
@@ -1410,21 +1410,21 @@
     },
     {
       "path": "/opt/chip/compute/ad-config.json",
-      "sha256": "6b5ec6b2ab1184ba9ad6c28218b6013b1d289c57005d81c898f1cdadb8c8e606"
+      "sha256": "17ceae3f77605b33096dbb80c7fdf7d7b91473addcddf55dc00d3ead5a2b931e"
     },
     {
       "path": "/opt/chip/compute/power-config.json",
-      "sha256": "737410e358792f55d4a9ab38b1226e7fc6fe9bf15df1969a3df5efb22f213c5e"
+      "sha256": "eed8a22c5efd3ce23b83107053bf012afd13d7638ce841c6e33b631690476e66"
     },
     {
       "path": "/opt/chip/compute/reference-metrics.json",
-      "sha256": "15c3ab81a9549a9a116c5ac2bcd282a327891544d2172b96b4294808ccb7fc89"
+      "sha256": "e55ed8514438a64d8bb4d4bdcb2e28962aeacde371c7dc61b9eb0a1be7ae78d4"
     }
   ],
   "power_capture_prefix": true,
   "power_config": {
     "path": "/opt/chip/compute/power-config.json",
-    "sha256": "737410e358792f55d4a9ab38b1226e7fc6fe9bf15df1969a3df5efb22f213c5e"
+    "sha256": "eed8a22c5efd3ce23b83107053bf012afd13d7638ce841c6e33b631690476e66"
   },
   "power_windows": [
     {
@@ -1471,6 +1471,6 @@
   "power_workers": 5,
   "reference_metrics": {
     "path": "/opt/chip/compute/reference-metrics.json",
-    "sha256": "15c3ab81a9549a9a116c5ac2bcd282a327891544d2172b96b4294808ccb7fc89"
+    "sha256": "e55ed8514438a64d8bb4d4bdcb2e28962aeacde371c7dc61b9eb0a1be7ae78d4"
   }
 }

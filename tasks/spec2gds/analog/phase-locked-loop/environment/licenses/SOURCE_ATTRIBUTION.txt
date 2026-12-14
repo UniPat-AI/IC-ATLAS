@@ -1,8 +1,4 @@
-Preserved source annotations and attribution removed from agent-visible copies.
-The task NOTICE retains source and licence information.
+Nahwan Faza Assaify, 24 MHz MSSF PLL
+https://github.com/assaify/ttsky25a-mssf-pll
 
-Original file: environment/perf/tb/pll_osc.spice
-* Upstream (assaify/ttsky25a-mssf-pll @ main) ships a Verilog tb only (test/tb.v,
-
-Original file: tests/perf/tb/pll_osc.spice
-* Upstream (assaify/ttsky25a-mssf-pll @ main) ships a Verilog tb only (test/tb.v,
+The reference adapts the upstream tile floorplan with a redesigned charge-pump loop, oscillator control and divider. Upstream revision 7d94ed2d8f7d9de6f644a21078c9d9230db53803.

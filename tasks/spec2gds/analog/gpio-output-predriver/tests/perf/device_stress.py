@@ -14,13 +14,6 @@ absolute device rating:
   ``*g5v0d10v5*`` |Vds| and |Vgd| <= 11.55 V; for ``*05v0_nvt*`` (drain rated
   5 V) |Vds| and |Vgd| also <= 5.6 V, counted in the same 5.6 V group.
 
-The 5 V split follows the g5v0d10v5 ratings: 5.0 V gate and 10.5 V drain,
-each x1.1 (5.5 V and 11.55 V). The gate limit is 5.6 V rather than 5.5 V
-because the live oracle family itself holds |Vgs| at 5.5095 V (installed v10)
-and 5.531 V (upstream) for hundreds of nanoseconds on bootstrapped internal
-nodes above VCC_IO; 5.6 V still rejects real gate overdrive. The drain limit
-covers the same oracles' bootstrapped drains (up to 5.89 V and 7.03 V).
-
 For thin and 3v3 devices a MOSFET's stress is max(|Vgs|, |Vgd|, |Vds|) from its
 d, g, s terminals; a varactor's is |V(c0) - V(c1)|. Bulk junctions and other device types are not
 checked. In a transient a level counts only when it is held for at least 1 ns:

@@ -16,18 +16,18 @@ import re
 from decimal import Decimal
 
 PINS = {
-    'official_helper': 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f',
-    'private_catalog': '760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd',
+    'official_helper': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8',
+    'private_catalog': '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe',
     'functional_profile': 'e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15',
     'driver': '7aa79ed50ce342f36b427c5bff4c389456c78cf84d944ebd6d4e84412bfb9913',
     'interface': '47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6',
     'original_comparer': 'e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf',
     'fixed_cells': '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363',
-    'functional_registry': 'd1ca4b130da9cc1dcec303b8eeb414ce41d9a8364f80fe9b131119f12e4459f4',
+    'functional_registry': '5a6985afff557728aa6fc007fb2a5a5c24a7ed8504e50aa6a0e9a28cf5b27923',
     'runtime': '14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981',
     'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1',
     'reference_source_qualification': '7cdee29a17fc3a698a2ff897e8fdc3b9bad1cb81686bd4d67312435c05b14036',
-    'fixed_plan': 'a314055a2424533636dd3a1c10da5acc30e27154c0898c452491406a980b5f79',
+    'fixed_plan': 'd2005d82d61bcd585518f9e98680b1f1e99ddb6c9ab43b775d821bb5a9795a55',
     'storage_responses': 'fe070386007f2683ec388e7f53e3c6691c1e56122ee8c22f2ecb244b620394d4',
     'power_init': '1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3',
     'startup_transform': '24b02619eff5333431a28e88ebf635a393dbdfce408f7d0d92084c85c9375cad',

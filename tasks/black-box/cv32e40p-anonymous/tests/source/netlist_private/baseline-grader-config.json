@@ -14,7 +14,7 @@
   },
   "current_gold_config": {
     "path": "/opt/chip/netlist_private/current_gold/config.json",
-    "sha256": "3a9cfe19afcb9ea34bfa55db04733dea08dbabf6c530e50de01cadca199dafaa"
+    "sha256": "72d637c2d63775e9291487a706ab7f6be0925a2f52425d2ed0c1c68d48ea8685"
   },
   "current_gold_guard": {
     "path": "/opt/chip/netlist_private/current_gold/runtime_guard.py",
@@ -1316,11 +1316,11 @@
   },
   "gold_release": {
     "path": "/opt/chip/netlist_private/current_gold/release.json",
-    "sha256": "04039eaf0179e0ccf7a185ec90ffe7026bd0cdeac0470893b2b7f4236459d9b5"
+    "sha256": "42af1d12ce20bb9fba15ba0afa7ad6b94003fd8e2ca3d31a6a72011c5817522b"
   },
   "intake_config": {
     "path": "/opt/chip/netlist_private/intake-config.json",
-    "sha256": "0ac83e63f1db4f3eac668de5e7cda6eb7bca4914790ebfb558bf899c86ec42e8"
+    "sha256": "46c14c0ac4c976f2033aa93d8ed6dc4e821ae7621fc2a9021ed5f70f353ff31a"
   },
   "intake_engine": {
     "path": "/opt/chip/netlist_private/engine/netlist_intake.py",
@@ -1348,7 +1348,7 @@
   "production_job": {
     "ad_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "241d5c56735772d0a8b236e55372e2e92282b88eefa6f2944b99fe0b9fb76bd4"
+      "sha256": "875683543ebbfa134a8caa85cd2cb8ca8ab7a1e237172f8b523c792ddaf30612"
     },
     "ad_engine": {
       "path": "/opt/chip/netlist_private/engine/direct_ad.py",
@@ -1392,11 +1392,11 @@
     },
     "power_catalog": {
       "path": "/opt/chip/netlist_private/models/model-contract.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     "power_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "241d5c56735772d0a8b236e55372e2e92282b88eefa6f2944b99fe0b9fb76bd4"
+      "sha256": "875683543ebbfa134a8caa85cd2cb8ca8ab7a1e237172f8b523c792ddaf30612"
     },
     "power_core": {
       "path": "/opt/chip/netlist_private/core/power_core.py",
@@ -1404,7 +1404,7 @@
     },
     "power_init": {
       "path": "/opt/chip/netlist_private/power_init/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     "scorer": {
       "path": "/opt/chip/netlist_private/ppa_scoring.py",

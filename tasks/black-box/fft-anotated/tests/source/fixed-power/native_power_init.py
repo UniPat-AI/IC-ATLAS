@@ -54,7 +54,7 @@ def load(item, name):
 def official_profile(support, compilation):
     item = support['official_functional_profile']
     profile = document(item)
-    require(item['sha256'] == 'ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0'
+    require(item['sha256'] == 'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81'
             and profile['defines'] == ['TETRAMAX']
             and profile['must_be_undefined'] == ['NTC', 'RECREM']
             and profile['specify_enabled'] is False and profile['sdf_annotation'] is False,

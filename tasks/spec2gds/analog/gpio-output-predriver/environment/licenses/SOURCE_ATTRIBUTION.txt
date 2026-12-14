@@ -1,8 +1,4 @@
-Preserved source annotations and attribution removed from agent-visible copies.
-The task NOTICE retains source and licence information.
+SkyWater PDK Authors, sky130_fd_io
+https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_io
 
-Original file: environment/given_netlist.spice
-* sky130_fd_io__gpiov2_octl_dat flattened from sky130_fd_io.spice (topography/sa/sb/sd stripped, condiode shells dropped)
-
-Original file: tests/given_netlist.spice
-* sky130_fd_io__gpiov2_octl_dat flattened from sky130_fd_io.spice (topography/sa/sb/sd stripped, condiode shells dropped)
+The electrical interface comes from the sky130_fd_io__gpiov2_octl_dat block of the gpiov2 pad. Copyright 2020 SkyWater PDK Authors.

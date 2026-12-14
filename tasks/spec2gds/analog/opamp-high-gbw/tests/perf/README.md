@@ -8,7 +8,7 @@ grader, and the public helper contains no private oracle or oracle lookup.
 
 Run `bash run_perf.sh --pex /absolute/layout.gds` for GDS or
 `bash run_perf.sh --netlist /absolute/given_netlist.spice` for the public source.
-A positional `.spice` path remains compatible with the old source self-check.
+Pass a positional `.spice` path to check a source netlist.
 Both use the exact same fixtures, solver setup, wrapper, analysis completion,
 functional contract and warm OP power measurement. Only the representation
 adapter differs: GDS requires native extraction; source hierarchy is expanded

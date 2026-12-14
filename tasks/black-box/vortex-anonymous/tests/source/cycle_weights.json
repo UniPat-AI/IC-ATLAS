@@ -8,7 +8,7 @@
         "complete_input_sha256": "7c35bb2dc290a7560ba21c099402193420a2f51eb42a96299f8e88909afa9a73",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-nested-divergence-4/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-nested-divergence-4/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-nested-divergence-4"
@@ -21,7 +21,7 @@
         "complete_input_sha256": "2f27cd9cdb997259c002304d19ff6e75ee1b6f65371357535ee426d3b3adf85d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-simt-control-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-simt-control-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-simt-control-4-threads-seed-3"
@@ -34,7 +34,7 @@
         "complete_input_sha256": "872354bc7ad0682523ab53a43fed432edfbdff8376b8d5cc39ae4e7d6d43218b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-80-lines-2-warps-capacity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-80-lines-2-warps-capacity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcache-80-lines-2-warps-capacity"
@@ -47,7 +47,7 @@
         "complete_input_sha256": "f07b1eff0bb5d1764f8f311c3619a56bfa19ab1f43d7a0432d36dfc924784dfc",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-icache-68-lines-2-warps-capacity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-icache-68-lines-2-warps-capacity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-icache-68-lines-2-warps-capacity"
@@ -60,7 +60,7 @@
         "complete_input_sha256": "9afbd21f0f0a859d535b377446dacf816dfc6fdab7a8e1fa059bfd3fa3d28062",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-barrier-reuse-4-0/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-barrier-reuse-4-0/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-barrier-reuse-4-0"
@@ -73,7 +73,7 @@
         "complete_input_sha256": "6d72e36e794a1eb4ba76b629dd9a629a4894faebe96d142ad055ae4faad2598e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-compare-qnan-equal/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-compare-qnan-equal/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-compare-qnan-equal"
@@ -86,7 +86,7 @@
         "complete_input_sha256": "1b87beaa8ad756a7adb565595bc3641afa5d2c32e5449610f9c33de37e0c32d1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-compare-qnan-less/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-compare-qnan-less/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-compare-qnan-less"
@@ -99,7 +99,7 @@
         "complete_input_sha256": "a8d534620cbd1d5ecb194e553f1a61517c53e1b08bbb8c22ce7e2371d501647e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-clean/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-clean/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcache-conflict-clean"
@@ -112,7 +112,7 @@
         "complete_input_sha256": "347c6a6bf2cfc00e916ed2ebaf17bfea798ef6b165447963946dd04e9caa9fbf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-dirty-byte-merge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-dirty-byte-merge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcache-conflict-dirty-byte-merge"
@@ -125,7 +125,7 @@
         "complete_input_sha256": "de50e8fd4491c471b1b6c98922d3b3a8329f7f1f596a149ac4eb70a848bf8935",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-dirty-word/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcache-conflict-dirty-word/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcache-conflict-dirty-word"
@@ -138,7 +138,7 @@
         "complete_input_sha256": "8348bb376a8b6574d10bccfe562cc71de40e3209e20bdfb3a11d772323d4a58b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-dirty/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-dirty/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcr-flush-dirty"
@@ -151,7 +151,7 @@
         "complete_input_sha256": "a44ccd16133862f9074281e8004b6b3d82b4f20fe719270d8f97a3ed2655d4ca",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-idle/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-idle/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcr-flush-idle"
@@ -164,7 +164,7 @@
         "complete_input_sha256": "b1921c3e74f2741effddc118356ba6d6d619c03223ae40e4711231aa8892bf90",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-other-target/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-flush-other-target/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcr-flush-other-target"
@@ -177,7 +177,7 @@
         "complete_input_sha256": "73c94a7e7b8db917595c68b3cd7c146374845ec839c1846dcb6b173fc6bb4e62",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-mpm-read-sweep/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-mpm-read-sweep/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcr-mpm-read-sweep"
@@ -190,7 +190,7 @@
         "complete_input_sha256": "f32b45b916d51e8b2d34a93245841f13ec8f32c7f3ba6916c6781c1753470a4b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-read-other-addresses/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dcr-read-other-addresses/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dcr-read-other-addresses"
@@ -203,7 +203,7 @@
         "complete_input_sha256": "65517c1543429372b6c474529d60ff0b11cce038016f4d4cb63f0a66a731309e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-divergence-stack-capacity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-divergence-stack-capacity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-divergence-stack-capacity"
@@ -216,7 +216,7 @@
         "complete_input_sha256": "0f204eb0d6f8017986f47fa54fccd3bd07b1b8299d6772399c13b5412c0fa62d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-divide-scoreboard-high-registers/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-divide-scoreboard-high-registers/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-divide-scoreboard-high-registers"
@@ -229,7 +229,7 @@
         "complete_input_sha256": "4439ba41835c4920efcd12139eb7d382038db21934adca6e77cbe2bdc040041b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-dynamic-round-up/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-dynamic-round-up/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-dynamic-round-up"
@@ -242,7 +242,7 @@
         "complete_input_sha256": "9d9779382110b01e75a0564cfaa2110a2c2cc06ab1291ab3f4e53b9cd1ebc343",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-exact-subnormal-product/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-exact-subnormal-product/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-exact-subnormal-product"
@@ -255,7 +255,7 @@
         "complete_input_sha256": "dbc5b298f4f9fae5effa3e432d24aca467ee0eeacd8baf3776b1f971590c788f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fclass-all-ten-classes/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fclass-all-ten-classes/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fclass-all-ten-classes"
@@ -268,7 +268,7 @@
         "complete_input_sha256": "04dae5b20ffa925aa02ced039deb6aeaf503934034283c12dea459a24c70a2b4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-nan-saturates/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-nan-saturates/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fcvt-nan-saturates"
@@ -281,7 +281,7 @@
         "complete_input_sha256": "38cbe95e3b2a6236b9a4b3bcaa035edb924d6279e56579bf9bf4ccb50752f772",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-negative-infinity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-negative-infinity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fcvt-negative-infinity"
@@ -294,7 +294,7 @@
         "complete_input_sha256": "b511a13180af8a8e461ef04bbe98864c97dcda9b7bc1acea00e6bcf11bec8a3a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-negative-to-unsigned/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fcvt-negative-to-unsigned/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fcvt-negative-to-unsigned"
@@ -307,7 +307,7 @@
         "complete_input_sha256": "85425db88d799c55dad8fc376e6b2265fb98baceac9da13cb8014dd9c77e29b2",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fflags-accumulate-and-clear/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fflags-accumulate-and-clear/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fflags-accumulate-and-clear"
@@ -320,7 +320,7 @@
         "complete_input_sha256": "5cff8d8351babae26b8b78935acb784ebe465562a5379b33008085068e2bc4af",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fmadd-single-rounding/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fmadd-single-rounding/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fmadd-single-rounding"
@@ -333,7 +333,7 @@
         "complete_input_sha256": "011e6c15bb77e6499d292259901818efd933d64480880ccc0d50efc039fc6541",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fmsub-single-rounding/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fmsub-single-rounding/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fmsub-single-rounding"
@@ -346,7 +346,7 @@
         "complete_input_sha256": "c5008280de02d583599535d7c3c6a8d78c274d355740a67fa79b8894b77b2d48",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fnmadd-single-rounding/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fnmadd-single-rounding/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fnmadd-single-rounding"
@@ -359,7 +359,7 @@
         "complete_input_sha256": "b97964d05d0db7bb55dd3df3369b645367e43c87fada74c25c7d7e6c71361f17",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-fnmsub-single-rounding/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-fnmsub-single-rounding/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-fnmsub-single-rounding"
@@ -372,7 +372,7 @@
         "complete_input_sha256": "06f2ecd53877e45fe03e96b9fd1faa8e386eb01de30e5e7132a650a5a56f4785",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-global-line-end/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-global-line-end/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-global-line-end"
@@ -385,7 +385,7 @@
         "complete_input_sha256": "d187314760217ad5e4da04027db0582bc0495ef752a4d9a532a2d4c25b60c6ee",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-icache-set-conflicts/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-icache-set-conflicts/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-icache-set-conflicts"
@@ -398,7 +398,7 @@
         "complete_input_sha256": "348ef4a7cfb8984fc29c462e2595ec216edbb6cd578f00a0fe7bc8c17ed977ee",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-infinity-div-infinity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-infinity-div-infinity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-infinity-div-infinity"
@@ -411,7 +411,7 @@
         "complete_input_sha256": "4132ad8903fc40de9861fc3dd5e637d3852c11ebdc81658bd81cc0e8dc318cf8",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-jalr-low-bit-and-return/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-jalr-low-bit-and-return/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-jalr-low-bit-and-return"
@@ -424,7 +424,7 @@
         "complete_input_sha256": "331684107bd95f2d37d477101621bd7eb4f514bf941b724d3737da4ba27d1568",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-local-line-end/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-local-line-end/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-local-line-end"
@@ -437,7 +437,7 @@
         "complete_input_sha256": "3ee7e083bb884bc329f13795c0795cc2221449c3ace408be65f88d69038efe99",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-max-signed-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-max-signed-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-max-signed-zero"
@@ -450,7 +450,7 @@
         "complete_input_sha256": "cfee68e0c3817073a622ccdb63cc49526664e188f062a47ef471589d07d13106",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-hold-write/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-hold-write/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-memory-hold-write"
@@ -463,7 +463,7 @@
         "complete_input_sha256": "b11c5a9071e602e5115f5b137c360a87feccbfd474e89ee87a4d359650dc6bb7",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-long-reads/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-long-reads/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-memory-long-reads"
@@ -476,7 +476,7 @@
         "complete_input_sha256": "910167ccf7787b2e0bb37f9adfde56af33fcec0dd104c54797021caf753b0575",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-long-ready/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-memory-long-ready/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-memory-long-ready"
@@ -489,7 +489,7 @@
         "complete_input_sha256": "55cc7db994452f9addf9f9c866bb40a075dd8fba9af526cc5a2827a9fac7dd6b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-min-quiet-nan/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-min-quiet-nan/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-min-quiet-nan"
@@ -502,7 +502,7 @@
         "complete_input_sha256": "1250af72209f1be941c2dbe93f026dac7935addd5e9e6765560084ed012046bf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-min-signaling-nan/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-min-signaling-nan/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-min-signaling-nan"
@@ -515,7 +515,7 @@
         "complete_input_sha256": "72625ac40bf3c72296c0962ccd75c759bd0f87b7c1bc5abcf2f848577eed6d4e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-min-signed-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-min-signed-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-min-signed-zero"
@@ -528,7 +528,7 @@
         "complete_input_sha256": "955ea499f9ad519977fcddc959b206646f32259689621a36085391d862049e85",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-minimum-subnormal-add/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-minimum-subnormal-add/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-minimum-subnormal-add"
@@ -541,7 +541,7 @@
         "complete_input_sha256": "1f74bf4296f2978d361f296f735f431801beeb4dba51b134aba3800cad14c535",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-opposite-infinities/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-opposite-infinities/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-opposite-infinities"
@@ -554,7 +554,7 @@
         "complete_input_sha256": "8c50b3af75fa9a655841d67e125d0755e5d281a3d2e3ccb534813924983fa819",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-overflow-nearest/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-overflow-nearest/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-overflow-nearest"
@@ -567,7 +567,7 @@
         "complete_input_sha256": "af3a7e52bfe94b16ee7192356b23ae30d3573ac2a54bd9fc031578911194fa24",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-overflow-toward-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-overflow-toward-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-overflow-toward-zero"
@@ -580,7 +580,7 @@
         "complete_input_sha256": "d6f2f9dd8db7baffa725329ffe5fd752ee993f9ba71e72b29f2cb4d2d86298e4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-qnan-add/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-qnan-add/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-qnan-add"
@@ -593,7 +593,7 @@
         "complete_input_sha256": "4d670a2da9cf384dd16b16fa40ae619a980149b3a98e7f0163999ffad666aaf5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-register-shift-count-masking/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-register-shift-count-masking/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-register-shift-count-masking"
@@ -606,7 +606,7 @@
         "complete_input_sha256": "5998bd61c8d7d2565f4f70b6c8f1598500c2c32e5d65598ecc11b04ca2ae6129",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-relaunch-4-to-1/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-relaunch-4-to-1/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-relaunch-4-to-1"
@@ -619,7 +619,7 @@
         "complete_input_sha256": "cb02437cf82d967a42f0d44bf2ca796ddb67761c887f02fd61f8a9b9b27963c4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-busy/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-busy/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-reset-busy"
@@ -632,7 +632,7 @@
         "complete_input_sha256": "37ee12fc8058099ba29e7411ddb239292158d6c80b48f6f48ae35c96bc4c4a9a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-data-pending/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-data-pending/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-reset-data-pending"
@@ -645,7 +645,7 @@
         "complete_input_sha256": "a54272ae2536a64668ef7febd46ff1a14f086863cfb94e930b573c94c30921d5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-fetch-pending/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-fetch-pending/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-reset-fetch-pending"
@@ -658,7 +658,7 @@
         "complete_input_sha256": "fea9246623626c3418072413d171f775a870ad466cbec00638bec6fefcec6368",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-write-stalled/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-reset-write-stalled/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-reset-write-stalled"
@@ -671,7 +671,7 @@
         "complete_input_sha256": "cdf780c810ea776ca745c8ba6516a9e99b3bf43d09abe9578dec202fda001d5c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-down/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-down/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-negative-down"
@@ -684,7 +684,7 @@
         "complete_input_sha256": "1841d8141e92972428892fbb078bb20bd6ec3b3d54520b1a1699a8db0bee4f5b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-nearest-away/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-nearest-away/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-negative-nearest-away"
@@ -697,7 +697,7 @@
         "complete_input_sha256": "e288b7637924ef2aec4d03dadb10c806c2648159edf5a25c4c44a5a29d97fc1a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-nearest-even/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-nearest-even/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-negative-nearest-even"
@@ -710,7 +710,7 @@
         "complete_input_sha256": "97ba140a4d82abc1b32cd1f048a3dfcaaaaa0b81622a95548a0660e637466aee",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-toward-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-toward-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-negative-toward-zero"
@@ -723,7 +723,7 @@
         "complete_input_sha256": "7b20b84fb97b03b8ece8734324bac5574b66293ae80d0c20ff712915f434ef83",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-up/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-negative-up/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-negative-up"
@@ -736,7 +736,7 @@
         "complete_input_sha256": "2d18e54586ef9ca3d72b5289d17315429a6895374ea2411df710fafce0954c26",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-down/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-down/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-positive-down"
@@ -749,7 +749,7 @@
         "complete_input_sha256": "ffcadd91076af1f996b0582433cb23f5bcc03178dc9ea0bc3da0cbddd6ba3a1a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-nearest-away/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-nearest-away/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-positive-nearest-away"
@@ -762,7 +762,7 @@
         "complete_input_sha256": "210632f1d35b1f57388fe5f29945ef62997226641e9dd29d81521226e11ede90",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-nearest-even/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-nearest-even/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-positive-nearest-even"
@@ -775,7 +775,7 @@
         "complete_input_sha256": "3070f6d7e99ed416fb7c2d569ccb682e238ed70031b8ace39026aa8473d72ffd",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-toward-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-toward-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-positive-toward-zero"
@@ -788,7 +788,7 @@
         "complete_input_sha256": "fb91cf6d7e15d16bbc42e0e622a81530b036430efbe4f3fff6b2f081234b488a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-up/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-round-positive-up/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-round-positive-up"
@@ -801,7 +801,7 @@
         "complete_input_sha256": "b008453990004af4a703ce9ea2f63f3a8d1cddc09ce5a3511b5fd2d50561f963",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-signed-division-remainder-signs/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-signed-division-remainder-signs/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-signed-division-remainder-signs"
@@ -814,7 +814,7 @@
         "complete_input_sha256": "ee684ddb2ddfc85bdfe5fd77629c96ec5e452270214209934a3a333d8a4e8f1f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-single-bank-outstanding-pressure/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-single-bank-outstanding-pressure/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-single-bank-outstanding-pressure"
@@ -827,7 +827,7 @@
         "complete_input_sha256": "d1e9fc4e863f4cf8c8ef978d48b5b2bf9992c49aee77f6659d976f2acd8a6807",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-snan-add/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-snan-add/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-snan-add"
@@ -840,7 +840,7 @@
         "complete_input_sha256": "14f66d0d57a0337e31d9eb8915b6ff7bd09b8de1df4ba3545f0b63bfd8df419b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-spawn-2-warps/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-spawn-2-warps/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-spawn-2-warps"
@@ -853,7 +853,7 @@
         "complete_input_sha256": "cb2c98621d81af22e0cb25b7a1f23f35f50a5a7914215af7d1e7a4fdae36168d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-sqrt-negative/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-sqrt-negative/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-sqrt-negative"
@@ -866,7 +866,7 @@
         "complete_input_sha256": "3bc242417ffae53b41c4c587d0ef5b5fecb352e26832e7f45af438a4601d6ad4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-sqrt-negative-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-sqrt-negative-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-sqrt-negative-zero"
@@ -879,7 +879,7 @@
         "complete_input_sha256": "77d59efdad563d6d9bd8cd7d0acc08515df272cd8e9405b23a8e212894db699e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-subnormal-to-normal/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-subnormal-to-normal/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-subnormal-to-normal"
@@ -892,7 +892,7 @@
         "complete_input_sha256": "7063aca9709a0d7964670fbcc4d81ab787707b141dbf85f366d4f6a55c05666c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-thread-mask-2-2/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-thread-mask-2-2/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-thread-mask-2-2"
@@ -905,7 +905,7 @@
         "complete_input_sha256": "7e4f81c796e37d597e270a1c462a6f8578dd65c9dc010d5c6b0d84340ff35321",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-underflow-round-up/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-underflow-round-up/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-underflow-round-up"
@@ -918,7 +918,7 @@
         "complete_input_sha256": "f82a8e6638bc448fb421d90da99687f05fef596e8b22ac9be59291b7acf7ab47",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-underflow-tie-even/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-underflow-tie-even/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-underflow-tie-even"
@@ -931,7 +931,7 @@
         "complete_input_sha256": "87a102d025b11d5aa4853eabca95125797bfa777b6ab00284fb23130a58cee8a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-zero-div-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-zero-div-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-zero-div-zero"
@@ -944,7 +944,7 @@
         "complete_input_sha256": "35be39b549d0afcdad05cd17247afaf92688976aa77cdd216623eae0a9db4e0c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/corner-zero-times-infinity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/corner-zero-times-infinity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "corner-zero-times-infinity"
@@ -957,7 +957,7 @@
         "complete_input_sha256": "c2238746a316dd216feffba261423bdcfef82782aaa1ca783d4452c6f83d0814",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-add-wrap/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-add-wrap/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-add-wrap"
@@ -970,7 +970,7 @@
         "complete_input_sha256": "ebbe5e536e8212acfe1b3c81de2eb9ff0b634c0c6f56dd92a73bac19bd4648f4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-addi-max/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-addi-max/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-addi-max"
@@ -983,7 +983,7 @@
         "complete_input_sha256": "3151499795eeaefef5ee94c42426d3b2f1fd045092a61b97537ce7fe5a2e7a6c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-addi-min/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-addi-min/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-addi-min"
@@ -996,7 +996,7 @@
         "complete_input_sha256": "740748fca421df1acf421e9662512114d5e7f5100e4700b6550c4878ffcbb01a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-and/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-and/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-and"
@@ -1009,7 +1009,7 @@
         "complete_input_sha256": "22c084c744e5feff63408f1591e2cf0e67fb42f1681c5c3e9bc5664eb76a03cf",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-andi-pattern/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-andi-pattern/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-andi-pattern"
@@ -1022,7 +1022,7 @@
         "complete_input_sha256": "46896b6eb86ffeeef5c3de582f455b7e8c50573faa09ec1cdc6b48a06ae17aa0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-beq/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-beq/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-beq"
@@ -1035,7 +1035,7 @@
         "complete_input_sha256": "ff4925708cbbe5d47f793cdf140453571666e1759e03f55812f58da8c557f12c",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-bge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-bge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-bge"
@@ -1048,7 +1048,7 @@
         "complete_input_sha256": "f6c9cbc79ee503efe4a7646558f7d98f0e0c1200fc1d584e10daf49eaa2eafff",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-bgeu/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-bgeu/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-bgeu"
@@ -1061,7 +1061,7 @@
         "complete_input_sha256": "2f9ef481345c28bec611d5dd674f1926c35ba5af8ac2c2bdb5fd686c8e4f6295",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-blt/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-blt/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-blt"
@@ -1074,7 +1074,7 @@
         "complete_input_sha256": "92644bd652d2c94cdc828c978641e3d39d1f133a8284ef1c6e5e547e7151f815",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-bltu/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-bltu/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-bltu"
@@ -1087,7 +1087,7 @@
         "complete_input_sha256": "e6e95f6fec6a38c47893a19d787ae2aeac1b2f96ceacaf5c6c38269b112a6e58",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-bne/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-bne/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-bne"
@@ -1100,7 +1100,7 @@
         "complete_input_sha256": "dc5f425b04f25718f7dd411c400b2312ba5a738ec905c097717d32e7dacdb37f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-countdown/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-countdown/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-countdown"
@@ -1113,7 +1113,7 @@
         "complete_input_sha256": "186855d2a822c229cd96c19fcc1e6cc780decba61735b458ccdc9a1514d0f3c4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-czero-eqz/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-czero-eqz/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-czero-eqz"
@@ -1126,7 +1126,7 @@
         "complete_input_sha256": "03ab1718adccc7a219000a728e801aed98ebf1df401c2e480117ca5a614cb487",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-czero-nez/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-czero-nez/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-czero-nez"
@@ -1139,7 +1139,7 @@
         "complete_input_sha256": "8547335dbf0dc744a853b60307134f8f4640d2cd0b562287128d8dde39b81377",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-div-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-div-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-div-exceptional"
@@ -1152,7 +1152,7 @@
         "complete_input_sha256": "45604f7c31dd9f9ec8937cfa4b2aa8e57ea3ff494c5125ae044b922188692fa1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-div-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-div-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-div-ordinary"
@@ -1165,7 +1165,7 @@
         "complete_input_sha256": "d421d26b941337c946b9c55b24ca467bacaa2a3f51d9b1890b8205971cd1f24f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-divu-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-divu-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-divu-exceptional"
@@ -1178,7 +1178,7 @@
         "complete_input_sha256": "3c3c53b31665bf114af7e4c0d3ea8ebe2ee56aee208bbe8b70119d4d4d87e970",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-divu-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-divu-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-divu-ordinary"
@@ -1191,7 +1191,7 @@
         "complete_input_sha256": "e5349ccc752cda60ebea8f7f226f982197e636ca09acffb556e2da4a2b633e53",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fadd/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fadd/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fadd"
@@ -1204,7 +1204,7 @@
         "complete_input_sha256": "d6554115cac0c08c1bd2dab078b48897e52f5717d6514ebee175639f5e66c289",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fclass/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fclass/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fclass"
@@ -1217,7 +1217,7 @@
         "complete_input_sha256": "fa816a899f6b9f8046f25bccc44241bc6eb35c9151b844d85bb9352f0f408b09",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fcvt-s-w/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fcvt-s-w/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fcvt-s-w"
@@ -1230,7 +1230,7 @@
         "complete_input_sha256": "f135edd165012ed2af3263f703d66bebfe1c110d38d0a5e07efd7015a7b216d6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fcvt-w-s/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fcvt-w-s/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fcvt-w-s"
@@ -1243,7 +1243,7 @@
         "complete_input_sha256": "c16791b7384c29bd72e0fc440c21ac70f8ea3dfbb00e030b552d023b61a4fd45",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fdiv/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fdiv/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fdiv"
@@ -1256,7 +1256,7 @@
         "complete_input_sha256": "0588e0c8629096957810d973023ec59c8ac58a4f7098272d431572bbcb9e8128",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-feq/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-feq/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-feq"
@@ -1269,7 +1269,7 @@
         "complete_input_sha256": "4664a6fee898ff1d5e00e22f2b47e56f65ef3597cb798be6c4e613ac03173d36",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fle/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fle/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fle"
@@ -1282,7 +1282,7 @@
         "complete_input_sha256": "e7ba4777e290fb545150650e55f2d1c0ea626ee731cdb4dc4eca97621310087f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-flt/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-flt/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-flt"
@@ -1295,7 +1295,7 @@
         "complete_input_sha256": "c788da1e9d16d6fbf6a6d9fcf039bfbc88e29a0ab1dc0584c21b8ce8408a4237",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fmax/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fmax/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fmax"
@@ -1308,7 +1308,7 @@
         "complete_input_sha256": "b01258493348f02748417f5358f9d9212676f86e22a1bddeb6c11720428bc41f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fmin/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fmin/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fmin"
@@ -1321,7 +1321,7 @@
         "complete_input_sha256": "9bc5d2a267e318ef1464173fc33cb745f6326d0718e3c6017a711fddecc82bb0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fmul/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fmul/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fmul"
@@ -1334,7 +1334,7 @@
         "complete_input_sha256": "717dd109d01ed79b2625d60b2de593fa132c3f849deb3ec25fd940bcc6051d80",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-forwarding-chain/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-forwarding-chain/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-forwarding-chain"
@@ -1347,7 +1347,7 @@
         "complete_input_sha256": "b0dec5030c46622cd6f16943ec0f0aa320b500e9ddcc858b73a5a9f1c7ed296e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnj/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnj/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fsgnj"
@@ -1360,7 +1360,7 @@
         "complete_input_sha256": "ca61bfceda2146f2f3605b5bb8f9f6b0c9b7f1951ed4e8e6c96b9b2833a92ebe",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnjn/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnjn/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fsgnjn"
@@ -1373,7 +1373,7 @@
         "complete_input_sha256": "9338ac0fbf36d5c6f28ffb796be433c450e6675186b03182004d6cf43b3308cc",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnjx/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fsgnjx/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fsgnjx"
@@ -1386,7 +1386,7 @@
         "complete_input_sha256": "4ac9cfe8b485d2fd1cabdb3a17d7adda791c7e2b503eacdf0f82e2f7f85d301d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fsqrt/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fsqrt/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fsqrt"
@@ -1399,7 +1399,7 @@
         "complete_input_sha256": "920d485cfafcc4d0b4ec34e6da5bfca9ed0539cca846feaa9988535cb21395e1",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-fsub/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-fsub/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-fsub"
@@ -1412,7 +1412,7 @@
         "complete_input_sha256": "3dcd9d00f689bf1df61fbd508cca42311b61ce05c7f1480c71edbdd91aceab2d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-low-half-merge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-low-half-merge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-low-half-merge"
@@ -1425,7 +1425,7 @@
         "complete_input_sha256": "9b3526175a12c0728582679f0b0e84ed7fbd3a7ab05cc0f1b9322122ca372754",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-negative-byte/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-negative-byte/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-negative-byte"
@@ -1438,7 +1438,7 @@
         "complete_input_sha256": "692ee530e01b7a90945d04a23ac479c77bc0a5b679ba3eb1fb4d6120c47c88c8",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-negative-half/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-negative-half/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-negative-half"
@@ -1451,7 +1451,7 @@
         "complete_input_sha256": "0d8f65a3fdf25432442d5746b5069b9f01aa5193c25e3f18e0ad48e2995cc557",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-top-byte-merge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-top-byte-merge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-top-byte-merge"
@@ -1464,7 +1464,7 @@
         "complete_input_sha256": "5898b4fdbe35c76f478e3e97602624aa1aa6e8b1ed44cfe43b047feb1551e3d5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-unsigned-byte/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-unsigned-byte/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-unsigned-byte"
@@ -1477,7 +1477,7 @@
         "complete_input_sha256": "bac8cac1ae8a69dd7b09811c1b27946ee61f394f519df5290f24318365f95280",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-unsigned-half/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-unsigned-half/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-unsigned-half"
@@ -1490,7 +1490,7 @@
         "complete_input_sha256": "22548d8d02e8646f5abf03185eaa6e6345477668383b479700950020ec9b6170",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-word-load/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-word-load/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-word-load"
@@ -1503,7 +1503,7 @@
         "complete_input_sha256": "deb691502278aa662b601e1433fa23736d0fa6022586c9ea8c52203f6ed2a2d2",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-word-overwrite/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-global-memory-word-overwrite/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-global-memory-word-overwrite"
@@ -1516,7 +1516,7 @@
         "complete_input_sha256": "5f30a70959271e8ef06b2321988e7c3ffadc24459685b3e0154e699eef8c93fa",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-lane-warp-compose/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-lane-warp-compose/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-lane-warp-compose"
@@ -1529,7 +1529,7 @@
         "complete_input_sha256": "1f11ed9beef0d772b8c9a19c25fdcd4e952ba9e3f4f8d548332f6ec64239ccf0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-low-half-merge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-low-half-merge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-low-half-merge"
@@ -1542,7 +1542,7 @@
         "complete_input_sha256": "13a71f833ee3dda4e134ca0bf307d685452ef2db19e40cb25d291fea99526f17",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-negative-byte/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-negative-byte/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-negative-byte"
@@ -1555,7 +1555,7 @@
         "complete_input_sha256": "499384ed2a5de26a6aa23d0f56108c3cdfe44df3a49552342f352572856ff15a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-negative-half/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-negative-half/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-negative-half"
@@ -1568,7 +1568,7 @@
         "complete_input_sha256": "04ba532d4cbf24244589e34a0dd10e52b11aba73fb52776ef2699857a0a5d254",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-top-byte-merge/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-top-byte-merge/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-top-byte-merge"
@@ -1581,7 +1581,7 @@
         "complete_input_sha256": "a97da21e167d2a6327acd176d01ed3ccf5bc7ee82ed4531a10e8fd1c2bbc11f0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-unsigned-byte/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-unsigned-byte/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-unsigned-byte"
@@ -1594,7 +1594,7 @@
         "complete_input_sha256": "60a1d54e50b85d1d7ccf3631126a76704948b4042c3127d11570c7722e0cfe10",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-unsigned-half/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-unsigned-half/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-unsigned-half"
@@ -1607,7 +1607,7 @@
         "complete_input_sha256": "add14fe25a1321e79f75b8cdeaa5683a971c27125675cab51de49dac1b3fa6d4",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-word-load/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-word-load/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-word-load"
@@ -1620,7 +1620,7 @@
         "complete_input_sha256": "812f11f17657c7d926957c942fad698110af8f852146a32b82c36965ab871613",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-word-overwrite/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-local-memory-word-overwrite/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-local-memory-word-overwrite"
@@ -1633,7 +1633,7 @@
         "complete_input_sha256": "2dab83fd135cbdeea165f24bc4a1e5ceb005729fc6e0e4b8d0ae8c741bbe7738",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mul-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mul-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mul-exceptional"
@@ -1646,7 +1646,7 @@
         "complete_input_sha256": "bcd40214b88598140aa80823eb3e2774431b1d312c93a4590e3e142d5a35c476",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mul-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mul-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mul-ordinary"
@@ -1659,7 +1659,7 @@
         "complete_input_sha256": "5911e49f30f07dadab76444c604d04ebfbd899873f773b79519cb1cec220e6e0",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulh-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulh-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulh-exceptional"
@@ -1672,7 +1672,7 @@
         "complete_input_sha256": "5dcbdda5c9b727081c9e50209207c91b10d9e2490a83a9781a469f51a22b0b83",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulh-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulh-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulh-ordinary"
@@ -1685,7 +1685,7 @@
         "complete_input_sha256": "9ea050a787ff238a87a5d43cfa767f1e88695b8598504bfcc5abbc63a69b248b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhsu-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhsu-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulhsu-exceptional"
@@ -1698,7 +1698,7 @@
         "complete_input_sha256": "b5175e67f511b752ad358a44c9ffd63b515c84088619fd3851f96dcf683afa1a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhsu-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhsu-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulhsu-ordinary"
@@ -1711,7 +1711,7 @@
         "complete_input_sha256": "86891275773a1e43eca805ed892ffbb79f59a7ebe4e41649ed4ce138fe0ea5a5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhu-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhu-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulhu-exceptional"
@@ -1724,7 +1724,7 @@
         "complete_input_sha256": "ed8bdfacfb077e5103409ac1b7f2391fef0c298ba74dfc755480e7c85d8fe2ef",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhu-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-mulhu-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-mulhu-ordinary"
@@ -1737,7 +1737,7 @@
         "complete_input_sha256": "1d7455cc9d7623c17022cb31c23b06e0345c029b69a96178a87d60f221771c5d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-or/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-or/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-or"
@@ -1750,7 +1750,7 @@
         "complete_input_sha256": "690772b9f7336463d79a030a1f2f8535e80907eae98cf366a1b69dda694d475e",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-ori-pattern/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-ori-pattern/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-ori-pattern"
@@ -1763,7 +1763,7 @@
         "complete_input_sha256": "094e8d5b71c3b2b590ee38cd961cbddc05fb10539a5b866ad67f9cbdec51a64b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-rem-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-rem-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-rem-exceptional"
@@ -1776,7 +1776,7 @@
         "complete_input_sha256": "b9309bac520f70f1491458f51ad6536a1e794ea08b79bea085bdfa7886100e45",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-rem-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-rem-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-rem-ordinary"
@@ -1789,7 +1789,7 @@
         "complete_input_sha256": "45805f2d6756875354939deadd3fdf503fd6382358acfff18b20c74542ec7a5d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-remu-exceptional/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-remu-exceptional/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-remu-exceptional"
@@ -1802,7 +1802,7 @@
         "complete_input_sha256": "a8274fb9d35aee91c26ff98cf50d01d0770567120e3445ad31f59fe80983a79a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-remu-ordinary/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-remu-ordinary/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-remu-ordinary"
@@ -1815,7 +1815,7 @@
         "complete_input_sha256": "ed85cda2db1f6681dc02b59779b26593221c7f724f7f35a7737c795829176c8a",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-sll-31/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-sll-31/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-sll-31"
@@ -1828,7 +1828,7 @@
         "complete_input_sha256": "14309c1a7dbfa2fa71c1234310aa61d83cfd7c88e7b799e9e83e628d69f0c5b5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-slli-zero/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-slli-zero/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-slli-zero"
@@ -1841,7 +1841,7 @@
         "complete_input_sha256": "c2f72242d4858241d6ed15a05120f7fb07b69e258e8e51acc6166fc9a69e70a3",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-slt-signed/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-slt-signed/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-slt-signed"
@@ -1854,7 +1854,7 @@
         "complete_input_sha256": "43b1167202dedc82b5a3084d1a341ff54800e8755264324b0a89f60dd91e9a81",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-slti-negative/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-slti-negative/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-slti-negative"
@@ -1867,7 +1867,7 @@
         "complete_input_sha256": "e29a0fab257c317e103733adfd3f8898455e01284ce4c3af1ec10445ffc9d253",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-sltiu-signextend/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-sltiu-signextend/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-sltiu-signextend"
@@ -1880,7 +1880,7 @@
         "complete_input_sha256": "d76fb751765f47bc70a905a8f49078aeca7ea2e54621691e703f76e1f95f90e5",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-sltu-highbit/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-sltu-highbit/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-sltu-highbit"
@@ -1893,7 +1893,7 @@
         "complete_input_sha256": "a658432beff2061a2c44f2f7d5766eab91a40baf44f556869c967f45ca214ffe",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-split-all-false/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-split-all-false/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-split-all-false"
@@ -1906,7 +1906,7 @@
         "complete_input_sha256": "ca09e9862739c7c238df413f81dd056bd77d7d4f952266ae9c78b59d6b67d0f3",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-split-all-true/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-split-all-true/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-split-all-true"
@@ -1919,7 +1919,7 @@
         "complete_input_sha256": "d57b88bb90740ee7968a98617853cdee224999e9345a337ac18581dc51804276",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-split-lane-parity/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-split-lane-parity/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-split-lane-parity"
@@ -1932,7 +1932,7 @@
         "complete_input_sha256": "6002dddec7cc4a3b7c707b0a261b0fd52f3b29cff814d1354a58701325db4fb7",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-split-lower-half-block/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-split-lower-half-block/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-split-lower-half-block"
@@ -1945,7 +1945,7 @@
         "complete_input_sha256": "cb8137c334f82cff463f8ebef0f694e9e398e305378341a2bbb27d6d2bd90df6",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-sra-negative/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-sra-negative/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-sra-negative"
@@ -1958,7 +1958,7 @@
         "complete_input_sha256": "c190ca149f6ba3ab17fcc6fb306f502e519ff0710ba211d0d34979c2502f4c10",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-srai-max/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-srai-max/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-srai-max"
@@ -1971,7 +1971,7 @@
         "complete_input_sha256": "42a33691f41e3000bea8b55bf371e17fa47d895436d074d8f7fd3fd3a768aa35",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-srl-31/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-srl-31/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-srl-31"
@@ -1984,7 +1984,7 @@
         "complete_input_sha256": "9108d3d0bf0b329d63f9585c21ea7e33f522a043991e299363fca5a890bda232",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-srli-max/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-srli-max/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-srli-max"
@@ -1997,7 +1997,7 @@
         "complete_input_sha256": "81c383a71b57daf5bc1ac75482b638715ebbbdf10a04a236cbf6af9d755a8d4b",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-sub-borrow/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-sub-borrow/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-sub-borrow"
@@ -2010,7 +2010,7 @@
         "complete_input_sha256": "aad1c7aa11cb515ce0022670bec38efe1a999f21e59a4c0f62c92cc34feb8789",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-xor/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-xor/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-xor"
@@ -2023,7 +2023,7 @@
         "complete_input_sha256": "e32e3d02efbde7061d63b7ed304879dbffa3ad1fa3cbc6302e10b30671a4c60d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-xori-invert/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-xori-invert/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-xori-invert"
@@ -2036,7 +2036,7 @@
         "complete_input_sha256": "7d440174ee096300f1449fe6cb930088ed2c71cf760b53e2bd80f6b40dca06b7",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/functional-zero-register/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/functional-zero-register/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "functional-zero-register"
@@ -2049,7 +2049,7 @@
         "complete_input_sha256": "3b59a9e0cc0c2123465b27d1d8f6da9f23289508d91b76c70429e90e5985e954",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-floating-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-floating-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-floating-4-threads-seed-3"
@@ -2062,7 +2062,7 @@
         "complete_input_sha256": "06e4aa1e972d0d0aa2fe834f8bf1fac6d2877210c9e3fc6bd4818a1861ee4f28",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-global-memory-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-global-memory-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-global-memory-4-threads-seed-3"
@@ -2075,7 +2075,7 @@
         "complete_input_sha256": "ce28289851c7a50a91fdce824f376535aafb913c48c1c481444e138687ebef6d",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-integer-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-integer-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-integer-4-threads-seed-3"
@@ -2088,7 +2088,7 @@
         "complete_input_sha256": "cb3960319f7e663df01bb082d82c696c3fae5c24f7e6bfe563169ca6d8c7a035",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-integrated-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-integrated-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-integrated-4-threads-seed-3"
@@ -2101,7 +2101,7 @@
         "complete_input_sha256": "0ce06ba4d7a4396b097d949c19579ada123d82aa37ac8891cd346f5920280824",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-local-memory-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-local-memory-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-local-memory-4-threads-seed-3"
@@ -2114,7 +2114,7 @@
         "complete_input_sha256": "1e3f46fbc6b3890618b3faa542df5cf3e7eb9b49ceb5fb19f7119fa659f9e680",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/payload/whole-pin-cases.tar.gz!cases/integrated-multiply-divide-4-threads-seed-3/stimulus.bits",
+        "source": "tests/payload/whole-pin-cases.tar.gz!cases/integrated-multiply-divide-4-threads-seed-3/stimulus.bits",
         "zero_edge_case": false
       },
       "id": "integrated-multiply-divide-4-threads-seed-3"
@@ -2127,7 +2127,7 @@
   "optimization_weight": 0.5,
   "source_entry_sha256": "ece6bf9e3cce787c6cae87a82c5a673f33f1abfaf1ae8f9f747906a6d09a61dd",
   "source_registry": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v2/vortex/tests/runtime/functional_registry/functional-workload-evidence.json",
+    "path": "tests/runtime/functional_registry/functional-workload-evidence.json",
     "sha256": "308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc"
   },
   "task": "vortex",

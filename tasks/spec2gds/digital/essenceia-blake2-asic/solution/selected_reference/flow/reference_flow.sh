@@ -6,7 +6,7 @@ APP="${IC_ATLAS_APP_DIR:-/app}"
 GRADER_DIR="${IC_ATLAS_GRADER_DIR:-/etc/ic_atlas}"
 WORK=/tmp/ic_atlas_orfs_boot
 BOOT_FLOW="${IC_ATLAS_REFERENCE_FLOW:?private reference flow not prepared}"
-CFG=/solution/reference_config.mk
+CFG="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/reference_config.mk"
 FLOW_TIMEOUT="${IC_ATLAS_BOOT_TIMEOUT:-10800}"
 
 # Pre-flight refusal: NOTHING has been executed, so the caller must not charge

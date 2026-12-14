@@ -9,7 +9,7 @@
   },
   "ad_metrics": {
     "path": "/logs/verifier/power-primary/ad-metrics.json",
-    "sha256": "be444185ce86bb10c99d133f8faf5167dc429aa7f21df3967f5c7db1eec2140f"
+    "sha256": "d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f"
   },
   "ad_reuse_cache": {
     "path": "/opt/circuit_private/ad-cache.json",
@@ -179,7 +179,7 @@
   "format": "chip-direct-netlist-scoring-inputs-v1",
   "full_functional_result": {
     "path": "/logs/verifier/full-primary/result.json",
-    "sha256": "19d3cf0e8d6dd84baeafe58fc3b4d783e791035cf1ec5ceb9ac2c92f389a47ae"
+    "sha256": "832e4603db4dbcb3115ee254ea4b283495edfc6f911920fbb36c489fc937ff14"
   },
   "functional_binding": {
     "path": "/logs/verifier/full-primary/binding.json",
@@ -187,11 +187,11 @@
   },
   "functional_workload_evidence": {
     "path": "/opt/circuit_private/functional-workload-evidence.json",
-    "sha256": "9587a43174274037d689d1ef24ba3c46db7b3fb9c3966616f754e283ba49d7f8"
+    "sha256": "68fb2ed0fe3f155ac459eda081a911a178e0ee3e4e6119f72a3abf25b8bd9ee1"
   },
   "initial_state_sensitivity": {
     "path": "/logs/verifier/power-primary/sensitivity/sensitivity.json",
-    "sha256": "6b5e08dec01deb3deea5acec20392f44e1c772b5b3ced3bb4bb5bf983d6826db"
+    "sha256": "2e285a4bb1a557cafcd360e82f2951a165a2b01c634202125c9d7f4bdda1c1b9"
   },
   "input_validator": {
     "path": "/opt/circuit_verifier/static_power/event_input_binding.py",
@@ -784,7 +784,7 @@
   },
   "power_plan": {
     "path": "/opt/circuit_private/power-plan.sealed.json",
-    "sha256": "2fefb7dec545f40f656bd4e778aea6bcea409bc7b524e03b9f9ca17790c850ae"
+    "sha256": "11fbc34dd972f3112019137d61ad4b07004e95fa503a6eaa33ed5bed5fb3146d"
   },
   "scorer": {
     "path": "/opt/circuit_verifier/power_core/ppa_scoring_netlist.py",

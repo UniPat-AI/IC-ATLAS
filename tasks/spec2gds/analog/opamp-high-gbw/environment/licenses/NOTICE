@@ -1,7 +1,6 @@
-Reference layout (solution/draw_layout.tcl) and given_netlist.spice derived from:
-  sky130_td_ip__opamp_hp — efabless, https://github.com/efabless/sky130_td_ip__opamp_hp
-  Commit: da0b2ba50cab37f47bf6d9d2600019691863235a
-  License: Apache-2.0 (LICENSE file in upstream repo root)
-Flattened to a single magic cell 'layout'. Circuit: high-GBW two-stage opamp.
-Performance testbenches are upstream xschem CACE templates, netlisted by us;
-three of the declared templates have no .sch upstream.
+Efabless, sky130_td_ip__opamp_hp
+https://github.com/efabless/sky130_td_ip__opamp_hp
+
+The task uses the high-bandwidth opamp interface and performance fixtures derived from its Xschem CACE templates. Upstream revision da0b2ba50cab37f47bf6d9d2600019691863235a.
+
+Upstream license: Apache-2.0.

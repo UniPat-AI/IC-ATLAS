@@ -164,7 +164,7 @@ def compile_power_model(intake_path, config_path, work, manager, uid=1002, timeo
     spec = importlib.util.spec_from_file_location('official_udp_power_initial_state_rule', POWER_INIT)
     rule = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(rule)
-    require(sha(POWER_INIT) == 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f',
+    require(sha(POWER_INIT) == '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8',
             'frozen private official P helper changed')
     view, cells, state = work/'power-functional.v', work/'power-cells.v', work/'power-init.json'
     receipt = rule.write(accepted['path'], config['functional_model']['path'], view, cells, state,

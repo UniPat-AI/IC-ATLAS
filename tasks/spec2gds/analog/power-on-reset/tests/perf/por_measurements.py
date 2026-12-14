@@ -228,7 +228,7 @@ def export_final_evidence(work, record, export, metrics_path):
         else:
             export.text(''.join(f'{key}={value:.17g}\n' for key, value in sorted(record.get('metrics', {}).items())),
                         'metrics.txt', required=True)
-        # Required functional vectors fit the fixed limit on qualified historical data.
+        # Bound the stored functional vectors.
         for name in ('supply_ramp_power_0.data', 'supply_ramp_outputs.data', 'trip_otrip100_trace.data',
                      'supply_ramp_rails.data'):
             export.file(work / name, 'traces/' + name, required=simulated)

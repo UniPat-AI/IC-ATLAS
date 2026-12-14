@@ -1,7 +1,7 @@
-This IC Atlas adaptation reports two independent rewards: `otq_score` and
+This IC-Atlas task reports two independent rewards: `otq_score` and
 `final_score`. Reward descriptions below refer to the current `final_score`.
 See `instruction.md` for the CPU-end trajectory, 50 checkpoints and offline policy.
-Use the shared [Harbor 0.21.0 adapter](../../adapters/README.md) to record trusted
+Use the shared [Harbor 0.21.0 adapter](../../../../adapters/README.md) to record trusted
 CPU time and switch to the declared verifier resources after the agent exits.
 
 # phase-locked-loop — spec to GDS, version 3.0.0
@@ -18,9 +18,8 @@ late-window spread, or supply/temperature variation.
 
 Files: [instruction.md](instruction.md) (task), [TESTING.md](environment/TESTING.md)
 (common test contract, installed at `/app/TESTING.md`),
-[SCORE_SPEC.md](environment/SCORE_SPEC.md) (this variant's scoring),
-[SCORE_NETLIST.md](environment/SCORE_NETLIST.md) (clarifies that fixed-netlist scoring does
-not apply), [task.toml](task.toml) (limits and resources), `environment/`
+[SCORE_SPEC.md](environment/SCORE_SPEC.md) (scoring),
+[task.toml](task.toml) (limits and resources), `environment/`
 (agent image), `tests/` (verifier) and `solution/` (reference solution).
 
 Reward: a physical or functional failure earns 0; passing both earns
@@ -40,4 +39,3 @@ Agent limit: 21600 s (6 hours). Resource allocations and verifier limits are in 
 
 Source and license notices: [NOTICE](environment/licenses/NOTICE) and
 [SOURCE_ATTRIBUTION.txt](environment/licenses/SOURCE_ATTRIBUTION.txt).
-Paths quoted in these notices are relative to the task root.

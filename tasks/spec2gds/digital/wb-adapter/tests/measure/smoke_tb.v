@@ -1,17 +1,13 @@
 // ---------------------------------------------------------------------------
-// smoke_tb.v — public measurement-protocol testbench for wb_adapter.
+// smoke_tb.v — supplemental functional testbench for wb_adapter.
 //
 // Both this suite and reference_tb.v participate in functional grading.
 // Passing this suite alone is not sufficient. The specification is the contract.
 //
-// Run it with:
-//     iverilog -g2012 -o smoke.vvp <your sources> /app/tb/smoke_tb.v && vvp smoke.vvp
-//
 // Every vector below is a published one, cited in place: either a sequence
 // printed in the Wishbone B4 specification, or a byte pattern from the
 // MIT-licensed MyHDL test suite that ships with the upstream Wishbone component
-// collection (tb/test_wb_adapter_16_32.py). Nothing here was derived from the
-// scoring suite.
+// collection (tb/test_wb_adapter_16_32.py).
 //
 // Structure
 //   * The testbench is the Wishbone MASTER on the wbm_* side and the Wishbone

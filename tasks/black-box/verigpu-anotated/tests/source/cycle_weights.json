@@ -3,8 +3,8 @@
   "task": "verigpu",
   "source_entry_sha256": "c5e7eed64106fdba2162e6aa9886bb0034b22cdeb00e7ee6248e1ca884f169d6",
   "source_registry": {
-    "path": "/data/chiprogrambench/work/verigpu-output-coverage-20261109/final/Task/tests/private/functional-workload-evidence.json",
-    "sha256": "9587a43174274037d689d1ef24ba3c46db7b3fb9c3966616f754e283ba49d7f8",
+    "path": "tests/private/functional-workload-evidence.json",
+    "sha256": "68fb2ed0fe3f155ac459eda081a911a178e0ee3e4e6119f72a3abf25b8bd9ee1",
     "bytes": 137123
   },
   "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",

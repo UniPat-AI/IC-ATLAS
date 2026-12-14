@@ -12,7 +12,7 @@ from pathlib import Path
 
 FORMAT = 'chip-power-only-init-view-binding-v1'
 RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-RULE_SHA = 'f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f'
+RULE_SHA = '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 CATALOG = Path(__file__).with_name('power-state-catalog.json')
 RECEIPT_KEYS = ('format','rule','fill','seed','scoring_rule_view',
                 'functional_view_sha256','power_view_sha256','official_model_sha256',

@@ -659,16 +659,14 @@ proc set_stdcell_config { config } {
   set wrapper_cfg $config
 }
 
-proc run { } {
-  # tclint-disable-next-line line-length
-  set file_name /projects/ssg/pj10000064_diphda/users/colhol01/openroad/library/arm/cp/14lpp/sc10p5mcpp84_base_lvt_c14/r2p1/lef/sc10p5mcpp84_14lpp_base_lvt_c14.lef
+proc run { file_name } {
 
   lef read_macros $file_name
   set data [wrapper find_cells_with_m2_pins]
 
   set wrappers [wrapper build_wrappers $data]
 
-  lef write_cells sc10p5mcpp84_14lpp_base_lvt_c14.mod.lef $wrappers
+  lef write_cells "[file rootname [file tail $file_name]].mod.lef" $wrappers
   def write_cells $wrappers
 }
 

@@ -229,7 +229,7 @@ def compile_model(functional_netlist,cell_model,interface,work,*,compiler,vvp,pl
     receipt=run_process(argv,work,timeout,uid=uid,stem='functional-compile')
     inputs=[{'path':str(p),'argv_path':str(p),'sha256_before':before[str(p)],'sha256_after':sha(p)} for p in sources]
     receipt.update(format='chip-direct-netlist-functional-compile-v1',inputs=inputs,inputs_unchanged=all(x['sha256_before']==x['sha256_after'] for x in inputs),tools=tools,runtime_dependencies=[dict(plugin)])
-    receipt.update(official_functional_profile_sha256='ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0', official_functional_flags=['-g2012','-gno-specify','-DTETRAMAX'])
+    receipt.update(official_functional_profile_sha256='b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81', official_functional_flags=['-g2012','-gno-specify','-DTETRAMAX'])
     receipt.update(input_formats=input_formats,input_format_order=list(input_formats),stimulus_transport='original_typed_rowfile_copy2_v1')
     if binary.is_file():receipt['model']={'path':str(binary),'argv_path':str(binary),'sha256':sha(binary)}
     path=work/'functional-compile-receipt.json';dump(path,receipt)
@@ -240,7 +240,7 @@ def compile_model(functional_netlist,cell_model,interface,work,*,compiler,vvp,pl
              'compile_receipt':{'path':str(path),'sha256':sha(path)},'startup_state_policy':'Unspecified fixed-cell startup; state established only through external pins; no INIT_Q, storage walk or blanket zero initialization',
              'public_input_initialization':'static_zero_declarations_before_initial_processes',
              'fall_boundary_policy':'same_active_group_as_following_row_input_assignment',
-             'official_functional_profile_sha256':'ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0',
+             'official_functional_profile_sha256':'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81',
              'official_functional_flags':['-g2012','-gno-specify','-DTETRAMAX'],
              'producer_source_sha256':sha(__file__),
              'scope':'cp_netlist_tb/dut_inst','period_fs':10000000,'sample_fs':4000000}

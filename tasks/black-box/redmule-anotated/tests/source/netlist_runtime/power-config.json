@@ -315,11 +315,11 @@
     },
     "event_input_validator": {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "565cf9c72d740cd3af06003e2d7ca5bc31d31733fc2bf7aff7abd656500286b3"
+      "sha256": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7"
     },
     "event_runtime": {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "bf73699c24d464736ac86f95efbf103ce601e7f945f6cbed572b5adcec29b0fb"
+      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
     },
     "functional_binding": {
       "path": "/run/pilot/binding/functional_binding.py",
@@ -335,15 +335,15 @@
     },
     "power_init": {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     "power_startup": {
       "path": "/run/pilot/power-init/power_startup.py",
-      "sha256": "ed226be37c8cb1f693591e6c6626ae89b64745322730894167c6de2d83c82d2e"
+      "sha256": "e1863f400df1708d179cdf59d174d564c9bda5f8680c8e6b5447fc961a8b411a"
     },
     "power_startup_inventory": {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532"
+      "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
     },
     "power_startup_policy": {
       "path": "/run/pilot/power-init/power-startup-policy.json",
@@ -374,7 +374,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/run/pilot/model/model-contract.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "pinned_files": [
     {
@@ -383,7 +383,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/README.md",
-      "sha256": "eb72291e41bdf30c7ebd6a70f74569f53c4cb7c814eb2b66c6955a2d3c5091bc"
+      "sha256": "4b01855baa74ae3590cf16dd568b6b833d3ea8131f7ffa96dd03bfe6c41187db"
     },
     {
       "path": "/opt/chip/technology-power-v34/bin/sta",
@@ -2883,7 +2883,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/runtime-pins.json",
-      "sha256": "5c3f01b8519e4f16c3b4a03a26a308d78fc89565b07312e5d29dba78964af9c6"
+      "sha256": "9b9d4d2cb5402f8e88cd15ab52b12aae55bc7d8a4c8cedb8aa03767f96fc5099"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/CUDD-f54f533303640afd5dbe47a05ebeabb3066f2a25.tar.gz",
@@ -2943,7 +2943,7 @@
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/actual-build-execution.json",
-      "sha256": "03db75f4197fd9541be77c52a8d7694492ed34e8138bce5c36ce4d0d4e755bee"
+      "sha256": "71757823b276db79b074498a76877424e867fe2d7ec6f2230c964d66e504c7e6"
     },
     {
       "path": "/opt/chip/technology-power-v34/sources/annotation-source-and-audit.patch",
@@ -7295,7 +7295,7 @@
     },
     {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "565cf9c72d740cd3af06003e2d7ca5bc31d31733fc2bf7aff7abd656500286b3"
+      "sha256": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7"
     },
     {
       "path": "/run/pilot/event/cycle_replay.py",
@@ -7303,7 +7303,7 @@
     },
     {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "bf73699c24d464736ac86f95efbf103ce601e7f945f6cbed572b5adcec29b0fb"
+      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
     },
     {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -7315,7 +7315,7 @@
     },
     {
       "path": "/run/pilot/model/model-contract.json",
-      "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
     },
     {
       "path": "/run/pilot/power-core/common.py",
@@ -7331,7 +7331,7 @@
     },
     {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "f5f65c99740bef6400f9bce7e9e5de16cb8d918b6ee58ad1daff6cf1d988378f"
+      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
     },
     {
       "path": "/run/pilot/power-init/startup_compile_relation.py",
@@ -7339,11 +7339,11 @@
     },
     {
       "path": "/run/pilot/power-init/power_startup.py",
-      "sha256": "ed226be37c8cb1f693591e6c6626ae89b64745322730894167c6de2d83c82d2e"
+      "sha256": "e1863f400df1708d179cdf59d174d564c9bda5f8680c8e6b5447fc961a8b411a"
     },
     {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532"
+      "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
     },
     {
       "path": "/run/pilot/power-init/power-startup-policy.json",
@@ -7566,13 +7566,13 @@
   },
   "power_catalog": {
     "path": "/run/pilot/model/model-contract.json",
-    "sha256": "760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd"
+    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
   },
   "power_initial_state_estimate_fill": "0",
   "power_initial_state_rule": "chip-power-only-official-udp-initial-state-estimate-v1",
   "power_startup_inventory": {
     "path": "/run/pilot/power-init/power-startup-inputs.json",
-    "sha256": "0fa1c44fe5a6c55bbfb9925141252179491336d9a29efaf268f0b561a4e15532"
+    "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
   },
   "power_startup_policy": {
     "path": "/run/pilot/power-init/power-startup-policy.json",

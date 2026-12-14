@@ -38,7 +38,7 @@ def save(path, document):
 
 
 RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-CATALOG_SHA = '760c3ddf96fdeabb6437554535259a5ff7b85c9ffe5b3c8a5b51981ad64671fd'
+CATALOG_SHA = '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe'
 
 
 def catalog():

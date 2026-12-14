@@ -3,8 +3,8 @@
   "task": "verilog_ethernet",
   "source_entry_sha256": "5bab8b6884650c7bc2c0e30491f059af14a40a5c3511e12c259a96ab125746ac",
   "source_registry": {
-    "path": "/data/chiprogrambench/tasks/anonymous-v2/ethernet/tests/private_power/functional-workload-evidence.json",
-    "sha256": "2d7716acaceadce2d16184161cb0f94b6da100247acf4490b8927b634d700138"
+    "path": "tests/private_power/functional-workload-evidence.json",
+    "sha256": "87338fe584326a527feb45c25cfc366aa24b32955273b895a3dfe0c0cac01b99"
   },
   "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
   "functional_weight": 0.5,

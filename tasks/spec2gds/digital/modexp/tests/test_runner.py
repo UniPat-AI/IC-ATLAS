@@ -38,75 +38,41 @@ from history_runtime import parse_json as parse_check_json
 MARKER_RE = re.compile(r"^IC_ATLAS_CHECK=(PASS|FAIL):([\w\-]+):([\w\-]+)(?::(.*))?$")
 METRIC_RE = re.compile(r"^IC_ATLAS_METRIC=([\w_]+)=([\-\d.eE+]+|NaN|nan)\s*$")
 
-                                                                            
-                                                                               
-                                                                                
-                                                                             
-                                                                            
-                                                                            
-                                             
- 
-                                                                              
-                                                                          
-                                     
+
 METRIC_DIRECTIONS = {
     "perf_ns": -1,
     "effcp_ns": -1,
     "avg_op_cycles": -1,
-    "chip_area_um2": -1,                                  
-    "die_area_um2": -1,                                          
-    "core_area_um2": -1,                                          
-    "power_mw": -1,                                                             
-    "benchmark_energy_nj": -1,                                              
+    "chip_area_um2": -1,
+    "die_area_um2": -1,
+    "core_area_um2": -1,
+    "power_mw": -1,
+    "benchmark_energy_nj": -1,
     "cell_count": -1,
-    "area_um2": -1,                                                       
+    "area_um2": -1,
     "wns_ns": +1,
 }
-                                                                                
-                                                                               
-                                                                   
+
+
 REPORTED_METRICS = ("perf_ns", "effcp_ns", "avg_op_cycles", "chip_area_um2",
                     "die_area_um2", "core_area_um2", "power_mw", "cell_count",
                     "benchmark_energy_nj")
-                                                                                 
-                                          
+
+
 METRIC_ALIASES = {"area_um2": "chip_area_um2"}
-                                                                             
-                                                                         
-                                                                             
-                                                                             
-                                                                              
-                                                     
+
+
 METRIC_ALIASES_REVERSE = {v: k for k, v in METRIC_ALIASES.items()}
-                                                                          
-                                                              
+
+
 METRIC_FALLBACKS = {"perf_ns": "effcp_ns"}
 
-                                                                                 
-                                                                            
-                                                                             
-                                                                              
-                                                                                
-                                                                          
-                                                                          
-                                                                         
-                                                                             
-                                                                          
-         
-                                                                            
-                                                                     
-                                                                        
-                                                               
-                   
+
 OTQ_SEMANTICS = ("envelope-auc/cpu-work-buckets/root-stamped/pre-first-record=0"
                  "/hold-best/final-takes-its-bucket/score=auc/reference=1")
 OTQ_SEMANTICS_NO_WORK_BUDGET = (
     "quality-only/root-stamped/all-points-bucket-0/hold-best/"
     "score=best-quality/reference=1")
-
-
-                                                                              
-
 
 
 def run_cmd(cmd: str, cwd: Path, timeout: int = 600) -> tuple[int, str, str]:
@@ -170,9 +136,6 @@ def eval_pass_predicate(pred: str, rc: int, combined: str) -> tuple[bool, str | 
             return (markers[key], None if markers[key] else "marker_failed")
         return (False, f"marker_not_emitted:{key[0]}:{key[1]}")
     return (False, f"unknown_predicate:{pred}")
-
-
-                                                                                    
 
 
 def is_num(v) -> bool:
@@ -240,7 +203,7 @@ def objective_from_cfg(otq_cfg: dict) -> Objective:
         raise ValueError(
             "weights is not a key of the embedded scoring configuration; remove it "
             "and declare objective with exponents instead")
-    obj = otq_cfg["objective"]                                            
+    obj = otq_cfg["objective"]
     raw = obj["exponents"]
     if not isinstance(raw, dict) or not raw:
         raise ValueError("embedded scoring objective.exponents must be a non-empty table")
@@ -356,48 +319,36 @@ def report_keys(obj: Objective) -> tuple[str, ...]:
 @dataclass
 class OtqSummary:
     budget_n: int
-    checkpoint_count: int                                      
-    truncated_count: int                                                
-    valid_count: int                                                               
+    checkpoint_count: int
+    truncated_count: int
+    valid_count: int
     final_point_included: bool
-    slots_used: int                                                              
-    first_valid_slot: int | None                                                 
-                                                                               
-                                                                               
-                                                                        
-                                                                              
-                                               
+    slots_used: int
+    first_valid_slot: int | None
+
+
     final_excluded_reason: str | None = None
-    envelope: list[float] = field(default_factory=list)                  
+    envelope: list[float] = field(default_factory=list)
     otq_auc: float = 0.0
     best_g: float = 0.0
-    best_iter: object = None                                                 
-    measured_iters: list = field(default_factory=list)                                   
-    beat_margin: float = 0.0                                                       
-    best_point_ratios: dict | None = None                                              
+    best_iter: object = None
+    measured_iters: list = field(default_factory=list)
+    beat_margin: float = 0.0
+    best_point_ratios: dict | None = None
     final_q: dict | None = None
     final_r: dict | None = None
-    reference: dict = field(default_factory=dict)                                          
-    objective: dict = field(default_factory=dict)                                 
-    recorded_scored_present: int = 0                                         
+    reference: dict = field(default_factory=dict)
+    objective: dict = field(default_factory=dict)
+    recorded_scored_present: int = 0
     sample_points: list[dict] = field(default_factory=list)
-                                                                           
-                                                                          
-                                                                       
+
+
     ledger: dict = field(default_factory=dict)
-                                                                      
-                                                                          
-                                                                         
-                                      
+
+
     work: dict = field(default_factory=dict)
 
 
-                                                                                
-                                                                              
-                                                                            
-                                                                              
-                                                                        
-                              
 MAX_CHECKPOINTS_BYTES = 1 << 20
 
 
@@ -434,15 +385,15 @@ def read_checkpoint_ledger(source: Path) -> tuple[list[dict], dict]:
               "sha256": None, "records": 0, "malformed_lines": 0,
               "reason": None}
     if not source.exists():
-                                                                            
-                                                               
+
+
         return [], ledger
     if source.is_symlink():
         ledger.update(state="refused", reason="symlink")
         return [], ledger
     if not source.is_file():
-                                                                              
-                                                                         
+
+
         ledger.update(state="refused", reason="not_a_regular_file")
         return [], ledger
     ledger["bytes"] = size = source.stat().st_size
@@ -467,30 +418,18 @@ def read_checkpoint_ledger(source: Path) -> tuple[list[dict], dict]:
         if isinstance(obj, dict):
             records.append(obj)
         else:
-                                                                            
-                                                                              
-                                                            
+
+
             malformed += 1
-                                                                            
-                                                                             
-                                                
+
+
     ledger.update(state="read", records=len(records), malformed_lines=malformed)
     return records, ledger
 
 
-                                                                     
-
 SHA256_HEX_RE = re.compile(r"^[0-9a-fA-F]{64}$")
 
-                                                                        
-                                                                               
-                                                                               
-                                                                                 
-                                                                              
-                                                                               
-                                                                             
-                                                                    
-                                                          
+
 MAX_STAMPS_BYTES = 16 << 20
 
 
@@ -605,16 +544,6 @@ def bucket_of(work_ns: int, slot_ns: int) -> int:
     return int(work_ns) // int(slot_ns)
 
 
-                                                                        
-                                                                            
-                                                                               
-                                                                                
-                                                                               
-                                                                            
-                                                                              
-                                                                         
-                                                                          
-                                
 DEFAULT_ARCHIVE_ROOT = Path("/logs/agent/checkpoint_inputs")
 ARCHIVE_REJECT_REASONS = ("stamp_path_mismatch", "archive_missing",
                           "archive_bytes_changed_since_stamp")
@@ -754,7 +683,7 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
 
     raw_lines, ledger = read_checkpoint_ledger(source)
 
-                                                                                  
+
     if work is None:
         work = WorkAxis.from_records(raw_lines, slot_ns_from_cfg(otq_cfg))
     slot_ns = int(work.slot_ns)
@@ -777,10 +706,9 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
             stamps.append(st)
     stamp_by_sha: dict[str, dict] = {}
     for st in sorted(stamps, key=_stamp_order):
-        stamp_by_sha.setdefault(st["sha256"], st)                                
+        stamp_by_sha.setdefault(st["sha256"], st)
 
-                                                                            
-                                                                 
+
     rows: list[dict] = []
     kept: list[dict] = []
     kept_bucket: list[int] = []
@@ -808,10 +736,8 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
             rows.append({"cp": cp, "drop": "over_budget", "bucket": k,
                          "work_ns": w, "seq": st.get("seq")})
             continue
-                                                                      
-                                                                              
-                                                                            
-                            
+
+
         if archive_root is not None:
             why = verify_archive(cp, st, archive_root)
             if why is not None:
@@ -851,23 +777,18 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
         """
         return [m for m in reported if m not in scored and read_metric(d, m) is None]
 
-                                                                          
+
     def recorded_g(cp: dict):
         if not (cp.get("func_pass") and have_scored(cp)):
             return None
         return utility_ratio(ratios(cp, ref, scored), obj.exponents)
 
-                                                                              
-                                                                        
-                                                                              
-                            
+
     def recorded_measure(cp: dict):
         q = collect_reported(cp)
         func_ok = bool(cp.get("func_pass"))
-                                                               
-                                                                              
-                                                                               
-                                                                     
+
+
         if "backend_ok" in cp:
             backend_ok = bool(cp.get("backend_ok"))
         elif isinstance(cp.get("signoff_clean"), bool):
@@ -883,26 +804,21 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
 
     meas = measure_fn or recorded_measure
 
-                                                                       
-                                                                               
+
     selected = set(range(len(checkpoints)))
     if select_fn is not None:
         selected = set(select_fn(checkpoints, recorded_g))
 
-                                                                              
-                                                                 
+
     final_q = None
     if have_scored(final_metrics):
         final_q = collect_reported(final_metrics)
-                                                                             
-                                                                              
-                                                                
+
+
     k_final = (None if total_ns is None else bucket_of(total_ns, slot_ns)) \
         if work_budget_enabled else 0
-                                                                             
-                                                                           
-                                                                              
-                                              
+
+
     max_stamped_ns = max((int(r["work_ns"]) for r in rows if r.get("work_ns") is not None),
                          default=None)
     if work_budget_enabled and total_ns is None:
@@ -921,8 +837,7 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
         r = ratios(q, ref, reported)
         return utility_ratio(r, obj.exponents), r
 
-                                                                                
-                                                                        
+
     bucket_vals: dict[int, float | None] = {}
 
     def bucket_put(k: int, v: float | None) -> None:
@@ -936,8 +851,8 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
     sample_points: list[dict] = []
     best_cp_g = -1.0
     best_cp_iter = None
-                                                                                
-                                         
+
+
     best_r_g = -1.0
     best_cp_r: dict[str, float] | None = None
     recorded_scored_present = 0
@@ -950,8 +865,8 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
                  "bucket": row["bucket"], "work_cpu_ns": row["work_ns"],
                  "stamp_seq": row["seq"], "measured": False}
         if row["drop"] is not None:
-                                                                                
-                                                               
+
+
             entry["dropped"] = row["drop"]
             sample_points.append(entry)
             continue
@@ -1004,10 +919,7 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
                                   "bucket": k_final, "work_cpu_ns": total_ns,
                                   "note": "implicit-final", "measured": True})
 
-                                                                              
-                                                                                
-                                                                               
-                                                                         
+
     envelope: list[float] = []
     best = 0.0
     first_valid_slot = None
@@ -1020,8 +932,7 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
                 best = v
         envelope.append(best)
 
-                                                                                
-                                                              
+
     occupied = set(kept_bucket)
     if final_point_included:
         occupied.add(k_final)
@@ -1043,8 +954,8 @@ def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
         "stamps_malformed_lines": stamps_malformed,
         "stamps_ledger": work.ledger,
         "final_bucket": k_final if final_point_included else None,
-                                                                              
-                                                  
+
+
         "archive_root": None if archive_root is None else str(archive_root),
         "archive_verified": archive_verified if archive_root is not None else None,
         "archive_rejected": archive_rejected if archive_root is not None else None,
@@ -1104,11 +1015,8 @@ def make_measure_fn(meas_cfg: dict, cwd: Path, scored: tuple[str, ...] = ()):
 
     def measure(cp: dict):
         it = cp.get("iter")
-                                                                       
-                                                                              
-                                                                               
-                                                                              
-                                                      
+
+
         if isinstance(it, bool) or not isinstance(it, int) or it < 0:
             if not (isinstance(it, str) and it.isdigit()):
                 return None, False, False, {"func_frac": 0.0}
@@ -1120,14 +1028,12 @@ def make_measure_fn(meas_cfg: dict, cwd: Path, scored: tuple[str, ...] = ()):
         q: dict[str, float] = {}
         for m in REPORTED_METRICS:
             if m == "perf_ns":
-                continue                                                        
+                continue
             v = read_metric(met, m)
             if v is not None:
                 q[m] = v
-                                                                                 
-                                                                                 
-                                                                              
-                                                                              
+
+
         if is_num(met.get("perf_ns")):
             q["perf_ns"] = float(met["perf_ns"])
         elif is_num(met.get("effcp_ns")):
@@ -1138,12 +1044,11 @@ def make_measure_fn(meas_cfg: dict, cwd: Path, scored: tuple[str, ...] = ()):
             q["perf_ns"] = met["effcp_ns"] * cyc
         func_ok = markers.get(("measure", "func_pass"))
         if func_ok is None:
-            func_ok = markers.get(("replay", "func_pass"))                         
+            func_ok = markers.get(("replay", "func_pass"))
         func_ok = bool(func_ok)
         backend_ok = markers[("signoff", "clean")] if ("signoff", "clean") in markers else False
-                                                                         
-                                                                            
-                        
+
+
         gp, gt = met.get("pass_count"), met.get("total_count")
         frac = (gp / gt) if (is_num(gp) and is_num(gt) and gt > 0) else (
             1.0 if func_ok else 0.0)
@@ -1157,11 +1062,8 @@ def make_measure_fn(meas_cfg: dict, cwd: Path, scored: tuple[str, ...] = ()):
                 extras["checkpoint_checks"] = None
         if rc != 0:
             return None, False, bool(backend_ok), extras
-                                                                            
-                                                                               
-                                                                               
-                                                                                
-                                                                       
+
+
         have_q = all(read_metric(q, m) is not None for m in scored)
         return (q if have_q else None), func_ok, bool(backend_ok), extras
 
@@ -1184,9 +1086,6 @@ def aggregate_total(s_func: float, auc: float, gate_threshold: float,
            or not math.isfinite(value) or not 0 <= value <= 1 for value in (q_f, q_p)):
         raise ValueError("invalid history pass ratio")
     return alpha * q_f * q_p * history_score
-
-
-                                                                            
 
 
 @dataclass
@@ -1227,9 +1126,6 @@ def evaluate_soft_func(soft: dict, cwd: Path,
     return max(0.0, min(1.0, pc / tc)), carried_metrics
 
 
-                                                                          
-
-
 @dataclass
 class HintResult:
     name: str
@@ -1256,9 +1152,6 @@ def evaluate_artifact_hints(hints: list[dict], cwd: Path) -> list[HintResult]:
         else:
             results.append(HintResult(name=name, passed=False, detail="unrecognized_hint"))
     return results
-
-
-                                                                
 
 
 WORK_TOTAL_UNKNOWN = "unknown"
@@ -1293,10 +1186,8 @@ def main() -> None:
     ap.add_argument("--output",    required=True, type=Path)
     ap.add_argument("--checkpoints", required=False, type=Path, default=None,
                     help="override checkpoints.jsonl path (unit tests)")
-                                                                              
-                                                                          
-                                                                            
-                                                                      
+
+
     ap.add_argument("--work-total-ns", type=parse_work_total_ns, default=None,
                     help="container CPU work (cgroup cpuacct.usage, ns) at grade "
                          "start; positions the final deliverable. A non-negative "
@@ -1343,28 +1234,24 @@ def main() -> None:
     cwd = args.workspace
     metrics: dict[str, float] = {}
 
-                                                                                     
-                                                                                   
-                                          
+
     gates = rubric["functional"]["hard_gates"]
     gate_results, gates_ok, gate_metrics = evaluate_hard_gates(gates, cwd)
     metrics.update(gate_metrics)
 
-                                                                            
+
     if gates_ok:
         soft_cfg = rubric["functional"]["soft_score"]
         s_func, metrics = evaluate_soft_func(soft_cfg, cwd, metrics)
     else:
         s_func = 0.0
 
-                                            
+
     if gates_ok:
         rc, stdout, stderr = run_cmd(rubric["otq"]["final_metrics"]["verifier_command"], cwd)
         metrics.update(parse_metrics(stdout + "\n" + stderr))
 
-                                                                            
-                                                                            
-                                                                         
+
     if "perf_ns" not in metrics and is_num(metrics.get("effcp_ns")):
         cycles = 1.0
         toc, opc = metrics.get("total_op_cycles"), metrics.get("op_count")
@@ -1372,7 +1259,7 @@ def main() -> None:
             cycles = toc / opc
         metrics["perf_ns"] = metrics["effcp_ns"] * cycles
 
-                                                                          
+
     meas_cfg = rubric["otq"].get("measurement")
     scored_keys = objective_from_cfg(otq_cfg).keys
     measure_fn = make_measure_fn(meas_cfg, cwd, scored_keys) if meas_cfg else None
@@ -1399,7 +1286,7 @@ def main() -> None:
                     "stamps_ledger": stamps_info, "archive_root": str(args.archive_root),
                     "agent_timing": grade.get("agent_timing")}
     if otq_cfg.get("trajectory_axis"):
-        first_valid = None                                                  
+        first_valid = None
     result = {
         **grade, "task_id": rubric["task_id"],
         "schema_version": "ic_atlas-rubric-result/1.0",

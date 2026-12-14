@@ -64,5 +64,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
     result = capture(args.netlist, args.library, args.out)
     for event, cycle in [('begin',0),('end',result['cycles'])]:
-        print('EDABENCH_POWER_WINDOW='+json.dumps(dict(event=event,cycle=cycle,time_ns=0 if not cycle else result['duration_ns'])))
+        print('POWER_WINDOW='+json.dumps(dict(event=event,cycle=cycle,time_ns=0 if not cycle else result['duration_ns'])))
     print(json.dumps(result, sort_keys=True))

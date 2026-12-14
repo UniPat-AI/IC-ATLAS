@@ -2,7 +2,7 @@
   "format": "chip-external-memory-reference-source-policy-v1",
   "task_kind": "verigpu",
   "configuration": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-input-r1/configurations/verigpu/default.private.json",
+    "path": "external-evidence/4cebf0e243a2b3cff0229214",
     "sha256": "8328af29ef7193ddea46a9cc4ccd630cc4619dc70491c050ec0b3d2b77debea8"
   },
   "reference_files": [
@@ -94,27 +94,27 @@
     }
   ],
   "actual_source_qualification": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/verigpu/qualification/actual/result.json",
+    "path": "external-evidence/7a11d0ca9f859c0382fe0577",
     "sha256": "ba5e0ead379d61a624ab1365cd9cad50b0ee9176ceea1545b541726d47a177ec"
   },
   "independently_decoded_full_input_facts": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/ram-boundary-input-r1/facts/verigpu/case-facts.json",
+    "path": "external-evidence/bfc71bd3b0dd722a780144d4",
     "sha256": "def4311d1a5046f32ff5bdb0e47e0a2c66536a688cbf538815c4fa5d866d5557"
   },
   "production_comparison_source": {
     "module": {
-      "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/verigpu/Task/tests/runtime/case_comparison.py",
+      "path": "tests/runtime/case_comparison.py",
       "sha256": "a6d540d41495ea859257b631fddc1244255ce182ffbc64498a77cef6ecfec291"
     },
     "locator": "compare_event_samples",
     "function_source_sha256": "1ded0eefbfac97ed4bdb7dab11afdb3e225eb66f693a9be386989cc0dcfdb041",
     "dependencies": [
       {
-        "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/verigpu/Task/tests/runtime/trace_codec.py",
+        "path": "tests/runtime/trace_codec.py",
         "sha256": "dae911d67e3b9242ca44a495aa75806cfaf8ee66c05c980f22ee78b25d6a6e2e"
       },
       {
-        "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/ram-externalization-20261103/verigpu/Task/tests/runtime/chipprobe.py",
+        "path": "tests/runtime/chipprobe.py",
         "sha256": "b567b4010c2df35ea5a2afd4c2edb37221ef1d94a21d97571e3cce38244393d6"
       }
     ],
@@ -127,7 +127,7 @@
     "mapped_fullF_execution_claimed": false
   },
   "parent_registry": {
-    "path": "/root/chiprogrambench-migrated-20261027/pipeline-host-20261030/codex-takeover-20261101/original20-ppa-20261102/functional-input-registry/registry-releases/verigpu/source-r4/functional-workload-evidence.json",
+    "path": "external-evidence/867e9c273260b5b1e1588bac",
     "sha256": "c6f7c326d4383143f353c15b684ad34baf8f89648ae172ae27adc045f2bd9c1f"
   },
   "qualification_scope": "Static complete new-boundary stimulus/configuration/gold/comparison-source binding with separately recorded actual reference-source closed/open qualification. This registry contains no functional verdict and does not qualify submitted netlist compile/model/F/P/SDK/Harbor."

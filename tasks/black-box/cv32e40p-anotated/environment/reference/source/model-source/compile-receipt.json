@@ -34,15 +34,15 @@
     "--memory",
     "8g",
     "--mount",
-    "type=bind,src=/data/chiprogrambench/work/cv32-opus-oracle-20261115/Task/environment/reference/model-source,dst=/src,readonly",
+    "type=bind,src=environment/reference/model-source,dst=/src,readonly",
     "--mount",
-    "type=bind,src=/data/chiprogrambench/work/cv32-opus-oracle-20261115/reference-build,dst=/out",
-    "127.0.0.1:5000/chiprogrambench/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
+    "type=bind,src=external-evidence/04f5d6c2543176347213d65d,dst=/out",
+    "127.0.0.1:5000/black-box/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
     "python3",
     "-B",
     "/out/worker.py"
   ],
-  "image": "127.0.0.1:5000/chiprogrambench/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
+  "image": "127.0.0.1:5000/black-box/v2-closeout-cv32e40p-verifier@sha256:d402a9818323e01e178420e6c01735db3b63914a6bc3e5720161eb389f8ccd11",
   "inputs": [
     {
       "path": "/src/chip.v",
@@ -66,7 +66,7 @@
     }
   ],
   "model": {
-    "host_path": "/data/chiprogrambench/work/cv32-opus-oracle-20261115/Task/environment/reference/circuit_reference/model.vvp",
+    "host_path": "environment/reference/circuit_reference/model.vvp",
     "path": "/out/model.vvp",
     "sha256": "381addd133f0df246cd95f944a8570d7b7b42201408a767073c46aeeb19c5a78"
   },

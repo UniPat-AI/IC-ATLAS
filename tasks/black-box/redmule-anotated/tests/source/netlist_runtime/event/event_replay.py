@@ -109,7 +109,7 @@ def compile_model(functional_netlist, cell_model, interface, work, *, compiler, 
     compiler,vvp = Path(compiler).resolve(),Path(vvp).resolve()
     output = work/'submitted.vvp'
     authority_path = Path(__file__).resolve().parent.parent/'model/functional-profile.json'
-    authority_sha = 'ff02018dd52e45d9ef91b1af0e2d64fb099605a37824e2619329b88cecec8aa0'
+    authority_sha = 'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81'
     if base.sha(authority_path) != authority_sha:
         raise ValueError('fixed official functional profile changed')
     authority = json.loads(authority_path.read_text())

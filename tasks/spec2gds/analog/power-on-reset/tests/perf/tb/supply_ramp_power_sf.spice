@@ -71,9 +71,9 @@ set wr_singlescale
 wrdata ./supply_ramp_power_0.data V(porb) V(avdd)
 wrdata ./supply_ramp_outputs.data V(porb) V(avdd) V(por) V(porb_h)
 wrdata ./supply_ramp_rails.data V(avdd) V(dvdd) I(Vavdd) I(Vdvdd)
-* Legacy scalar timing below is retained only for diagnostic comparison.
+* Scalar timing diagnostic.
 * Published timing and trip thresholds are reduced from saved vectors.
-* ---- added measurements (not upstream's): POR timing + power, both rails ----
+* POR timing and power on both rails.
 * porb is active-low: first fall = reset asserted, first rise = released. The
 * second pair is the response to the brownout glitch at 3.0 ms.
 meas tran avdd_trip when v(avdd)=2.71 rise=1
