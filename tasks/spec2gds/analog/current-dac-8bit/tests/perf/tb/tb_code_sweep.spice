@@ -1,0 +1,245 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /root/.volare/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+Vvcc   VPWR  0 1.8
+Vvgnd  VGND  0 0
+Vvbias Vbias 0 0.92
+Viout  VPWR  nload 0
+R1     nload Iout 500
+
+VR0  Rn[0] 0 1.8
+VR1  Rn[1] 0 1.8
+VR2  Rn[2] 0 1.8
+VR3  Rn[3] 0 1.8
+VR4  Rn[4] 0 1.8
+VR5  Rn[5] 0 1.8
+VR6  Rn[6] 0 1.8
+VR7  Rn[7] 0 1.8
+VR8  Rn[8] 0 1.8
+VR9  Rn[9] 0 1.8
+VR10 Rn[10] 0 1.8
+VR11 Rn[11] 0 1.8
+VR12 Rn[12] 0 1.8
+VR13 Rn[13] 0 1.8
+VR14 Rn[14] 0 1.8
+VC0  Cn[0] 0 1.8
+VC1  Cn[1] 0 1.8
+VC2  Cn[2] 0 1.8
+VC3  Cn[3] 0 1.8
+VC4  Cn[4] 0 1.8
+VC5  Cn[5] 0 1.8
+VC6  Cn[6] 0 1.8
+VC7  Cn[7] 0 1.8
+VC8  Cn[8] 0 1.8
+VC9  Cn[9] 0 1.8
+VC10 Cn[10] 0 1.8
+VC11 Cn[11] 0 1.8
+VC12 Cn[12] 0 1.8
+VC13 Cn[13] 0 1.8
+VC14 Cn[14] 0 1.8
+
+XDUT __SPEC_DUT__
+
+.save all
+.control
+foreach code 0 1 2 3 8 15 16 17 31 32 47 48 63 64 79 80 95 96 111 112 127 128 143 144 159 160 175 176 191 192 207 208 223 224 239 240 247 253 254 255
+  let n = $code
+  let r = floor(n/16)
+  let c = n - 16*r
+  let wr0 = 1.8 * (0 >= r)
+  alter VR0 = $&wr0
+  let wr1 = 1.8 * (1 >= r)
+  alter VR1 = $&wr1
+  let wr2 = 1.8 * (2 >= r)
+  alter VR2 = $&wr2
+  let wr3 = 1.8 * (3 >= r)
+  alter VR3 = $&wr3
+  let wr4 = 1.8 * (4 >= r)
+  alter VR4 = $&wr4
+  let wr5 = 1.8 * (5 >= r)
+  alter VR5 = $&wr5
+  let wr6 = 1.8 * (6 >= r)
+  alter VR6 = $&wr6
+  let wr7 = 1.8 * (7 >= r)
+  alter VR7 = $&wr7
+  let wr8 = 1.8 * (8 >= r)
+  alter VR8 = $&wr8
+  let wr9 = 1.8 * (9 >= r)
+  alter VR9 = $&wr9
+  let wr10 = 1.8 * (10 >= r)
+  alter VR10 = $&wr10
+  let wr11 = 1.8 * (11 >= r)
+  alter VR11 = $&wr11
+  let wr12 = 1.8 * (12 >= r)
+  alter VR12 = $&wr12
+  let wr13 = 1.8 * (13 >= r)
+  alter VR13 = $&wr13
+  let wr14 = 1.8 * (14 >= r)
+  alter VR14 = $&wr14
+  let wc0 = 1.8 * (0 >= c)
+  alter VC0 = $&wc0
+  let wc1 = 1.8 * (1 >= c)
+  alter VC1 = $&wc1
+  let wc2 = 1.8 * (2 >= c)
+  alter VC2 = $&wc2
+  let wc3 = 1.8 * (3 >= c)
+  alter VC3 = $&wc3
+  let wc4 = 1.8 * (4 >= c)
+  alter VC4 = $&wc4
+  let wc5 = 1.8 * (5 >= c)
+  alter VC5 = $&wc5
+  let wc6 = 1.8 * (6 >= c)
+  alter VC6 = $&wc6
+  let wc7 = 1.8 * (7 >= c)
+  alter VC7 = $&wc7
+  let wc8 = 1.8 * (8 >= c)
+  alter VC8 = $&wc8
+  let wc9 = 1.8 * (9 >= c)
+  alter VC9 = $&wc9
+  let wc10 = 1.8 * (10 >= c)
+  alter VC10 = $&wc10
+  let wc11 = 1.8 * (11 >= c)
+  alter VC11 = $&wc11
+  let wc12 = 1.8 * (12 >= c)
+  alter VC12 = $&wc12
+  let wc13 = 1.8 * (13 >= c)
+  alter VC13 = $&wc13
+  let wc14 = 1.8 * (14 >= c)
+  alter VC14 = $&wc14
+  op
+  let iua = i(Viout) * 1e6
+  let vo  = v(Iout)
+  echo "iout_c$code = $&iua"
+  echo "vout_c$code = $&vo"
+end
+* Each OP has a fresh plot op1..op40 in the declared code order.
+* These reductions run after the loop in one plot; no accumulator crosses OPs.
+let i_zero = op1.i(Viout) * 1e6
+let i_fs   = op40.i(Viout) * 1e6
+let i_span = i_fs - i_zero
+let lsb_ua = i_span / 255
+* Strict monotonicity over all 39 consecutive pairs in the 40-code list.
+* The list includes both sides of every 16-code carry, not all 256 codes.
+let mono_bad = 0
+let mono_bad = mono_bad + (op2.i(Viout) <= op1.i(Viout))
+let mono_bad = mono_bad + (op3.i(Viout) <= op2.i(Viout))
+let mono_bad = mono_bad + (op4.i(Viout) <= op3.i(Viout))
+let mono_bad = mono_bad + (op5.i(Viout) <= op4.i(Viout))
+let mono_bad = mono_bad + (op6.i(Viout) <= op5.i(Viout))
+let mono_bad = mono_bad + (op7.i(Viout) <= op6.i(Viout))
+let mono_bad = mono_bad + (op8.i(Viout) <= op7.i(Viout))
+let mono_bad = mono_bad + (op9.i(Viout) <= op8.i(Viout))
+let mono_bad = mono_bad + (op10.i(Viout) <= op9.i(Viout))
+let mono_bad = mono_bad + (op11.i(Viout) <= op10.i(Viout))
+let mono_bad = mono_bad + (op12.i(Viout) <= op11.i(Viout))
+let mono_bad = mono_bad + (op13.i(Viout) <= op12.i(Viout))
+let mono_bad = mono_bad + (op14.i(Viout) <= op13.i(Viout))
+let mono_bad = mono_bad + (op15.i(Viout) <= op14.i(Viout))
+let mono_bad = mono_bad + (op16.i(Viout) <= op15.i(Viout))
+let mono_bad = mono_bad + (op17.i(Viout) <= op16.i(Viout))
+let mono_bad = mono_bad + (op18.i(Viout) <= op17.i(Viout))
+let mono_bad = mono_bad + (op19.i(Viout) <= op18.i(Viout))
+let mono_bad = mono_bad + (op20.i(Viout) <= op19.i(Viout))
+let mono_bad = mono_bad + (op21.i(Viout) <= op20.i(Viout))
+let mono_bad = mono_bad + (op22.i(Viout) <= op21.i(Viout))
+let mono_bad = mono_bad + (op23.i(Viout) <= op22.i(Viout))
+let mono_bad = mono_bad + (op24.i(Viout) <= op23.i(Viout))
+let mono_bad = mono_bad + (op25.i(Viout) <= op24.i(Viout))
+let mono_bad = mono_bad + (op26.i(Viout) <= op25.i(Viout))
+let mono_bad = mono_bad + (op27.i(Viout) <= op26.i(Viout))
+let mono_bad = mono_bad + (op28.i(Viout) <= op27.i(Viout))
+let mono_bad = mono_bad + (op29.i(Viout) <= op28.i(Viout))
+let mono_bad = mono_bad + (op30.i(Viout) <= op29.i(Viout))
+let mono_bad = mono_bad + (op31.i(Viout) <= op30.i(Viout))
+let mono_bad = mono_bad + (op32.i(Viout) <= op31.i(Viout))
+let mono_bad = mono_bad + (op33.i(Viout) <= op32.i(Viout))
+let mono_bad = mono_bad + (op34.i(Viout) <= op33.i(Viout))
+let mono_bad = mono_bad + (op35.i(Viout) <= op34.i(Viout))
+let mono_bad = mono_bad + (op36.i(Viout) <= op35.i(Viout))
+let mono_bad = mono_bad + (op37.i(Viout) <= op36.i(Viout))
+let mono_bad = mono_bad + (op38.i(Viout) <= op37.i(Viout))
+let mono_bad = mono_bad + (op39.i(Viout) <= op38.i(Viout))
+let mono_bad = mono_bad + (op40.i(Viout) <= op39.i(Viout))
+* Endpoint-fit INL over the 38 interior samples; this remains a scored axis.
+let i_ep0 = op1.i(Viout)
+let lsb_a = (op40.i(Viout) - i_ep0) / 255
+let x2 = abs((op2.i(Viout) - (i_ep0 + lsb_a*1)) / lsb_a)
+let x3 = abs((op3.i(Viout) - (i_ep0 + lsb_a*2)) / lsb_a)
+let x4 = abs((op4.i(Viout) - (i_ep0 + lsb_a*3)) / lsb_a)
+let x5 = abs((op5.i(Viout) - (i_ep0 + lsb_a*8)) / lsb_a)
+let x6 = abs((op6.i(Viout) - (i_ep0 + lsb_a*15)) / lsb_a)
+let x7 = abs((op7.i(Viout) - (i_ep0 + lsb_a*16)) / lsb_a)
+let x8 = abs((op8.i(Viout) - (i_ep0 + lsb_a*17)) / lsb_a)
+let x9 = abs((op9.i(Viout) - (i_ep0 + lsb_a*31)) / lsb_a)
+let x10 = abs((op10.i(Viout) - (i_ep0 + lsb_a*32)) / lsb_a)
+let x11 = abs((op11.i(Viout) - (i_ep0 + lsb_a*47)) / lsb_a)
+let x12 = abs((op12.i(Viout) - (i_ep0 + lsb_a*48)) / lsb_a)
+let x13 = abs((op13.i(Viout) - (i_ep0 + lsb_a*63)) / lsb_a)
+let x14 = abs((op14.i(Viout) - (i_ep0 + lsb_a*64)) / lsb_a)
+let x15 = abs((op15.i(Viout) - (i_ep0 + lsb_a*79)) / lsb_a)
+let x16 = abs((op16.i(Viout) - (i_ep0 + lsb_a*80)) / lsb_a)
+let x17 = abs((op17.i(Viout) - (i_ep0 + lsb_a*95)) / lsb_a)
+let x18 = abs((op18.i(Viout) - (i_ep0 + lsb_a*96)) / lsb_a)
+let x19 = abs((op19.i(Viout) - (i_ep0 + lsb_a*111)) / lsb_a)
+let x20 = abs((op20.i(Viout) - (i_ep0 + lsb_a*112)) / lsb_a)
+let x21 = abs((op21.i(Viout) - (i_ep0 + lsb_a*127)) / lsb_a)
+let x22 = abs((op22.i(Viout) - (i_ep0 + lsb_a*128)) / lsb_a)
+let x23 = abs((op23.i(Viout) - (i_ep0 + lsb_a*143)) / lsb_a)
+let x24 = abs((op24.i(Viout) - (i_ep0 + lsb_a*144)) / lsb_a)
+let x25 = abs((op25.i(Viout) - (i_ep0 + lsb_a*159)) / lsb_a)
+let x26 = abs((op26.i(Viout) - (i_ep0 + lsb_a*160)) / lsb_a)
+let x27 = abs((op27.i(Viout) - (i_ep0 + lsb_a*175)) / lsb_a)
+let x28 = abs((op28.i(Viout) - (i_ep0 + lsb_a*176)) / lsb_a)
+let x29 = abs((op29.i(Viout) - (i_ep0 + lsb_a*191)) / lsb_a)
+let x30 = abs((op30.i(Viout) - (i_ep0 + lsb_a*192)) / lsb_a)
+let x31 = abs((op31.i(Viout) - (i_ep0 + lsb_a*207)) / lsb_a)
+let x32 = abs((op32.i(Viout) - (i_ep0 + lsb_a*208)) / lsb_a)
+let x33 = abs((op33.i(Viout) - (i_ep0 + lsb_a*223)) / lsb_a)
+let x34 = abs((op34.i(Viout) - (i_ep0 + lsb_a*224)) / lsb_a)
+let x35 = abs((op35.i(Viout) - (i_ep0 + lsb_a*239)) / lsb_a)
+let x36 = abs((op36.i(Viout) - (i_ep0 + lsb_a*240)) / lsb_a)
+let x37 = abs((op37.i(Viout) - (i_ep0 + lsb_a*247)) / lsb_a)
+let x38 = abs((op38.i(Viout) - (i_ep0 + lsb_a*253)) / lsb_a)
+let x39 = abs((op39.i(Viout) - (i_ep0 + lsb_a*254)) / lsb_a)
+let inl_endpoint_max_lsb = x2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x3 + abs(inl_endpoint_max_lsb - x3))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x4 + abs(inl_endpoint_max_lsb - x4))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x5 + abs(inl_endpoint_max_lsb - x5))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x6 + abs(inl_endpoint_max_lsb - x6))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x7 + abs(inl_endpoint_max_lsb - x7))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x8 + abs(inl_endpoint_max_lsb - x8))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x9 + abs(inl_endpoint_max_lsb - x9))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x10 + abs(inl_endpoint_max_lsb - x10))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x11 + abs(inl_endpoint_max_lsb - x11))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x12 + abs(inl_endpoint_max_lsb - x12))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x13 + abs(inl_endpoint_max_lsb - x13))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x14 + abs(inl_endpoint_max_lsb - x14))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x15 + abs(inl_endpoint_max_lsb - x15))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x16 + abs(inl_endpoint_max_lsb - x16))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x17 + abs(inl_endpoint_max_lsb - x17))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x18 + abs(inl_endpoint_max_lsb - x18))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x19 + abs(inl_endpoint_max_lsb - x19))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x20 + abs(inl_endpoint_max_lsb - x20))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x21 + abs(inl_endpoint_max_lsb - x21))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x22 + abs(inl_endpoint_max_lsb - x22))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x23 + abs(inl_endpoint_max_lsb - x23))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x24 + abs(inl_endpoint_max_lsb - x24))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x25 + abs(inl_endpoint_max_lsb - x25))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x26 + abs(inl_endpoint_max_lsb - x26))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x27 + abs(inl_endpoint_max_lsb - x27))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x28 + abs(inl_endpoint_max_lsb - x28))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x29 + abs(inl_endpoint_max_lsb - x29))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x30 + abs(inl_endpoint_max_lsb - x30))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x31 + abs(inl_endpoint_max_lsb - x31))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x32 + abs(inl_endpoint_max_lsb - x32))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x33 + abs(inl_endpoint_max_lsb - x33))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x34 + abs(inl_endpoint_max_lsb - x34))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x35 + abs(inl_endpoint_max_lsb - x35))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x36 + abs(inl_endpoint_max_lsb - x36))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x37 + abs(inl_endpoint_max_lsb - x37))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x38 + abs(inl_endpoint_max_lsb - x38))/2
+let inl_endpoint_max_lsb = (inl_endpoint_max_lsb + x39 + abs(inl_endpoint_max_lsb - x39))/2
+print i_zero i_fs i_span lsb_ua mono_bad inl_endpoint_max_lsb
+.endc
+.end

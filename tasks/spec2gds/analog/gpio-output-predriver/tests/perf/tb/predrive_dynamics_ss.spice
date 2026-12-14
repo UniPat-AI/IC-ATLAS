@@ -1,0 +1,69 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice ss
+.option TEMP=27
+.option warn=1
+.option method=gear maxord=2
+
+Vvpwr  vpwr    0 pwl(0 0 20n 0 60n 1.8)
+Vvka   vpwr_ka 0 pwl(0 0 20n 0 60n 1.8)
+Vvcio  vcc_io  0 pwl(0 0 20n 0 60n 5.0)
+.save i(vvcio) i(vvpwr)
+Vgnd   vgnd    0 0
+Vgndio vgnd_io 0 0
+
+Vdm2  dm_h[2]   0 pwl(0 0 20n 0 60n 5.0)
+Vdm1  dm_h[1]   0 pwl(0 0 20n 0 60n 5.0)
+Vdm0  dm_h[0]   0 0
+Vdm2n dm_h_n[2] 0 0
+Vdm1n dm_h_n[1] 0 0
+Vdm0n dm_h_n[0] 0 pwl(0 0 20n 0 60n 5.0)
+Vhld  hld_i_h_n   0 pwl(0 0 20n 0 60n 5.0)
+Vovr  hld_i_ovr_h 0 pwl(0 0 20n 0 60n 5.0)
+Vod   od_h        0 0
+
+Voen  oe_n 0 0
+Vslow slow 0 pwl(0 0 550n 0 551n 1.8)
+Vout  out  0 pwl(0 0 200n 0 201n 1.8 400n 1.8 401n 0 600n 0 601n 1.8 800n 1.8 801n 0)
+
+xdut __SPEC_DUT__
+
+Cpd4 pd_h[4]   0 100f
+Cpd3 pd_h[3]   0 100f
+Cpd2 pd_h[2]   0 100f
+Cpd1 pd_h[1]   0 100f
+Cpd0 pd_h[0]   0 100f
+Cpu3 pu_h_n[3] 0 100f
+Cpu2 pu_h_n[2] 0 100f
+Cpu1 pu_h_n[1] 0 100f
+Cpu0 pu_h_n[0] 0 100f
+Cdrv drvhi_h   0 100f
+Csln slow_h_n  0 100f
+
+.save v(out) v(slow) v(drvhi_h) v(slow_h_n)
+.save v(pd_h[4]) v(pd_h[3]) v(pd_h[2]) v(pd_h[1]) v(pd_h[0])
+.save v(pu_h_n[3]) v(pu_h_n[2]) v(pu_h_n[1]) v(pu_h_n[0])
+
+.control
+tran 0.5n 1u
+* Delays, edge completeness and continuous strong-control mutual exclusion
+* are observed from gpio_response.data by gpio_response.py, per OUT epoch.
+* Fast logic windows: OUT=1 at 300-400 ns; OUT=0 at 500-550 ns.
+meas tran vpu3_on_max  max v(pu_h_n[3]) from=300n to=400n
+meas tran vpd4_off_max max v(pd_h[4])   from=300n to=400n
+meas tran vpu3_off_min min v(pu_h_n[3]) from=500n to=550n
+meas tran vpd4_on_min  min v(pd_h[4])   from=500n to=550n
+meas tran vpu0_min min v(pu_h_n[0]) from=120n to=1u
+meas tran vpd0_max max v(pd_h[0])   from=120n to=1u
+meas tran vslowhn_hi min v(slow_h_n) from=500n to=550n
+meas tran vslowhn_lo max v(slow_h_n) from=580n to=600n
+meas tran ivccio_q avg i(vvcio) from=900n to=1u
+meas tran ivpwr_q  avg i(vvpwr) from=900n to=1u
+let i_static = -($&ivccio_q + $&ivpwr_q)
+echo i_static = $&i_static
+* Preserve the original native sample grid; write voltage/time with numdgt=17.
+set numdgt=17
+set wr_singlescale
+wrdata gpio_response.data v(out) v(pu_h_n[3]) v(pd_h[4])
+quit
+.endc

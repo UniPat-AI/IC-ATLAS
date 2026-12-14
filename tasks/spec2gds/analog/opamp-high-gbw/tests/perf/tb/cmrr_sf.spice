@@ -1,0 +1,58 @@
+* Public external fixture: opamp-high-gbw
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice sf
+x1 avdd vout_cm_ac ibias1 vinn_cm net1 0 dvdd 0 dvdd spec_dut
+V_AVDD avdd 0 3.3
+.save i(v_avdd)
+V_DVDD dvdd 0 1.8
+.save i(v_dvdd)
+I_IBIAS1 avdd ibias1 100n
+I_IBIAS2 avdd ibias2 100n
+R1 vout_cm_ac vout_cm 5k m=1
+C1 vout_cm_ac vout_cm 30p m=1
+V_VOUTCM vout_cm 0 1.65
+.save i(v_voutcm)
+VCM vcm 0 1.65
+V1 net1 vcm ac 1
+R3 vout_cm_ac vinn_cm 1G
+C3 vinn_cm net1 1
+x2 avdd vout_dm ibias2 vinn_dm vcm 0 dvdd 0 dvdd spec_dut
+R2 vout_dm vout_cm 5k m=1
+C2 vout_dm vout_cm 30p m=1
+R4 vout_dm vinn_dm 1G
+C4 vinn_dm net1 1
+
+
+.save all
+
+.control
+save all
+
+AC DEC 100 1 1000000000
+run
+
+let adm_db = db(vout_dm)
+let acm_db = db(vout_cm_ac)
+let cmrr_db = adm_db - acm_db
+
+meas AC cmrr_dc FIND cmrr_db AT=1
+meas AC cmrr_100k FIND cmrr_db AT=100K
+
+echo
+echo ===================================
+echo CMRR characterization results:
+echo - CMRR @ 1 Hz: $&cmrr_dc
+echo - CMRR @ 100 kHz: $&cmrr_100k
+echo ===================================
+
+
+
+.endc
+
+
+
+
+
+
+
+
+.end

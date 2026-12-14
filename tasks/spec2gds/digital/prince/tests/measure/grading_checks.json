@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "task": "prince-opt",
+  "top": "prince",
+  "functional": [
+    {
+      "id": "F01_reset_map",
+      "assertion_count": 23,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase A \u2014 reset state, identity registers, read map"
+    },
+    {
+      "id": "F02_published_vectors",
+      "assertion_count": 144,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase B \u2014 published vectors (ePrint 2012/529 App. A)"
+    },
+    {
+      "id": "F03_structural_vectors",
+      "assertion_count": 160,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase C \u2014 structural corners"
+    },
+    {
+      "id": "F04_seeded_vectors",
+      "assertion_count": 320,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase D \u2014 pseudo-random, xorshift*64 seed 0x5052494e43453031"
+    },
+    {
+      "id": "F05_busy_writes",
+      "assertion_count": 25,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E1: a write presented while an operation is in progress has no effect,"
+    },
+    {
+      "id": "F06_command_mask",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E2: a start write with bit 0 clear is not a start"
+    },
+    {
+      "id": "F07_readonly_registers",
+      "assertion_count": 8,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E3: writes to read-only addresses have no effect"
+    },
+    {
+      "id": "F08_write_decode",
+      "assertion_count": 9,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E4: writes just outside the KEY and BLOCK ranges, and to unmapped space,"
+    },
+    {
+      "id": "F09_retained_key",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E5: KEY and CONFIG are retained; only BLOCK is rewritten"
+    },
+    {
+      "id": "F10_back_to_back",
+      "assertion_count": 3,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E6: back-to-back \u2014 start again in the first cycle after ready, with no"
+    },
+    {
+      "id": "F11_reset_abort",
+      "assertion_count": 14,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E7: reset asserted while an operation is in flight returns the DUT to its"
+    },
+    {
+      "id": "F12_idle_hold",
+      "assertion_count": 2,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E8: idle bus for a while, then confirm nothing drifted"
+    },
+    {
+      "id": "F13_boundary_contract",
+      "assertion_count": 19,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "boundary_contract"
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "functional_exit_codes": [
+    0
+  ],
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "a033b0c330ada6ab5c33090b26f27dd4be10ead10b082269877821c2cda6ac95",
+    "timeout_seconds": 3600
+  }
+}

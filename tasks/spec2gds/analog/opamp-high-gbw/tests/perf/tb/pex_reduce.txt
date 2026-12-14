@@ -1,0 +1,4 @@
+# pex_reduce.txt: task-specific harness settings.
+noresist 1
+# Supply-rail integrity netlist (rc stages only): wire R kept on these nets only.
+ronly avdd avss dvdd dvss

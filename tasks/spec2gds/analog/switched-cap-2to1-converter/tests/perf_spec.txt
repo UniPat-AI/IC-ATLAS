@@ -1,0 +1,74 @@
+# Direct continuous normalization to this task's live oracle layout.
+# metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
+# band <axis> <relative margin> <absolute margin>, in the transformed measurement units.
+# Exact oracle/candidate or candidate/oracle ratios; no scoring margin or cap.
+# Physical and functional checks form one gate: either fails 0; both pass give a 0.5 base.
+# The remaining 0.5 is combined as the product of all uncapped electrical and area ratios, each raised to its exponent in continuous_score.AXIS_EXPONENTS.
+bench_gds reference_layout.gds
+
+gate   converter_measurements.vcm_avg  range  0.85  0.93
+gate   converter_measurements.vcm_min  range  0.85  0.93
+gate   converter_measurements.vcm_max  range  0.85  0.93
+gate   converter_measurements.vcm_cycle_drift_v  range  0  0.0002
+gate converter_measurements.vcm_avg_vdd1p6 range 0.755 0.827
+gate converter_measurements.vcm_supply_slope range 0.40 0.60
+gate converter_measurements.vcm_avg_load range 0.70 0.93
+gate converter_measurements.load_efficiency range 0.55 1.0
+gate converter_measurements.load_current_gain range 1.41 inf
+# Global FET corners ss/ff/sf/fs: the same output, drift, supply-tracking,
+# loaded-output, efficiency and current-gain windows, from fixtures that differ
+# from TT only in their .lib section.
+gate converter_measurements_ss.vcm_avg range 0.85 0.93
+gate converter_measurements_ss.vcm_min range 0.85 0.93
+gate converter_measurements_ss.vcm_max range 0.85 0.93
+gate converter_measurements_ss.vcm_cycle_drift_v range 0 0.0002
+gate converter_measurements_ss.vcm_avg_vdd1p6 range 0.755 0.827
+gate converter_measurements_ss.vcm_supply_slope range 0.40 0.60
+gate converter_measurements_ss.vcm_avg_load range 0.70 0.93
+gate converter_measurements_ss.load_efficiency range 0.55 1.0
+gate converter_measurements_ss.load_current_gain range 1.41 inf
+gate converter_measurements_ff.vcm_avg range 0.85 0.93
+gate converter_measurements_ff.vcm_min range 0.85 0.93
+gate converter_measurements_ff.vcm_max range 0.85 0.93
+gate converter_measurements_ff.vcm_cycle_drift_v range 0 0.0002
+gate converter_measurements_ff.vcm_avg_vdd1p6 range 0.755 0.827
+gate converter_measurements_ff.vcm_supply_slope range 0.40 0.60
+gate converter_measurements_ff.vcm_avg_load range 0.70 0.93
+gate converter_measurements_ff.load_efficiency range 0.55 1.0
+gate converter_measurements_ff.load_current_gain range 1.41 inf
+gate converter_measurements_sf.vcm_avg range 0.85 0.93
+gate converter_measurements_sf.vcm_min range 0.85 0.93
+gate converter_measurements_sf.vcm_max range 0.85 0.93
+gate converter_measurements_sf.vcm_cycle_drift_v range 0 0.0002
+gate converter_measurements_sf.vcm_avg_vdd1p6 range 0.755 0.827
+gate converter_measurements_sf.vcm_supply_slope range 0.40 0.60
+gate converter_measurements_sf.vcm_avg_load range 0.70 0.93
+gate converter_measurements_sf.load_efficiency range 0.55 1.0
+gate converter_measurements_sf.load_current_gain range 1.41 inf
+gate converter_measurements_fs.vcm_avg range 0.85 0.93
+gate converter_measurements_fs.vcm_min range 0.85 0.93
+gate converter_measurements_fs.vcm_max range 0.85 0.93
+gate converter_measurements_fs.vcm_cycle_drift_v range 0 0.0002
+gate converter_measurements_fs.vcm_avg_vdd1p6 range 0.755 0.827
+gate converter_measurements_fs.vcm_supply_slope range 0.40 0.60
+gate converter_measurements_fs.vcm_avg_load range 0.70 0.93
+gate converter_measurements_fs.load_efficiency range 0.55 1.0
+gate converter_measurements_fs.load_current_gain range 1.41 inf
+# Rated device voltages: worst sustained (>= 1 ns) max(|Vgs|,|Vgd|,|Vds|) or varactor
+# |V(c0)-V(c1)| over every transient of TT and the corners (absolute rating x 1.1).
+gate converter_measurements.device_overstress_thin_v range 0 1.98
+gate converter_measurements.device_overstress_3v3_v range 0 3.63
+gate converter_measurements.device_overstress_thick_v range 0 5.5
+
+metric power converter_measurements.dut_total_input_power_nw lower identity positive
+band power 0 0
+# Worst (smallest) loaded efficiency over TT and the four corners.
+metric efficiency converter_measurements.load_efficiency_worst higher identity positive
+band efficiency 0 0
+# Worst (largest) output impedance over TT and the four corners: per condition
+# abs(vcm_avg - vcm_avg_load) / I_load from its light-load and 4.5 MOhm loaded
+# runs, in ohm. It can legitimately be zero, so it is scored as
+# (oracle + 1000 ohm)/(candidate + 1000 ohm).
+metric output_impedance converter_measurements.output_impedance_ohm lower identity nonnegative
+band output_impedance 0 0
+resolution output_impedance 1000

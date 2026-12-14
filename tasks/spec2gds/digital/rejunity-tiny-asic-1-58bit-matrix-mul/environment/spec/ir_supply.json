@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "policy": "fixed-met5-native-pdnsim-v2",
+  "task": "rejunity-tiny-asic-1-58bit-matrix-mul-opt",
+  "top": "tt_um_rejunity_1_58bit",
+  "nominal_voltage_v": 1.8,
+  "threshold_mv": 54.0,
+  "corner": "tt_025C_1v80",
+  "layer": "met5",
+  "dbu_per_um": 1000,
+  "sources": {
+    "VDD": [
+      {
+        "x_um": 53.28,
+        "y_um": 62.56,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 163.28,
+        "y_um": 62.56,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 53.28,
+        "y_um": 171.36,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 163.28,
+        "y_um": 171.36,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      }
+    ],
+    "VSS": [
+      {
+        "x_um": 48.99,
+        "y_um": 48.96,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 163.28,
+        "y_um": 48.96,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 48.99,
+        "y_um": 157.76,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 163.28,
+        "y_um": 157.76,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      }
+    ]
+  },
+  "candidate_constraint": "Fully cover each fixed 1 um square with connected same-rail met5 SWire metal. Native sources must belong to disjoint nonempty contact sets, be within 5 um of the center and share local met5 continuity in the centered 10 um square.",
+  "source_mapping": {
+    "mode": "openroad-vsrc",
+    "max_center_distance_um": 5.0,
+    "metric": "euclidean",
+    "support": "same-rail-met5-swire-union",
+    "neighborhood": "centered-10um-square",
+    "ownership": "disjoint-nonempty-native-source-sets"
+  }
+}

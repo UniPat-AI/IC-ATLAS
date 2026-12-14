@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "orfs-gcd-opt",
+  "top": "gcd",
+  "functional": [
+    {
+      "id": "F01_reset_idle",
+      "members": [
+        "reset_resp_val",
+        "reset_req_rdy",
+        "idle_no_val"
+      ]
+    },
+    {
+      "id": "F02_zero_operands",
+      "members": [
+        "z_0_0",
+        "z_0_1",
+        "z_1_0",
+        "z_0_5",
+        "z_5_0",
+        "z_0_max",
+        "z_max_0"
+      ]
+    },
+    {
+      "id": "F03_equal_operands",
+      "members": [
+        "eq_1",
+        "eq_2",
+        "eq_7",
+        "eq_max"
+      ]
+    },
+    {
+      "id": "F04_unit_operands",
+      "members": [
+        "one_1_2",
+        "one_2_1",
+        "one_1_4096",
+        "one_4096_1",
+        "one_100_1"
+      ]
+    },
+    {
+      "id": "F05_worked_examples",
+      "members": [
+        "cls_1071_462",
+        "cls_462_1071",
+        "cls_48_18",
+        "cls_18_48",
+        "cls_252_105",
+        "cls_105_252",
+        "cls_1769_551"
+      ]
+    },
+    {
+      "id": "F06_coprime_pairs",
+      "members": [
+        "cop_13_17",
+        "cop_17_13",
+        "cop_255_254",
+        "cop_12345_11111"
+      ]
+    },
+    {
+      "id": "F07_common_factors",
+      "members": [
+        "mul_12_8",
+        "mul_8_12",
+        "mul_9_6",
+        "mul_60_48",
+        "mul_270_192",
+        "mul_100_75",
+        "mul_30000_18000",
+        "mul_1024_768",
+        "mul_1024_2",
+        "mul_32768_16384",
+        "mul_65535_21845"
+      ]
+    },
+    {
+      "id": "F08_iteration_bound",
+      "members": [
+        "max_iter"
+      ]
+    },
+    {
+      "id": "F09_backpressure",
+      "members": [
+        "bp_h1:payload",
+        "bp_h1:hold",
+        "bp_h4:payload",
+        "bp_h4:hold",
+        "bp_h9:payload",
+        "bp_h9:hold"
+      ]
+    },
+    {
+      "id": "F10_reset_abort",
+      "members": [
+        "reset_state",
+        "reset_abort_next"
+      ]
+    },
+    {
+      "id": "F11_random_operands",
+      "members": [
+        "random_0",
+        "random_1",
+        "random_2",
+        "random_3",
+        "random_4",
+        "random_5",
+        "random_6",
+        "random_7",
+        "random_8",
+        "random_9",
+        "random_10",
+        "random_11",
+        "random_12",
+        "random_13",
+        "random_14",
+        "random_15",
+        "random_16",
+        "random_17",
+        "random_18",
+        "random_19",
+        "random_20",
+        "random_21",
+        "random_22",
+        "random_23",
+        "random_24",
+        "random_25",
+        "random_26",
+        "random_27",
+        "random_28",
+        "random_29",
+        "random_30",
+        "random_31",
+        "random_32",
+        "random_33",
+        "random_34",
+        "random_35",
+        "random_36",
+        "random_37",
+        "random_38",
+        "random_39",
+        "random_40",
+        "random_41",
+        "random_42",
+        "random_43",
+        "random_44",
+        "random_45",
+        "random_46",
+        "random_47",
+        "random_48",
+        "random_49",
+        "random_50",
+        "random_51",
+        "random_52",
+        "random_53",
+        "random_54",
+        "random_55",
+        "random_56",
+        "random_57",
+        "random_58",
+        "random_59",
+        "random_60",
+        "random_61",
+        "random_62",
+        "random_63"
+      ]
+    },
+    {
+      "id": "F12_request_exclusion",
+      "members": [
+        "busy_ready"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "one_event_per_assertion",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "9c53b4572dd1e5bd91b3bb51c51a262b557ad11c656683468becbd276316a184",
+    "timeout_seconds": 3600
+  }
+}

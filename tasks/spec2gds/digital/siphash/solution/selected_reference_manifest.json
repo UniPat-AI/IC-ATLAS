@@ -1,0 +1,140 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "secworks-siphash-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "30a5c5dfaf1cb2c99086dd22e49f59241848859b646082f41446b39610464fbf",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "aa72bea5351f2750b7323ece80b9c5a7050d87344a133319931926f451efc651",
+      "bytes": 417,
+      "mode": 436
+    },
+    "flow/abc/map_d.scr.in": {
+      "sha256": "c15e485a54e5440e0d3333527b385eaa7fd675d5001c9d967e3eecbf615d907d",
+      "bytes": 77,
+      "mode": 436
+    },
+    "flow/check.sh": {
+      "sha256": "a05b6187724667455bf434bd0f10370069cb3db336407a75a635d3f533b2095e",
+      "bytes": 1595,
+      "mode": 436
+    },
+    "flow/check.tcl": {
+      "sha256": "426edbefb4001795d0a14229c2217636524c86544e79aa7259fc8859a1ae777c",
+      "bytes": 1767,
+      "mode": 436
+    },
+    "flow/common.tcl": {
+      "sha256": "9b43c749fcdf584d2572ed0c1922a24c225ecf50a7b623d2b702907b5caee7ef",
+      "bytes": 1265,
+      "mode": 436
+    },
+    "flow/def2gds.py": {
+      "sha256": "a3c00859c1c7dbb6bd44d0644109fde7a616d68394f3bbb625dca3c2ca956974",
+      "bytes": 1074,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "66b56a08a75ad22985adea7bb5ad05c155d797c52f7e5de145502ff60d3aeea3",
+      "bytes": 4978,
+      "mode": 436
+    },
+    "flow/grteval.tcl": {
+      "sha256": "d4cd4a5f99ad627ec2e95e23c3555f1603a3b1851743dd161b8607070f5cc14d",
+      "bytes": 911,
+      "mode": 436
+    },
+    "flow/gsize.tcl": {
+      "sha256": "c067d4b67ab7ecddd227d845446b87987f178558eab5493c796b9e361b6613f6",
+      "bytes": 3228,
+      "mode": 436
+    },
+    "flow/lvs_dbg.lylvs": {
+      "sha256": "461ad67fe151a13938da2ae266ecc729c25da052ddcc33d08e63e56f78f6df07",
+      "bytes": 9060,
+      "mode": 436
+    },
+    "flow/lvs_sub.lylvs": {
+      "sha256": "a92eca0b0d312d1338b2a168f0d33b618016e6575ffeea88005826232353bebb",
+      "bytes": 9097,
+      "mode": 436
+    },
+    "flow/lvsrpt.py": {
+      "sha256": "00a3b79a7749d79d2493d3ad3df0c5d8d4a2a3c49dca55d0124331bdac0b8e24",
+      "bytes": 908,
+      "mode": 436
+    },
+    "flow/lvsrpt2.py": {
+      "sha256": "26dbfac1dff20b12979376cb629faebc3dfa9b62995d8e5e4f238f9f81fad6f2",
+      "bytes": 826,
+      "mode": 436
+    },
+    "flow/mkcdl.py": {
+      "sha256": "5b1aa11ae8f61514abe9f38863eecf56301b9c6aa4c4809464c8b93e380a7a23",
+      "bytes": 1411,
+      "mode": 436
+    },
+    "flow/pinmetal.tcl": {
+      "sha256": "623703e779010ae149af9ec0d7b7b2da229fd01939dff4017118c231e3a0d2b3",
+      "bytes": 663,
+      "mode": 436
+    },
+    "flow/post.tcl": {
+      "sha256": "8e67e83fb6ee0a9344139eb163a2d38a3e05d63eeedd61d77c47365486d8fac2",
+      "bytes": 936,
+      "mode": 436
+    },
+    "flow/route.tcl": {
+      "sha256": "252939d98cc25838b6d7acd2b534d0fb31a2f5b57c8b3f6c6269ce1458c7c323",
+      "bytes": 1054,
+      "mode": 436
+    },
+    "flow/sta_grt.tcl": {
+      "sha256": "bc4c10ab01d83f7896c1d66ec71efc069aa27db3a2fbeb2fbe954f27a4b569cf",
+      "bytes": 426,
+      "mode": 436
+    },
+    "flow/sta_io.tcl": {
+      "sha256": "399cec967aed5db94921c51bb3e7bd63ba60f4003e21f6d443d5e9c13579eaaa",
+      "bytes": 512,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "fb945eda0563430367f1e1a41ca39817bc97b6e230cdc3b42db88f6b953bf46b",
+      "bytes": 3052,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "30a5c5dfaf1cb2c99086dd22e49f59241848859b646082f41446b39610464fbf",
+      "bytes": 10684820,
+      "mode": 436
+    },
+    "src/siphash.v": {
+      "sha256": "a91ed00474fe20eb36659183db54fad568b907b0729657601105c9d8fbcb6796",
+      "bytes": 20979,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "30a5c5dfaf1cb2c99086dd22e49f59241848859b646082f41446b39610464fbf"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "30a5c5dfaf1cb2c99086dd22e49f59241848859b646082f41446b39610464fbf",
+      "threshold_mv": 54.0,
+      "policy_sha256": "e31237e7c3a5f45a668ce946c106de7f3f29bfc840460ab05cf279be1f3106be",
+      "result_sha256": "af038deb6a7b2f35d2b04d74d3d7a16c3cfe8a136d99c809d36326c4d52854d1"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "30a5c5dfaf1cb2c99086dd22e49f59241848859b646082f41446b39610464fbf",
+      "ir_policy_sha256": "e31237e7c3a5f45a668ce946c106de7f3f29bfc840460ab05cf279be1f3106be",
+      "qualification_sha256": "99518f5cb9f27ca3c29cc146dc9281a6cf9cb46aaf3ebca17e42d283a7fcecc1"
+    }
+  }
+}

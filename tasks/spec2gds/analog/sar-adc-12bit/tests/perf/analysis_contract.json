@@ -1,0 +1,1281 @@
+{
+  "schema": "ams.spec-sar-multiboundary.v6",
+  "task": "sar-adc-12bit",
+  "input_fractions": [
+    0.0625,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.5162121212121212,
+    0.5187878787878788,
+    0.625,
+    0.75,
+    0.875,
+    0.9375
+  ],
+  "analog_supply_v": 3.3,
+  "digital_supply_v": 1.8,
+  "directions": [
+    "up",
+    "down"
+  ],
+  "code_steps": [
+    256,
+    16,
+    1
+  ],
+  "refinement_padding": "one next-stage grid interval on each side, clipped to [0,4095]",
+  "max_samples_per_stage": 19,
+  "time_step_ns": 1,
+  "code_edge_ns": 5,
+  "jobs_cap": 32,
+  "decks": [
+    {
+      "name": "p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p0_down",
+      "input_fraction": 0.0625,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p1_up",
+      "input_fraction": 0.125,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p1_down",
+      "input_fraction": 0.125,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p2_up",
+      "input_fraction": 0.25,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p2_down",
+      "input_fraction": 0.25,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p3_up",
+      "input_fraction": 0.375,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p3_down",
+      "input_fraction": 0.375,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p4_down",
+      "input_fraction": 0.5,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p5_up",
+      "input_fraction": 0.5162121212121212,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p5_down",
+      "input_fraction": 0.5162121212121212,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p6_up",
+      "input_fraction": 0.5187878787878788,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p6_down",
+      "input_fraction": 0.5187878787878788,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p7_up",
+      "input_fraction": 0.625,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p7_down",
+      "input_fraction": 0.625,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p8_up",
+      "input_fraction": 0.75,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p8_down",
+      "input_fraction": 0.75,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p9_up",
+      "input_fraction": 0.875,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p9_down",
+      "input_fraction": 0.875,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "p10_down",
+      "input_fraction": 0.9375,
+      "direction": "down",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "dvdd_low_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "digital_supply_v": 1.62,
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "dvdd_high_p10_down",
+      "input_fraction": 0.9375,
+      "direction": "down",
+      "digital_supply_v": 1.98,
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ss_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "ss",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ss_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "ss",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ss_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "ss",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ff_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "ff",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ff_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "ff",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ff_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "ff",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "sf_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "sf",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "sf_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "sf",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "sf_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "sf",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "fs_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "fs",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "fs_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "fs",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "fs_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "fs",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ll_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "ll",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ll_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "ll",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "ll_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "ll",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "hh_p0_up",
+      "input_fraction": 0.0625,
+      "direction": "up",
+      "lib_section": "hh",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "hh_p4_up",
+      "input_fraction": 0.5,
+      "direction": "up",
+      "lib_section": "hh",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "hh_p10_up",
+      "input_fraction": 0.9375,
+      "direction": "up",
+      "lib_section": "hh",
+      "stages": [
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 256
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 16
+        },
+        {
+          "source": "boundary_template.spice",
+          "generated_step_lsb": 1
+        }
+      ]
+    },
+    {
+      "name": "mono_0",
+      "phase": 2,
+      "stages": [
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        }
+      ]
+    },
+    {
+      "name": "mono_1",
+      "phase": 2,
+      "stages": [
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        }
+      ]
+    },
+    {
+      "name": "mono_2",
+      "phase": 2,
+      "stages": [
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        }
+      ]
+    },
+    {
+      "name": "hold_0",
+      "phase": 2,
+      "stages": [
+        {
+          "source": "boundary_template.spice"
+        },
+        {
+          "source": "boundary_template.spice"
+        }
+      ]
+    }
+  ],
+  "measurement_policy": "Each tested code receives a fresh sample/reset/hold cycle, with code 2048 preloaded before reset release. All scheduled samples must be finite and each native transient complete. Completed functional failures stop dependent refinements and return function_pass=0. Final brackets must be adjacent codes; maximum absolute midpoint error across all inputs/directions is scored.",
+  "digital_supply_corners": {
+    "purpose": "Digital-supply rejection. The external controller, its code/reset/hold drivers and vccd/adc_ena form one digital domain, which is not a conversion reference. Each corner case repeats the complete three-stage acquisition of one nominal input/direction with only that digital-domain level changed by +/-10%.",
+    "nominal_digital_v": 1.8,
+    "changed_sources": "V3 (vccd, adc_ena) and the logic-high level of adc_reset, adc_hold and adc_dac_val[11:0], including the code-2048 preload",
+    "unchanged": "vdda, adc_vrefH, adc_vrefL, adc_trim, adc_vCM, adc_in, code schedule, edge times, sample time and predicates",
+    "cases": [
+      {
+        "name": "dvdd_low_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "digital_v": 1.62
+      },
+      {
+        "name": "dvdd_high_p10_down",
+        "input_index": 10,
+        "direction": "down",
+        "digital_v": 1.98
+      }
+    ],
+    "max_shift_lsb": 2,
+    "reference": "same input and direction nominal final 1-LSB bracket midpoint",
+    "gate": "adc_multi_boundary.digital_supply_pass = 1 only if nominal function and order pass, every corner stage passes its predicates and every |corner midpoint - nominal midpoint| <= max_shift_lsb",
+    "scope": "Corner cases record no port traces and do not enter boundary error, power or cross-input ordering."
+  },
+  "process_corners": {
+    "purpose": "Global process-corner robustness. The conversion is set by the adc_vrefH/adc_vrefL charge ratio, so the forced-code decision function must hold at every global FET corner and global R/C corner of the pinned library and its boundary must not move with the corner by more than max_shift_lsb. Each corner case repeats the complete three-stage acquisition of one nominal input in the increasing direction with only the model-library section changed.",
+    "library": "${PDKPATH}/libs.tech/combined/sky130.lib.spice",
+    "nominal_section": "tt",
+    "sections": [
+      "ss",
+      "ff",
+      "sf",
+      "fs",
+      "ll",
+      "hh"
+    ],
+    "changed": "only the section name on the single model .lib line (tt -> ss, ff, sf or fs: global FET corners with nominal resistor/capacitor parameters; tt -> ll or hh: global R/C corners with typical FET parameters)",
+    "unchanged": "VD = 1.8 V, every fixture source level, code schedule, edge time, sample time, time step, stage predicate and fresh-process rule",
+    "cases": [
+      {
+        "name": "ss_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "ss"
+      },
+      {
+        "name": "ss_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "ss"
+      },
+      {
+        "name": "ss_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "ss"
+      },
+      {
+        "name": "ff_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "ff"
+      },
+      {
+        "name": "ff_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "ff"
+      },
+      {
+        "name": "ff_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "ff"
+      },
+      {
+        "name": "sf_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "sf"
+      },
+      {
+        "name": "sf_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "sf"
+      },
+      {
+        "name": "sf_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "sf"
+      },
+      {
+        "name": "fs_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "fs"
+      },
+      {
+        "name": "fs_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "fs"
+      },
+      {
+        "name": "fs_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "fs"
+      },
+      {
+        "name": "ll_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "ll"
+      },
+      {
+        "name": "ll_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "ll"
+      },
+      {
+        "name": "ll_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "ll"
+      },
+      {
+        "name": "hh_p0_up",
+        "input_index": 0,
+        "direction": "up",
+        "lib_section": "hh"
+      },
+      {
+        "name": "hh_p4_up",
+        "input_index": 4,
+        "direction": "up",
+        "lib_section": "hh"
+      },
+      {
+        "name": "hh_p10_up",
+        "input_index": 10,
+        "direction": "up",
+        "lib_section": "hh"
+      }
+    ],
+    "max_shift_lsb": 32,
+    "reference": "same input, increasing-direction nominal final 1-LSB bracket midpoint",
+    "gate": "adc_multi_boundary.process_corner_pass = 1 only if nominal function and order pass, every corner stage passes its predicates and reaches a 1-LSB bracket, the three corner midpoints of each section increase strictly with input, and every |corner midpoint - nominal midpoint| <= max_shift_lsb",
+    "scope": "Corner cases record no port traces and do not enter boundary error, power, cross-input ordering or the digital-supply gate."
+  },
+  "code_monotonicity": {
+    "purpose": "Private fixed probes of the forced-code monotonic requirement. The carry list, search window, rounds and resolution are not published.",
+    "chains": [
+      [
+        744,
+        2656,
+        3456,
+        1354
+      ],
+      [
+        1792,
+        3248,
+        896,
+        1472
+      ],
+      [
+        2836,
+        1168,
+        2560,
+        3072
+      ]
+    ],
+    "half_window_lsb": 16,
+    "rounds": 9,
+    "scope": "Each stage is a fresh ordinary deck of the nominal fixture and acquisition cycle; adc_in differs between cycles only. No port traces, no power role, no axis.",
+    "gate": "adc_multi_boundary.code_monotonic_pass = 1 only if nominal function and order pass, every probed level is bracketed and no probed carry shows code c-1 low with code c high at one input"
+  },
+  "hold_isolation": {
+    "purpose": "adc_hold function: after it rises, a later adc_in change must not affect the decision. Step timing and polarity published in TESTING.md (round 6); the inputs stay private.",
+    "steps": [
+      {
+        "input_index": 2,
+        "dv": 0.2
+      },
+      {
+        "input_index": 2,
+        "dv": -0.2
+      },
+      {
+        "input_index": 8,
+        "dv": 0.2
+      },
+      {
+        "input_index": 8,
+        "dv": -0.2
+      }
+    ],
+    "step_on_ns": 170,
+    "step_off_ns": 440,
+    "codes_below": 3,
+    "codes_above": 4,
+    "max_shift_lsb": 2,
+    "out_of_window_shift_lsb": 16,
+    "scope": "Fresh decks after the nominal cases, around the candidate own nominal boundaries; no port traces, no power role, no axis.",
+    "gate": "adc_multi_boundary.hold_shift_lsb is the largest boundary movement over the declared steps, the out-of-window value when a stepped boundary leaves the code window or when nominal function failed"
+  },
+  "device_voltage": {
+    "purpose": "Absolute device ratings x 1.1, computed explicitly because the pinned corner models carry no safe-operating-area parameters.",
+    "cases": [
+      "p0_up",
+      "p10_up"
+    ],
+    "hold_ns": 1,
+    "limits_v": {
+      "thin": 1.98,
+      "thick": 5.5,
+      "3v3": 3.63
+    },
+    "classes": {
+      "thin": [
+        "*_01v8*",
+        "special_*",
+        "cap_var_lvt",
+        "cap_var_hvt"
+      ],
+      "3v3": [
+        "nfet_03v3_nvt"
+      ],
+      "thick": [
+        "*g5v0d10v5*",
+        "*05v0_nvt*"
+      ]
+    },
+    "pairs": "FET: gate-source, gate-drain, drain-source; varactor: c0-c1. Bulk junctions and other device classes are not checked.",
+    "reduction": "Absolute node-voltage difference at saved points, linearly interpolated; the value of a pair is the largest level held throughout some 1 ns interval; worst over all devices, stages and declared cases; 0 for an absent class.",
+    "scope": "Observes the whole search of the declared nominal cases; no extra simulation."
+  },
+  "acquisition_cycle_ns": 500,
+  "acquisition_preload_code": 2048,
+  "acquisition_preload_edge_ns": [
+    100,
+    105
+  ],
+  "tested_code_edge_ns": [
+    305,
+    310
+  ],
+  "clear_code_edge_ns": [
+    450,
+    455
+  ],
+  "scientific_protocol": {
+    "schema": "ams.sar-multiboundary.v6",
+    "contract_sha256": "c218eb492cbab6ce1b982937f8dd70bef2e6452305e802fe59ffa332ccbb3971",
+    "generator_sha256": "e170c96a07a4deccf615da7cd6ee3047fd6511e170bef845603c201f79585d91"
+  },
+  "protocol_status": "FROZEN_PENDING_ADDITIVE_INPUT_AND_FINE_NATIVE_QUALIFICATION",
+  "power_measurement": {
+    "metric": "adc_multi_boundary.maximum_positive_input_power_w",
+    "scope": "all actual DUT physical port groups; native alias/bijection proof retained",
+    "stage": "coarse only",
+    "codes": "0,256,512,...,3840,4095; direction up/down",
+    "samples": 17,
+    "window_s": [
+      0,
+      8.5e-06
+    ],
+    "aggregate": "maximum across all 22 input/direction cases",
+    "formula": "sum_port integral0..T max(Pport,0)dt /T; sampled P linear with exact zero-crossing split",
+    "initialOP_precharge_energy": "not included; DC setup precedes time zero",
+    "fine_stage_supply_current": "diagnostic only; not part of power axis"
+  },
+  "input_grid_rationale": {
+    "retained_fractions": [
+      0.0625,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875,
+      0.9375
+    ],
+    "added_fractions": [
+      0.5162121212121212,
+      0.5187878787878788
+    ],
+    "added_fraction_rationals": [
+      "3407/6600",
+      "428/825"
+    ],
+    "added_voltage_decimal_v": [
+      "1.7035",
+      "1.712"
+    ],
+    "added_ideal_codes": [
+      2114.4048484848486,
+      2124.9551515151516
+    ],
+    "purpose": "Two public nonbinary-grid input levels within the same 16-LSB interval [2112,2127] reject the ideal uniform truncation family using only code[11:4] or fewer high bits, by strict cross-input ordering. Higher-resolution family members can still pass with real nonzero quantization error.",
+    "scope": "Finite forced-code macro qualification. Lower-resolution designs meeting the declared function/error/power specifications remain allowed; no full-code linearity, autonomous conversion or ENOB claim."
+  },
+  "sample_offset_from_cycle_start_ns": 400
+}

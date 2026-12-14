@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "task": "secworks-aes-opt",
+  "top": "aes",
+  "functional": [
+    {
+      "id": "F01_reset_map",
+      "assertion_count": 25,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase A \u2014 reset state, identity registers, read map"
+    },
+    {
+      "id": "F02_reset_datapath",
+      "assertion_count": 9,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase A2 \u2014 the reset state of the writable registers, read out through"
+    },
+    {
+      "id": "F03_published_vectors",
+      "assertion_count": 198,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase B \u2014 published vectors"
+    },
+    {
+      "id": "F04_ecb_sequences",
+      "assertion_count": 48,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase B2 \u2014 the same two published four-block ECB sets, this time driven"
+    },
+    {
+      "id": "F05_structural_vectors",
+      "assertion_count": 270,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase C \u2014 structural corners"
+    },
+    {
+      "id": "F06_seeded_vectors",
+      "assertion_count": 432,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// Phase D \u2014 pseudo-random, xorshift*64 seed 0x4145533139372D31"
+    },
+    {
+      "id": "F07_fresh_key",
+      "assertion_count": 9,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E1: set up the FIPS-197 App. B vector and confirm it reproduces from a"
+    },
+    {
+      "id": "F08_command_mask",
+      "assertion_count": 3,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E2: a CTRL write with neither command bit set is not a command, and the"
+    },
+    {
+      "id": "F09_readonly_registers",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E3: writes to the read-only addresses have no effect."
+    },
+    {
+      "id": "F10_write_decode",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E4: writes just outside the KEY and BLOCK ranges, and to unmapped space,"
+    },
+    {
+      "id": "F11_key_width",
+      "assertion_count": 9,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E5: with a 128-bit key selected, KEY4..KEY7 take no part in the cipher."
+    },
+    {
+      "id": "F12_back_to_back",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E6: back-to-back \u2014 the next command is issued in the first cycle after"
+    },
+    {
+      "id": "F13_busy_traffic",
+      "assertion_count": 1,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E7: bus traffic that is not a register write does not disturb an"
+    },
+    {
+      "id": "F14_reset_abort",
+      "assertion_count": 12,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E8: reset asserted while an operation is in flight returns the DUT to"
+    },
+    {
+      "id": "F15_idle_hold",
+      "assertion_count": 2,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E9: an idle bus does not disturb the result or the status flags."
+    },
+    {
+      "id": "F16_key_length_switch",
+      "assertion_count": 18,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// E10: a second key length selected on a resident key. The 256-bit key"
+    },
+    {
+      "id": "F17_boundary_contract",
+      "assertion_count": 18,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "boundary_contract"
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "functional_exit_codes": [
+    0
+  ],
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "79553135ab30a03fdea5a6f999aaf9b8ce49c470f25e22dbe939cee8c86b18fd",
+    "timeout_seconds": 3600
+  }
+}

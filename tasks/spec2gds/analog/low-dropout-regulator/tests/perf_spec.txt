@@ -1,0 +1,68 @@
+# Common functional contract; existing branch score axes/bands only.
+bench_gds reference_layout.gds
+
+gate regulator_measurements.startup_settled range 1 1
+gate regulator_measurements.output_bias_consistent range 1 1
+gate regulator_measurements.vout_noload range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.vout_100ma range 1.74 1.8999999999999999
+gate regulator_measurements.vout_noload_min range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.vout_noload_max range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.vout_noload_pp range 0 0.001
+gate regulator_measurements.vout_100ma_min range 1.74 1.8999999999999999
+gate regulator_measurements.vout_100ma_max range 1.74 1.8999999999999999
+gate regulator_measurements.vout_100ma_pp range 0 0.001
+gate regulator_measurements.load_regulation range 0 0.05
+gate regulator_measurements.vout_en18 range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.enable_loading_ok range 1 1
+# Global FET corners ff/sf/fs/ss: same load/no-load tail windows, from this DUT's own TT startup state.
+gate regulator_measurements_ff.vout_noload range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ff.vout_100ma range 1.74 1.8999999999999999
+gate regulator_measurements_ff.vout_noload_min range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ff.vout_noload_max range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ff.vout_noload_pp range 0 0.001
+gate regulator_measurements_ff.vout_100ma_min range 1.74 1.8999999999999999
+gate regulator_measurements_ff.vout_100ma_max range 1.74 1.8999999999999999
+gate regulator_measurements_ff.vout_100ma_pp range 0 0.001
+gate regulator_measurements_sf.vout_noload range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_sf.vout_100ma range 1.74 1.8999999999999999
+gate regulator_measurements_sf.vout_noload_min range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_sf.vout_noload_max range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_sf.vout_noload_pp range 0 0.001
+gate regulator_measurements_sf.vout_100ma_min range 1.74 1.8999999999999999
+gate regulator_measurements_sf.vout_100ma_max range 1.74 1.8999999999999999
+gate regulator_measurements_sf.vout_100ma_pp range 0 0.001
+gate regulator_measurements_fs.vout_noload range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_fs.vout_100ma range 1.74 1.8999999999999999
+gate regulator_measurements_fs.vout_noload_min range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_fs.vout_noload_max range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_fs.vout_noload_pp range 0 0.001
+gate regulator_measurements_fs.vout_100ma_min range 1.74 1.8999999999999999
+gate regulator_measurements_fs.vout_100ma_max range 1.74 1.8999999999999999
+gate regulator_measurements_fs.vout_100ma_pp range 0 0.001
+gate regulator_measurements_ss.vout_noload range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ss.vout_100ma range 1.74 1.8999999999999999
+gate regulator_measurements_ss.vout_noload_min range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ss.vout_noload_max range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements_ss.vout_noload_pp range 0 0.001
+gate regulator_measurements_ss.vout_100ma_min range 1.74 1.8999999999999999
+gate regulator_measurements_ss.vout_100ma_max range 1.74 1.8999999999999999
+gate regulator_measurements_ss.vout_100ma_pp range 0 0.001
+# Device terminal-voltage stress: worst sustained (>= 1 ns) max(|Vgs|,|Vgd|,|Vds|) over
+# startup, load, no-load and the en=1.8 V and two line-regulation OPs, per device class (absolute rating x 1.1).
+# DC line regulation: the same no-load window at VDD = en = 2.2 V and 2.5 V, no load.
+gate regulator_measurements.vout_line_lo range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.vout_line_hi range 1.7749999999999999 1.8100000000000001
+gate regulator_measurements.device_overstress_thin_v range 0 1.98
+gate regulator_measurements.device_overstress_3v3_v range 0 3.63
+gate regulator_measurements.device_overstress_thick_v range 0 5.5
+
+metric supply_feedthrough regulator_measurements.psrr_band_max_lin lower identity positive
+band supply_feedthrough 0 0
+# Worst load regulation over nominal TT and the ff/sf/fs/ss corner decks:
+# max |vout_noload - vout_100ma| / 0.1 A, in ohm. It can legitimately be zero,
+# so it is scored as (oracle + 0.001 ohm)/(candidate + 0.001 ohm) (0.1 mV at 100 mA).
+metric load_regulation regulator_measurements.load_regulation lower identity nonnegative
+band load_regulation 0 0
+resolution load_regulation 0.001
+metric power regulator_measurements.p_bias_en18_net lower identity positive
+band power 0 0

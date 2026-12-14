@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "policy": "fixed-met5-native-pdnsim-v2",
+  "task": "essenceia-blake2-asic-opt",
+  "top": "tt_um_essen",
+  "nominal_voltage_v": 1.8,
+  "threshold_mv": 54.0,
+  "corner": "tt_025C_1v80",
+  "layer": "met5",
+  "dbu_per_um": 1000,
+  "sources": {
+    "VDD": [
+      {
+        "x_um": 96.38,
+        "y_um": 84.32,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 286.38,
+        "y_um": 84.32,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 96.38,
+        "y_um": 274.72,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 286.38,
+        "y_um": 274.72,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      }
+    ],
+    "VSS": [
+      {
+        "x_um": 96.37,
+        "y_um": 97.92,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 286.35,
+        "y_um": 97.92,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 96.37,
+        "y_um": 288.32,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 286.35,
+        "y_um": 288.32,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      }
+    ]
+  },
+  "candidate_constraint": "Fully cover each fixed 1 um square with connected same-rail met5 SWire metal. Native sources must belong to disjoint nonempty contact sets, be within 5 um of the center and share local met5 continuity in the centered 10 um square.",
+  "source_mapping": {
+    "mode": "openroad-vsrc",
+    "max_center_distance_um": 5.0,
+    "metric": "euclidean",
+    "support": "same-rail-met5-swire-union",
+    "neighborhood": "centered-10um-square",
+    "ownership": "disjoint-nonempty-native-source-sets"
+  }
+}

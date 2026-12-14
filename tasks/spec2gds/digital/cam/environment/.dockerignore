@@ -1,0 +1,22 @@
+# Only implementation and submission assets enter the build context.
+**
+!Dockerfile
+!README.md
+!ic_atlas_checkpoint.sh
+!ic_atlas_stamp.c
+!measure.sdc
+!archive_flow_artifacts.sh
+!constraint.sdc
+!flow_stub/
+!flow_stub/**
+!scaffold/
+!scaffold/**
+!spec/
+!spec/**
+
+!session_clock.py
+
+!bootstrap_policy.json
+!check_agent_environment.py
+!dependencies/
+!dependencies/**

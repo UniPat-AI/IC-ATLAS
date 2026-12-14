@@ -1,0 +1,120 @@
+# Exact live-oracle ratios; no score band or ratio/total cap.
+# metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
+# Physical or functional failure 0; both pass product(ratio**exponent, area included); exponents in continuous_score.AXIS_EXPONENTS.
+# higher=c/o; lower=o/c; nonnegative lower error axes use (o+delta)/(c+delta) with their
+# declared resolution delta.
+bench_gds reference_layout.gds
+
+# Generated from v3_config.json (20p step): open-loop, 1 pF load, lock and corner gates.
+gate pll_osc.swing range 1.70 2.00
+gate pll_osc.per5 positive
+gate pll_osc.output_response_valid range 1 1
+gate pll_control_080.swing range 1.70 2.00
+gate pll_control_080.per5 positive
+gate pll_control_080.output_response_valid range 1 1
+gate pll_control_response.frequency_ratio range 1.005 1.3
+gate pll_trim_1111.swing range 1.70 2.00
+gate pll_trim_1111.per5 positive
+gate pll_trim_1111.output_response_valid range 1 1
+gate pll_trim_response.period_ratio range 1.03 1.35
+gate pll_osc_load.swing range 1.70 2.00
+gate pll_osc_load.output_response_valid range 1 1
+gate pll_lock_p1.swing range 1.70 2.00
+gate pll_lock_p1.output_response_valid range 1 1
+gate pll_lock_p1.lock_period_ratio range 0.999 1.001
+gate pll_lock_p1.period_spread range 0 0.015
+gate pll_lock_p1.vcon_drift abs 0 0.01
+gate pll_lock_p1_ss.swing range 1.70 2.00
+gate pll_lock_p1_ss.output_response_valid range 1 1
+gate pll_lock_p1_ss.lock_period_ratio range 0.999 1.001
+gate pll_lock_p1_ss.period_spread range 0 0.015
+gate pll_lock_p1_ss.vcon_drift abs 0 0.01
+gate pll_lock_p1_ff.swing range 1.70 2.00
+gate pll_lock_p1_ff.output_response_valid range 1 1
+gate pll_lock_p1_ff.lock_period_ratio range 0.999 1.001
+gate pll_lock_p1_ff.period_spread range 0 0.015
+gate pll_lock_p1_ff.vcon_drift abs 0 0.01
+gate pll_lock_p1_fs.swing range 1.70 2.00
+gate pll_lock_p1_fs.output_response_valid range 1 1
+gate pll_lock_p1_fs.lock_period_ratio range 0.999 1.001
+gate pll_lock_p1_fs.period_spread range 0 0.015
+gate pll_lock_p1_fs.vcon_drift abs 0 0.01
+gate pll_lock_p1_sf.swing range 1.70 2.00
+gate pll_lock_p1_sf.output_response_valid range 1 1
+gate pll_lock_p1_sf.lock_period_ratio range 0.999 1.001
+gate pll_lock_p1_sf.period_spread range 0 0.015
+gate pll_lock_p1_sf.vcon_drift abs 0 0.01
+gate pll_lock_p2.swing range 1.70 2.00
+gate pll_lock_p2.output_response_valid range 1 1
+gate pll_lock_p2.lock_period_ratio range 0.999 1.001
+gate pll_lock_p2.period_spread range 0 0.015
+gate pll_lock_p2.vcon_drift abs 0 0.01
+gate pll_lock_p3.swing range 1.70 2.00
+gate pll_lock_p3.output_response_valid range 1 1
+gate pll_lock_p3.lock_period_ratio range 0.999 1.001
+gate pll_lock_p3.period_spread range 0 0.015
+gate pll_lock_p3.vcon_drift abs 0 0.01
+gate pll_lock_p4.swing range 1.70 2.00
+gate pll_lock_p4.output_response_valid range 1 1
+gate pll_lock_p4.lock_period_ratio range 0.999 1.001
+gate pll_lock_p4.period_spread range 0 0.015
+gate pll_lock_p4.vcon_drift abs 0 0.01
+gate pll_lock_p5.swing range 1.70 2.00
+gate pll_lock_p5.output_response_valid range 1 1
+gate pll_lock_p5.lock_period_ratio range 0.999 1.001
+gate pll_lock_p5.period_spread range 0 0.015
+gate pll_lock_p5.vcon_drift abs 0 0.01
+gate pll_osc_ss.swing range 1.70 2.00
+gate pll_osc_ss.per5 positive
+gate pll_osc_ss.output_response_valid range 1 1
+gate pll_control_080_ss.swing range 1.70 2.00
+gate pll_control_080_ss.per5 positive
+gate pll_control_080_ss.output_response_valid range 1 1
+gate pll_control_response_ss.frequency_ratio range 1.005 1.3
+gate pll_trim_1111_ss.swing range 1.70 2.00
+gate pll_trim_1111_ss.per5 positive
+gate pll_trim_1111_ss.output_response_valid range 1 1
+gate pll_trim_response_ss.period_ratio range 1.03 1.35
+gate pll_osc_ff.swing range 1.70 2.00
+gate pll_osc_ff.per5 positive
+gate pll_osc_ff.output_response_valid range 1 1
+gate pll_control_080_ff.swing range 1.70 2.00
+gate pll_control_080_ff.per5 positive
+gate pll_control_080_ff.output_response_valid range 1 1
+gate pll_control_response_ff.frequency_ratio range 1.005 1.3
+gate pll_trim_1111_ff.swing range 1.70 2.00
+gate pll_trim_1111_ff.per5 positive
+gate pll_trim_1111_ff.output_response_valid range 1 1
+gate pll_trim_response_ff.period_ratio range 1.03 1.35
+gate pll_osc_fs.swing range 1.70 2.00
+gate pll_osc_fs.per5 positive
+gate pll_osc_fs.output_response_valid range 1 1
+gate pll_control_080_fs.swing range 1.70 2.00
+gate pll_control_080_fs.per5 positive
+gate pll_control_080_fs.output_response_valid range 1 1
+gate pll_control_response_fs.frequency_ratio range 1.005 1.3
+gate pll_trim_1111_fs.swing range 1.70 2.00
+gate pll_trim_1111_fs.per5 positive
+gate pll_trim_1111_fs.output_response_valid range 1 1
+gate pll_trim_response_fs.period_ratio range 1.03 1.35
+gate pll_osc_sf.swing range 1.70 2.00
+gate pll_osc_sf.per5 positive
+gate pll_osc_sf.output_response_valid range 1 1
+gate pll_control_080_sf.swing range 1.70 2.00
+gate pll_control_080_sf.per5 positive
+gate pll_control_080_sf.output_response_valid range 1 1
+gate pll_control_response_sf.frequency_ratio range 1.005 1.3
+gate pll_trim_1111_sf.swing range 1.70 2.00
+gate pll_trim_1111_sf.per5 positive
+gate pll_trim_1111_sf.output_response_valid range 1 1
+gate pll_trim_response_sf.period_ratio range 1.03 1.35
+gate pll_lock_response.device_overstress_thin_v range 0 1.98
+gate pll_lock_response.device_overstress_3v3_v range 0 3.63
+gate pll_lock_response.device_overstress_thick_v range 0 5.5
+
+# Worst lock-point period spread (TT and corners), worst control-frequency ratio over the
+# included conditions, and worst settled lock-mode input power over the TT lock points.
+metric lock_jitter pll_lock_response.worst_period_spread lower identity nonnegative
+resolution lock_jitter 1e-3
+metric tuning_range pll_control_response.worst_frequency_ratio higher identity positive
+metric power pll_lock_response.worst_settled_input_power_w lower identity positive

@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "cv32e40p-opt",
+  "top": "cv32e40p_top",
+  "functional": [
+    {
+      "id": "F01_integer_arithmetic",
+      "members": [
+        "halted",
+        "mem:00001200",
+        "mem:00001204",
+        "mem:00001208",
+        "mem:0000120c",
+        "mem:00001210",
+        "mem:00001214",
+        "mem:00001218",
+        "mem:0000121c",
+        "mem:00001220",
+        "mem:00001224",
+        "mem:00001228",
+        "mem:0000122c",
+        "mem:00001230",
+        "mem:00001234",
+        "mem:00001238",
+        "mem:0000123c",
+        "mem:00001240",
+        "mem:00001244",
+        "mem:00001248"
+      ]
+    },
+    {
+      "id": "F02_compressed_instructions",
+      "members": [
+        "halted",
+        "mem:00001010",
+        "mem:00001020",
+        "mem:00001200",
+        "mem:00001204",
+        "mem:00001208",
+        "mem:0000120c",
+        "mem:00001210",
+        "mem:00001214",
+        "mem:00001218",
+        "mem:0000121c",
+        "mem:00001220",
+        "mem:00001224",
+        "mem:00001228",
+        "mem:0000122c",
+        "mem:00001230"
+      ]
+    },
+    {
+      "id": "F03_load_store",
+      "members": [
+        "halted",
+        "mem:00000f00",
+        "mem:00001100",
+        "mem:00001200",
+        "mem:00001300",
+        "mem:00001400",
+        "mem:00001500",
+        "mem:00001600",
+        "mem:00001604",
+        "mem:00001608",
+        "mem:0000160c",
+        "mem:00001610",
+        "mem:00001614",
+        "mem:00001618",
+        "mem:0000161c",
+        "mem:00001620",
+        "mem:00001624",
+        "mem:00001628",
+        "mem:0000162c",
+        "mem:00001630",
+        "mem:00001634",
+        "mem:00001638",
+        "mem:0000163c",
+        "mem:00001640",
+        "mem:00001644",
+        "mem:00001648",
+        "mem:0000164c"
+      ]
+    },
+    {
+      "id": "F04_control_transfer",
+      "members": [
+        "halted",
+        "mem:00001200",
+        "mem:00001204",
+        "mem:00001208",
+        "mem:0000120c",
+        "mem:00001210",
+        "mem:00001214",
+        "mem:00001218",
+        "mem:0000121c",
+        "mem:00001220"
+      ]
+    },
+    {
+      "id": "F05_multiply_divide",
+      "members": [
+        "halted",
+        "mem:00001200",
+        "mem:00001204",
+        "mem:00001208",
+        "mem:0000120c",
+        "mem:00001210",
+        "mem:00001214",
+        "mem:00001218",
+        "mem:0000121c",
+        "mem:00001220",
+        "mem:00001224",
+        "mem:00001228",
+        "mem:0000122c",
+        "mem:00001230",
+        "mem:00001234",
+        "mem:00001238",
+        "mem:0000123c",
+        "mem:00001240",
+        "mem:00001244",
+        "mem:00001248",
+        "mem:0000124c",
+        "directed_halted",
+        "mem:00001300",
+        "mem:00001304"
+      ]
+    },
+    {
+      "id": "F06_csr_and_traps",
+      "members": [
+        "halted",
+        "mem:00001100",
+        "mem:00001104",
+        "mem:00001108",
+        "mem:0000110c",
+        "mem:00001110",
+        "mem:00001114",
+        "mem:00001200",
+        "mem:00001204",
+        "mem:00001208",
+        "mem:0000120c",
+        "mem:00001210",
+        "mem:00001214",
+        "mem:00001218",
+        "mem:0000121c",
+        "mem:00001220",
+        "mem:00001224",
+        "mem:00001228",
+        "mem:0000122c",
+        "mem:00001230",
+        "mem:00001234",
+        "mem:00001400",
+        "mem:00001404",
+        "mem:00001408",
+        "mem:0000140c",
+        "mem:00001410",
+        "mem:00001414",
+        "mem:00001418",
+        "mem:0000141c",
+        "mem:00001440",
+        "mem:00001308"
+      ]
+    },
+    {
+      "id": "F07_mixed_program",
+      "members": [
+        "halted",
+        "mem:00001300",
+        "mem:00001304",
+        "mem:00001308",
+        "mem:0000130c",
+        "mem:00001310",
+        "mem:00001314",
+        "mem:00001318",
+        "mem:0000131c",
+        "mem:00001380",
+        "mem:00001384",
+        "mem:00001400",
+        "mem:00001404",
+        "mem:00001408",
+        "mem:0000140c",
+        "mem:00001410",
+        "mem:00001414",
+        "mem:00001418",
+        "mem:0000141c"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "one_event_per_assertion",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "2d5d3d2e23c9409402f6efbe7107a8761ada507e8d931c93c516ac993db6c761",
+    "timeout_seconds": 3600
+  }
+}

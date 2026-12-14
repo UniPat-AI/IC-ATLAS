@@ -1,0 +1,5 @@
+These external fixtures contain only the specified interface, fixed sources and
+loads. They contain no DUT implementation. The common runner receives the actual
+GDS or source netlist explicitly, prepares that input and binds it to these same
+fixtures. Input representation never selects different electrical analyses,
+measurements or functional gates. See the common TESTING.md and interface.json.

@@ -1,0 +1,26 @@
+{
+  "physical_ports": [
+    "VDD",
+    "VSS",
+    "clk",
+    "vcm"
+  ],
+  "wrapper_ports": [
+    "VDD",
+    "vcm",
+    "clk",
+    "VSS"
+  ],
+  "fixed_pins": {},
+  "magic_version": "8.3.681",
+  "submission": "/app/layout.gds",
+  "target_topology": null,
+  "energy_sources": [
+    "port_v1_w",
+    "port_v2_w"
+  ],
+  "energy_window_s": [
+    0.00060272216796875,
+    0.00075531005859375
+  ]
+}

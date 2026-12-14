@@ -1,0 +1,39 @@
+# Harbor task configuration; runtime and scoring policies are defined by the runner and verifier.
+schema_version = "1.2"
+artifacts = []
+
+[task]
+name = "ic-atlas-spec2gds-digital/i2c"
+description = "Implement an I2C master with an AXI4-Lite host interface from a frozen spec and author your own Yosys + OpenROAD backend flow on sky130hd, iterating on I2C byte rate per unit die area; fixed-workload benchmark energy participates with a benchmark energy-ratio exponent of 1.0."
+keywords = ["ic_atlas", "ppa-optimization", "openroad", "orfs", "sky130", "io", "i2c", "i2c-master", "axi4-lite", "open-drain", "authored-flow", "implement-from-spec"]
+
+[ic_atlas]
+schema_version = "ic_atlas-task/0.2"
+top_module = "i2c_master_axil"
+design_domain = "io"
+sub_domain = "i2c"
+
+[verifier]
+timeout_sec = 1110630.0
+user = "root"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 57600.0
+user = "ic_atlas"
+
+[environment]
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 16
+memory_mb = 24576
+storage_mb = 30720
+gpus = 0
+allow_internet = false
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
+

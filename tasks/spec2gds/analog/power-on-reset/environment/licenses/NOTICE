@@ -1,0 +1,20 @@
+Reference layout and given_netlist.spice derived from:
+  sky130_ajc_ip__por — Robin Matthew Tsang, Ajacci Ltd. Co.
+  https://github.com/efabless/sky130_ajc_ip__por
+  (upstream of the fork: https://github.com/ajcci/sky130_ajc_ip__por)
+  License: Apache-2.0 (LICENSE and NOTICE present upstream)
+  Commit: 5f10226e7a46a25ae28aa23b915154b9b32a377e
+  Taped out on the first Efabless Chipalooza 2024 test chip (one of 11 designs;
+  assembly: RTimothyEdwards/chipalooza_projects_1, cell chipalooza_testchip1).
+Circuit: the ANALOG CORE of a bandgap-type power-on-reset IP — upstream's
+`por_ana` plus its level-shifter/buffer glue, 1356 devices. It contains an RC
+oscillator timing core, a tapped resistor-string divider with an analog
+multiplexer, a hysteresis comparator, a Schmitt trigger, a bias current
+generator, and the output buffer chain. The IP's digital timing block
+(`por_dig`: the one-shot/reset-window counters built from standard cells) is
+NOT part of this task, so the thermometer-decoded trip select arrives on
+`otrip_decoded[7:0]` rather than the IP's `otrip[2:0]`.
+Modifications: the hierarchical GDS is shipped with its top cell renamed
+'layout'; no geometry was changed. given_netlist.spice is the flattened magic
+extraction refolded into functional blocks with multi-finger devices written as
+w=<total> nf=N; internal nets of the refolded blocks carry generated names.

@@ -1,0 +1,27 @@
+* Public external fixture: bandgap-reference, fast power-up with a supply pulse, tt, 27 C
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+xbg vdd vbg vss bias vss vss vss vss vss vss vss vdd vss vss vss vss vss vss vss vss spec_dut
+vdd vdd vss PWL(0 0 20u 1.8 0.001 1.8 0.0010001 1.81 0.00101 1.81 0.0010101 1.8)
+vss vss 0 0
+C1 vbg vss 100f m=1
+i2 vdd net1 250n
+XM3 bias net1 vss vss sky130_fd_pr__nfet_01v8 L=2 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+XM4 net1 net1 vss vss sky130_fd_pr__nfet_01v8 L=2 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+
+.option rshunt=1e12 gminsteps=0 reltol=1e-5 vntol=1e-8 abstol=1e-14
+.option method=gear maxord=2
+
+.param MC_SWITCH=0
+
+.temp 27
+.control
+save v(vbg)
+tran 1u 2m
+meas tran vbg_win_min MIN v(vbg) from=1.6m to=2m
+meas tran vbg_win_max MAX v(vbg) from=1.6m to=2m
+let vbg_win_pp = vbg_win_max - vbg_win_min
+print vbg_win_pp
+.endc
+.end

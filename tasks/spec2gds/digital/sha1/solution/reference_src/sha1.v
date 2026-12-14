@@ -1,0 +1,269 @@
+//======================================================================
+//
+// sha1.v
+// ------
+// Top level wrapper for the SHA-1 hash function providing
+// a simple memory like interface with 32 bit data access.
+//
+//
+// Author: Joachim Strombergson
+// Copyright (c) 2013  Secworks Sweden AB
+//
+// Redistribution and use in source and binary forms, with or
+// without modification, are permitted provided that the following
+// conditions are met:
+//
+// 1. Redistributions of source code must retain the above copyright
+//    notice, this list of conditions and the following disclaimer.
+//
+// 2. Redistributions in binary form must reproduce the above copyright
+//    notice, this list of conditions and the following disclaimer in
+//    the documentation and/or other materials provided with the
+//    distribution.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+// FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+// COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+// INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+// BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+// LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+// CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+// STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+// ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+// ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+//
+//======================================================================
+
+`default_nettype none
+
+module sha1(
+                               
+            input wire           clk,
+            input wire           reset_n,
+
+                       
+            input wire           cs,
+            input wire           we,
+
+                          
+            input wire  [7 : 0]  address,
+            input wire  [31 : 0] write_data,
+            output wire [31 : 0] read_data,
+            output wire          error
+           );
+
+                                                                    
+                                                 
+                                                                    
+  localparam ADDR_NAME0       = 8'h00;
+  localparam ADDR_NAME1       = 8'h01;
+  localparam ADDR_VERSION     = 8'h02;
+
+  localparam ADDR_CTRL        = 8'h08;
+  localparam CTRL_INIT_BIT    = 0;
+  localparam CTRL_NEXT_BIT    = 1;
+
+  localparam ADDR_STATUS      = 8'h09;
+  localparam STATUS_READY_BIT = 0;
+  localparam STATUS_VALID_BIT = 1;
+
+  localparam ADDR_BLOCK0    = 8'h10;
+  localparam ADDR_DIGEST0   = 8'h20;
+
+  localparam CORE_NAME0     = 32'h73686131;          
+  localparam CORE_NAME1     = 32'h20202020;          
+  localparam CORE_VERSION   = 32'h302e3630;          
+
+
+                                                                    
+                                                           
+                                                                    
+  reg init_reg;
+  reg init_new;
+
+  reg next_reg;
+  reg next_new;
+
+  reg ready_reg;
+
+  reg [31 : 0] block_reg [0 : 15];
+  reg          block_we;
+
+  reg digest_valid_reg;
+
+
+                                                                    
+           
+                                                                    
+  wire           core_ready;
+  wire [511 : 0] core_block;
+  wire [159 : 0] core_digest;
+  wire           core_digest_valid;
+
+  reg [31 : 0]   tmp_read_data;
+  reg            tmp_error;
+
+
+                                                                    
+                                           
+                                                                    
+  assign core_block = {block_reg[00], block_reg[01], block_reg[02], block_reg[03],
+                       block_reg[04], block_reg[05], block_reg[06], block_reg[07],
+                       block_reg[08], block_reg[09], block_reg[10], block_reg[11],
+                       block_reg[12], block_reg[13], block_reg[14], block_reg[15]};
+
+  assign read_data = tmp_read_data;
+  assign error     = tmp_error;
+
+
+                                                                    
+                        
+                                                                    
+  sha1_core core(
+                 .clk(clk),
+                 .reset_n(reset_n),
+
+                 .init(init_reg),
+                 .next(next_reg),
+
+                 .block(core_block),
+
+                 .ready(core_ready),
+
+                 .digest(core_digest),
+                 .digest_valid(core_digest_valid)
+                );
+
+
+                                                                    
+               
+                                                        
+                                                   
+                                   
+                                                                    
+  always @ (posedge clk or negedge reset_n)
+    begin : reg_update
+      integer i;
+
+      if (!reset_n)
+        begin
+          init_reg         <= 1'h0;
+          next_reg         <= 1'h0;
+          ready_reg        <= 1'h0;
+          digest_valid_reg <= 1'h0;
+
+          for (i = 0 ; i < 16 ; i = i + 1)
+            block_reg[i] <= 32'h0;
+        end
+      else
+        begin
+          ready_reg        <= core_ready;
+          digest_valid_reg <= core_digest_valid;
+          init_reg         <= init_new;
+          next_reg         <= next_new;
+
+          if (block_we)
+            block_reg[address[3 : 0]] <= write_data;
+        end
+    end              
+
+                                                                    
+        
+    
+                                          
+                                                                    
+  always @*
+    begin : api
+      init_new      = 1'h0;
+      next_new      = 1'h0;
+      block_we      = 1'h0;
+      tmp_read_data = 32'h0;
+      tmp_error     = 1'h0;
+
+      if (cs)
+        begin
+          if (we)
+            begin
+              if (address[7 : 4] == 4'h1)
+                block_we = 1'h1;
+
+              if (address == ADDR_CTRL)
+                begin
+                  init_new = write_data[CTRL_INIT_BIT];
+                  next_new = write_data[CTRL_NEXT_BIT];
+                end
+            end                   
+          else
+            begin
+              tmp_error = 1'h1;
+              case (address)
+                                   
+                ADDR_NAME0:
+                  begin
+                    tmp_read_data = CORE_NAME0;
+                    tmp_error = 1'h0;
+                  end
+
+                ADDR_NAME1:
+                  begin
+                    tmp_read_data = CORE_NAME1;
+                    tmp_error = 1'h0;
+                  end
+
+                ADDR_VERSION:
+                  begin
+                    tmp_read_data = CORE_VERSION;
+                    tmp_error = 1'h0;
+                  end
+
+                ADDR_CTRL:
+                  begin
+                    tmp_read_data = {30'h0, next_reg, init_reg};
+                    tmp_error = 1'h0;
+                  end
+
+                ADDR_STATUS:
+                  begin
+                    tmp_read_data = {30'h0, digest_valid_reg, ready_reg};
+                    tmp_error = 1'h0;
+                  end
+
+                ADDR_BLOCK0: tmp_read_data = block_reg[0];
+                8'h11: tmp_read_data = block_reg[1];
+                8'h12: tmp_read_data = block_reg[2];
+                8'h13: tmp_read_data = block_reg[3];
+                8'h14: tmp_read_data = block_reg[4];
+                8'h15: tmp_read_data = block_reg[5];
+                8'h16: tmp_read_data = block_reg[6];
+                8'h17: tmp_read_data = block_reg[7];
+                8'h18: tmp_read_data = block_reg[8];
+                8'h19: tmp_read_data = block_reg[9];
+                8'h1a: tmp_read_data = block_reg[10];
+                8'h1b: tmp_read_data = block_reg[11];
+                8'h1c: tmp_read_data = block_reg[12];
+                8'h1d: tmp_read_data = block_reg[13];
+                8'h1e: tmp_read_data = block_reg[14];
+                8'h1f: tmp_read_data = block_reg[15];
+
+                                                                      
+                ADDR_DIGEST0: tmp_read_data = core_digest[159 : 128];
+                8'h21: tmp_read_data = core_digest[127 : 96];
+                8'h22: tmp_read_data = core_digest[95 : 64];
+                8'h23: tmp_read_data = core_digest[63 : 32];
+                8'h24: tmp_read_data = core_digest[31 : 0];
+
+                default:
+                  begin
+                    tmp_read_data = 32'h0;
+                  end
+              endcase               
+            end
+        end
+    end                
+endmodule        
+
+                                                                        
+             
+                                                                        

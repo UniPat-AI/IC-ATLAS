@@ -1,0 +1,2287 @@
+{
+  "schema": "ams.input-loading-audit.v1",
+  "task": "phase-locked-loop",
+  "decks": {
+    "pll_lock_p1.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p1_ss.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p1_ff.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p1_fs.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p1_sf.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p2.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21.5n 44n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p3.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21n 43n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p4.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21n 43n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_lock_p5.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 21n 43n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 2-3.2 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.5 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_control_080.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.80"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.5 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_trim_1111.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.6 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc_ss.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_control_080_ss.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.80"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_trim_1111_ss.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc_ff.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_control_080_ff.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.80"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_trim_1111_ff.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc_fs.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_control_080_fs.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.80"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_trim_1111_fs.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc_sf.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_control_080_sf.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.80"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_trim_1111_sf.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.8 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "pll_osc_load.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vcon",
+          "positive": "vcon",
+          "negative": "0",
+          "stimulus": "0.45"
+        },
+        {
+          "name": "Vdd",
+          "positive": "vdd",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vclk",
+          "positive": "clkref",
+          "negative": "0",
+          "stimulus": "PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n"
+        },
+        {
+          "name": "Vena",
+          "positive": "ena",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vrst",
+          "positive": "rstn",
+          "negative": "0",
+          "stimulus": "PWL(0 0 90n 0 110n 1.8)"
+        },
+        {
+          "name": "Vs0",
+          "positive": "s0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs1",
+          "positive": "s1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs2",
+          "positive": "s2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vs3",
+          "positive": "s3",
+          "negative": "0",
+          "stimulus": "1.8"
+        },
+        {
+          "name": "Vd0",
+          "positive": "d0",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd1",
+          "positive": "d1",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd2",
+          "positive": "d2",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vd3",
+          "positive": "d3",
+          "negative": "0",
+          "stimulus": "1.8"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "contracted window 0.15-0.5 us",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "All-port positive input mean power over the contracted window. Only the TT lock points enter the scored power; every other point is a diagnostic.",
+      "limitations": [
+        "No extra per-port loading/current gate; positive and returned energy are separate and returns do not cancel scored positive input energy.",
+        "Prior alias-free native oracle traces are retained; complete new-revision native qualification and numerical accuracy remain separate."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    }
+  },
+  "measurement_scope": "Every actual DUT external port, including grounds, shared references and loads. No fixture-source total is called DUT power.",
+  "implementation": "mk_perf_tb explicit external series 0V ammeters; port_audit.py actual-sample integration",
+  "native_qualified": false,
+  "scored_power_metric": "pll_lock_response.worst_settled_input_power_w",
+  "scored_power_window_s": [
+    2e-06,
+    3.2e-06
+  ],
+  "scored_power_definition": "Maximum over the TT lock points of the sum of positive physical-port input energies over the settled late window divided by the window length; piecewise-linear sampled P=VI, exact zero-crossing split.",
+  "native_qualification_scope": "native_qualified=false describes this 2.2.0 revision pending fresh full entry; retained preceding native oracle data was replayed offline."
+}

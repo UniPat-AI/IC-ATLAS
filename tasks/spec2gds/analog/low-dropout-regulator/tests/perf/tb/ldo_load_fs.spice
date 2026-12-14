@@ -1,0 +1,34 @@
+* Global FET corner fs: identical to ldo_load.spice except the .lib section; starts (UIC) from the nominal TT own-startup endpoint_ic.spice.
+.include ./dut.spice
+X_DUT ldo_out VDD 0 en sgds_interface
+.include ./endpoint_ic.spice
+Vs VDD 0 DC 2.3 AC 1
+Ven en 0 DC 2.3
+R10 ldo_out 0 36k
+IL ldo_out 0 DC 0
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice fs
+.option temp=27 method=gear maxord=2 reltol=1e-3 abstol=1e-12
+.save all
+.control
+set numdgt=17
+set filetype=binary
+* Keep the original 0-to-100 mA load ramp and 45-to-50 us measurement window.
+alter Vs AC=0
+alter @IL[PWL] = [ 0 0 10u 0 30u 0.1 50u 0.1 ]
+save all @il[current]
+tran 50n 50u 0 50n uic
+let load_final_time = time[length(time)-1]
+print load_final_time
+meas tran vout_100ma avg v(ldo_out) from=45u to=50u
+set wr_singlescale
+wrdata load.data v(ldo_out) @il[current]
+alter @IL[PWL] = [ 0 0 50u 0 ]
+save all @il[current]
+tran 50n 50u 0 50n uic
+let noload_final_time = time[length(time)-1]
+print noload_final_time
+meas tran vout_noload avg v(ldo_out) from=45u to=50u
+wrdata noload.data v(ldo_out) @il[current]
+quit
+.endc
+.end

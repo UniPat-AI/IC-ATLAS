@@ -1,0 +1,13 @@
+strash
+&get -n
+&fraig -x
+&put
+dc2
+strash
+dch -f
+map -p -B 0.9
+topo
+stime -c
+buffer -c -N 8
+upsize -c
+dnsize -c

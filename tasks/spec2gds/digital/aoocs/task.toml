@@ -1,0 +1,39 @@
+# Harbor task configuration; runtime and scoring policies are defined by the runner and verifier.
+schema_version = "1.2"
+artifacts = []
+
+[task]
+name = "ic-atlas-spec2gds-digital/aoocs"
+description = "Implement the four-channel Amiga OCS audio subsystem from a frozen spec and author your own Yosys + OpenROAD backend flow on sky130hd, iterating on post-route performance, area, and benchmark energy estimated from trusted zero-delay gate simulation of a fixed four-channel DMA workload at 9 ns."
+keywords = ["ic_atlas", "ppa-optimization", "openroad", "orfs", "sky130", "bus", "audio", "wishbone", "authored-flow", "implement-from-spec"]
+
+[ic_atlas]
+schema_version = "ic_atlas-task/0.2"
+top_module = "ocs_audio"
+design_domain = "bus"
+sub_domain = "amiga_ocs_audio"
+
+[verifier]
+timeout_sec = 743430.0
+user = "root"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 57600.0
+user = "ic_atlas"
+
+[environment]
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 16
+memory_mb = 24576
+storage_mb = 30720
+gpus = 0
+allow_internet = false
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
+

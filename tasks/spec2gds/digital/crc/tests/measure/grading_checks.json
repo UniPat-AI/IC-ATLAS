@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "task": "lfsr-crc-opt",
+  "top": "lfsr_crc",
+  "functional": [
+    {
+      "id": "F01_reset",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== A. reset and the first legal transaction ===================="
+    },
+    {
+      "id": "F02_published_prefixes",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== B. prefix walk over the published check message ============="
+    },
+    {
+      "id": "F03_byte_order",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== C. one-byte messages ========================================"
+    },
+    {
+      "id": "F04_messages",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== D. published multi-byte messages ============================"
+    },
+    {
+      "id": "F05_valid_hold",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== E. crc_out holds; data_in is ignored while valid is low ======"
+    },
+    {
+      "id": "F06_registered_latency",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== F. crc_out is registered and updates on the accept edge ======"
+    },
+    {
+      "id": "F07_gaps",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== G. gap patterns do not change the result ===================="
+    },
+    {
+      "id": "F08_long_messages",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== H. long messages ============================================"
+    },
+    {
+      "id": "F09_mid_message_reset",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== I. reset in the middle of a message ========================="
+    },
+    {
+      "id": "F10_reset_pulse",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== J. a one-edge reset pulse is enough ========================"
+    },
+    {
+      "id": "F11_determinism",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== K. determinism: the same message twice ======================"
+    },
+    {
+      "id": "F12_long_idle",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== L. a long idle stretch does not disturb the state =========="
+    },
+    {
+      "id": "F13_throughput",
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//==== M. throughput measurement (same protocol as smoke_tb.v) ===="
+    },
+    {
+      "id": "F14_reset_edges",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "functional_exit_codes": [
+    0
+  ],
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "7385cf2d57a7b8dc4d3822db74cbe6b44bc1648a3fbe2081f25309fc5d7c53cf",
+    "timeout_seconds": 3600
+  }
+}

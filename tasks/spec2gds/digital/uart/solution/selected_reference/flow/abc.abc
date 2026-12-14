@@ -1,0 +1,1 @@
+strash; &get -n; &deepsyn -I 1 -J 100; &put; strash; &get -n; &b -d; &dch -f; &nf -p -D 400; &put; buffer; upsize -D 400; dnsize -D 400

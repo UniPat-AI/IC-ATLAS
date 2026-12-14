@@ -1,0 +1,86 @@
+* Public external fixture: opamp-high-gbw
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice fs
+x1 avdd vout ibias vinn vinp 0 dvdd 0 dvdd spec_dut
+V_AVDD avdd 0 3.3
+.save i(v_avdd)
+V_DVDD dvdd 0 1.8
+.save i(v_dvdd)
+I_IBIAS avdd ibias 100n
+VCM net1 0 1.65
+R1 vout vout_cm 5k m=1
+C1 vout vout_cm 30p m=1
+V_VOUTCM vout_cm 0 1.65
+.save i(v_voutcm)
+E1 vinn net1 vid 0 -0.5
+VDM vid 0 0 ac 1
+E2 vinp net1 vid 0 0.5
+
+
+.save all
+
+.control
+save all
+
+
+alter @VDM[pwl] = [ 0 -10m 10 10m ]
+tran 5m 10
+run
+let vid = v(vid)
+let vout = v(vout)
+meas tran input_offset_voltage FIND vid WHEN vout=1.65 RISE=LAST
+
+
+
+alter VDM pwl = [ 0 0 ]
+alter VDM dc = $&input_offset_voltage
+
+AC DEC 100 1 1000000000
+run
+
+let av_db = db(vout / vid)
+let av_lin = mag(vout / vid)
+let ol_phase = 180/PI*phase(vout / vid)
+
+meas AC av0_db FIND av_db AT=1
+meas AC av0_lin FIND av_lin AT=1
+let av0_minus_3 = av0_db - 3
+meas AC fp1 WHEN av_db=av0_minus_3
+meas AC ugf_first_diagnostic WHEN av_db=0
+meas AC ol_phase_at_ugf FIND ol_phase AT=ugf_first_diagnostic
+
+let pm = 180 + ol_phase_at_ugf
+let gbw = av0_lin * fp1
+
+echo
+echo ===================================
+echo Open-Loop characterization results:
+echo - DC Gain: $&av0_db
+echo - 3-dB frequency: $&fp1
+echo - GBW: $&gbw
+echo - Principal-phase PM diagnostic: $&pm
+echo phase_margin_principal_diagnostic = $&pm
+echo ===================================
+
+
+
+* Export the full complex response before any subsequent OP changes the plot.
+* Principal phase and first-crossing scalars above are diagnostic only.
+set wr_singlescale
+unset wr_vecnames
+set numdgt=17
+let stability_re = real(vout / vid)
+let stability_im = imag(vout / vid)
+wrdata ac_response.data stability_re stability_im
+echo OPAMP_AC_RESPONSE_EXPORTED
+
+.endc
+
+
+
+
+.option TEMP=27
+
+
+
+
+.end

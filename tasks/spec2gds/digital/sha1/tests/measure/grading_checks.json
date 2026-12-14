@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "secworks-sha1-opt",
+  "top": "sha1",
+  "functional": [
+    {
+      "id": "F01_empty_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F02_abc_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F03_a_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F04_openai_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F05_64byte_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F06_56byte_message",
+      "members": [
+        "completion_digest"
+      ]
+    },
+    {
+      "id": "F07_bus_contract",
+      "members": [
+        "selected_reads",
+        "writes",
+        "unselected_reads",
+        "unselected_writes"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "one_event_per_assertion",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "42238e52b00b17f4b544dc842d3c9ce3aa1ed140fe57757393ef40d117c27a4a",
+    "timeout_seconds": 3600
+  }
+}

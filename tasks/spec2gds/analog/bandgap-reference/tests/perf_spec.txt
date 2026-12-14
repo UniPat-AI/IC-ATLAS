@@ -1,0 +1,100 @@
+# Direct continuous normalization to this task's live oracle layout.
+# metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
+# band <axis> <relative margin> <absolute margin>, in the transformed measurement units.
+# Exact oracle/candidate or candidate/oracle ratios; no scoring margin or cap.
+# Physical and functional checks form one gate: either fails 0; both pass give a 0.5 base.
+# The remaining 0.5 is combined as the product of all uncapped electrical and area ratios, each raised to its exponent in continuous_score.AXIS_EXPONENTS.
+bench_gds reference_layout.gds
+
+# Common BG science gates; axes/formula below remain branch-specific.
+gate dc_bandgap_simple.vecmin(vbg) range 1.15 1.25
+gate dc_bandgap_simple.vecmax(vbg) range 1.15 1.25
+gate line_supply_162.v(vbg) range 1.15 1.25
+gate line_supply_17.v(vbg) range 1.15 1.25
+gate line_supply_18.v(vbg) range 1.15 1.25
+gate line_supply_19.v(vbg) range 1.15 1.25
+gate line_supply_198.v(vbg) range 1.15 1.25
+# Same [1.15,1.25] V output window over the full sweep at the four global FET corners.
+gate dc_bandgap_ss.vecmin(vbg) range 1.15 1.25
+gate dc_bandgap_ss.vecmax(vbg) range 1.15 1.25
+gate dc_bandgap_ff.vecmin(vbg) range 1.15 1.25
+gate dc_bandgap_ff.vecmax(vbg) range 1.15 1.25
+gate dc_bandgap_sf.vecmin(vbg) range 1.15 1.25
+gate dc_bandgap_sf.vecmax(vbg) range 1.15 1.25
+gate dc_bandgap_fs.vecmin(vbg) range 1.15 1.25
+gate dc_bandgap_fs.vecmax(vbg) range 1.15 1.25
+# Power-up and stability: supply ramp from 0 V, then a 10 mV supply pulse. The last window must sit in
+# the output window, be flat within 1 mV and agree with the DC value of the same condition within 5 mV.
+# Largest MOS source/drain junction forward bias over the five temperature sweeps (engineering limit).
+gate dc_bandgap_simple.junction_forward_v range 0 0.3
+gate dc_bandgap_ss.junction_forward_v range 0 0.3
+gate dc_bandgap_ff.junction_forward_v range 0 0.3
+gate dc_bandgap_sf.junction_forward_v range 0 0.3
+gate dc_bandgap_fs.junction_forward_v range 0 0.3
+gate startup_slow_tt_27.vbg_win_min range 1.15 1.25
+gate startup_slow_tt_27.vbg_win_max range 1.15 1.25
+gate startup_slow_tt_27.vbg_win_pp range 0 0.001
+gate startup_slow_tt_27.dc_mismatch_v range 0 0.005
+gate startup_fast_tt_27.vbg_win_min range 1.15 1.25
+gate startup_fast_tt_27.vbg_win_max range 1.15 1.25
+gate startup_fast_tt_27.vbg_win_pp range 0 0.001
+gate startup_fast_tt_27.dc_mismatch_v range 0 0.005
+gate startup_slow_tt_m40.vbg_win_min range 1.15 1.25
+gate startup_slow_tt_m40.vbg_win_max range 1.15 1.25
+gate startup_slow_tt_m40.vbg_win_pp range 0 0.001
+gate startup_slow_tt_m40.dc_mismatch_v range 0 0.005
+gate startup_slow_tt_125.vbg_win_min range 1.15 1.25
+gate startup_slow_tt_125.vbg_win_max range 1.15 1.25
+gate startup_slow_tt_125.vbg_win_pp range 0 0.001
+gate startup_slow_tt_125.dc_mismatch_v range 0 0.005
+gate startup_slow_ss_m40.vbg_win_min range 1.15 1.25
+gate startup_slow_ss_m40.vbg_win_max range 1.15 1.25
+gate startup_slow_ss_m40.vbg_win_pp range 0 0.001
+gate startup_slow_ss_m40.dc_mismatch_v range 0 0.005
+gate startup_slow_ss_125.vbg_win_min range 1.15 1.25
+gate startup_slow_ss_125.vbg_win_max range 1.15 1.25
+gate startup_slow_ss_125.vbg_win_pp range 0 0.001
+gate startup_slow_ss_125.dc_mismatch_v range 0 0.005
+gate startup_slow_ff_m40.vbg_win_min range 1.15 1.25
+gate startup_slow_ff_m40.vbg_win_max range 1.15 1.25
+gate startup_slow_ff_m40.vbg_win_pp range 0 0.001
+gate startup_slow_ff_m40.dc_mismatch_v range 0 0.005
+gate startup_slow_ff_125.vbg_win_min range 1.15 1.25
+gate startup_slow_ff_125.vbg_win_max range 1.15 1.25
+gate startup_slow_ff_125.vbg_win_pp range 0 0.001
+gate startup_slow_ff_125.dc_mismatch_v range 0 0.005
+gate startup_slow_sf_m40.vbg_win_min range 1.15 1.25
+gate startup_slow_sf_m40.vbg_win_max range 1.15 1.25
+gate startup_slow_sf_m40.vbg_win_pp range 0 0.001
+gate startup_slow_sf_m40.dc_mismatch_v range 0 0.005
+gate startup_slow_sf_125.vbg_win_min range 1.15 1.25
+gate startup_slow_sf_125.vbg_win_max range 1.15 1.25
+gate startup_slow_sf_125.vbg_win_pp range 0 0.001
+gate startup_slow_sf_125.dc_mismatch_v range 0 0.005
+gate startup_slow_fs_m40.vbg_win_min range 1.15 1.25
+gate startup_slow_fs_m40.vbg_win_max range 1.15 1.25
+gate startup_slow_fs_m40.vbg_win_pp range 0 0.001
+gate startup_slow_fs_m40.dc_mismatch_v range 0 0.005
+gate startup_slow_fs_125.vbg_win_min range 1.15 1.25
+gate startup_slow_fs_125.vbg_win_max range 1.15 1.25
+gate startup_slow_fs_125.vbg_win_pp range 0 0.001
+gate startup_slow_fs_125.dc_mismatch_v range 0 0.005
+gate startup_fast_ss_m40.vbg_win_min range 1.15 1.25
+gate startup_fast_ss_m40.vbg_win_max range 1.15 1.25
+gate startup_fast_ss_m40.vbg_win_pp range 0 0.001
+gate startup_fast_ss_m40.dc_mismatch_v range 0 0.005
+gate startup_fast_ff_125.vbg_win_min range 1.15 1.25
+gate startup_fast_ff_125.vbg_win_max range 1.15 1.25
+gate startup_fast_ff_125.vbg_win_pp range 0 0.001
+gate startup_fast_ff_125.dc_mismatch_v range 0 0.005
+
+metric power dc_bandgap_simple.dut_total_input_power_w lower identity positive
+band power 0 0
+# Worst temperature span over the TT sweep and the four corner sweeps (V).
+metric temperature_span dc_bandgap_simple.delta_worst lower identity nonnegative
+band temperature_span 0 0
+resolution temperature_span 1e-8
+# Line regulation: max - min of VBG over the five TT 27 C supply OPs, VDD 1.62-1.98 V (V).
+metric line_regulation line_supply_19.line_regulation lower identity nonnegative
+band line_regulation 0 0
+resolution line_regulation 1e-5

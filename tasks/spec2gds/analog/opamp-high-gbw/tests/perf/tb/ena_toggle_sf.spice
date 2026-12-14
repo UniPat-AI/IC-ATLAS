@@ -1,0 +1,36 @@
+* Public external fixture: opamp-high-gbw enable toggle
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice sf
+x1 avdd vout ibias vout vinp 0 dvdd 0 ena spec_dut
+V_AVDD avdd 0 3.3
+.save i(v_avdd)
+V_DVDD dvdd 0 1.8
+.save i(v_dvdd)
+I_IBIAS avdd ibias 100n
+VINP vinp 0 1.65
+R1 vout vout_cm 5k m=1
+C1 vout vout_cm 30p m=1
+V_VOUTCM vout_cm 0 1.95
+.save i(v_voutcm)
+VENA ena 0 PWL(0 0 2u 0 2.01u 1.8 42u 1.8 42.01u 0)
+.option method=gear maxord=2
+
+
+.save all
+
+.control
+save all
+tran 10n 82u
+
+let vout = v(vout)
+let iavdd = -i(v_avdd)
+
+* Exported for the runner's turn-on, turn-off and disabled-current reduction.
+set wr_singlescale
+unset wr_vecnames
+set numdgt=17
+wrdata ena_response.data vout iavdd
+echo OPAMP_ENA_RESPONSE_EXPORTED
+
+.endc
+
+.end

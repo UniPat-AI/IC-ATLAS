@@ -1,0 +1,489 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:regulator_measurements.startup_settled:range",
+      "metric": "regulator_measurements.startup_settled",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "1:regulator_measurements.output_bias_consistent:range",
+      "metric": "regulator_measurements.output_bias_consistent",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "2:regulator_measurements.vout_noload:range",
+      "metric": "regulator_measurements.vout_noload",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "3:regulator_measurements.vout_100ma:range",
+      "metric": "regulator_measurements.vout_100ma",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "4:regulator_measurements.vout_noload_min:range",
+      "metric": "regulator_measurements.vout_noload_min",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "5:regulator_measurements.vout_noload_max:range",
+      "metric": "regulator_measurements.vout_noload_max",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "6:regulator_measurements.vout_noload_pp:range",
+      "metric": "regulator_measurements.vout_noload_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "7:regulator_measurements.vout_100ma_min:range",
+      "metric": "regulator_measurements.vout_100ma_min",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "8:regulator_measurements.vout_100ma_max:range",
+      "metric": "regulator_measurements.vout_100ma_max",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "9:regulator_measurements.vout_100ma_pp:range",
+      "metric": "regulator_measurements.vout_100ma_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "10:regulator_measurements.load_regulation:range",
+      "metric": "regulator_measurements.load_regulation",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "11:regulator_measurements.vout_en18:range",
+      "metric": "regulator_measurements.vout_en18",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "12:regulator_measurements.enable_loading_ok:range",
+      "metric": "regulator_measurements.enable_loading_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "13:regulator_measurements_ff.vout_noload:range",
+      "metric": "regulator_measurements_ff.vout_noload",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "14:regulator_measurements_ff.vout_100ma:range",
+      "metric": "regulator_measurements_ff.vout_100ma",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "15:regulator_measurements_ff.vout_noload_min:range",
+      "metric": "regulator_measurements_ff.vout_noload_min",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "16:regulator_measurements_ff.vout_noload_max:range",
+      "metric": "regulator_measurements_ff.vout_noload_max",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "17:regulator_measurements_ff.vout_noload_pp:range",
+      "metric": "regulator_measurements_ff.vout_noload_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "18:regulator_measurements_ff.vout_100ma_min:range",
+      "metric": "regulator_measurements_ff.vout_100ma_min",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "19:regulator_measurements_ff.vout_100ma_max:range",
+      "metric": "regulator_measurements_ff.vout_100ma_max",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "20:regulator_measurements_ff.vout_100ma_pp:range",
+      "metric": "regulator_measurements_ff.vout_100ma_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "21:regulator_measurements_sf.vout_noload:range",
+      "metric": "regulator_measurements_sf.vout_noload",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "22:regulator_measurements_sf.vout_100ma:range",
+      "metric": "regulator_measurements_sf.vout_100ma",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "23:regulator_measurements_sf.vout_noload_min:range",
+      "metric": "regulator_measurements_sf.vout_noload_min",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "24:regulator_measurements_sf.vout_noload_max:range",
+      "metric": "regulator_measurements_sf.vout_noload_max",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "25:regulator_measurements_sf.vout_noload_pp:range",
+      "metric": "regulator_measurements_sf.vout_noload_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "26:regulator_measurements_sf.vout_100ma_min:range",
+      "metric": "regulator_measurements_sf.vout_100ma_min",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "27:regulator_measurements_sf.vout_100ma_max:range",
+      "metric": "regulator_measurements_sf.vout_100ma_max",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "28:regulator_measurements_sf.vout_100ma_pp:range",
+      "metric": "regulator_measurements_sf.vout_100ma_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "29:regulator_measurements_fs.vout_noload:range",
+      "metric": "regulator_measurements_fs.vout_noload",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "30:regulator_measurements_fs.vout_100ma:range",
+      "metric": "regulator_measurements_fs.vout_100ma",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "31:regulator_measurements_fs.vout_noload_min:range",
+      "metric": "regulator_measurements_fs.vout_noload_min",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "32:regulator_measurements_fs.vout_noload_max:range",
+      "metric": "regulator_measurements_fs.vout_noload_max",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "33:regulator_measurements_fs.vout_noload_pp:range",
+      "metric": "regulator_measurements_fs.vout_noload_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "34:regulator_measurements_fs.vout_100ma_min:range",
+      "metric": "regulator_measurements_fs.vout_100ma_min",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "35:regulator_measurements_fs.vout_100ma_max:range",
+      "metric": "regulator_measurements_fs.vout_100ma_max",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "36:regulator_measurements_fs.vout_100ma_pp:range",
+      "metric": "regulator_measurements_fs.vout_100ma_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "37:regulator_measurements_ss.vout_noload:range",
+      "metric": "regulator_measurements_ss.vout_noload",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "38:regulator_measurements_ss.vout_100ma:range",
+      "metric": "regulator_measurements_ss.vout_100ma",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "39:regulator_measurements_ss.vout_noload_min:range",
+      "metric": "regulator_measurements_ss.vout_noload_min",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "40:regulator_measurements_ss.vout_noload_max:range",
+      "metric": "regulator_measurements_ss.vout_noload_max",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "41:regulator_measurements_ss.vout_noload_pp:range",
+      "metric": "regulator_measurements_ss.vout_noload_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "42:regulator_measurements_ss.vout_100ma_min:range",
+      "metric": "regulator_measurements_ss.vout_100ma_min",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "43:regulator_measurements_ss.vout_100ma_max:range",
+      "metric": "regulator_measurements_ss.vout_100ma_max",
+      "kind": "range",
+      "bounds": [
+        1.74,
+        1.9
+      ]
+    },
+    {
+      "id": "44:regulator_measurements_ss.vout_100ma_pp:range",
+      "metric": "regulator_measurements_ss.vout_100ma_pp",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.001
+      ]
+    },
+    {
+      "id": "45:regulator_measurements.vout_line_lo:range",
+      "metric": "regulator_measurements.vout_line_lo",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "46:regulator_measurements.vout_line_hi:range",
+      "metric": "regulator_measurements.vout_line_hi",
+      "kind": "range",
+      "bounds": [
+        1.775,
+        1.81
+      ]
+    },
+    {
+      "id": "47:regulator_measurements.device_overstress_thin_v:range",
+      "metric": "regulator_measurements.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "48:regulator_measurements.device_overstress_3v3_v:range",
+      "metric": "regulator_measurements.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "49:regulator_measurements.device_overstress_thick_v:range",
+      "metric": "regulator_measurements.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "supply_feedthrough": {
+      "metric": "regulator_measurements.psrr_band_max_lin",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "load_regulation": {
+      "metric": "regulator_measurements.load_regulation",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    },
+    "power": {
+      "metric": "regulator_measurements.p_bias_en18_net",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    }
+  }
+}

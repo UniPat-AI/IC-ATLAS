@@ -1,0 +1,25 @@
+* Public external fixture: bandgap-reference
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+xbg vdd vbg vss bias vss vss vss vss vss vss vss vdd vss vss vss vss vss vss vss vss spec_dut
+vdd vdd vss 1.98
+vss vss 0 0
+C1 vbg vss 100f m=1
+i2 vdd net1 250n
+XM3 bias net1 vss vss sky130_fd_pr__nfet_01v8 L=2 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+XM4 net1 net1 vss vss sky130_fd_pr__nfet_01v8 L=2 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+
+.option rshunt=1e12 gminsteps=0 reltol=1e-5 vntol=1e-8 abstol=1e-14
+
+.param MC_SWITCH=0
+
+
+.temp 27
+.control
+save all
+op
+set numdgt=12
+print v(vbg)
+.endc
+.end

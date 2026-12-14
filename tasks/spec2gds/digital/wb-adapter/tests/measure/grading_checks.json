@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "wb-adapter-opt",
+  "top": "wb_adapter",
+  "functional": [
+    {
+      "id": "F01_reset",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F02_forward_path",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F03_request_hold",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F04_backward_path",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F05_round_trip",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F06_byte_select_patterns",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F07_wait_states",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F08_unaligned_addresses",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F09_error_response",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F10_retry_response",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F11_back_to_back",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F12_reset_in_flight",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F13_pseudorandom_traffic",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F14_idle_bus",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F15_strobe_tail",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F16_full_address",
+      "members": [
+        "all_assertions"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "5f33d3681b160d0a1fed9d062a2e4a8faf4f0749ca416f033d97a3547843ceac",
+    "timeout_seconds": 3600
+  }
+}

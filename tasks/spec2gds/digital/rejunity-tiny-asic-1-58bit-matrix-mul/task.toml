@@ -1,0 +1,40 @@
+# Harbor task configuration; runtime and scoring policies are defined by the runner and verifier.
+schema_version = "1.2"
+artifacts = []
+
+[task]
+name = "ic-atlas-spec2gds-digital/rejunity-tiny-asic-1-58bit-matrix-mul"
+top_module = "tt_um_rejunity_1_58bit"
+description = "Implement and physically optimize a ternary matrix multiply engine for post-route delay and die area; fixed-workload benchmark energy participates with a benchmark energy-ratio exponent of 1.0."
+keywords = ["ic_atlas", "physical-optimization", "openroad", "sky130", "matrix-multiply"]
+
+[ic_atlas]
+schema_version = "ic_atlas-task/0.2"
+top_module = "tt_um_rejunity_1_58bit"
+design_domain = "arithmetic"
+sub_domain = "ternary_matrix_multiply"
+
+[verifier]
+timeout_sec = 406830
+user = "root"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 57600.0
+user = "ic_atlas"
+
+[environment]
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 16
+memory_mb = 24576
+storage_mb = 30720
+gpus = 0
+allow_internet = false
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
+

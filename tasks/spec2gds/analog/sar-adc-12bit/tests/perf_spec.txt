@@ -1,0 +1,17 @@
+# Frozen multipoint protocol.
+# Physical or functional failure=0; all pass=product(ratio**exponent); exponents in continuous_score.AXIS_EXPONENTS.
+bench_gds reference_layout.gds
+gate adc_multi_boundary.function_pass range 1 1
+gate adc_multi_boundary.cross_input_order_pass range 1 1
+gate adc_multi_boundary.digital_supply_pass range 1 1
+gate adc_multi_boundary.process_corner_pass range 1 1
+gate adc_multi_boundary.code_monotonic_pass range 1 1
+gate adc_multi_boundary.hold_shift_lsb range 0 2
+gate adc_multi_boundary.device_overstress_thin_v range 0 1.98
+gate adc_multi_boundary.device_overstress_thick_v range 0 5.5
+gate adc_multi_boundary.device_overstress_3v3_v range 0 3.63
+metric boundary_error adc_multi_boundary.boundary_error_max_lsb lower identity nonnegative
+metric power adc_multi_boundary.maximum_positive_input_power_w lower identity positive
+metric process_corner_shift adc_multi_boundary.process_corner_shift_max_lsb lower identity nonnegative
+resolution boundary_error 1
+resolution process_corner_shift 1

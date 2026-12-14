@@ -1,0 +1,471 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:supply_ramp_power.sequence_ok:range",
+      "metric": "supply_ramp_power.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "1:supply_ramp_power.outputs_ok:range",
+      "metric": "supply_ramp_power.outputs_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "2:trip_otrip100.sequence_ok:range",
+      "metric": "trip_otrip100.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "3:supply_ramp_power.reset_window:range",
+      "metric": "supply_ramp_power.reset_window",
+      "kind": "range",
+      "bounds": [
+        5e-05,
+        0.0003
+      ]
+    },
+    {
+      "id": "4:trip_otrip100.otrip_r:range",
+      "metric": "trip_otrip100.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.65,
+        2.95
+      ]
+    },
+    {
+      "id": "5:trip_otrip100.otrip_f:range",
+      "metric": "trip_otrip100.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "id": "6:supply_ramp_power.assert_delay:range",
+      "metric": "supply_ramp_power.assert_delay",
+      "kind": "range",
+      "bounds": [
+        0.0001,
+        0.0005
+      ]
+    },
+    {
+      "id": "7:supply_ramp_power_ss.sequence_ok:range",
+      "metric": "supply_ramp_power_ss.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "8:supply_ramp_power_ss.outputs_ok:range",
+      "metric": "supply_ramp_power_ss.outputs_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "9:trip_otrip100_ss.sequence_ok:range",
+      "metric": "trip_otrip100_ss.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "10:supply_ramp_power_ss.reset_window:range",
+      "metric": "supply_ramp_power_ss.reset_window",
+      "kind": "range",
+      "bounds": [
+        5e-05,
+        0.0003
+      ]
+    },
+    {
+      "id": "11:trip_otrip100_ss.otrip_r:range",
+      "metric": "trip_otrip100_ss.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.65,
+        2.95
+      ]
+    },
+    {
+      "id": "12:trip_otrip100_ss.otrip_f:range",
+      "metric": "trip_otrip100_ss.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "id": "13:supply_ramp_power_ss.assert_delay:range",
+      "metric": "supply_ramp_power_ss.assert_delay",
+      "kind": "range",
+      "bounds": [
+        0.0001,
+        0.0005
+      ]
+    },
+    {
+      "id": "14:supply_ramp_power_ff.sequence_ok:range",
+      "metric": "supply_ramp_power_ff.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "15:supply_ramp_power_ff.outputs_ok:range",
+      "metric": "supply_ramp_power_ff.outputs_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "16:trip_otrip100_ff.sequence_ok:range",
+      "metric": "trip_otrip100_ff.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "17:supply_ramp_power_ff.reset_window:range",
+      "metric": "supply_ramp_power_ff.reset_window",
+      "kind": "range",
+      "bounds": [
+        5e-05,
+        0.0003
+      ]
+    },
+    {
+      "id": "18:trip_otrip100_ff.otrip_r:range",
+      "metric": "trip_otrip100_ff.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.65,
+        2.95
+      ]
+    },
+    {
+      "id": "19:trip_otrip100_ff.otrip_f:range",
+      "metric": "trip_otrip100_ff.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "id": "20:supply_ramp_power_ff.assert_delay:range",
+      "metric": "supply_ramp_power_ff.assert_delay",
+      "kind": "range",
+      "bounds": [
+        0.0001,
+        0.0005
+      ]
+    },
+    {
+      "id": "21:supply_ramp_power_sf.sequence_ok:range",
+      "metric": "supply_ramp_power_sf.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "22:supply_ramp_power_sf.outputs_ok:range",
+      "metric": "supply_ramp_power_sf.outputs_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "23:trip_otrip100_sf.sequence_ok:range",
+      "metric": "trip_otrip100_sf.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "24:supply_ramp_power_sf.reset_window:range",
+      "metric": "supply_ramp_power_sf.reset_window",
+      "kind": "range",
+      "bounds": [
+        5e-05,
+        0.0003
+      ]
+    },
+    {
+      "id": "25:trip_otrip100_sf.otrip_r:range",
+      "metric": "trip_otrip100_sf.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.65,
+        2.95
+      ]
+    },
+    {
+      "id": "26:trip_otrip100_sf.otrip_f:range",
+      "metric": "trip_otrip100_sf.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "id": "27:supply_ramp_power_sf.assert_delay:range",
+      "metric": "supply_ramp_power_sf.assert_delay",
+      "kind": "range",
+      "bounds": [
+        0.0001,
+        0.0005
+      ]
+    },
+    {
+      "id": "28:supply_ramp_power_fs.sequence_ok:range",
+      "metric": "supply_ramp_power_fs.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "29:supply_ramp_power_fs.outputs_ok:range",
+      "metric": "supply_ramp_power_fs.outputs_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "30:trip_otrip100_fs.sequence_ok:range",
+      "metric": "trip_otrip100_fs.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "31:supply_ramp_power_fs.reset_window:range",
+      "metric": "supply_ramp_power_fs.reset_window",
+      "kind": "range",
+      "bounds": [
+        5e-05,
+        0.0003
+      ]
+    },
+    {
+      "id": "32:trip_otrip100_fs.otrip_r:range",
+      "metric": "trip_otrip100_fs.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.65,
+        2.95
+      ]
+    },
+    {
+      "id": "33:trip_otrip100_fs.otrip_f:range",
+      "metric": "trip_otrip100_fs.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.5,
+        2.75
+      ]
+    },
+    {
+      "id": "34:supply_ramp_power_fs.assert_delay:range",
+      "metric": "supply_ramp_power_fs.assert_delay",
+      "kind": "range",
+      "bounds": [
+        0.0001,
+        0.0005
+      ]
+    },
+    {
+      "id": "35:trip_otrip100.worst_hysteresis:range",
+      "metric": "trip_otrip100.worst_hysteresis",
+      "kind": "range",
+      "bounds": [
+        0.12,
+        "inf"
+      ]
+    },
+    {
+      "id": "36:supply_ramp_power.device_overstress_thin_v:range",
+      "metric": "supply_ramp_power.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "37:supply_ramp_power.device_overstress_3v3_v:range",
+      "metric": "supply_ramp_power.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "38:supply_ramp_power.device_overstress_thick_v:range",
+      "metric": "supply_ramp_power.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "id": "39:trip_code0.sequence_ok:range",
+      "metric": "trip_code0.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "40:trip_code0.otrip_r:range",
+      "metric": "trip_code0.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.35,
+        2.6
+      ]
+    },
+    {
+      "id": "41:trip_code0.otrip_f:range",
+      "metric": "trip_code0.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.21,
+        2.45
+      ]
+    },
+    {
+      "id": "42:trip_code2.sequence_ok:range",
+      "metric": "trip_code2.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "43:trip_code2.otrip_r:range",
+      "metric": "trip_code2.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.49,
+        2.75
+      ]
+    },
+    {
+      "id": "44:trip_code2.otrip_f:range",
+      "metric": "trip_code2.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.35,
+        2.59
+      ]
+    },
+    {
+      "id": "45:trip_code7.sequence_ok:range",
+      "metric": "trip_code7.sequence_ok",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "46:trip_code7.otrip_r:range",
+      "metric": "trip_code7.otrip_r",
+      "kind": "range",
+      "bounds": [
+        2.93,
+        3.24
+      ]
+    },
+    {
+      "id": "47:trip_code7.otrip_f:range",
+      "metric": "trip_code7.otrip_f",
+      "kind": "range",
+      "bounds": [
+        2.76,
+        3.06
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "assertion_margin": {
+      "metric": "supply_ramp_power.assert_delay_margin",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "reset_margin": {
+      "metric": "supply_ramp_power.reset_window_margin",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "power": {
+      "metric": "supply_ramp_power.p_all_ports_positive_mean",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    }
+  }
+}

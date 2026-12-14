@@ -1,0 +1,62 @@
+* Global FET corner fs: identical to converter_measurements.spice except the .lib section (fs instead of tt); run once after the TT refinement pair has been accepted.
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice fs
+.include /root/.volare/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+V1 VDD 0 1.8
+V2 clk 0 0 pulse(0 1.8 {0.5/fclk} 10p 10p {0.5/fclk} {1/fclk})
+C1 vcm 0 6p m=1
+R1 vcm 0 100Meg m=1
+x1 VDD vcm clk 0 spec_dut
+
+.options method=gear maxord=2 chgtol=1e-17 trtol=1 reltol=1e-3 vntol=1e-6 abstol=1e-12
+.param fclk=32768
+.ic v(vcm)=0
+.tran {1/fclk/20} {25*1/fclk} 0 50n
+.save v(vcm) i(v1)
+.save v(VDD) v(clk) i(V1) i(V2)
+.control
+run
+meas tran vcm_avg avg v(vcm) from=610.352u to=762.939u
+meas tran vcm_pp  pp  v(vcm) from=701.904u to=762.939u
+meas tran vcm_min min v(vcm) from=610.352u to=762.939u
+meas tran vcm_max max v(vcm) from=610.352u to=762.939u
+meas tran t_to_90pct when v(vcm)=0.81 rise=1
+let vcm_err_mv = (vcm_avg - 0.9) * 1000
+let vcm_pp_mv = vcm_pp * 1000
+print vcm_avg vcm_err_mv vcm_pp_mv vcm_min vcm_max t_to_90pct
+set numdgt=15
+set wr_vecnames
+set wr_singlescale
+wrdata supply_current.dat i(v1)
+set numdgt=17
+set wr_vecnames
+set wr_singlescale
+let vcm_output_v = v(vcm)
+wrdata output_voltage.dat vcm_output_v
+let port_v1_w = -v(VDD)*i(V1)
+let port_v2_w = -v(clk)*i(V2)
+wrdata port_power.dat port_v1_w port_v2_w
+* Supply tracking: the same fixture and clock with VDD=1.6 V. A 2:1 converter
+* follows VDD/2; the scored 1.8 V run remains plot tran1 for all later audits.
+alter @V1[dc] = 1.6
+tran 1.52587890625e-06 7.62939453125e-04 0 50n
+meas tran vcm_avg_vdd1p6 avg v(vcm) from=610.352u to=762.939u
+* A VDD/2 generator moves 0.5 V per volt of supply.
+let vcm_supply_slope = (tran1.vcm_avg - vcm_avg_vdd1p6) / 0.2
+print vcm_supply_slope
+alter @V1[dc] = 1.8
+setplot tran1
+.endc
+
+
+
+
+
+
+
+
+
+
+
+
+
+.end

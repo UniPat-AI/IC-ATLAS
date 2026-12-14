@@ -1,0 +1,31 @@
+Reference layout and given_netlist.spice derived from:
+  sky130_fd_io — the SkyWater SKY130 foundry I/O library
+  (cell sky130_fd_io__gpiov2_octl_dat: the GPIO output-path control +
+  predriver block of the gpiov2 pad)
+  https://github.com/fossi-foundation/skywater-pdk-libs-sky130_fd_io
+  License: Apache-2.0 (LICENSE present upstream)
+  Copyright 2020 SkyWater PDK Authors.
+
+The layout geometry is the open_pdks-processed magic view of the cell
+(volare sky130 build c6d73a35f524070e85faff4a6a9eef49553ebc2b,
+sky130A/libs.ref/sky130_fd_io/mag), flattened into a single cell named
+`layout`, with these task-local repairs and washes:
+  - 80 magic-DRC violation boxes repaired (tap-flavor seam unified, contact
+    paint rectangularized, sliver metals fattened, five 45-degree ornament
+    triangles removed);
+  - hierarchical child labels dropped, the 28 canonical port labels
+    port-marked (six converted from point to box labels);
+  - the 68 metal-EM check "short" resistors (res_generic_m1 W=0.66 L=0.01)
+    removed from both the netlist (nets merged) and the layout (rmetal1
+    marker demoted to plain metal1);
+  - the dangling TIE_HI_ESD port dropped (its only load was a condiode
+    shell that is empty at transistor level).
+
+given_netlist.spice is the flattened transistor-level subckt from the
+library netlist (netlist/sky130_fd_io.spice), with vendor-only parameters
+(topography=, sa/sb/sd) stripped and the washes above applied. It matches
+the reference layout under netgen LVS ("Circuits match uniquely") with an
+exact per-(model, W, L) device inventory.
+
+The performance testbench (tests/perf/tb/predrive_dynamics.spice) is
+authored for this task, not upstream's.

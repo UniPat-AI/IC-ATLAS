@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "task": "secworks-sha256-opt",
+  "top": "sha256",
+  "functional": [
+    {
+      "id": "F01_reset",
+      "assertion_count": 7,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- A: readable state while reset_n is asserted ----------------"
+    },
+    {
+      "id": "F02_read_decode",
+      "assertion_count": 7,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- B: reset release, idle bus, unmapped addresses -------------"
+    },
+    {
+      "id": "F03_block_registers",
+      "assertion_count": 16,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- C: block register file is plain read/write -----------------"
+    },
+    {
+      "id": "F04_mode_register",
+      "assertion_count": 2,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- D: CTRL mode bit read-back ---------------------------------"
+    },
+    {
+      "id": "F05_hash_vectors",
+      "assertion_count": 114,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- E: functional vectors --------------------------------------"
+    },
+    {
+      "id": "F06_block_retention",
+      "assertion_count": 1,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F1: block registers survive a compression ------------------"
+    },
+    {
+      "id": "F07_digest_hold",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F2: digest registers are stable while idle ------------------"
+    },
+    {
+      "id": "F08_preload",
+      "assertion_count": 5,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F3: host preloads the next block during processing ---------"
+    },
+    {
+      "id": "F09_busy_command",
+      "assertion_count": 6,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F3b: a command written while busy is ignored (R037) --------"
+    },
+    {
+      "id": "F10_reset_abort",
+      "assertion_count": 8,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F4: reset asserted in the middle of a compression ----------"
+    },
+    {
+      "id": "F11_error_output",
+      "assertion_count": 1,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "//---- F5: error is never asserted --------------------------------"
+    },
+    {
+      "id": "F12_reset_contract",
+      "assertion_count": 8,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "reset_contract"
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "functional_exit_codes": [
+    0
+  ],
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "5599c04a6f407adba52103053bfa9e3f4d188eec37b34604da796c76647f6d38",
+    "timeout_seconds": 3600
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "schema": "ams.required-analyses.v1",
+  "task": "gpio-output-predriver",
+  "support_decks": [],
+  "support_policy": "Only listed fixture-only SPICE stages are simulator jobs; no target topology or internal-node bindings are supplied.",
+  "measurement_policy": "Analysis completion is mandatory. The GPIO response trace must contain complete finite 0..1 us data; missing or malformed data are grading errors. On a complete trace, missing/nonpositive/repeated fast or slow responses fail function. Other conditional diagnostics retain their declared function/axis semantics. The shared output schema requires all unconditional measurements to be finite and checks conditional production: absent/undefined response values on a complete no-edge trace remain functional failures; missing eligible droop is a measurement error and baseline-ineligible withheld droop remains valid conditional data. The output_modes deck adds 220 unconditional native static-window extrema of the ten driver controls PU_H_N[3:0], PD_H[4:0] and DRVHI_H in 22 states (output disable by OE_N and OD_H, HLD_I_OVR_H hold and the eight DM_H drive-mode codes); each is a required finite output and a functional gate.",
+  "decks": [
+    {
+      "name": "drive_droop",
+      "stages": [
+        {
+          "source": "drive_droop.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 300n",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 3e-07
+            }
+          ],
+          "rc": true
+        }
+      ]
+    },
+    {
+      "name": "predrive_dynamics",
+      "stages": [
+        {
+          "source": "predrive_dynamics.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 1u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 1e-06
+            }
+          ],
+          "gpio_response_trace": {
+            "file": "gpio_response.data",
+            "columns": [
+              "time",
+              "v(out)",
+              "v(pu_h_n[3])",
+              "v(pd_h[4])"
+            ],
+            "start": 0,
+            "stop": 1e-06,
+            "minimum_samples": 10,
+            "observer": "gpio_response.py",
+            "export_binding": {
+              "implementation": "mk_perf_tb.py:bind_gpio_response",
+              "voltage_source": "existing safe physical-port probe vectors through ideal zero-volt series meters",
+              "native_port_names": [
+                "OUT",
+                "PU_H_N[3]",
+                "PD_H[4]"
+              ],
+              "mapping_evidence": "stage0_ours.binding.json:response_trace_exports",
+              "sample_grid": "unchanged native transient grid",
+              "precision": "numdgt=17; wr_singlescale"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "output_modes",
+      "stages": [
+        {
+          "source": "output_modes.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 4.5u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 4.5e-06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "predrive_dynamics_ss",
+      "stages": [
+        {
+          "source": "predrive_dynamics_ss.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 1u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 1e-06
+            }
+          ],
+          "gpio_response_trace": {
+            "file": "gpio_response.data",
+            "columns": [
+              "time",
+              "v(out)",
+              "v(pu_h_n[3])",
+              "v(pd_h[4])"
+            ],
+            "start": 0,
+            "stop": 1e-06,
+            "minimum_samples": 10,
+            "observer": "gpio_response.py",
+            "export_binding": {
+              "implementation": "mk_perf_tb.py:bind_gpio_response",
+              "voltage_source": "existing safe physical-port probe vectors through ideal zero-volt series meters",
+              "native_port_names": [
+                "OUT",
+                "PU_H_N[3]",
+                "PD_H[4]"
+              ],
+              "mapping_evidence": "stage0_ours.binding.json:response_trace_exports",
+              "sample_grid": "unchanged native transient grid",
+              "precision": "numdgt=17; wr_singlescale"
+            }
+          }
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "output_modes_ss",
+      "stages": [
+        {
+          "source": "output_modes_ss.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 4.5u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 4.5e-06
+            }
+          ]
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "drive_droop_ss",
+      "stages": [
+        {
+          "source": "drive_droop_ss.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 300n",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 3e-07
+            }
+          ],
+          "rc": true
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "predrive_dynamics_ff",
+      "stages": [
+        {
+          "source": "predrive_dynamics_ff.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 1u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 1e-06
+            }
+          ],
+          "gpio_response_trace": {
+            "file": "gpio_response.data",
+            "columns": [
+              "time",
+              "v(out)",
+              "v(pu_h_n[3])",
+              "v(pd_h[4])"
+            ],
+            "start": 0,
+            "stop": 1e-06,
+            "minimum_samples": 10,
+            "observer": "gpio_response.py",
+            "export_binding": {
+              "implementation": "mk_perf_tb.py:bind_gpio_response",
+              "voltage_source": "existing safe physical-port probe vectors through ideal zero-volt series meters",
+              "native_port_names": [
+                "OUT",
+                "PU_H_N[3]",
+                "PD_H[4]"
+              ],
+              "mapping_evidence": "stage0_ours.binding.json:response_trace_exports",
+              "sample_grid": "unchanged native transient grid",
+              "precision": "numdgt=17; wr_singlescale"
+            }
+          }
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "output_modes_ff",
+      "stages": [
+        {
+          "source": "output_modes_ff.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 4.5u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 4.5e-06
+            }
+          ]
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "drive_droop_ff",
+      "stages": [
+        {
+          "source": "drive_droop_ff.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 300n",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 3e-07
+            }
+          ],
+          "rc": true
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "predrive_dynamics_sf",
+      "stages": [
+        {
+          "source": "predrive_dynamics_sf.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 1u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 1e-06
+            }
+          ],
+          "gpio_response_trace": {
+            "file": "gpio_response.data",
+            "columns": [
+              "time",
+              "v(out)",
+              "v(pu_h_n[3])",
+              "v(pd_h[4])"
+            ],
+            "start": 0,
+            "stop": 1e-06,
+            "minimum_samples": 10,
+            "observer": "gpio_response.py",
+            "export_binding": {
+              "implementation": "mk_perf_tb.py:bind_gpio_response",
+              "voltage_source": "existing safe physical-port probe vectors through ideal zero-volt series meters",
+              "native_port_names": [
+                "OUT",
+                "PU_H_N[3]",
+                "PD_H[4]"
+              ],
+              "mapping_evidence": "stage0_ours.binding.json:response_trace_exports",
+              "sample_grid": "unchanged native transient grid",
+              "precision": "numdgt=17; wr_singlescale"
+            }
+          }
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "output_modes_sf",
+      "stages": [
+        {
+          "source": "output_modes_sf.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 4.5u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 4.5e-06
+            }
+          ]
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "drive_droop_sf",
+      "stages": [
+        {
+          "source": "drive_droop_sf.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 300n",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 3e-07
+            }
+          ],
+          "rc": true
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "predrive_dynamics_fs",
+      "stages": [
+        {
+          "source": "predrive_dynamics_fs.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 1u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 1e-06
+            }
+          ],
+          "gpio_response_trace": {
+            "file": "gpio_response.data",
+            "columns": [
+              "time",
+              "v(out)",
+              "v(pu_h_n[3])",
+              "v(pd_h[4])"
+            ],
+            "start": 0,
+            "stop": 1e-06,
+            "minimum_samples": 10,
+            "observer": "gpio_response.py",
+            "export_binding": {
+              "implementation": "mk_perf_tb.py:bind_gpio_response",
+              "voltage_source": "existing safe physical-port probe vectors through ideal zero-volt series meters",
+              "native_port_names": [
+                "OUT",
+                "PU_H_N[3]",
+                "PD_H[4]"
+              ],
+              "mapping_evidence": "stage0_ours.binding.json:response_trace_exports",
+              "sample_grid": "unchanged native transient grid",
+              "precision": "numdgt=17; wr_singlescale"
+            }
+          }
+        }
+      ],
+      "corner": "fs"
+    },
+    {
+      "name": "output_modes_fs",
+      "stages": [
+        {
+          "source": "output_modes_fs.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 4.5u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 4.5e-06
+            }
+          ]
+        }
+      ],
+      "corner": "fs"
+    },
+    {
+      "name": "drive_droop_fs",
+      "stages": [
+        {
+          "source": "drive_droop_fs.spice",
+          "analyses": [
+            {
+              "command": "tran 0.5n 300n",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 3e-07
+            }
+          ],
+          "rc": true
+        }
+      ],
+      "corner": "fs"
+    }
+  ],
+  "power_measurement": {
+    "metric": "predrive_dynamics.positive_input_power_w",
+    "scope": "All real DUT physical port groups; including supplies, inputs/references/clocks and output/load-return energy. Fixture-source totals are not substituted.",
+    "formula": "sum_port integral0..1us max(Pport,0)dt /1us; sampled P is piecewise linear with exact zero-crossing splits",
+    "window_s": [
+      0,
+      1e-06
+    ],
+    "initialOP_precharge_energy": "not included; DC operating-point setup precedes transient time0"
+  },
+  "shared_simulation": {
+    "schema": "ams.shared-simulation.v1",
+    "task": "gpio-output-predriver",
+    "branch_independent": true,
+    "functional_contract": "functional_gates.txt",
+    "observations_are_superset": true,
+    "score_policy_inputs": false
+  },
+  "output_schema": "output_schema.json",
+  "global_fet_corners": {
+    "corners": [
+      "ss",
+      "ff",
+      "sf",
+      "fs"
+    ],
+    "decks": [
+      "predrive_dynamics",
+      "output_modes",
+      "drive_droop"
+    ],
+    "policy": "Each listed deck also runs as <deck>_<corner>, identical except the .lib section."
+  },
+  "max_concurrent_decks": 4
+}

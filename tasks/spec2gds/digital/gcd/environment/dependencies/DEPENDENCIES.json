@@ -1,0 +1,64 @@
+{
+  "base": {
+    "config": "sha256:f418503083dbc909be7c95feeb984dfb8ca09ec586e557649343ebe9cf314cc4",
+    "klayout": "0.30.7",
+    "openroad": "26Q3-528-g20d2d5c16e",
+    "opensta": "3.1.0",
+    "platform_manifest": "sha256:acba25acea89cb1b0d55cbbe38fcd018cf305813a7e095e034358bde0be0256b",
+    "reference": "openroad/orfs@sha256:05eec13a76cd648c255b369b7886cdf9b6a71e0afda8f48d4dab3b5e8b104045",
+    "yosys": "0.67+post"
+  },
+  "glsim": {
+    "commit": "ac7fb61f06e6470b94e8afdf7c25268f62fbd7b1",
+    "file": "sky130_fd_sc_hd_glsim.v",
+    "local_modification": "14 sequential UDP outputs explicitly initialize to zero; this matches the reference simulation model.",
+    "sha256": "59ad4cabe1608b5e1567954130a4c31c03025af2c391bb3a57e2ef1c7a17a612",
+    "upstream": "https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd"
+  },
+  "platform": "linux/amd64",
+  "python_sources": [
+    {
+      "name": "tomli",
+      "url": "https://pypi.org/project/tomli/2.4.1/",
+      "version": "2.4.1"
+    },
+    {
+      "name": "PyYAML",
+      "url": "https://pypi.org/project/PyYAML/6.0.3/",
+      "version": "6.0.3"
+    }
+  ],
+  "runtime": {
+    "archive": "runtime_additions.tar.gz",
+    "description": "Exact installed runtime files matching the measured reference toolchain; no optimizer or task data.",
+    "iverilog": "12.0 stable",
+    "iverilog_commit": "4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf",
+    "pyyaml": "6.0.3",
+    "sha256": "fea2937a73e581bb17bcb79a4224e5535ac8f8551a83944f17f0544e850e3c26",
+    "tomli": "2.4.1",
+    "verilator_ubuntu_package": "4.038-1"
+  },
+  "schema": "ic-atlas.customer-dependencies.v1",
+  "sources": [
+    {
+      "file": "sources/iverilog-4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf.tar.gz",
+      "sha256": "690f02e6fd0e0c05e4768bcb65a2c7f1b64d20289344d1ad3ccfb69bae8bd55b",
+      "url": "https://codeload.github.com/steveicarus/iverilog/tar.gz/4fd5291632232fbe1ba49b2c26bb6b2bf1c6c9cf"
+    },
+    {
+      "file": "sources/verilator_4.038.orig.tar.gz",
+      "sha256": "fa004493216034ac3e26b21b814441bd5801592f4f269c5a4672e3351d73b515",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/v/verilator/verilator_4.038.orig.tar.gz"
+    },
+    {
+      "file": "sources/verilator_4.038-1.debian.tar.xz",
+      "sha256": "9ab0fcd0923b316fcfd27cfa188a47b55dec8c1b7a8ac600006166a0829820dd",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/v/verilator/verilator_4.038-1.debian.tar.xz"
+    },
+    {
+      "file": "sources/verilator_4.038-1.dsc",
+      "sha256": "226fa7fd0c77ce442c3013c462837436b53977ec33c6dcaa148706dd9fe31d1b",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/v/verilator/verilator_4.038-1.dsc"
+    }
+  ]
+}

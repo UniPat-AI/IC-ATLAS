@@ -1,0 +1,44 @@
+schema_version = "2.0"
+artifacts = ["/app/submission", "/logs/agent"]
+
+[task]
+name = "ic-atlas-black-box/redmule-anotated"
+
+[agent]
+user = "agent"
+timeout_sec = 21600.0
+
+[verifier]
+environment_mode = "separate"
+user = "root"
+timeout_sec = 16384.0
+collect = []
+
+[environment]
+cpus = 8
+memory_mb = 8192
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[environment.healthcheck]
+command = "/opt/chip/runtime/start_oracle.sh"
+interval_sec = 10.0
+timeout_sec = 60.0
+
+[verifier.environment]
+cpus = 8
+memory_mb = 102400
+network_mode = "no-network"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[metadata]
+package_revision = "1"
+tags = ["circuit-recovery"]
+
+[metadata.reference_resources]
+cpus = 2
+memory_mb = 4096

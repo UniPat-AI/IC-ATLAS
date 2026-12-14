@@ -1,0 +1,140 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /root/.volare/sky130A/libs.tech/ngspice/sky130.lib.spice ss
+
+Vvcc   VPWR  0 1.8
+Vvgnd  VGND  0 0
+Vvbias Vbias 0 0.92
+Viout  VPWR  nload 0
+R1     nload Iout 500
+
+VR0  Rn[0] 0 1.8
+VR1  Rn[1] 0 1.8
+VR2  Rn[2] 0 1.8
+VR3  Rn[3] 0 1.8
+VR4  Rn[4] 0 1.8
+VR5  Rn[5] 0 1.8
+VR6  Rn[6] 0 1.8
+VR7  Rn[7] 0 1.8
+VR8  Rn[8] 0 1.8
+VR9  Rn[9] 0 1.8
+VR10 Rn[10] 0 1.8
+VR11 Rn[11] 0 1.8
+VR12 Rn[12] 0 1.8
+VR13 Rn[13] 0 1.8
+VR14 Rn[14] 0 1.8
+VC0  Cn[0] 0 1.8
+VC1  Cn[1] 0 1.8
+VC2  Cn[2] 0 1.8
+VC3  Cn[3] 0 1.8
+VC4  Cn[4] 0 1.8
+VC5  Cn[5] 0 1.8
+VC6  Cn[6] 0 1.8
+VC7  Cn[7] 0 1.8
+VC8  Cn[8] 0 1.8
+VC9  Cn[9] 0 1.8
+VC10 Cn[10] 0 1.8
+VC11 Cn[11] 0 1.8
+VC12 Cn[12] 0 1.8
+VC13 Cn[13] 0 1.8
+VC14 Cn[14] 0 1.8
+
+XDUT __SPEC_DUT__
+
+.save all
+.control
+* Bias adjustment at this corner: fixed-count bisection of Vbias in [0,1.8] V at code 255
+* towards the TT full-scale target; the closest evaluated Vbias is kept.
+set numdgt=10
+* PERF_CARRY_TARGET
+set lo = 0
+set hi = 1.8
+set best_v = 0
+set best_i = 0
+set best_e = 1e30
+foreach code 255 255 255 255 255 255 255 255 255 255 255 255
+  let n = $code
+  let r = floor(n/16)
+  let c = n - 16*r
+  let wr0 = 1.8 * (0 >= r)
+  alter VR0 = $&wr0
+  let wr1 = 1.8 * (1 >= r)
+  alter VR1 = $&wr1
+  let wr2 = 1.8 * (2 >= r)
+  alter VR2 = $&wr2
+  let wr3 = 1.8 * (3 >= r)
+  alter VR3 = $&wr3
+  let wr4 = 1.8 * (4 >= r)
+  alter VR4 = $&wr4
+  let wr5 = 1.8 * (5 >= r)
+  alter VR5 = $&wr5
+  let wr6 = 1.8 * (6 >= r)
+  alter VR6 = $&wr6
+  let wr7 = 1.8 * (7 >= r)
+  alter VR7 = $&wr7
+  let wr8 = 1.8 * (8 >= r)
+  alter VR8 = $&wr8
+  let wr9 = 1.8 * (9 >= r)
+  alter VR9 = $&wr9
+  let wr10 = 1.8 * (10 >= r)
+  alter VR10 = $&wr10
+  let wr11 = 1.8 * (11 >= r)
+  alter VR11 = $&wr11
+  let wr12 = 1.8 * (12 >= r)
+  alter VR12 = $&wr12
+  let wr13 = 1.8 * (13 >= r)
+  alter VR13 = $&wr13
+  let wr14 = 1.8 * (14 >= r)
+  alter VR14 = $&wr14
+  let wc0 = 1.8 * (0 >= c)
+  alter VC0 = $&wc0
+  let wc1 = 1.8 * (1 >= c)
+  alter VC1 = $&wc1
+  let wc2 = 1.8 * (2 >= c)
+  alter VC2 = $&wc2
+  let wc3 = 1.8 * (3 >= c)
+  alter VC3 = $&wc3
+  let wc4 = 1.8 * (4 >= c)
+  alter VC4 = $&wc4
+  let wc5 = 1.8 * (5 >= c)
+  alter VC5 = $&wc5
+  let wc6 = 1.8 * (6 >= c)
+  alter VC6 = $&wc6
+  let wc7 = 1.8 * (7 >= c)
+  alter VC7 = $&wc7
+  let wc8 = 1.8 * (8 >= c)
+  alter VC8 = $&wc8
+  let wc9 = 1.8 * (9 >= c)
+  alter VC9 = $&wc9
+  let wc10 = 1.8 * (10 >= c)
+  alter VC10 = $&wc10
+  let wc11 = 1.8 * (11 >= c)
+  alter VC11 = $&wc11
+  let wc12 = 1.8 * (12 >= c)
+  alter VC12 = $&wc12
+  let wc13 = 1.8 * (13 >= c)
+  alter VC13 = $&wc13
+  let wc14 = 1.8 * (14 >= c)
+  alter VC14 = $&wc14
+  let mid = ($lo + $hi) / 2
+  alter Vvbias = $&mid
+  op
+  let iua = i(Viout) * 1e6
+  let err = abs(iua / $target - 1)
+  if err < $best_e
+    set best_e = "$&err"
+    set best_v = "$&mid"
+    set best_i = "$&iua"
+  end
+  if iua < $target
+    set lo = "$&mid"
+  else
+    set hi = "$&mid"
+  end
+  echo "bisect vbias $&mid current $&iua"
+end
+echo "vbias_v = $best_v"
+echo "bias_i_fs_ua = $best_i"
+echo "bias_error = $best_e"
+.endc
+.end

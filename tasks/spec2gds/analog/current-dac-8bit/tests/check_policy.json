@@ -1,0 +1,192 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:tb_code_sweep.mono_bad:abs",
+      "metric": "tb_code_sweep.mono_bad",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "1:tb_code_sweep.i_fs:range",
+      "metric": "tb_code_sweep.i_fs",
+      "kind": "range",
+      "bounds": [
+        514.0,
+        588.93
+      ]
+    },
+    {
+      "id": "2:tb_code_sweep.i_zero:abs",
+      "metric": "tb_code_sweep.i_zero",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "3:tb_code_sweep.i_span:range",
+      "metric": "tb_code_sweep.i_span",
+      "kind": "range",
+      "bounds": [
+        500.0,
+        "inf"
+      ]
+    },
+    {
+      "id": "4:tb_code_sweep.select_input_current_max_a:range",
+      "metric": "tb_code_sweep.select_input_current_max_a",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1e-09
+      ]
+    },
+    {
+      "id": "5:tb_code_sweep_ss.mono_bad:abs",
+      "metric": "tb_code_sweep_ss.mono_bad",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "6:tb_code_sweep_ss.i_fs_ratio:range",
+      "metric": "tb_code_sweep_ss.i_fs_ratio",
+      "kind": "range",
+      "bounds": [
+        0.99,
+        1.01
+      ]
+    },
+    {
+      "id": "7:tb_code_sweep_ss.i_zero:abs",
+      "metric": "tb_code_sweep_ss.i_zero",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "8:tb_code_sweep_ss.select_input_current_max_a:range",
+      "metric": "tb_code_sweep_ss.select_input_current_max_a",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1e-09
+      ]
+    },
+    {
+      "id": "9:tb_code_sweep_ff.mono_bad:abs",
+      "metric": "tb_code_sweep_ff.mono_bad",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "10:tb_code_sweep_ff.i_fs_ratio:range",
+      "metric": "tb_code_sweep_ff.i_fs_ratio",
+      "kind": "range",
+      "bounds": [
+        0.99,
+        1.01
+      ]
+    },
+    {
+      "id": "11:tb_code_sweep_ff.i_zero:abs",
+      "metric": "tb_code_sweep_ff.i_zero",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "12:tb_code_sweep_ff.select_input_current_max_a:range",
+      "metric": "tb_code_sweep_ff.select_input_current_max_a",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1e-09
+      ]
+    },
+    {
+      "id": "13:tb_code_sweep_fs.mono_bad:abs",
+      "metric": "tb_code_sweep_fs.mono_bad",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": "14:tb_code_sweep_fs.i_fs_ratio:range",
+      "metric": "tb_code_sweep_fs.i_fs_ratio",
+      "kind": "range",
+      "bounds": [
+        0.99,
+        1.01
+      ]
+    },
+    {
+      "id": "15:tb_code_sweep_fs.i_zero:abs",
+      "metric": "tb_code_sweep_fs.i_zero",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "16:tb_code_sweep_fs.select_input_current_max_a:range",
+      "metric": "tb_code_sweep_fs.select_input_current_max_a",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1e-09
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "linearity": {
+      "metric": "tb_code_sweep.inl_worst_lsb",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    },
+    "dnl": {
+      "metric": "tb_code_sweep.dnl_worst_lsb",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    },
+    "power": {
+      "metric": "tb_code_sweep.maximum_positive_input_power_w",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    }
+  }
+}

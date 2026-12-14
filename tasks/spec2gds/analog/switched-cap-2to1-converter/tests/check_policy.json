@@ -1,0 +1,471 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:converter_measurements.vcm_avg:range",
+      "metric": "converter_measurements.vcm_avg",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "1:converter_measurements.vcm_min:range",
+      "metric": "converter_measurements.vcm_min",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "2:converter_measurements.vcm_max:range",
+      "metric": "converter_measurements.vcm_max",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "3:converter_measurements.vcm_cycle_drift_v:range",
+      "metric": "converter_measurements.vcm_cycle_drift_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.0002
+      ]
+    },
+    {
+      "id": "4:converter_measurements.vcm_avg_vdd1p6:range",
+      "metric": "converter_measurements.vcm_avg_vdd1p6",
+      "kind": "range",
+      "bounds": [
+        0.755,
+        0.827
+      ]
+    },
+    {
+      "id": "5:converter_measurements.vcm_supply_slope:range",
+      "metric": "converter_measurements.vcm_supply_slope",
+      "kind": "range",
+      "bounds": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "6:converter_measurements.vcm_avg_load:range",
+      "metric": "converter_measurements.vcm_avg_load",
+      "kind": "range",
+      "bounds": [
+        0.7,
+        0.93
+      ]
+    },
+    {
+      "id": "7:converter_measurements.load_efficiency:range",
+      "metric": "converter_measurements.load_efficiency",
+      "kind": "range",
+      "bounds": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "8:converter_measurements.load_current_gain:range",
+      "metric": "converter_measurements.load_current_gain",
+      "kind": "range",
+      "bounds": [
+        1.41,
+        "inf"
+      ]
+    },
+    {
+      "id": "9:converter_measurements_ss.vcm_avg:range",
+      "metric": "converter_measurements_ss.vcm_avg",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "10:converter_measurements_ss.vcm_min:range",
+      "metric": "converter_measurements_ss.vcm_min",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "11:converter_measurements_ss.vcm_max:range",
+      "metric": "converter_measurements_ss.vcm_max",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "12:converter_measurements_ss.vcm_cycle_drift_v:range",
+      "metric": "converter_measurements_ss.vcm_cycle_drift_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.0002
+      ]
+    },
+    {
+      "id": "13:converter_measurements_ss.vcm_avg_vdd1p6:range",
+      "metric": "converter_measurements_ss.vcm_avg_vdd1p6",
+      "kind": "range",
+      "bounds": [
+        0.755,
+        0.827
+      ]
+    },
+    {
+      "id": "14:converter_measurements_ss.vcm_supply_slope:range",
+      "metric": "converter_measurements_ss.vcm_supply_slope",
+      "kind": "range",
+      "bounds": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "15:converter_measurements_ss.vcm_avg_load:range",
+      "metric": "converter_measurements_ss.vcm_avg_load",
+      "kind": "range",
+      "bounds": [
+        0.7,
+        0.93
+      ]
+    },
+    {
+      "id": "16:converter_measurements_ss.load_efficiency:range",
+      "metric": "converter_measurements_ss.load_efficiency",
+      "kind": "range",
+      "bounds": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "17:converter_measurements_ss.load_current_gain:range",
+      "metric": "converter_measurements_ss.load_current_gain",
+      "kind": "range",
+      "bounds": [
+        1.41,
+        "inf"
+      ]
+    },
+    {
+      "id": "18:converter_measurements_ff.vcm_avg:range",
+      "metric": "converter_measurements_ff.vcm_avg",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "19:converter_measurements_ff.vcm_min:range",
+      "metric": "converter_measurements_ff.vcm_min",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "20:converter_measurements_ff.vcm_max:range",
+      "metric": "converter_measurements_ff.vcm_max",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "21:converter_measurements_ff.vcm_cycle_drift_v:range",
+      "metric": "converter_measurements_ff.vcm_cycle_drift_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.0002
+      ]
+    },
+    {
+      "id": "22:converter_measurements_ff.vcm_avg_vdd1p6:range",
+      "metric": "converter_measurements_ff.vcm_avg_vdd1p6",
+      "kind": "range",
+      "bounds": [
+        0.755,
+        0.827
+      ]
+    },
+    {
+      "id": "23:converter_measurements_ff.vcm_supply_slope:range",
+      "metric": "converter_measurements_ff.vcm_supply_slope",
+      "kind": "range",
+      "bounds": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "24:converter_measurements_ff.vcm_avg_load:range",
+      "metric": "converter_measurements_ff.vcm_avg_load",
+      "kind": "range",
+      "bounds": [
+        0.7,
+        0.93
+      ]
+    },
+    {
+      "id": "25:converter_measurements_ff.load_efficiency:range",
+      "metric": "converter_measurements_ff.load_efficiency",
+      "kind": "range",
+      "bounds": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "26:converter_measurements_ff.load_current_gain:range",
+      "metric": "converter_measurements_ff.load_current_gain",
+      "kind": "range",
+      "bounds": [
+        1.41,
+        "inf"
+      ]
+    },
+    {
+      "id": "27:converter_measurements_sf.vcm_avg:range",
+      "metric": "converter_measurements_sf.vcm_avg",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "28:converter_measurements_sf.vcm_min:range",
+      "metric": "converter_measurements_sf.vcm_min",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "29:converter_measurements_sf.vcm_max:range",
+      "metric": "converter_measurements_sf.vcm_max",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "30:converter_measurements_sf.vcm_cycle_drift_v:range",
+      "metric": "converter_measurements_sf.vcm_cycle_drift_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.0002
+      ]
+    },
+    {
+      "id": "31:converter_measurements_sf.vcm_avg_vdd1p6:range",
+      "metric": "converter_measurements_sf.vcm_avg_vdd1p6",
+      "kind": "range",
+      "bounds": [
+        0.755,
+        0.827
+      ]
+    },
+    {
+      "id": "32:converter_measurements_sf.vcm_supply_slope:range",
+      "metric": "converter_measurements_sf.vcm_supply_slope",
+      "kind": "range",
+      "bounds": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "33:converter_measurements_sf.vcm_avg_load:range",
+      "metric": "converter_measurements_sf.vcm_avg_load",
+      "kind": "range",
+      "bounds": [
+        0.7,
+        0.93
+      ]
+    },
+    {
+      "id": "34:converter_measurements_sf.load_efficiency:range",
+      "metric": "converter_measurements_sf.load_efficiency",
+      "kind": "range",
+      "bounds": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "35:converter_measurements_sf.load_current_gain:range",
+      "metric": "converter_measurements_sf.load_current_gain",
+      "kind": "range",
+      "bounds": [
+        1.41,
+        "inf"
+      ]
+    },
+    {
+      "id": "36:converter_measurements_fs.vcm_avg:range",
+      "metric": "converter_measurements_fs.vcm_avg",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "37:converter_measurements_fs.vcm_min:range",
+      "metric": "converter_measurements_fs.vcm_min",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "38:converter_measurements_fs.vcm_max:range",
+      "metric": "converter_measurements_fs.vcm_max",
+      "kind": "range",
+      "bounds": [
+        0.85,
+        0.93
+      ]
+    },
+    {
+      "id": "39:converter_measurements_fs.vcm_cycle_drift_v:range",
+      "metric": "converter_measurements_fs.vcm_cycle_drift_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.0002
+      ]
+    },
+    {
+      "id": "40:converter_measurements_fs.vcm_avg_vdd1p6:range",
+      "metric": "converter_measurements_fs.vcm_avg_vdd1p6",
+      "kind": "range",
+      "bounds": [
+        0.755,
+        0.827
+      ]
+    },
+    {
+      "id": "41:converter_measurements_fs.vcm_supply_slope:range",
+      "metric": "converter_measurements_fs.vcm_supply_slope",
+      "kind": "range",
+      "bounds": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "42:converter_measurements_fs.vcm_avg_load:range",
+      "metric": "converter_measurements_fs.vcm_avg_load",
+      "kind": "range",
+      "bounds": [
+        0.7,
+        0.93
+      ]
+    },
+    {
+      "id": "43:converter_measurements_fs.load_efficiency:range",
+      "metric": "converter_measurements_fs.load_efficiency",
+      "kind": "range",
+      "bounds": [
+        0.55,
+        1.0
+      ]
+    },
+    {
+      "id": "44:converter_measurements_fs.load_current_gain:range",
+      "metric": "converter_measurements_fs.load_current_gain",
+      "kind": "range",
+      "bounds": [
+        1.41,
+        "inf"
+      ]
+    },
+    {
+      "id": "45:converter_measurements.device_overstress_thin_v:range",
+      "metric": "converter_measurements.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "46:converter_measurements.device_overstress_3v3_v:range",
+      "metric": "converter_measurements.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "47:converter_measurements.device_overstress_thick_v:range",
+      "metric": "converter_measurements.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "power": {
+      "metric": "converter_measurements.dut_total_input_power_nw",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "efficiency": {
+      "metric": "converter_measurements.load_efficiency_worst",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "output_impedance": {
+      "metric": "converter_measurements.output_impedance_ohm",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "secworks-modexp-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "bf59b26c49295047ace880113e6d8a87e590f930fbc9d6b3258ae255b63e3a0d",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "0bb078afcf12a1d4b149de20c27e69785d111e687e3635f62ddb2a2dd915c4ba",
+      "bytes": 524,
+      "mode": 436
+    },
+    "flow/cells.tcl": {
+      "sha256": "16d3adb6444ae6e35679f63bd935b1934cccdbdc16aaad74ed6f473a9b5f5ec6",
+      "bytes": 413,
+      "mode": 436
+    },
+    "flow/check.sh": {
+      "sha256": "0e7ebc24243ecb6dbbeec5b4daa2ba19e2d1132c4f3e44b7fb085fd23f8bf6da",
+      "bytes": 3119,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "7c7af0694a6607a9b84287814584240dc01cfcf8faeb6191c16ffd07d4b5c991",
+      "bytes": 14778,
+      "mode": 436
+    },
+    "flow/icg_map.v": {
+      "sha256": "8deaa27663096c74199dc8b9dec77fd6c75fb39ad249991a716c516a482bc9a8",
+      "bytes": 215,
+      "mode": 436
+    },
+    "flow/mkcdl.py": {
+      "sha256": "f0d6b49fbef73e99bbddd47cf8af0a8297c253f4461014ae2cc9d7c3113e56b7",
+      "bytes": 1352,
+      "mode": 436
+    },
+    "flow/run.sh": {
+      "sha256": "8de311c58deca67c6b431e27d185d736c16b65e998c65625266b8cb330664b3d",
+      "bytes": 603,
+      "mode": 436
+    },
+    "flow/sta_synth.tcl": {
+      "sha256": "bd46d5829d95d5418e89b0a124adf4c2d48f9274912926ca85a1cfde2aef7245",
+      "bytes": 549,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "2c191e2675670256518b7841b9460f80853a990dd1ca3a8eb6774cae9efb7474",
+      "bytes": 2156,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "bf59b26c49295047ace880113e6d8a87e590f930fbc9d6b3258ae255b63e3a0d",
+      "bytes": 15392062,
+      "mode": 436
+    },
+    "src/montprod.v": {
+      "sha256": "25c31abf08fe651ead17208a4e098c74e68a55c564dbbfd083838dbcf45e54c4",
+      "bytes": 12365,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "bf59b26c49295047ace880113e6d8a87e590f930fbc9d6b3258ae255b63e3a0d"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "bf59b26c49295047ace880113e6d8a87e590f930fbc9d6b3258ae255b63e3a0d",
+      "threshold_mv": 54.0,
+      "policy_sha256": "05ef019dc87978128abc7044f210384e775ae5e9bba3dea93936d9f1dc0a9860",
+      "result_sha256": "30176f38e37eb78a3b016944092af9c9d906d676e84a96e578758ded3744a80f"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "bf59b26c49295047ace880113e6d8a87e590f930fbc9d6b3258ae255b63e3a0d",
+      "ir_policy_sha256": "05ef019dc87978128abc7044f210384e775ae5e9bba3dea93936d9f1dc0a9860",
+      "qualification_sha256": "84a77c230ae2142f1556b7c54ec7c77d3c1c9242a01c7b7bf4b5764799c8b46f"
+    }
+  }
+}

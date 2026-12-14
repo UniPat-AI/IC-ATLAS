@@ -1,0 +1,23 @@
+{
+  "schema": "ams.spec-gds.port-rules.v1",
+  "required_distinct_port_groups": [
+    [
+      "avdd",
+      "dvdd",
+      "vbg_1v2",
+      "avss"
+    ],
+    [
+      "avdd",
+      "dvdd",
+      "vbg_1v2",
+      "dvss"
+    ]
+  ],
+  "allowed_alias_groups": [
+    [
+      "avss",
+      "dvss"
+    ]
+  ]
+}

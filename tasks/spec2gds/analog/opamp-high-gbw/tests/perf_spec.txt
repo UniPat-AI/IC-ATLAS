@@ -1,0 +1,85 @@
+# Direct continuous normalization to this task's live oracle layout.
+# metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
+# band <axis> <relative margin> <absolute margin>, in the transformed measurement units.
+# Exact oracle/candidate or candidate/oracle ratios; no scoring margin or cap.
+# Physical and functional checks form one gate: either fails 0; both pass give a 0.5 base.
+# The remaining 0.5 is combined as the product of all uncapped electrical and area ratios, each raised to its exponent in continuous_score.AXIS_EXPONENTS.
+bench_gds reference_layout.gds
+
+gate av0.input_offset_voltage range -0.001 0.001
+gate av0.av0_lin positive
+gate av0.ugf positive
+gate av0.phase_margin positive
+gate av0.phase_margin range 54.4 180
+gate av0.stability_valid positive
+# Oracle-relative quality floors: |offset| <= 1 mV, phase margin >= 54.4 deg,
+# CMRR at 100 kHz (dB, native value clipped at the 120 dB ceiling) >= 82.1 dB.
+gate cmrr.cmrr_100k_bounded range 82.1 120
+# Supply-rail integrity: offset of the quasi-static av0 ramp on the supply-rail-R netlist
+# (wire R on avdd/avss/dvdd/dvss only), |offset| <= 0.1 mV (the ramp step); rails_valid 0 = unavailable result.
+gate pi.rails_valid positive
+gate pi.rails_offset_v range -0.0001 0.0001
+# Rated device voltage (1.1 x rating), av0 and cmrr: thin 1.8 V, nfet_03v3_nvt, 5 V devices.
+gate av0.device_overstress_thin_v range 0 1.98
+gate av0.device_overstress_3v3_v range 0 3.63
+gate av0.device_overstress_thick_v range 0 5.5
+gate cmrr.device_overstress_thin_v range 0 1.98
+gate cmrr.device_overstress_3v3_v range 0 3.63
+gate cmrr.device_overstress_thick_v range 0 5.5
+# The same gates at the global FET corners; device-voltage and supply-rail gates stay TT only.
+gate av0_ss.input_offset_voltage range -0.001 0.001
+gate av0_ss.av0_lin positive
+gate av0_ss.ugf positive
+gate av0_ss.phase_margin positive
+gate av0_ss.phase_margin range 54.4 180
+gate av0_ss.stability_valid positive
+gate cmrr_ss.cmrr_100k_bounded range 82.1 120
+gate av0_ff.input_offset_voltage range -0.001 0.001
+gate av0_ff.av0_lin positive
+gate av0_ff.ugf positive
+gate av0_ff.phase_margin positive
+gate av0_ff.phase_margin range 54.4 180
+gate av0_ff.stability_valid positive
+gate cmrr_ff.cmrr_100k_bounded range 82.1 120
+gate av0_sf.input_offset_voltage range -0.001 0.001
+gate av0_sf.av0_lin positive
+gate av0_sf.ugf positive
+gate av0_sf.phase_margin positive
+gate av0_sf.phase_margin range 54.4 180
+gate av0_sf.stability_valid positive
+gate cmrr_sf.cmrr_100k_bounded range 82.1 120
+gate av0_fs.input_offset_voltage range -0.001 0.001
+gate av0_fs.av0_lin positive
+gate av0_fs.ugf positive
+gate av0_fs.phase_margin positive
+gate av0_fs.phase_margin range 54.4 180
+gate av0_fs.stability_valid positive
+gate cmrr_fs.cmrr_100k_bounded range 82.1 120
+# Enable toggle at TT and the global FET corners (engineering limits): on within 20 us of ena
+# rising, off within 5 us of ena falling, at most 1 uA from avdd while disabled. Its rated
+# device-voltage gates stay TT only, like those of av0 and cmrr.
+gate ena_toggle.turn_on_s range 0 20e-6
+gate ena_toggle.turn_off_s range 0 5e-6
+gate ena_toggle.iavdd_off_a range -1e-6 1e-6
+gate ena_toggle.device_overstress_thin_v range 0 1.98
+gate ena_toggle.device_overstress_3v3_v range 0 3.63
+gate ena_toggle.device_overstress_thick_v range 0 5.5
+gate ena_toggle_ss.turn_on_s range 0 20e-6
+gate ena_toggle_ss.turn_off_s range 0 5e-6
+gate ena_toggle_ss.iavdd_off_a range -1e-6 1e-6
+gate ena_toggle_ff.turn_on_s range 0 20e-6
+gate ena_toggle_ff.turn_off_s range 0 5e-6
+gate ena_toggle_ff.iavdd_off_a range -1e-6 1e-6
+gate ena_toggle_sf.turn_on_s range 0 20e-6
+gate ena_toggle_sf.turn_off_s range 0 5e-6
+gate ena_toggle_sf.iavdd_off_a range -1e-6 1e-6
+gate ena_toggle_fs.turn_on_s range 0 20e-6
+gate ena_toggle_fs.turn_off_s range 0 5e-6
+gate ena_toggle_fs.iavdd_off_a range -1e-6 1e-6
+
+metric gain av0.av0_lin_worst higher identity positive
+band gain 0 0
+metric unity_gain_bandwidth av0.ugf_worst higher identity positive
+band unity_gain_bandwidth 0 0
+metric power av0.dut_quiescent_input_power_w lower identity positive
+band power 0 0

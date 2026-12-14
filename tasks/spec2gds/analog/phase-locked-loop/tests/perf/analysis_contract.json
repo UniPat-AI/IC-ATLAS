@@ -1,0 +1,1184 @@
+{
+ "closed_loop_lock": {
+  "decks": {
+   "pll_lock_p1": {
+    "corner": "tt",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 108",
+    "expected_period_s": 4.074074074074074e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p1_ff": {
+    "corner": "ff",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 108",
+    "expected_period_s": 4.074074074074074e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p1_fs": {
+    "corner": "fs",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 108",
+    "expected_period_s": 4.074074074074074e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p1_sf": {
+    "corner": "sf",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 108",
+    "expected_period_s": 4.074074074074074e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p1_ss": {
+    "corner": "ss",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 108",
+    "expected_period_s": 4.074074074074074e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p2": {
+    "corner": "tt",
+    "divider_N": 110,
+    "divider_code": "0110",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 44 ns / 110",
+    "expected_period_s": 4e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.4e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p3": {
+    "corner": "tt",
+    "divider_N": 108,
+    "divider_code": "0101",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 43 ns / 108",
+    "expected_period_s": 3.9814814814814815e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.3e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p4": {
+    "corner": "tt",
+    "divider_N": 98,
+    "divider_code": "0000",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 43 ns / 98",
+    "expected_period_s": 4.3877551020408164e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.3e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   },
+   "pll_lock_p5": {
+    "corner": "tt",
+    "divider_N": 114,
+    "divider_code": "1000",
+    "drift_halves_s": [
+     [
+      2e-06,
+      2.6e-06
+     ],
+     [
+      2.6e-06,
+      3.2e-06
+     ]
+    ],
+    "expected_period_rule": "100 * 43 ns / 114",
+    "expected_period_s": 3.7719298245614035e-08,
+    "native_average_periods": 20,
+    "output_division_M": 100,
+    "reference_period_s": 4.3e-08,
+    "trim_code": "1000",
+    "window_s": [
+     2e-06,
+     3.2e-06
+    ]
+   }
+  },
+  "derived": {
+   "expected_period_s": "published constant from the rule above",
+   "lock_period_ratio": "per20 / expected_period_s; NaN when per20 is missing/nonfinite/nonpositive",
+   "period_spread": "(max - min) / mean of the complete ua[0] rising-to-rising periods inside window_s; NaN with fewer than two periods",
+   "pll_lock_response.worst_period_spread": "maximum period_spread over every lock point, TT and corner; published only when all are finite"
+  },
+  "divider_mapping": "N(code) = 2*(48 + ((code+1) mod 16)) for the 4-bit divider field ui_in[3:0] (MSB ui_in[3])",
+  "expected_period_formula": "expected ua[0] period = M * T_ref / N(code) (f_out = f_ref * N / M)",
+  "initialization": "Fresh independent ngspice process, ordinary initial OP, no UIC, .ic, nodeset or state from another point.",
+  "native_scalars": [
+   "per20",
+   "swing",
+   "vcon_avg",
+   "vcon_first",
+   "vcon_second",
+   "vcon_drift",
+   "idd"
+  ],
+  "output_division_M": 100,
+  "output_response_window": "output_response_valid of a lock deck uses window_s instead of 150 ns..T",
+  "power": "positive_input_power_w over the settled window W; the TT lock points form the scored power",
+  "ua1_fixture": "ua[1] has no source; only Rlk1 1 GOhm to node 0 (observation load). The loop closes inside the DUT."
+ },
+ "decks": [
+  {
+   "name": "pll_lock_p1",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p1.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p1_ss",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p1_ss.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p1_ff",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p1_ff.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p1_fs",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p1_fs.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p1_sf",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p1_sf.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p2",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p2.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p3",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p3.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p4",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p4.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_lock_p5",
+   "stage_seconds": 16200,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 3.2u 1.99u",
+       "first_max": 1.9901e-06,
+       "kind": "tran",
+       "start": 1.99e-06,
+       "stop": 3.2e-06,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_lock_p5.spice"
+    }
+   ],
+   "window_s": [
+    2e-06,
+    3.2e-06
+   ]
+  },
+  {
+   "name": "pll_osc",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.5u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 5e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    5e-07
+   ]
+  },
+  {
+   "name": "pll_control_080",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.5u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 5e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_control_080.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    5e-07
+   ]
+  },
+  {
+   "name": "pll_trim_1111",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.6u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 6e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_trim_1111.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    6e-07
+   ]
+  },
+  {
+   "name": "pll_osc_ss",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc_ss.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_control_080_ss",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_control_080_ss.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_trim_1111_ss",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_trim_1111_ss.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_osc_ff",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc_ff.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_control_080_ff",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_control_080_ff.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_trim_1111_ff",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_trim_1111_ff.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_osc_fs",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc_fs.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_control_080_fs",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_control_080_fs.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_trim_1111_fs",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_trim_1111_fs.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_osc_sf",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc_sf.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_control_080_sf",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_control_080_sf.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_trim_1111_sf",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.8u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 8e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_trim_1111_sf.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  {
+   "name": "pll_osc_load",
+   "stage_seconds": 3600,
+   "stages": [
+    {
+     "analyses": [
+      {
+       "command": "tran 20p 0.5u 0.14u",
+       "first_max": 1.4010000000000002e-07,
+       "kind": "tran",
+       "start": 1.4e-07,
+       "stop": 5e-07,
+       "vector": "time"
+      }
+     ],
+     "source": "pll_osc_load.spice"
+    }
+   ],
+   "window_s": [
+    1.5e-07,
+    5e-07
+   ]
+  }
+ ],
+ "derived_metrics": [
+  {
+   "denominator": "pll_control_080.per5",
+   "name": "pll_control_response.frequency_ratio",
+   "numerator": "pll_osc.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_osc.per5",
+   "name": "pll_trim_response.period_ratio",
+   "numerator": "pll_trim_1111.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_control_080_ss.per5",
+   "name": "pll_control_response_ss.frequency_ratio",
+   "numerator": "pll_osc_ss.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_osc_ss.per5",
+   "name": "pll_trim_response_ss.period_ratio",
+   "numerator": "pll_trim_1111_ss.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_control_080_ff.per5",
+   "name": "pll_control_response_ff.frequency_ratio",
+   "numerator": "pll_osc_ff.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_osc_ff.per5",
+   "name": "pll_trim_response_ff.period_ratio",
+   "numerator": "pll_trim_1111_ff.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_control_080_fs.per5",
+   "name": "pll_control_response_fs.frequency_ratio",
+   "numerator": "pll_osc_fs.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_osc_fs.per5",
+   "name": "pll_trim_response_fs.period_ratio",
+   "numerator": "pll_trim_1111_fs.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_control_080_sf.per5",
+   "name": "pll_control_response_sf.frequency_ratio",
+   "numerator": "pll_osc_sf.per5",
+   "operation": "ratio"
+  },
+  {
+   "denominator": "pll_osc_sf.per5",
+   "name": "pll_trim_response_sf.period_ratio",
+   "numerator": "pll_trim_1111_sf.per5",
+   "operation": "ratio"
+  }
+ ],
+ "device_stress": {
+  "decks": [
+   "pll_lock_p1",
+   "pll_lock_p1_ss",
+   "pll_lock_p1_ff",
+   "pll_lock_p1_fs",
+   "pll_lock_p1_sf",
+   "pll_lock_p2",
+   "pll_lock_p3",
+   "pll_lock_p4",
+   "pll_lock_p5",
+   "pll_osc_load"
+  ],
+  "limits_v": {
+   "3v3": 3.63,
+   "thick": 5.5,
+   "thin": 1.98
+  },
+  "metric_prefix": "pll_lock_response",
+  "minimum_hold_s": 1e-09,
+  "scope": "Rated device terminals of the canonical extracted DUT, from the samples each covered deck saves (from TSTART); no analysis, stimulus or DUT element is added."
+ },
+ "external_output_response": {
+  "absolute_voltage_v": [
+   -0.1,
+   2.0
+  ],
+  "cycle_cv_is_diagnostic_only": true,
+  "cycle_interval_to_median_limits": [
+   0.5,
+   1.5
+  ],
+  "high_threshold_v": 1.44,
+  "low_threshold_v": 0.36,
+  "maximum_boundary_gap_to_median": 1.5,
+  "metric_suffix": "output_response_valid",
+  "minimum_complete_cycles": 6,
+  "minimum_each_level_dwell_fraction": 0.1,
+  "period_axis": "Unchanged native per5; additional trace averages are diagnostic only.",
+  "port": "ua[0]",
+  "rising_threshold_v": 0.9,
+  "window_s": [
+   1.5e-07,
+   5e-07
+  ],
+  "window_s_by_deck": {
+   "pll_control_080": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_control_080_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_ss": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_lock_p1": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_ff": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_fs": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_sf": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_ss": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p2": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p3": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p4": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p5": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_osc": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_osc_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_load": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_osc_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_ss": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111": [
+    1.5e-07,
+    6e-07
+   ],
+   "pll_trim_1111_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_ss": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  "window_stop_rule": "Each deck uses its own contracted window [W0, T]; the native table starts just before W0."
+ },
+ "independent_input_points": {
+  "decks": {
+   "pll_control_080": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_control_080_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_control_080_ss": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_lock_p1": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_ff": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_fs": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_sf": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p1_ss": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p2": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p3": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p4": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_lock_p5": [
+    2e-06,
+    3.2e-06
+   ],
+   "pll_osc": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_osc_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_load": [
+    1.5e-07,
+    5e-07
+   ],
+   "pll_osc_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_osc_ss": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111": [
+    1.5e-07,
+    6e-07
+   ],
+   "pll_trim_1111_ff": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_fs": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_sf": [
+    1.5e-07,
+    8e-07
+   ],
+   "pll_trim_1111_ss": [
+    1.5e-07,
+    8e-07
+   ]
+  },
+  "initialization": "Fresh independent ngspice process for each point, no snapshots or previous point state.",
+  "step": "tran TSTEP 20p at every deck: fin4 VCO frequency error 0.5% against 5 ps; 100 ps gave -9%.",
+  "trim_field": "ui_in[7:4] (MSB ui_in[7]); 1111 at the trim points, 1000 elsewhere"
+ },
+ "max_parallel_decks": 13,
+ "measurement_policy": "Analysis and native table completion are mandatory. Complete traces with missing/nonfinite/nonpositive per5 or invalid effective cycles fail function; malformed/incomplete native data and solver failures are errors. Oracle must pass all gates.",
+ "power_measurement": {
+  "decks": [
+   "pll_lock_p1",
+   "pll_lock_p2",
+   "pll_lock_p3",
+   "pll_lock_p4",
+   "pll_lock_p5"
+  ],
+  "direction": "lower",
+  "formula": "For each TT lock point Pplus=sum_port(integral_W max(Vport*I_into_DUT_port,0)dt)/|W| over the settled late window W; scored power=max over the TT lock points. Every other deck publishes its own window value as a diagnostic.",
+  "integration": "trapezoidal on actual saved0..T samples, no missing initial interval allowed",
+  "metric": "pll_lock_response.worst_settled_input_power_w",
+  "not_net_dissipation": "Returned energy is reported separately and cannot cancel positive input energy.",
+  "ports": "All true DUT external physical port groups, including supply, clock, analog control, references, outputs and ground. Aliased labels are one measured physical group.",
+  "window_s": [
+   2e-06,
+   3.2e-06
+  ]
+ },
+ "schema": "ams.required-analyses.v1",
+ "support_decks": [],
+ "support_policy": "Only listed fixture-only SPICE stages are simulator jobs; no target topology or internal-node bindings are supplied.",
+ "task": "phase-locked-loop",
+ "worst_tuning_ratio": {
+  "keys": [
+   "pll_control_response.frequency_ratio",
+   "pll_control_response_ss.frequency_ratio",
+   "pll_control_response_ff.frequency_ratio",
+   "pll_control_response_fs.frequency_ratio",
+   "pll_control_response_sf.frequency_ratio"
+  ],
+  "name": "pll_control_response.worst_frequency_ratio",
+  "operation": "minimum"
+ }
+}

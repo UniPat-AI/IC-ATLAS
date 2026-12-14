@@ -1,0 +1,70 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "cam-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "5493e716d53c79090f42d113ab4a8d3ed924b833a889999a3314f42752713241",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "90304436450466c2f17074c2c8c1387908efb048e42b4916e8aa97a543fe3e12",
+      "bytes": 453,
+      "mode": 436
+    },
+    "flow/array_place.tcl": {
+      "sha256": "4c140a4f26b4282aeb997fd425d2a5ad0c6ad88acd3f4a1831c98dd8c50c3752",
+      "bytes": 7460,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "e9380d80b055c989f2209b1bd268829a56c6b338c4252f242f95b23fa525b11c",
+      "bytes": 5619,
+      "mode": 436
+    },
+    "flow/gen_cam.py": {
+      "sha256": "9444ef756daa64c66f8099c006272187cb5557a75539f91652ff83013d1d0562",
+      "bytes": 9625,
+      "mode": 436
+    },
+    "flow/sdff_map.v": {
+      "sha256": "378c565ae1a50ccb9bd65035f816fcb1bc16e1f490d523f18b8de72d4b819ff3",
+      "bytes": 217,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "6986c3d18b368bf737a3629d40afe5969b849555b411d01ce5e518d053ec23c2",
+      "bytes": 1472,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "5493e716d53c79090f42d113ab4a8d3ed924b833a889999a3314f42752713241",
+      "bytes": 9741337,
+      "mode": 436
+    },
+    "src/cam.v": {
+      "sha256": "83662e2914e7f6f1993bde201dae09cd8da31072356cfd5b8b548d7b24aa5d20",
+      "bytes": 453888,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "5493e716d53c79090f42d113ab4a8d3ed924b833a889999a3314f42752713241"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "5493e716d53c79090f42d113ab4a8d3ed924b833a889999a3314f42752713241",
+      "threshold_mv": 54.0,
+      "policy_sha256": "8f7aeb8d4c9b27c27975d6e50f41a390f2691b4efc6af22f4cdb18860139d6d5",
+      "result_sha256": "a35fbc5b778b419aaa9800c4676e1201ca9e7d17dc514960d0e6e3f48628238f"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "5493e716d53c79090f42d113ab4a8d3ed924b833a889999a3314f42752713241",
+      "ir_policy_sha256": "8f7aeb8d4c9b27c27975d6e50f41a390f2691b4efc6af22f4cdb18860139d6d5",
+      "qualification_sha256": "85fd142ebbbc5b0910583f403fdaa9acc185717af13dfbe11515abd28a95afdf"
+    }
+  }
+}

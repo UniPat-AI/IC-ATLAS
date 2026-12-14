@@ -1,0 +1,120 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "secworks-chacha-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "573afbd102cebc67396c111d2637d2f363dabfddb9c6207af06f04522624b576",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "f4179ad4e2cd210b4b86035990f5827242e9e202823db22868566c3dbb0a7766",
+      "bytes": 416,
+      "mode": 436
+    },
+    "flow/abc_area.script": {
+      "sha256": "58859a054b67f8334f9d20340657ef950f5acb865719c1ac303fd31f0cac03bf",
+      "bytes": 66,
+      "mode": 436
+    },
+    "flow/abc_speed.script": {
+      "sha256": "b9fdf10e71bed1207573261c5496df103d73aaee09d86d327cdfe6afbfa07114",
+      "bytes": 240,
+      "mode": 436
+    },
+    "flow/check.tcl": {
+      "sha256": "4e244c9ac61a5c050ff9d51fbdecebc55dc449534bb35961102ee5d531cce2f8",
+      "bytes": 1952,
+      "mode": 436
+    },
+    "flow/dont_use_extra.tcl": {
+      "sha256": "e9804faf9fa9f3d6d1a8bed9cc7743cdf209f2d8bfa577406e547b7911b6b823",
+      "bytes": 324,
+      "mode": 436
+    },
+    "flow/droute.tcl": {
+      "sha256": "13b7a3da0cd59de942ed6415d582c91148a4312eb4c03421e6f4e62b0982013b",
+      "bytes": 1399,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "d20834287d131851f4e3aa7dbc3ff787c71b0db5cf62d26f5982c273acd0a0fb",
+      "bytes": 6314,
+      "mode": 436
+    },
+    "flow/gen_adder.py": {
+      "sha256": "5694104e6ef14d90d6b16009abc7a329441e053950e98665441838898279f136",
+      "bytes": 7130,
+      "mode": 436
+    },
+    "flow/lvs_dbg.lylvs": {
+      "sha256": "461ad67fe151a13938da2ae266ecc729c25da052ddcc33d08e63e56f78f6df07",
+      "bytes": 9060,
+      "mode": 436
+    },
+    "flow/lvs_summary.py": {
+      "sha256": "30d95e7c0609c832e14a9d5892e16b07afb97499eff73c8e2aa1fa05223a2356",
+      "bytes": 526,
+      "mode": 436
+    },
+    "flow/map/sdff_map.v": {
+      "sha256": "15e59e42c1b4f2cae644b2509c0ef29f73fd490c276680f8b57fa67b9bae5cca",
+      "bytes": 2634,
+      "mode": 436
+    },
+    "flow/orfs_config.mk": {
+      "sha256": "24b177990152b1a17bf522ae4bd2c56ac4b5bb6d900b23135a1f1237850c5b0a",
+      "bytes": 292,
+      "mode": 436
+    },
+    "flow/run_all.sh": {
+      "sha256": "1ab8f848eb40b6843133f5cba2821e0ddd8b232c8b4a5ad5021a2fbeba2a13de",
+      "bytes": 1045,
+      "mode": 436
+    },
+    "flow/signoff.sh": {
+      "sha256": "d174bcb25d4f3fe173106a89fb015430e28a8c4746ac8eb02a57b4a1f6bc0bd5",
+      "bytes": 2766,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "bea7ea04841a49b40d9b62fdc4e215af534925abefb94017f8ecdf31115cd23a",
+      "bytes": 2382,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "573afbd102cebc67396c111d2637d2f363dabfddb9c6207af06f04522624b576",
+      "bytes": 29748065,
+      "mode": 436
+    },
+    "src/chacha.v": {
+      "sha256": "a7c7e30dcf2e8985aeaa696cb27807390b2f8091191835345c98d62048d973cb",
+      "bytes": 13391,
+      "mode": 436
+    },
+    "src/chacha_add.v": {
+      "sha256": "9c61caf7add55f507b82cebb1b9102d24747c232b2eccd82a91926d2a60fa01f",
+      "bytes": 39499,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "573afbd102cebc67396c111d2637d2f363dabfddb9c6207af06f04522624b576"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "573afbd102cebc67396c111d2637d2f363dabfddb9c6207af06f04522624b576",
+      "threshold_mv": 54.0,
+      "policy_sha256": "a7bc31613789b38bed3c345a4d1e96433aab5af0fb46ed7f3c808a707cf76346",
+      "result_sha256": "56da82f5dad9560be118ff4d0ce425423632f5a651d182c758578e29b723dfe0"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "573afbd102cebc67396c111d2637d2f363dabfddb9c6207af06f04522624b576",
+      "ir_policy_sha256": "a7bc31613789b38bed3c345a4d1e96433aab5af0fb46ed7f3c808a707cf76346",
+      "qualification_sha256": "eaca1415cfb1d55a54b6853a50bed826a094808ddef39ddb9b843d5dc931e986"
+    }
+  }
+}

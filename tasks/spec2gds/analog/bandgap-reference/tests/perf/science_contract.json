@@ -1,0 +1,928 @@
+{
+  "schema": "ams.shared-simulation.bandgap.v1",
+  "task": "bandgap-reference",
+  "branch_dependent_science": false,
+  "input": "One GDS through native conservative PEX, or an explicit source-netlist diagnostic through exact positional hierarchy expansion; both use the same fixture, namespace, port meters and measurement stages.",
+  "required_metrics": [
+    "dc_bandgap_simple.vecmin(vbg)",
+    "dc_bandgap_simple.vecmax(vbg)",
+    "dc_bandgap_simple.delta",
+    "dc_bandgap_simple.idd_max",
+    "dc_bandgap_simple.dut_total_input_power_w",
+    "line_supply_162.v(vbg)",
+    "line_supply_17.v(vbg)",
+    "line_supply_18.v(vbg)",
+    "line_supply_19.v(vbg)",
+    "line_supply_198.v(vbg)",
+    "dc_bandgap_ss.vecmin(vbg)",
+    "dc_bandgap_ss.vecmax(vbg)",
+    "dc_bandgap_ff.vecmin(vbg)",
+    "dc_bandgap_ff.vecmax(vbg)",
+    "dc_bandgap_sf.vecmin(vbg)",
+    "dc_bandgap_sf.vecmax(vbg)",
+    "dc_bandgap_fs.vecmin(vbg)",
+    "dc_bandgap_fs.vecmax(vbg)",
+    "dc_bandgap_simple.vbg_m40",
+    "dc_bandgap_simple.vbg_27",
+    "dc_bandgap_simple.vbg_125",
+    "dc_bandgap_simple.junction_forward_v",
+    "dc_bandgap_ss.vbg_m40",
+    "dc_bandgap_ss.vbg_27",
+    "dc_bandgap_ss.vbg_125",
+    "dc_bandgap_ss.junction_forward_v",
+    "dc_bandgap_ff.vbg_m40",
+    "dc_bandgap_ff.vbg_27",
+    "dc_bandgap_ff.vbg_125",
+    "dc_bandgap_ff.junction_forward_v",
+    "dc_bandgap_sf.vbg_m40",
+    "dc_bandgap_sf.vbg_27",
+    "dc_bandgap_sf.vbg_125",
+    "dc_bandgap_sf.junction_forward_v",
+    "dc_bandgap_fs.vbg_m40",
+    "dc_bandgap_fs.vbg_27",
+    "dc_bandgap_fs.vbg_125",
+    "dc_bandgap_fs.junction_forward_v",
+    "startup_slow_tt_27.vbg_win_min",
+    "startup_slow_tt_27.vbg_win_max",
+    "startup_slow_tt_27.vbg_win_pp",
+    "startup_fast_tt_27.vbg_win_min",
+    "startup_fast_tt_27.vbg_win_max",
+    "startup_fast_tt_27.vbg_win_pp",
+    "startup_slow_tt_m40.vbg_win_min",
+    "startup_slow_tt_m40.vbg_win_max",
+    "startup_slow_tt_m40.vbg_win_pp",
+    "startup_slow_tt_125.vbg_win_min",
+    "startup_slow_tt_125.vbg_win_max",
+    "startup_slow_tt_125.vbg_win_pp",
+    "startup_slow_ss_m40.vbg_win_min",
+    "startup_slow_ss_m40.vbg_win_max",
+    "startup_slow_ss_m40.vbg_win_pp",
+    "startup_slow_ss_125.vbg_win_min",
+    "startup_slow_ss_125.vbg_win_max",
+    "startup_slow_ss_125.vbg_win_pp",
+    "startup_slow_ff_m40.vbg_win_min",
+    "startup_slow_ff_m40.vbg_win_max",
+    "startup_slow_ff_m40.vbg_win_pp",
+    "startup_slow_ff_125.vbg_win_min",
+    "startup_slow_ff_125.vbg_win_max",
+    "startup_slow_ff_125.vbg_win_pp",
+    "startup_slow_sf_m40.vbg_win_min",
+    "startup_slow_sf_m40.vbg_win_max",
+    "startup_slow_sf_m40.vbg_win_pp",
+    "startup_slow_sf_125.vbg_win_min",
+    "startup_slow_sf_125.vbg_win_max",
+    "startup_slow_sf_125.vbg_win_pp",
+    "startup_slow_fs_m40.vbg_win_min",
+    "startup_slow_fs_m40.vbg_win_max",
+    "startup_slow_fs_m40.vbg_win_pp",
+    "startup_slow_fs_125.vbg_win_min",
+    "startup_slow_fs_125.vbg_win_max",
+    "startup_slow_fs_125.vbg_win_pp",
+    "startup_fast_ss_m40.vbg_win_min",
+    "startup_fast_ss_m40.vbg_win_max",
+    "startup_fast_ss_m40.vbg_win_pp",
+    "startup_fast_ff_125.vbg_win_min",
+    "startup_fast_ff_125.vbg_win_max",
+    "startup_fast_ff_125.vbg_win_pp"
+  ],
+  "functional_gates": [
+    [
+      "dc_bandgap_simple.vecmin(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_simple.vecmax(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "line_supply_162.v(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "line_supply_17.v(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "line_supply_18.v(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "line_supply_19.v(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "line_supply_198.v(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_ss.vecmin(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_ss.vecmax(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_ff.vecmin(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_ff.vecmax(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_sf.vecmin(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_sf.vecmax(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_fs.vecmin(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_fs.vecmax(vbg)",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "dc_bandgap_simple.junction_forward_v",
+      "range",
+      [
+        0,
+        0.3
+      ]
+    ],
+    [
+      "dc_bandgap_ss.junction_forward_v",
+      "range",
+      [
+        0,
+        0.3
+      ]
+    ],
+    [
+      "dc_bandgap_ff.junction_forward_v",
+      "range",
+      [
+        0,
+        0.3
+      ]
+    ],
+    [
+      "dc_bandgap_sf.junction_forward_v",
+      "range",
+      [
+        0,
+        0.3
+      ]
+    ],
+    [
+      "dc_bandgap_fs.junction_forward_v",
+      "range",
+      [
+        0,
+        0.3
+      ]
+    ],
+    [
+      "startup_slow_tt_27.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_27.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_27.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_tt_27.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_fast_tt_27.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_tt_27.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_tt_27.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_fast_tt_27.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_tt_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_tt_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_tt_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_tt_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_tt_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_ss_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ss_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ss_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_ss_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_ss_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ss_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ss_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_ss_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_ff_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ff_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ff_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_ff_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_ff_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ff_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_ff_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_ff_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_sf_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_sf_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_sf_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_sf_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_sf_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_sf_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_sf_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_sf_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_fs_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_fs_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_fs_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_fs_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_slow_fs_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_fs_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_slow_fs_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_slow_fs_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_fast_ss_m40.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_ss_m40.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_ss_m40.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_fast_ss_m40.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ],
+    [
+      "startup_fast_ff_125.vbg_win_min",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_ff_125.vbg_win_max",
+      "range",
+      [
+        1.15,
+        1.25
+      ]
+    ],
+    [
+      "startup_fast_ff_125.vbg_win_pp",
+      "range",
+      [
+        0,
+        0.001
+      ]
+    ],
+    [
+      "startup_fast_ff_125.dc_mismatch_v",
+      "range",
+      [
+        0,
+        0.005
+      ]
+    ]
+  ],
+  "oracle_reference_domains": {
+    "dc_bandgap_simple.dut_total_input_power_w": "positive",
+    "dc_bandgap_simple.idd_max": "positive",
+    "dc_bandgap_simple.delta": "positive",
+    "dc_bandgap_simple.delta_worst": "positive",
+    "line_supply_19.line_regulation": "positive"
+  },
+  "derived_metrics": {
+    "dc_bandgap_simple.delta_worst": {
+      "unit": "V",
+      "definition": "max(dc_bandgap_simple.delta, max over c in ss/ff/sf/fs of dc_bandgap_<c>.vecmax(vbg) - dc_bandgap_<c>.vecmin(vbg)): the worst 166-point temperature span over the nominal TT sweep and the four process-corner sweeps."
+    },
+    "line_supply_19.line_regulation": {
+      "unit": "V",
+      "definition": "max - min of v(vbg) over line_supply_162, line_supply_17, line_supply_18, line_supply_19 and line_supply_198: the VBG span over the five independent TT 27 C supply OPs at VDD = 1.62, 1.70, 1.80, 1.90 and 1.98 V (1.8 V +/- 10 %). Each v(vbg) is the deck's own print at numdgt=12. The key keeps its earlier name."
+    },
+    "policy": "measurement_contract.derive_metrics computes both from the validated required metrics of the same acquisition, for candidate and oracle alike, with no added simulation; a nonfinite result is not published and that candidate axis then scores zero.",
+    "startup_<point>.dc_mismatch_v": {
+      "unit": "V",
+      "definition": "max(|vbg_win_min - D|, |vbg_win_max - D|), where D is the value of the same section and temperature in that section's 1.8 V temperature sweep (vbg_m40, vbg_27 or vbg_125; startup_dc_reference)."
+    }
+  },
+  "conditions": {
+    "nominal_process_corner": "tt",
+    "model_library": "/root/.volare/sky130A/libs.tech/combined/sky130.lib.spice",
+    "temperature_sweep_C": {
+      "first": -40,
+      "last": 125,
+      "step": 1,
+      "points": 166
+    },
+    "sweep_vdd_V": 1.8,
+    "process_corner_temperature_sweeps": {
+      "library_sections": [
+        "ss",
+        "ff",
+        "sf",
+        "fs"
+      ],
+      "temperature_sweep_C": {
+        "first": -40,
+        "last": 125,
+        "step": 1,
+        "points": 166
+      },
+      "vdd_V": 1.8,
+      "gate": "vecmin(vbg) and vecmax(vbg) in the same [1.15,1.25] V output window as the nominal sweep",
+      "scored": "each corner span vecmax(vbg)-vecmin(vbg) enters the worst temperature span dc_bandgap_simple.delta_worst; no corner power"
+    },
+    "line_operating_points": [
+      {
+        "vdd_V": 1.62,
+        "temperature_C": 27
+      },
+      {
+        "vdd_V": 1.7,
+        "temperature_C": 27
+      },
+      {
+        "vdd_V": 1.8,
+        "temperature_C": 27
+      },
+      {
+        "vdd_V": 1.9,
+        "temperature_C": 27
+      },
+      {
+        "vdd_V": 1.98,
+        "temperature_C": 27
+      }
+    ],
+    "line_operating_point_readout": "print v(vbg) after set numdgt=12 (12 digits after the decimal point); each OP is an independent ngspice process solved from the default initial state",
+    "load_F": 1e-13,
+    "external_bias_source_A": 2.5e-07,
+    "trim": "trim[8]=VDD, every other trim bit=VSS",
+    "vsub": "External fixture connection to VSS; no inference about internal body topology",
+    "solver_options": "rshunt=1e12 gminsteps=0 reltol=1e-5 vntol=1e-8 abstol=1e-14",
+    "power_up": {
+      "supply": "PWL from 0 V at t=0 to 1.8 V at the ramp end, then +10 mV over 100 ns at the pulse start, held 10 us and back over 100 ns; the initial state is the OP at 0 V, no .ic and no UIC",
+      "slow": {
+        "ramp_s": 0.001,
+        "pulse_s": 0.002,
+        "stop_s": 0.003,
+        "window_s": [
+          0.0024,
+          0.003
+        ]
+      },
+      "fast": {
+        "ramp_s": 2e-05,
+        "pulse_s": 0.001,
+        "stop_s": 0.002,
+        "window_s": [
+          0.0016,
+          0.002
+        ]
+      },
+      "points": [
+        {
+          "deck": "startup_slow_tt_27",
+          "ramp": "slow",
+          "section": "tt",
+          "temperature_C": 27
+        },
+        {
+          "deck": "startup_fast_tt_27",
+          "ramp": "fast",
+          "section": "tt",
+          "temperature_C": 27
+        },
+        {
+          "deck": "startup_slow_tt_m40",
+          "ramp": "slow",
+          "section": "tt",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_slow_tt_125",
+          "ramp": "slow",
+          "section": "tt",
+          "temperature_C": 125
+        },
+        {
+          "deck": "startup_slow_ss_m40",
+          "ramp": "slow",
+          "section": "ss",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_slow_ss_125",
+          "ramp": "slow",
+          "section": "ss",
+          "temperature_C": 125
+        },
+        {
+          "deck": "startup_slow_ff_m40",
+          "ramp": "slow",
+          "section": "ff",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_slow_ff_125",
+          "ramp": "slow",
+          "section": "ff",
+          "temperature_C": 125
+        },
+        {
+          "deck": "startup_slow_sf_m40",
+          "ramp": "slow",
+          "section": "sf",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_slow_sf_125",
+          "ramp": "slow",
+          "section": "sf",
+          "temperature_C": 125
+        },
+        {
+          "deck": "startup_slow_fs_m40",
+          "ramp": "slow",
+          "section": "fs",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_slow_fs_125",
+          "ramp": "slow",
+          "section": "fs",
+          "temperature_C": 125
+        },
+        {
+          "deck": "startup_fast_ss_m40",
+          "ramp": "fast",
+          "section": "ss",
+          "temperature_C": -40
+        },
+        {
+          "deck": "startup_fast_ff_125",
+          "ramp": "fast",
+          "section": "ff",
+          "temperature_C": 125
+        }
+      ],
+      "solver_options": "rshunt=1e12 gminsteps=0 reltol=1e-5 vntol=1e-8 abstol=1e-14 method=gear maxord=2; tran 1u (maximum step 1 us)",
+      "gates": "vbg_win_min and vbg_win_max in the [1.15,1.25] V window, vbg_win_pp at most 1 mV, dc_mismatch_v at most 5 mV"
+    },
+    "mos_junction_forward_bias": {
+      "decks": [
+        "dc_bandgap_simple",
+        "dc_bandgap_ss",
+        "dc_bandgap_ff",
+        "dc_bandgap_sf",
+        "dc_bandgap_fs"
+      ],
+      "limit_V": 0.3,
+      "definition": "junction_bias.py: largest forward bias of any MOSFET source or drain junction at any of the 166 sweep points; the models have no parasitic bipolar, so a forward-biased MOS junction is outside what they describe."
+    }
+  },
+  "power_observables": {
+    "dc_bandgap_simple.dut_total_input_power_w": {
+      "unit": "W",
+      "definition": "Maximum over 166 temperature points of sum over all actual DUT port groups of max(Vport*I_into_DUT,0); no credit for returned power."
+    },
+    "dc_bandgap_simple.idd_max": {
+      "unit": "A",
+      "definition": "Maximum of -i(VDD) over the same 166 temperature points, including fixture supply branches. This is VDD source current, not bias-port current or all-port DUT watts."
+    },
+    "bias_port_current": {
+      "unit": "A",
+      "definition": "Original all-port temperature table and port-observation record retain signed current into the bias port; diagnostic only, no new axis or threshold."
+    }
+  },
+  "scoring_policy": "Outside the shared simulation. Both adapters score area, power (dc_bandgap_simple.dut_total_input_power_w), temperature span (dc_bandgap_simple.delta_worst) and line regulation (line_supply_19.line_regulation) with their own normalizations and reward formulas. The common live oracle must satisfy both adapters' reference domains: spans and line regulation must be positive because the fixed-netlist relative-band formula has no absolute zero-reference band; a candidate zero span or zero line regulation remains legal.",
+  "oracle_policy": "One root-owned oracle GDS and the same common simulation protocol. Common measurement.measure_pair owns invocation-local timestamp-only identity reuse after one complete function- and domain-qualified live oracle measurement; no branch or role selects a different scientific path and no cross-job cache exists here.",
+  "startup_dc_reference": {
+    "startup_slow_tt_27": "dc_bandgap_simple.vbg_27",
+    "startup_fast_tt_27": "dc_bandgap_simple.vbg_27",
+    "startup_slow_tt_m40": "dc_bandgap_simple.vbg_m40",
+    "startup_slow_tt_125": "dc_bandgap_simple.vbg_125",
+    "startup_slow_ss_m40": "dc_bandgap_ss.vbg_m40",
+    "startup_slow_ss_125": "dc_bandgap_ss.vbg_125",
+    "startup_slow_ff_m40": "dc_bandgap_ff.vbg_m40",
+    "startup_slow_ff_125": "dc_bandgap_ff.vbg_125",
+    "startup_slow_sf_m40": "dc_bandgap_sf.vbg_m40",
+    "startup_slow_sf_125": "dc_bandgap_sf.vbg_125",
+    "startup_slow_fs_m40": "dc_bandgap_fs.vbg_m40",
+    "startup_slow_fs_125": "dc_bandgap_fs.vbg_125",
+    "startup_fast_ss_m40": "dc_bandgap_ss.vbg_m40",
+    "startup_fast_ff_125": "dc_bandgap_ff.vbg_125"
+  }
+}

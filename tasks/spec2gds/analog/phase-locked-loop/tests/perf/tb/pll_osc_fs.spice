@@ -1,0 +1,55 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/combined/sky130.lib.spice fs
+.temp 25
+.options trtol=20 reltol=2e-3
+
+Xdut __SPEC_DUT__
+
+Vcon vcon 0 0.45
+Rlk2 na2  0 1G
+Rlk3 na3  0 1G
+Rlk4 na4  0 1G
+Rlk5 na5  0 1G
+Rlk6 na6  0 1G
+Rlk7 na7  0 1G
+Rlk8 fout 0 1G
+Rlk9 dfout 0 1G
+
+Vdd  vdd  0 1.8
+Vclk clkref 0 PULSE 0 1.8 0 0.5n 0.5n 24.5n 50n
+Vena ena  0 1.8
+Vrst rstn 0 PWL(0 0 90n 0 110n 1.8)
+Vs0 s0 0 0
+Vs1 s1 0 0
+Vs2 s2 0 0
+Vs3 s3 0 1.8
+Vd0 d0 0 0
+Vd1 d1 0 0
+Vd2 d2 0 0
+Vd3 d3 0 1.8
+
+.save v(vcon) v(fout) v(dfout) i(Vdd)
+.control
+unset askquit
+set num_threads=1
+tran 20p 0.8u 0.14u
+echo MEAS_START
+meas tran t_a WHEN v(fout)=0.9 RISE=2 from=0.15u
+meas tran t_b WHEN v(fout)=0.9 RISE=7 from=0.15u
+let per5 = (t_b - t_a)/5
+print per5
+meas tran t_c WHEN v(fout)=0.9 RISE=3 from=0.15u
+let per1 = t_c - t_a
+print per1
+meas tran fmax MAX v(fout) from=0.68u to=0.8u
+meas tran fmin MIN v(fout) from=0.68u to=0.8u
+let swing = fmax - fmin
+print swing
+meas tran idd_avg AVG i(Vdd) from=0.15u to=0.8u
+let idd = -idd_avg
+print idd
+
+echo MEAS_END
+.endc
+.end

@@ -1,218 +1,383 @@
 [
   {
-    "name": "black-box-camellia-anonymous",
+    "name": "black-box/camellia-anonymous",
     "circuit": "camellia",
     "setting": "anonymous",
     "source_validation_id": "t012"
   },
   {
-    "name": "black-box-camellia-anotated",
+    "name": "black-box/camellia-anotated",
     "circuit": "camellia",
     "setting": "anotated",
     "source_validation_id": "t012"
   },
   {
-    "name": "black-box-cv32e40p-anonymous",
+    "name": "black-box/cv32e40p-anonymous",
     "circuit": "cv32e40p",
     "setting": "anonymous",
     "source_validation_id": "t006"
   },
   {
-    "name": "black-box-cv32e40p-anotated",
+    "name": "black-box/cv32e40p-anotated",
     "circuit": "cv32e40p",
     "setting": "anotated",
     "source_validation_id": "t006"
   },
   {
-    "name": "black-box-ddr3-axi-anonymous",
+    "name": "black-box/ddr3-axi-anonymous",
     "circuit": "ddr3-axi",
     "setting": "anonymous",
     "source_validation_id": "t002"
   },
   {
-    "name": "black-box-ddr3-axi-anotated",
+    "name": "black-box/ddr3-axi-anotated",
     "circuit": "ddr3-axi",
     "setting": "anotated",
     "source_validation_id": "t002"
   },
   {
-    "name": "black-box-ethernet-anonymous",
+    "name": "black-box/ethernet-anonymous",
     "circuit": "ethernet",
     "setting": "anonymous",
     "source_validation_id": "t007"
   },
   {
-    "name": "black-box-ethernet-anotated",
+    "name": "black-box/ethernet-anotated",
     "circuit": "ethernet",
     "setting": "anotated",
     "source_validation_id": "t007"
   },
   {
-    "name": "black-box-fft-anonymous",
+    "name": "black-box/fft-anonymous",
     "circuit": "fft",
     "setting": "anonymous",
     "source_validation_id": "t008"
   },
   {
-    "name": "black-box-fft-anotated",
+    "name": "black-box/fft-anotated",
     "circuit": "fft",
     "setting": "anotated",
     "source_validation_id": "t008"
   },
   {
-    "name": "black-box-fpga-foc-anonymous",
+    "name": "black-box/fpga-foc-anonymous",
     "circuit": "fpga-foc",
     "setting": "anonymous",
     "source_validation_id": "t016"
   },
   {
-    "name": "black-box-fpga-foc-anotated",
+    "name": "black-box/fpga-foc-anotated",
     "circuit": "fpga-foc",
     "setting": "anotated",
     "source_validation_id": "t016"
   },
   {
-    "name": "black-box-gzip-compressor-anonymous",
+    "name": "black-box/gzip-compressor-anonymous",
     "circuit": "gzip-compressor",
     "setting": "anonymous",
     "source_validation_id": "t011"
   },
   {
-    "name": "black-box-gzip-compressor-anotated",
+    "name": "black-box/gzip-compressor-anotated",
     "circuit": "gzip-compressor",
     "setting": "anotated",
     "source_validation_id": "t011"
   },
   {
-    "name": "black-box-ita-anonymous",
+    "name": "black-box/ita-anonymous",
     "circuit": "ita",
     "setting": "anonymous",
     "source_validation_id": "t013"
   },
   {
-    "name": "black-box-ita-anotated",
+    "name": "black-box/ita-anotated",
     "circuit": "ita",
     "setting": "anotated",
     "source_validation_id": "t013"
   },
   {
-    "name": "black-box-jpeg-decoder-anonymous",
+    "name": "black-box/jpeg-decoder-anonymous",
     "circuit": "jpeg-decoder",
     "setting": "anonymous",
     "source_validation_id": "t010"
   },
   {
-    "name": "black-box-jpeg-decoder-anotated",
+    "name": "black-box/jpeg-decoder-anotated",
     "circuit": "jpeg-decoder",
     "setting": "anotated",
     "source_validation_id": "t010"
   },
   {
-    "name": "black-box-jpegls-encoder-anonymous",
+    "name": "black-box/jpegls-encoder-anonymous",
     "circuit": "jpegls-encoder",
     "setting": "anonymous",
     "source_validation_id": "t001"
   },
   {
-    "name": "black-box-jpegls-encoder-anotated",
+    "name": "black-box/jpegls-encoder-anotated",
     "circuit": "jpegls-encoder",
     "setting": "anotated",
     "source_validation_id": "t001"
   },
   {
-    "name": "black-box-nvdla-anonymous",
+    "name": "black-box/nvdla-anonymous",
     "circuit": "nvdla",
     "setting": "anonymous",
     "source_validation_id": "t005"
   },
   {
-    "name": "black-box-nvdla-anotated",
+    "name": "black-box/nvdla-anotated",
     "circuit": "nvdla",
     "setting": "anotated",
     "source_validation_id": "t005"
   },
   {
-    "name": "black-box-opentpu16-anonymous",
+    "name": "black-box/opentpu16-anonymous",
     "circuit": "opentpu16",
     "setting": "anonymous",
     "source_validation_id": "t009"
   },
   {
-    "name": "black-box-opentpu16-anotated",
+    "name": "black-box/opentpu16-anotated",
     "circuit": "opentpu16",
     "setting": "anotated",
     "source_validation_id": "t009"
   },
   {
-    "name": "black-box-redmule-anonymous",
+    "name": "black-box/redmule-anonymous",
     "circuit": "redmule",
     "setting": "anonymous",
     "source_validation_id": "t003"
   },
   {
-    "name": "black-box-redmule-anotated",
+    "name": "black-box/redmule-anotated",
     "circuit": "redmule",
     "setting": "anotated",
     "source_validation_id": "t003"
   },
   {
-    "name": "black-box-rs-decoder-anonymous",
+    "name": "black-box/rs-decoder-anonymous",
     "circuit": "rs-decoder",
     "setting": "anonymous",
     "source_validation_id": "t004"
   },
   {
-    "name": "black-box-rs-decoder-anotated",
+    "name": "black-box/rs-decoder-anotated",
     "circuit": "rs-decoder",
     "setting": "anotated",
     "source_validation_id": "t004"
   },
   {
-    "name": "black-box-veer-eh1-anonymous",
+    "name": "black-box/veer-eh1-anonymous",
     "circuit": "veer-eh1",
     "setting": "anonymous",
     "source_validation_id": "t017"
   },
   {
-    "name": "black-box-veer-eh1-anotated",
+    "name": "black-box/veer-eh1-anotated",
     "circuit": "veer-eh1",
     "setting": "anotated",
     "source_validation_id": "t017"
   },
   {
-    "name": "black-box-verigpu-anonymous",
+    "name": "black-box/verigpu-anonymous",
     "circuit": "verigpu",
     "setting": "anonymous",
     "source_validation_id": "t015"
   },
   {
-    "name": "black-box-verigpu-anotated",
+    "name": "black-box/verigpu-anotated",
     "circuit": "verigpu",
     "setting": "anotated",
     "source_validation_id": "t015"
   },
   {
-    "name": "black-box-vortex-anonymous",
+    "name": "black-box/vortex-anonymous",
     "circuit": "vortex",
     "setting": "anonymous",
     "source_validation_id": "t018"
   },
   {
-    "name": "black-box-vortex-anotated",
+    "name": "black-box/vortex-anotated",
     "circuit": "vortex",
     "setting": "anotated",
     "source_validation_id": "t018"
   },
   {
-    "name": "black-box-wb-dma-anonymous",
+    "name": "black-box/wb-dma-anonymous",
     "circuit": "wb-dma",
     "setting": "anonymous",
     "source_validation_id": "t014"
   },
   {
-    "name": "black-box-wb-dma-anotated",
+    "name": "black-box/wb-dma-anotated",
     "circuit": "wb-dma",
     "setting": "anotated",
     "source_validation_id": "t014"
+  },
+  {
+    "name": "spec2gds/digital/EF_QSPI_XIP_CTRL",
+    "circuit": "EF_QSPI_XIP_CTRL",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/aes",
+    "circuit": "aes",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/aoocs",
+    "circuit": "aoocs",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/axis-arb-mux",
+    "circuit": "axis-arb-mux",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/cam",
+    "circuit": "cam",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/chacha",
+    "circuit": "chacha",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/crc",
+    "circuit": "crc",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/cv32e40p",
+    "circuit": "cv32e40p",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/dds",
+    "circuit": "dds",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/essenceia-blake2-asic",
+    "circuit": "essenceia-blake2-asic",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/gcd",
+    "circuit": "gcd",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/i2c",
+    "circuit": "i2c",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/jpeg",
+    "circuit": "jpeg",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/modexp",
+    "circuit": "modexp",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/nano-cpu",
+    "circuit": "nano-cpu",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/prince",
+    "circuit": "prince",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/rejunity-tiny-asic-1-58bit-matrix-mul",
+    "circuit": "rejunity-tiny-asic-1-58bit-matrix-mul",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/serv",
+    "circuit": "serv",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/sha1",
+    "circuit": "sha1",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/sha256",
+    "circuit": "sha256",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/siphash",
+    "circuit": "siphash",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/uart",
+    "circuit": "uart",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/wb-adapter",
+    "circuit": "wb-adapter",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/digital/xtea",
+    "circuit": "xtea",
+    "setting": "spec2gds-digital"
+  },
+  {
+    "name": "spec2gds/analog/bandgap-reference",
+    "circuit": "bandgap-reference",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/current-dac-8bit",
+    "circuit": "current-dac-8bit",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/gpio-output-predriver",
+    "circuit": "gpio-output-predriver",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/low-dropout-regulator",
+    "circuit": "low-dropout-regulator",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/opamp-high-gbw",
+    "circuit": "opamp-high-gbw",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/phase-locked-loop",
+    "circuit": "phase-locked-loop",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/power-on-reset",
+    "circuit": "power-on-reset",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/sar-adc-12bit",
+    "circuit": "sar-adc-12bit",
+    "setting": "spec2gds-analog"
+  },
+  {
+    "name": "spec2gds/analog/switched-cap-2to1-converter",
+    "circuit": "switched-cap-2to1-converter",
+    "setting": "spec2gds-analog"
   }
 ]

@@ -1,0 +1,1914 @@
+[edb] sky130hd setup loaded (PLATFORM_DIR=/app/pdk)
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)
+[TCL: yosys -import] Command name collision: found pre-existing command `cd' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `eval' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `exec' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `read' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `trace' -> skip.
+
+1. Executing Liberty frontend: /app/pdk/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /app/src/sha1.v
+Parsing Verilog input from `/app/src/sha1.v' to AST representation.
+Storing AST representation for module `$abstract\sha1'.
+Storing AST representation for module `$abstract\sha1_add32'.
+Storing AST representation for module `$abstract\sha1_add31'.
+Storing AST representation for module `$abstract\sha1_icg'.
+Storing AST representation for module `$abstract\sha1_sdff'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /app/src/sha1_adders.v
+Parsing Verilog input from `/app/src/sha1_adders.v' to AST representation.
+Storing AST representation for module `$abstract\sha1_add_ks32'.
+Storing AST representation for module `$abstract\sha1_add_hc32'.
+Storing AST representation for module `$abstract\sha1_add_sk32'.
+Storing AST representation for module `$abstract\sha1_add_bk32'.
+Storing AST representation for module `$abstract\sha1_add_ks31'.
+Storing AST representation for module `$abstract\sha1_add_hc31'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1'.
+Generating RTLIL representation for module `\sha1'.
+
+5.1. Analyzing design hierarchy..
+Top module:  \sha1
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_sdff'.
+Generating RTLIL representation for module `\sha1_sdff'.
+
+5.3. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_icg'.
+Generating RTLIL representation for module `\sha1_icg'.
+Parameter \KIND = 1
+
+5.4. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_add32'.
+Parameter \KIND = 1
+Generating RTLIL representation for module `$paramod\sha1_add32\KIND=s32'00000000000000000000000000000001'.
+Parameter \KIND = 1
+
+5.5. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_add31'.
+Parameter \KIND = 1
+Generating RTLIL representation for module `$paramod\sha1_add31\KIND=s32'00000000000000000000000000000001'.
+Parameter \KIND = 1
+Found cached RTLIL representation for module `$paramod\sha1_add32\KIND=s32'00000000000000000000000000000001'.
+Parameter \KIND = 1
+Found cached RTLIL representation for module `$paramod\sha1_add32\KIND=s32'00000000000000000000000000000001'.
+
+5.6. Analyzing design hierarchy..
+Top module:  \sha1
+Used module:     \sha1_sdff
+Used module:     \sha1_icg
+Used module:     $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001
+Used module:     $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001
+
+5.7. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_add_hc32'.
+Generating RTLIL representation for module `\sha1_add_hc32'.
+
+5.8. Executing AST frontend in derive mode using pre-parsed AST for module `\sha1_add_hc31'.
+Generating RTLIL representation for module `\sha1_add_hc31'.
+
+5.9. Analyzing design hierarchy..
+Top module:  \sha1
+Used module:     \sha1_sdff
+Used module:     \sha1_icg
+Used module:     $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc32
+Used module:     $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc31
+
+5.10. Analyzing design hierarchy..
+Top module:  \sha1
+Used module:     \sha1_sdff
+Used module:     \sha1_icg
+Used module:     $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc32
+Used module:     $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc31
+Removing unused module `$abstract\sha1_add_hc31'.
+Removing unused module `$abstract\sha1_add_ks31'.
+Removing unused module `$abstract\sha1_add_bk32'.
+Removing unused module `$abstract\sha1_add_sk32'.
+Removing unused module `$abstract\sha1_add_hc32'.
+Removing unused module `$abstract\sha1_add_ks32'.
+Removing unused module `$abstract\sha1_sdff'.
+Removing unused module `$abstract\sha1_icg'.
+Removing unused module `$abstract\sha1_add31'.
+Removing unused module `$abstract\sha1_add32'.
+Removing unused module `$abstract\sha1'.
+Removed 11 unused modules.
+
+6. Executing SYNTH pass.
+
+6.1. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1.1. Analyzing design hierarchy..
+Top module:  \sha1
+Used module:     \sha1_sdff
+Used module:     \sha1_icg
+Used module:     $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc32
+Used module:     $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc31
+
+6.1.2. Analyzing design hierarchy..
+Top module:  \sha1
+Used module:     \sha1_sdff
+Used module:     \sha1_icg
+Used module:     $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc32
+Used module:     $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001
+Used module:         \sha1_add_hc31
+Removed 0 unused modules.
+
+6.2. Executing PROC pass (convert processes to netlists).
+
+6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$304 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$297 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$290 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$283 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$276 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$269 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$262 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$255 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$248 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$241 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$234 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$227 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$220 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$213 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$206 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:88$199 in module sha1.
+Marked 3 switch rules as full_case in process $proc$/app/src/sha1.v:370$189 in module sha1.
+Marked 2 switch rules as full_case in process $proc$/app/src/sha1.v:226$111 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:193$43 in module sha1.
+Marked 3 switch rules as full_case in process $proc$/app/src/sha1.v:177$38 in module sha1.
+Marked 2 switch rules as full_case in process $proc$/app/src/sha1.v:134$21 in module sha1.
+Marked 1 switch rules as full_case in process $proc$/app/src/sha1.v:102$8 in module sha1.
+Removed a total of 0 dead cases.
+
+6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 30 redundant assignments.
+Promoted 37 assignments to connections.
+
+6.2.4. Executing PROC_INIT pass (extract init attributes).
+
+6.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$304'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$297'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$290'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$283'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$276'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$269'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$262'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$255'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$248'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$241'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$234'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$227'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$220'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$213'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$206'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:88$199'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:226$111'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:193$43'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:134$21'.
+Found async reset \reset_n in `\sha1.$proc$/app/src/sha1.v:102$8'.
+
+6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~16 debug messages>
+
+6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:361$344'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:361$339'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:361$334'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:361$329'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$304'.
+     1/1: $0\g_blk[15].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$303'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$297'.
+     1/1: $0\g_blk[14].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$296'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$290'.
+     1/1: $0\g_blk[13].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$289'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$283'.
+     1/1: $0\g_blk[12].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$282'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$276'.
+     1/1: $0\g_blk[11].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$275'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$269'.
+     1/1: $0\g_blk[10].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$268'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$262'.
+     1/1: $0\g_blk[9].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$261'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$255'.
+     1/1: $0\g_blk[8].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$254'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$248'.
+     1/1: $0\g_blk[7].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$247'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$241'.
+     1/1: $0\g_blk[6].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$240'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$234'.
+     1/1: $0\g_blk[5].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$233'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$227'.
+     1/1: $0\g_blk[4].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$226'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$220'.
+     1/1: $0\g_blk[3].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$219'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$213'.
+     1/1: $0\g_blk[2].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$212'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$206'.
+     1/1: $0\g_blk[1].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$205'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:88$199'.
+     1/1: $0\g_blk[0].v[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:85$198'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:370$189'.
+     1/5: $3\rdata[31:0]
+     2/5: $2\rdata[31:0]
+     3/5: $2\rerr[0:0]
+     4/5: $1\rerr[0:0]
+     5/5: $1\rdata[31:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:350$181'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:349$180'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:325$153'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:290$145'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:289$144'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:288$143'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:287$142'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:286$139'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:274$135'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:273$134'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:272$133'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:271$132'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:270$130'.
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:226$111'.
+     1/1: $0\wph[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:193$43'.
+     1/9: $0\c_ivk[4:0]
+     2/9: $0\c_wshift[0:0]
+     3/9: $0\c_run_de[0:0]
+     4/9: $0\c_fin_hi[0:0]
+     5/9: $0\c_fin_lo[0:0]
+     6/9: $0\c_run[0:0]
+     7/9: $0\c_feed_pl[0:0]
+     8/9: $0\c_feed_rot[0:0]
+     9/9: $0\c_ldiv[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:177$38'.
+     1/2: $0\tq[6:0]
+     2/2: $0\ksel[3:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:134$21'.
+     1/4: $0\hvalid[0:0]
+     2/4: $0\cnt[6:0]
+     3/4: $0\state[2:0]
+     4/4: $0\core_dv[0:0]
+Creating decoders for process `\sha1.$proc$/app/src/sha1.v:102$8'.
+     1/4: $0\dv_reg[0:0]
+     2/4: $0\ready_reg[0:0]
+     3/4: $0\next_reg[0:0]
+     4/4: $0\init_reg[0:0]
+
+6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\sha1.\bgrp[3]' from process `\sha1.$proc$/app/src/sha1.v:361$344'.
+No latch inferred for signal `\sha1.\bgrp[2]' from process `\sha1.$proc$/app/src/sha1.v:361$339'.
+No latch inferred for signal `\sha1.\bgrp[1]' from process `\sha1.$proc$/app/src/sha1.v:361$334'.
+No latch inferred for signal `\sha1.\bgrp[0]' from process `\sha1.$proc$/app/src/sha1.v:361$329'.
+No latch inferred for signal `\sha1.\rdata' from process `\sha1.$proc$/app/src/sha1.v:370$189'.
+No latch inferred for signal `\sha1.\rerr' from process `\sha1.$proc$/app/src/sha1.v:370$189'.
+No latch inferred for signal `\sha1.\w0' from process `\sha1.$proc$/app/src/sha1.v:325$153'.
+No latch inferred for signal `\sha1.\wi' from process `\sha1.$proc$/app/src/sha1.v:325$153'.
+
+6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\sha1.\g_blk[15].v' using process `\sha1.$proc$/app/src/sha1.v:88$304'.
+  created $adff cell `$procdff$471' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[15].word' using process `\sha1.$proc$/app/src/sha1.v:85$303'.
+  created $dff cell `$procdff$472' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[14].v' using process `\sha1.$proc$/app/src/sha1.v:88$297'.
+  created $adff cell `$procdff$477' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[14].word' using process `\sha1.$proc$/app/src/sha1.v:85$296'.
+  created $dff cell `$procdff$478' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[13].v' using process `\sha1.$proc$/app/src/sha1.v:88$290'.
+  created $adff cell `$procdff$483' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[13].word' using process `\sha1.$proc$/app/src/sha1.v:85$289'.
+  created $dff cell `$procdff$484' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[12].v' using process `\sha1.$proc$/app/src/sha1.v:88$283'.
+  created $adff cell `$procdff$489' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[12].word' using process `\sha1.$proc$/app/src/sha1.v:85$282'.
+  created $dff cell `$procdff$490' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[11].v' using process `\sha1.$proc$/app/src/sha1.v:88$276'.
+  created $adff cell `$procdff$495' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[11].word' using process `\sha1.$proc$/app/src/sha1.v:85$275'.
+  created $dff cell `$procdff$496' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[10].v' using process `\sha1.$proc$/app/src/sha1.v:88$269'.
+  created $adff cell `$procdff$501' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[10].word' using process `\sha1.$proc$/app/src/sha1.v:85$268'.
+  created $dff cell `$procdff$502' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[9].v' using process `\sha1.$proc$/app/src/sha1.v:88$262'.
+  created $adff cell `$procdff$507' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[9].word' using process `\sha1.$proc$/app/src/sha1.v:85$261'.
+  created $dff cell `$procdff$508' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[8].v' using process `\sha1.$proc$/app/src/sha1.v:88$255'.
+  created $adff cell `$procdff$513' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[8].word' using process `\sha1.$proc$/app/src/sha1.v:85$254'.
+  created $dff cell `$procdff$514' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[7].v' using process `\sha1.$proc$/app/src/sha1.v:88$248'.
+  created $adff cell `$procdff$519' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[7].word' using process `\sha1.$proc$/app/src/sha1.v:85$247'.
+  created $dff cell `$procdff$520' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[6].v' using process `\sha1.$proc$/app/src/sha1.v:88$241'.
+  created $adff cell `$procdff$525' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[6].word' using process `\sha1.$proc$/app/src/sha1.v:85$240'.
+  created $dff cell `$procdff$526' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[5].v' using process `\sha1.$proc$/app/src/sha1.v:88$234'.
+  created $adff cell `$procdff$531' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[5].word' using process `\sha1.$proc$/app/src/sha1.v:85$233'.
+  created $dff cell `$procdff$532' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[4].v' using process `\sha1.$proc$/app/src/sha1.v:88$227'.
+  created $adff cell `$procdff$537' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[4].word' using process `\sha1.$proc$/app/src/sha1.v:85$226'.
+  created $dff cell `$procdff$538' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[3].v' using process `\sha1.$proc$/app/src/sha1.v:88$220'.
+  created $adff cell `$procdff$543' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[3].word' using process `\sha1.$proc$/app/src/sha1.v:85$219'.
+  created $dff cell `$procdff$544' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[2].v' using process `\sha1.$proc$/app/src/sha1.v:88$213'.
+  created $adff cell `$procdff$549' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[2].word' using process `\sha1.$proc$/app/src/sha1.v:85$212'.
+  created $dff cell `$procdff$550' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[1].v' using process `\sha1.$proc$/app/src/sha1.v:88$206'.
+  created $adff cell `$procdff$555' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[1].word' using process `\sha1.$proc$/app/src/sha1.v:85$205'.
+  created $dff cell `$procdff$556' with positive edge clock.
+Creating register for signal `\sha1.\g_blk[0].v' using process `\sha1.$proc$/app/src/sha1.v:88$199'.
+  created $adff cell `$procdff$561' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\g_blk[0].word' using process `\sha1.$proc$/app/src/sha1.v:85$198'.
+  created $dff cell `$procdff$562' with positive edge clock.
+Creating register for signal `\sha1.\p' using process `\sha1.$proc$/app/src/sha1.v:350$181'.
+  created $dff cell `$procdff$563' with positive edge clock.
+Creating register for signal `\sha1.\q' using process `\sha1.$proc$/app/src/sha1.v:349$180'.
+  created $dff cell `$procdff$564' with positive edge clock.
+Creating register for signal `\sha1.\e' using process `\sha1.$proc$/app/src/sha1.v:290$145'.
+  created $dff cell `$procdff$565' with positive edge clock.
+Creating register for signal `\sha1.\d' using process `\sha1.$proc$/app/src/sha1.v:289$144'.
+  created $dff cell `$procdff$566' with positive edge clock.
+Creating register for signal `\sha1.\c' using process `\sha1.$proc$/app/src/sha1.v:288$143'.
+  created $dff cell `$procdff$567' with positive edge clock.
+Creating register for signal `\sha1.\b' using process `\sha1.$proc$/app/src/sha1.v:287$142'.
+  created $dff cell `$procdff$568' with positive edge clock.
+Creating register for signal `\sha1.\a' using process `\sha1.$proc$/app/src/sha1.v:286$139'.
+  created $dff cell `$procdff$569' with positive edge clock.
+Creating register for signal `\sha1.\h4' using process `\sha1.$proc$/app/src/sha1.v:274$135'.
+  created $dff cell `$procdff$570' with positive edge clock.
+Creating register for signal `\sha1.\h3' using process `\sha1.$proc$/app/src/sha1.v:273$134'.
+  created $dff cell `$procdff$571' with positive edge clock.
+Creating register for signal `\sha1.\h2' using process `\sha1.$proc$/app/src/sha1.v:272$133'.
+  created $dff cell `$procdff$572' with positive edge clock.
+Creating register for signal `\sha1.\h1' using process `\sha1.$proc$/app/src/sha1.v:271$132'.
+  created $dff cell `$procdff$573' with positive edge clock.
+Creating register for signal `\sha1.\h0' using process `\sha1.$proc$/app/src/sha1.v:270$130'.
+  created $dff cell `$procdff$574' with positive edge clock.
+Creating register for signal `\sha1.\wph' using process `\sha1.$proc$/app/src/sha1.v:226$111'.
+  created $adff cell `$procdff$579' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_ldiv' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$584' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_feed_rot' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$589' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_feed_pl' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$594' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_run' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$599' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_run_de' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$604' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_fin_lo' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$609' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_fin_hi' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$614' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_wshift' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$619' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\c_ivk' using process `\sha1.$proc$/app/src/sha1.v:193$43'.
+  created $adff cell `$procdff$624' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\tq' using process `\sha1.$proc$/app/src/sha1.v:177$38'.
+  created $dff cell `$procdff$625' with positive edge clock.
+Creating register for signal `\sha1.\ksel' using process `\sha1.$proc$/app/src/sha1.v:177$38'.
+  created $dff cell `$procdff$626' with positive edge clock.
+Creating register for signal `\sha1.\fsel' using process `\sha1.$proc$/app/src/sha1.v:177$38'.
+  created $dff cell `$procdff$627' with positive edge clock.
+Creating register for signal `\sha1.\core_dv' using process `\sha1.$proc$/app/src/sha1.v:134$21'.
+  created $adff cell `$procdff$632' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\state' using process `\sha1.$proc$/app/src/sha1.v:134$21'.
+  created $adff cell `$procdff$637' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\cnt' using process `\sha1.$proc$/app/src/sha1.v:134$21'.
+  created $adff cell `$procdff$642' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\hvalid' using process `\sha1.$proc$/app/src/sha1.v:134$21'.
+  created $adff cell `$procdff$647' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\init_reg' using process `\sha1.$proc$/app/src/sha1.v:102$8'.
+  created $adff cell `$procdff$652' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\next_reg' using process `\sha1.$proc$/app/src/sha1.v:102$8'.
+  created $adff cell `$procdff$657' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\ready_reg' using process `\sha1.$proc$/app/src/sha1.v:102$8'.
+  created $adff cell `$procdff$662' with positive edge clock and positive level reset.
+Creating register for signal `\sha1.\dv_reg' using process `\sha1.$proc$/app/src/sha1.v:102$8'.
+  created $adff cell `$procdff$667' with positive edge clock and positive level reset.
+
+6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `sha1.$proc$/app/src/sha1.v:361$344'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:361$339'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:361$334'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:361$329'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$304'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$303'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$297'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$296'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$290'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$289'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$283'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$282'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$276'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$275'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$269'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$268'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$262'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$261'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$255'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$254'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$248'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$247'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$241'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$240'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$234'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$233'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$227'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$226'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$220'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$219'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$213'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$212'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$206'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$205'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:88$199'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:85$198'.
+Found and cleaned up 3 empty switches in `\sha1.$proc$/app/src/sha1.v:370$189'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:370$189'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:350$181'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:349$180'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:325$153'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:290$145'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:289$144'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:288$143'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:287$142'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:286$139'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:274$135'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:273$134'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:272$133'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:271$132'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:270$130'.
+Found and cleaned up 2 empty switches in `\sha1.$proc$/app/src/sha1.v:226$111'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:226$111'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:193$43'.
+Found and cleaned up 4 empty switches in `\sha1.$proc$/app/src/sha1.v:177$38'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:177$38'.
+Found and cleaned up 7 empty switches in `\sha1.$proc$/app/src/sha1.v:134$21'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:134$21'.
+Removing empty process `sha1.$proc$/app/src/sha1.v:102$8'.
+Cleaned up 16 empty switches.
+
+6.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1_icg.
+Optimizing module sha1_sdff.
+Optimizing module sha1.
+<suppressed ~92 debug messages>
+Optimizing module sha1_add_hc31.
+Optimizing module sha1_add_hc32.
+Optimizing module $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001.
+Optimizing module $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001.
+
+6.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module sha1_icg.
+Deleting now unused module sha1_sdff.
+Deleting now unused module sha1_add_hc31.
+Deleting now unused module sha1_add_hc32.
+Deleting now unused module $paramod\sha1_add31\KIND=s32'00000000000000000000000000000001.
+Deleting now unused module $paramod\sha1_add32\KIND=s32'00000000000000000000000000000001.
+<suppressed ~566 debug messages>
+
+6.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~14 debug messages>
+
+6.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 54 unused cells and 266 unused wires.
+<suppressed ~61 debug messages>
+
+6.6. Executing CHECK pass (checking for obvious problems).
+Checking module sha1...
+Found and reported 0 problems.
+
+6.7. Executing OPT pass (performing simple optimizations).
+
+6.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2525 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2454 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2452 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+<suppressed ~219 debug messages>
+Removed a total of 73 cells.
+
+6.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$395.
+    dead port 2/2 on $mux $procmux$380.
+    dead port 2/2 on $mux $procmux$365.
+    dead port 1/11 on $pmux $procmux$354.
+    dead port 2/11 on $pmux $procmux$354.
+    dead port 3/11 on $pmux $procmux$354.
+    dead port 4/11 on $pmux $procmux$354.
+    dead port 5/11 on $pmux $procmux$354.
+    dead port 6/11 on $pmux $procmux$354.
+    dead port 7/11 on $pmux $procmux$354.
+    dead port 8/11 on $pmux $procmux$354.
+    dead port 9/11 on $pmux $procmux$354.
+    dead port 10/11 on $pmux $procmux$354.
+Removed 13 multiplexer ports.
+<suppressed ~56 debug messages>
+
+6.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+    New ctrl vector for $pmux cell $procmux$389: $auto$opt_reduce.cc:137:opt_pmux$1235
+  Optimizing cells in module \sha1.
+Performed a total of 1 changes.
+
+6.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2449 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2447 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+6.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 79 unused wires.
+<suppressed ~1 debug messages>
+
+6.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~52 debug messages>
+
+6.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+    New ctrl vector for $pmux cell $procmux$434: { \core_ready $eq$/app/src/sha1.v:204$66_Y $auto$opt_reduce.cc:137:opt_pmux$1237 }
+  Optimizing cells in module \sha1.
+Performed a total of 1 changes.
+
+6.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2448 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+6.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2448 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+6.8. Executing FSM pass (extract and optimize FSM).
+
+6.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking sha1.ksel as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Found FSM state register sha1.state.
+
+6.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state' from module `\sha1'.
+  found $adff cell for state register: $procdff$637
+  root of input selection tree: $0\state[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: $eq$/app/src/sha1.v:205$73_Y
+  found ctrl input: $eq$/app/src/sha1.v:204$66_Y
+  found ctrl input: $eq$/app/src/sha1.v:176$35_Y
+  found ctrl input: $eq$/app/src/sha1.v:200$46_Y
+  found ctrl input: \core_ready
+  found ctrl input: \last5
+  found ctrl input: $eq$/app/src/sha1.v:157$28_Y
+  found state code: 3'100
+  found state code: 3'011
+  found state code: 3'010
+  found ctrl input: \accept
+  found ctrl input: \do_iv
+  found state code: 3'001
+  found ctrl output: $eq$/app/src/sha1.v:204$66_Y
+  found ctrl output: $eq$/app/src/sha1.v:176$35_Y
+  found ctrl output: $eq$/app/src/sha1.v:200$46_Y
+  found ctrl output: $eq$/app/src/sha1.v:205$73_Y
+  found ctrl output: \core_ready
+  ctrl inputs: { $eq$/app/src/sha1.v:157$28_Y \last5 \do_iv \accept }
+  ctrl outputs: { $eq$/app/src/sha1.v:205$73_Y $eq$/app/src/sha1.v:204$66_Y $eq$/app/src/sha1.v:200$46_Y $eq$/app/src/sha1.v:176$35_Y $0\state[2:0] \core_ready }
+  transition:      3'000 4'---0 ->      3'000 8'00000001
+  transition:      3'000 4'--01 ->      3'010 8'00000101
+  transition:      3'000 4'--11 ->      3'001 8'00000011
+  transition:      3'100 4'-0-- ->      3'100 8'10001000
+  transition:      3'100 4'-1-- ->      3'000 8'10000000
+  transition:      3'010 4'-0-- ->      3'010 8'00010100
+  transition:      3'010 4'-1-- ->      3'011 8'00010110
+  transition:      3'001 4'-0-- ->      3'001 8'00100010
+  transition:      3'001 4'-1-- ->      3'010 8'00100100
+  transition:      3'011 4'0--- ->      3'011 8'01000110
+  transition:      3'011 4'1--- ->      3'100 8'01001000
+
+6.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$1238' from module `\sha1'.
+
+6.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 13 unused cells and 13 unused wires.
+<suppressed ~14 debug messages>
+
+6.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$1238' from module `\sha1'.
+  Removing unused output signal $0\state[2:0] [0].
+  Removing unused output signal $0\state[2:0] [1].
+  Removing unused output signal $0\state[2:0] [2].
+
+6.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$1238' from module `\sha1' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+
+6.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$1238' from module `sha1':
+-------------------------------------
+
+  Information on FSM $fsm$\state$1238 (\state):
+
+  Number of input signals:    4
+  Number of output signals:   5
+  Number of state bits:       5
+
+  Input signals:
+    0: \accept
+    1: \do_iv
+    2: \last5
+    3: $eq$/app/src/sha1.v:157$28_Y
+
+  Output signals:
+    0: \core_ready
+    1: $eq$/app/src/sha1.v:176$35_Y
+    2: $eq$/app/src/sha1.v:200$46_Y
+    3: $eq$/app/src/sha1.v:204$66_Y
+    4: $eq$/app/src/sha1.v:205$73_Y
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 4'---0   ->     0 5'00001
+      1:     0 4'--01   ->     2 5'00001
+      2:     0 4'--11   ->     3 5'00001
+      3:     1 4'-1--   ->     0 5'10000
+      4:     1 4'-0--   ->     1 5'10000
+      5:     2 4'-0--   ->     2 5'00010
+      6:     2 4'-1--   ->     4 5'00010
+      7:     3 4'-1--   ->     2 5'00100
+      8:     3 4'-0--   ->     3 5'00100
+      9:     4 4'1---   ->     1 5'01000
+     10:     4 4'0---   ->     4 5'01000
+
+-------------------------------------
+
+6.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$1238' from module `\sha1'.
+
+6.9. Executing OPT pass (performing simple optimizations).
+
+6.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~9 debug messages>
+
+6.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2459 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2453 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2452 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+6.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+6.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2452 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$647 ($adff) from module sha1 (D = 1'1, Q = \hvalid).
+Adding SRST signal on $procdff$625 ($dff) from module sha1 (D = $add$/app/src/sha1.v:182$39_Y, Q = \tq, rval = 7'0000000).
+Adding SRST signal on $procdff$626 ($dff) from module sha1 (D = $procmux$417_Y [1:0], Q = \ksel [1:0], rval = 2'01).
+Adding SRST signal on $procdff$626 ($dff) from module sha1 (D = $procmux$414_Y [2], Q = \ksel [2], rval = 1'0).
+Adding SRST signal on $procdff$626 ($dff) from module sha1 (D = $procmux$411_Y [3], Q = \ksel [3], rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1306 ($sdff) from module sha1 (D = 1'1, Q = \ksel [3]).
+Adding EN signal on $auto$ff.cc:337:slice$1303 ($sdff) from module sha1 (D = $procmux$414_Y [2], Q = \ksel [2]).
+Adding EN signal on $auto$ff.cc:337:slice$1302 ($sdff) from module sha1 (D = $procmux$417_Y [1:0], Q = \ksel [1:0]).
+Adding EN signal on $procdff$632 ($adff) from module sha1 (D = $0\core_dv[0:0], Q = \core_dv).
+Adding EN signal on $procdff$579 ($adff) from module sha1 (D = $0\wph[0:0], Q = \wph).
+Adding EN signal on $procdff$642 ($adff) from module sha1 (D = $0\cnt[6:0], Q = \cnt).
+
+6.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 5 unused cells and 23 unused wires.
+<suppressed ~6 debug messages>
+
+6.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~5 debug messages>
+
+6.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+6.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2462 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 2461 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+6.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+6.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+6.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2461 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+6.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell sha1.$auto$opt_dff.cc:235:make_patterns_logic$1322 ($ne).
+Removed top 1 bits (of 2) from port B of cell sha1.$auto$opt_dff.cc:235:make_patterns_logic$1320 ($ne).
+Removed top 1 bits (of 2) from port B of cell sha1.$auto$fsm_map.cc:77:implement_pattern_cache$1268 ($eq).
+Removed top 3 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:60$5 ($eq).
+Removed top 4 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:132$20 ($eq).
+Removed top 6 bits (of 7) from port B of cell sha1.$add$/app/src/sha1.v:161$32 ($add).
+Removed top 6 bits (of 7) from port B of cell sha1.$add$/app/src/sha1.v:182$39 ($add).
+Removed top 2 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:183$40 ($eq).
+Removed top 1 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:184$41 ($eq).
+Removed top 1 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:185$42 ($eq).
+Removed top 5 bits (of 7) from port B of cell sha1.$lt$/app/src/sha1.v:205$74 ($lt).
+Removed top 5 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:206$78 ($eq).
+Removed top 5 bits (of 7) from port B of cell sha1.$eq$/app/src/sha1.v:206$79 ($eq).
+Removed top 5 bits (of 7) from port B of cell sha1.$ge$/app/src/sha1.v:210$88 ($ge).
+Removed top 30 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:229$113 ($add).
+Removed top 31 bits (of 32) from mux cell sha1.$ternary$/app/src/sha1.v:229$114 ($mux).
+Removed top 3 bits (of 32) from port B of cell sha1.$or$/app/src/sha1.v:264$123 ($or).
+Removed top 1 bits (of 32) from port B of cell sha1.$or$/app/src/sha1.v:264$129 ($or).
+Removed top 1 bits (of 32) from port A of cell sha1.$or$/app/src/sha1.v:318$148 ($or).
+Removed top 1 bits (of 32) from port B of cell sha1.$or$/app/src/sha1.v:318$148 ($or).
+Removed top 1 bits (of 32) from port Y of cell sha1.$or$/app/src/sha1.v:318$148 ($or).
+Removed top 1 bits (of 32) from port A of cell sha1.$or$/app/src/sha1.v:318$150 ($or).
+Removed top 1 bits (of 32) from port Y of cell sha1.$or$/app/src/sha1.v:331$166 ($or).
+Removed top 1 bits (of 32) from port A of cell sha1.$or$/app/src/sha1.v:331$166 ($or).
+Removed top 1 bits (of 32) from port B of cell sha1.$or$/app/src/sha1.v:331$166 ($or).
+Removed top 3 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$203 ($eq).
+Removed top 2 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$210 ($eq).
+Removed top 2 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$217 ($eq).
+Removed top 1 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$224 ($eq).
+Removed top 1 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$231 ($eq).
+Removed top 1 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$238 ($eq).
+Removed top 1 bits (of 4) from port B of cell sha1.$eq$/app/src/sha1.v:81$245 ($eq).
+Removed top 29 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:362$314 ($shiftx).
+Removed top 29 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:362$317 ($add).
+Removed top 28 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:362$317 ($add).
+Removed top 27 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:362$318 ($shiftx).
+Removed top 1 bits (of 2) from port B of cell sha1.$eq$/app/src/sha1.v:362$319 ($eq).
+Removed top 28 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:362$321 ($add).
+Removed top 27 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:362$321 ($add).
+Removed top 26 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:362$322 ($shiftx).
+Removed top 28 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:362$325 ($add).
+Removed top 27 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:362$325 ($add).
+Removed top 26 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:362$326 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:361$333 ($shiftx).
+Removed top 24 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:361$336 ($add).
+Removed top 25 bits (of 32) from port B of cell sha1.$add$/app/src/sha1.v:361$336 ($add).
+Removed top 23 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:361$336 ($add).
+Removed top 22 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:361$338 ($shiftx).
+Removed top 23 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:361$341 ($add).
+Removed top 25 bits (of 32) from port B of cell sha1.$add$/app/src/sha1.v:361$341 ($add).
+Removed top 22 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:361$341 ($add).
+Removed top 21 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:361$343 ($shiftx).
+Removed top 23 bits (of 32) from port A of cell sha1.$add$/app/src/sha1.v:361$346 ($add).
+Removed top 25 bits (of 32) from port B of cell sha1.$add$/app/src/sha1.v:361$346 ($add).
+Removed top 22 bits (of 32) from port Y of cell sha1.$add$/app/src/sha1.v:361$346 ($add).
+Removed top 21 bits (of 32) from port B of cell sha1.$shiftx$/app/src/sha1.v:361$348 ($shiftx).
+Removed top 2 bits (of 8) from port B of cell sha1.$procmux$370_CMP0 ($eq).
+Removed top 2 bits (of 8) from port B of cell sha1.$procmux$371_CMP0 ($eq).
+Removed top 2 bits (of 8) from port B of cell sha1.$procmux$372_CMP0 ($eq).
+Removed top 2 bits (of 8) from port B of cell sha1.$procmux$373_CMP0 ($eq).
+Removed top 2 bits (of 8) from port B of cell sha1.$procmux$374_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell sha1.$procmux$390_CMP0 ($eq).
+Removed top 4 bits (of 8) from port B of cell sha1.$procmux$391_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell sha1.$procmux$392_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell sha1.$procmux$393_CMP0 ($eq).
+Removed top 2 bits (of 4) from mux cell sha1.$procmux$417 ($mux).
+Removed top 1 bits (of 4) from FF cell sha1.$procdff$627 ($dff).
+Removed top 1 bits (of 2) from port Y of cell sha1.$add$/app/src/sha1.v:229$113 ($add).
+Removed top 1 bits (of 32) from port Y of cell sha1.$or$/app/src/sha1.v:331$164 ($or).
+Removed top 1 bits (of 32) from port A of cell sha1.$or$/app/src/sha1.v:331$164 ($or).
+Removed top 1 bits (of 32) from port B of cell sha1.$or$/app/src/sha1.v:331$164 ($or).
+Removed top 1 bits (of 32) from port Y of cell sha1.$and$/app/src/sha1.v:331$165 ($and).
+Removed top 1 bits (of 32) from port A of cell sha1.$and$/app/src/sha1.v:331$165 ($and).
+Removed top 1 bits (of 32) from port B of cell sha1.$and$/app/src/sha1.v:331$165 ($and).
+Removed top 1 bits (of 4) from mux cell sha1.$procmux$414 ($mux).
+Removed top 1 bits (of 32) from port Y of cell sha1.$and$/app/src/sha1.v:331$162 ($and).
+Removed top 1 bits (of 32) from port A of cell sha1.$and$/app/src/sha1.v:331$162 ($and).
+Removed top 1 bits (of 32) from port B of cell sha1.$and$/app/src/sha1.v:331$162 ($and).
+Removed top 1 bits (of 32) from port Y of cell sha1.$and$/app/src/sha1.v:331$163 ($and).
+Removed top 1 bits (of 32) from port A of cell sha1.$and$/app/src/sha1.v:331$163 ($and).
+Removed top 1 bits (of 32) from port B of cell sha1.$and$/app/src/sha1.v:331$163 ($and).
+Removed top 1 bits (of 4) from mux cell sha1.$procmux$411 ($mux).
+Removed top 2 bits (of 4) from wire sha1.$procmux$417_Y.
+Removed top 1 bits (of 4) from wire sha1.$procmux$414_Y.
+Removed top 1 bits (of 4) from wire sha1.$procmux$411_Y.
+Removed top 22 bits (of 32) from wire sha1.$add$/app/src/sha1.v:361$346_Y.
+Removed top 22 bits (of 32) from wire sha1.$add$/app/src/sha1.v:361$341_Y.
+Removed top 23 bits (of 32) from wire sha1.$add$/app/src/sha1.v:361$336_Y.
+Removed top 27 bits (of 32) from wire sha1.$add$/app/src/sha1.v:362$325_Y.
+Removed top 27 bits (of 32) from wire sha1.$add$/app/src/sha1.v:362$321_Y.
+Removed top 28 bits (of 32) from wire sha1.$add$/app/src/sha1.v:362$317_Y.
+Removed top 1 bits (of 32) from wire sha1.$and$/app/src/sha1.v:331$165_Y.
+Removed top 1 bits (of 32) from wire sha1.$or$/app/src/sha1.v:331$164_Y.
+Removed top 1 bits (of 32) from wire sha1.$and$/app/src/sha1.v:331$163_Y.
+Removed top 1 bits (of 32) from wire sha1.$and$/app/src/sha1.v:331$162_Y.
+Removed top 1 bits (of 32) from wire sha1.$or$/app/src/sha1.v:318$148_Y.
+Removed top 31 bits (of 32) from wire sha1.$ternary$/app/src/sha1.v:229$114_Y.
+Removed top 31 bits (of 32) from wire sha1.$add$/app/src/sha1.v:229$113_Y.
+Removed top 1 bits (of 4) from wire sha1.fsel.
+
+6.11. Executing PEEPOPT pass (run peephole optimizers).
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:361$348, add/sub=$add$/app/src/sha1.v:361$346, offset: 384
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:361$343, add/sub=$add$/app/src/sha1.v:361$341, offset: 256
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:361$338, add/sub=$add$/app/src/sha1.v:361$336, offset: 128
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:362$326, add/sub=$add$/app/src/sha1.v:362$325, offset: 12
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:362$322, add/sub=$add$/app/src/sha1.v:362$321, offset: 8
+shiftadd pattern in sha1: shift=$shiftx$/app/src/sha1.v:362$318, add/sub=$add$/app/src/sha1.v:362$317, offset: 4
+
+6.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 6 unused cells and 23 unused wires.
+<suppressed ~7 debug messages>
+
+6.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module sha1:
+  creating $macc model for $add$/app/src/sha1.v:229$113 ($add).
+  creating $macc model for $add$/app/src/sha1.v:182$39 ($add).
+  creating $macc model for $add$/app/src/sha1.v:161$32 ($add).
+  creating $alu model for $macc $add$/app/src/sha1.v:161$32.
+  creating $alu model for $macc $add$/app/src/sha1.v:182$39.
+  creating $alu model for $macc $add$/app/src/sha1.v:229$113.
+  creating $alu model for $ge$/app/src/sha1.v:210$88 ($ge): new $alu
+  creating $alu model for $ge$/app/src/sha1.v:209$83 ($ge): new $alu
+  creating $alu model for $lt$/app/src/sha1.v:205$74 ($lt): merged with $ge$/app/src/sha1.v:210$88.
+  creating $alu model for $eq$/app/src/sha1.v:206$78 ($eq): merged with $ge$/app/src/sha1.v:210$88.
+  creating $alu cell for $ge$/app/src/sha1.v:209$83: $auto$alumacc.cc:512:replace_alu$1354
+  creating $alu cell for $ge$/app/src/sha1.v:210$88, $lt$/app/src/sha1.v:205$74, $eq$/app/src/sha1.v:206$78: $auto$alumacc.cc:512:replace_alu$1367
+  creating $alu cell for $add$/app/src/sha1.v:229$113: $auto$alumacc.cc:512:replace_alu$1380
+  creating $alu cell for $add$/app/src/sha1.v:182$39: $auto$alumacc.cc:512:replace_alu$1383
+  creating $alu cell for $add$/app/src/sha1.v:161$32: $auto$alumacc.cc:512:replace_alu$1386
+  created 5 $alu and 0 $macc cells.
+
+6.14. Executing SHARE pass (SAT-based resource sharing).
+
+6.15. Executing OPT pass (performing simple optimizations).
+
+6.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2463 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+6.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2463 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+6.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+6.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+6.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2463 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+6.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+6.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+6.16. Executing MEMORY pass.
+
+6.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+6.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+6.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+6.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+6.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+6.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+6.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+7. Executing SYNTH pass.
+
+7.1. Executing OPT pass (performing simple optimizations).
+
+7.1.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~117 debug messages>
+
+7.1.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2459 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+7.1.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.1.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 45 unused wires.
+<suppressed ~1 debug messages>
+
+7.1.5. Finished fast OPT passes.
+
+7.2. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+7.3. Executing OPT pass (performing simple optimizations).
+
+7.3.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~1 debug messages>
+
+7.3.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2458 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+7.3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+7.3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+    Consolidated identical input bits for $mux cell $procmux$414:
+      Old ports: A=3'000, B=3'100, Y=$auto$wreduce.cc:514:run$1336 [2:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$1336 [2]
+      New connections: $auto$wreduce.cc:514:run$1336 [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $ternary$/app/src/sha1.v:212$96:
+      Old ports: A=5'00000, B={ \c_ivk [3:0] 1'0 }, Y=$ternary$/app/src/sha1.v:212$96_Y
+      New ports: A=4'0000, B=\c_ivk [3:0], Y=$ternary$/app/src/sha1.v:212$96_Y [4:1]
+      New connections: $ternary$/app/src/sha1.v:212$96_Y [0] = 1'0
+  Optimizing cells in module \sha1.
+    Consolidated identical input bits for $mux cell $procmux$417:
+      Old ports: A=$auto$wreduce.cc:514:run$1336 [1:0], B=2'10, Y=$auto$wreduce.cc:514:run$1335 [1:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$1335 [1]
+      New connections: $auto$wreduce.cc:514:run$1335 [0] = 1'0
+  Optimizing cells in module \sha1.
+Performed a total of 3 changes.
+
+7.3.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2458 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+7.3.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $procmux$369 in front of them:
+        $and$/app/src/sha1.v:384$194
+        $and$/app/src/sha1.v:383$193
+        $and$/app/src/sha1.v:382$192
+        $and$/app/src/sha1.v:381$191
+        $and$/app/src/sha1.v:380$190
+
+7.3.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+7.3.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~3 debug messages>
+
+7.3.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+7.3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+    New ctrl vector for $pmux cell $procmux$369: { $procmux$364_CMP $procmux$363_CMP $procmux$362_CMP \addr_ctrl $procmux$360_CMP $auto$opt_reduce.cc:137:opt_pmux$1455 }
+  Optimizing cells in module \sha1.
+Performed a total of 1 changes.
+
+7.3.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2454 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+7.3.14. Executing OPT_SHARE pass.
+
+7.3.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+7.3.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+7.3.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.3.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+7.3.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+7.3.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 2454 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+7.3.22. Executing OPT_SHARE pass.
+
+7.3.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.3.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+7.3.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+7.3.26. Finished fast OPT passes. (There is nothing left to do.)
+
+7.4. Executing TECHMAP pass (map to technology primitives).
+
+7.4.1. Executing Verilog-2005 frontend: /usr/local/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/local/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.4.2. Executing Verilog-2005 frontend: /app/flow/lcu_kogge_stone.v
+Parsing Verilog input from `/app/flow/lcu_kogge_stone.v' to AST representation.
+Generating RTLIL representation for module `\_80_lcu_kogge_stone'.
+Successfully finished Verilog frontend.
+
+7.4.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$b098bc6f249c0ac91c4d6e19d54b23c285914115\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$a04dd9d4d8b430140c4ff94b50470fb380fda2a0\_90_alu for cells of type $alu.
+Using template $paramod$dbcdc7e8aa1a4080cea2deda6fdc8772064f4d90\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_not.
+Using template $paramod$constmap:e2c689c41a49575e01a336a4f59b7f51d1652f4e$paramod$759d8fdb3e59040dd5723e4c52b97893f81caba7\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:3c84c3385389331b3b0352f3efb9a393fb6c0e29$paramod$e5bb785f8b6fb0add7bf2e5e8ec8fc93b43e0895\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:dfdad140bdbb29241aa45104a89d1513eb76414a$paramod$2ce1126c9154911444abd9d3282a1b49fa9291c0\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:6eb06c7c7782671176f994104588177b22dcb4d2$paramod$4a9668f7e2c7c2af552980dad1b48191d692468c\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:35d777b0900b2ea114507d61484802ecfc0038b9$paramod$56568a7bf187ff89e13702aadc1a173aa4eae97d\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:0d584bbd4a1d136aa15ad3ec96c54b51e93f3a05$paramod$66b20407c9f994019fd65d1a7642e7e105db2989\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:5ff5c7d1a27e2cbf36757e70f18ad3011d6ea0db$paramod$d8e9cff29c845060628075c39a2315468ff68223\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:03815f7c0acfebb8b368887bde89f77d1797390e$paramod$9a5e85de2634293e098361b0804876bff8c5a36f\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$c96def1cdcef2eee3c62e5dfb7ba2dd09c9f74dd\_90_pmux for cells of type $pmux.
+Using template $paramod$b756e651b7db7aeb455331d9a2df073db93fcc2e\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_80_lcu_kogge_stone\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_80_lcu_kogge_stone\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_80_lcu_kogge_stone\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2555 debug messages>
+
+7.5. Executing OPT pass (performing simple optimizations).
+
+7.5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~1838 debug messages>
+
+7.5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 8248 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 7315 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 6470 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 6456 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 6455 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 6454 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Computing hashes of 6453 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+<suppressed ~5385 debug messages>
+Removed a total of 1795 cells.
+
+7.5.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 701 unused cells and 870 unused wires.
+<suppressed ~702 debug messages>
+
+7.5.5. Finished fast OPT passes.
+
+7.6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `sha1'. Setting top module to sha1.
+
+7.6.1. Analyzing design hierarchy..
+Top module:  \sha1
+
+7.6.2. Analyzing design hierarchy..
+Top module:  \sha1
+Removed 0 unused modules.
+
+7.7. Printing statistics.
+
+=== sha1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     4248 wires
+    11525 wire bits
+     3905 public wires
+     8562 public wire bits
+        8 ports
+       77 port bits
+     5752 cells
+      850   $_AND_
+       10   $_DFFE_PN0P_
+       37   $_DFF_PN0_
+        1   $_DFF_PN1_
+      898   $_DFF_P_
+      715   $_MUX_
+      134   $_NOT_
+      655   $_OR_
+        3   $_SDFFE_PP0P_
+        1   $_SDFFE_PP1P_
+        7   $_SDFF_PP0_
+      299   $_XOR_
+      568   $scopeinfo
+      100   sky130_fd_sc_hd__a21oi_1
+       48   sky130_fd_sc_hd__dlclkp_4
+       43   sky130_fd_sc_hd__inv_1
+      203   sky130_fd_sc_hd__nand2_1
+      219   sky130_fd_sc_hd__nor2_1
+      199   sky130_fd_sc_hd__o21ai_1
+      512   sky130_fd_sc_hd__sdfxtp_1
+       24   sky130_fd_sc_hd__xnor2_1
+      226   sky130_fd_sc_hd__xor2_1
+
+7.8. Executing CHECK pass (checking for obvious problems).
+Checking module sha1...
+Found and reported 0 problems.
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 5752 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 5752 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 568 unused cells and 1648 unused wires.
+<suppressed ~2216 debug messages>
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 5184 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+9. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+9.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\sha1':
+  mapped 47 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_1 cells.
+  mapped 1 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_2 cells.
+  mapped 909 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+10. Executing OPT pass (performing simple optimizations).
+
+10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+<suppressed ~1 debug messages>
+
+10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 5209 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha1..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha1.
+Performed a total of 0 changes.
+
+10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha1'.
+Computing hashes of 5209 cells of `\sha1'.
+Finding duplicate cells in `\sha1'.
+Removed a total of 0 cells.
+
+10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha1.
+
+10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+11. Executing SETUNDEF pass (replace undef values with defined constants).
+
+12. Executing ABC pass (technology mapping using ABC).
+
+12.1. Extracting gate netlist of module `\sha1' to `<abc-temp-dir>/input.blif'..
+
+12.1.1. Executed ABC.
+Extracted 2678 gates and 3873 wires to a netlist network with 1193 inputs and 368 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled 0 0)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -X sky130_fd_sc_hd__probe_p_8 -X sky130_fd_sc_hd__probec_p_8 -X sky130_fd_sc_hd__lpflow_bleeder_1 -X sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -X sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -X sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -X sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -X sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -X sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -X sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -X sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -X sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -X sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -X sky130_fd_sc_hd__lpflow_decapkapwr_12 -X sky130_fd_sc_hd__lpflow_decapkapwr_3 -X sky130_fd_sc_hd__lpflow_decapkapwr_4 -X sky130_fd_sc_hd__lpflow_decapkapwr_6 -X sky130_fd_sc_hd__lpflow_decapkapwr_8 -X sky130_fd_sc_hd__lpflow_inputiso0n_1 -X sky130_fd_sc_hd__lpflow_inputiso0p_1 -X sky130_fd_sc_hd__lpflow_inputiso1n_1 -X sky130_fd_sc_hd__lpflow_inputiso1p_1 -X sky130_fd_sc_hd__lpflow_inputisolatch_1 -X sky130_fd_sc_hd__lpflow_isobufsrc_1 -X sky130_fd_sc_hd__lpflow_isobufsrc_16 -X sky130_fd_sc_hd__lpflow_isobufsrc_2 -X sky130_fd_sc_hd__lpflow_isobufsrc_4 -X sky130_fd_sc_hd__lpflow_isobufsrc_8 -X sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -X sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -X sky130_fd_sc_hd__a21boi_2 -X sky130_fd_sc_hd__a211oi_4 -X sky130_fd_sc_hd__a21oi_2 -X sky130_fd_sc_hd__a2111oi_2 -X sky130_fd_sc_hd__a31o_4 -X sky130_fd_sc_hd__ha_4 -X sky130_fd_sc_hd__o2111a_4 -X sky130_fd_sc_hd__o211a_4 -X sky130_fd_sc_hd__o211ai_4 -w /app/pdk/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__a2111oi_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__a211oi_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__a21boi_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__a21oi_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__a31o_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__ha_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkbufkapwr_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkbufkapwr_16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkbufkapwr_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkbufkapwr_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkbufkapwr_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkinvkapwr_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkinvkapwr_16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkinvkapwr_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkinvkapwr_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_clkinvkapwr_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_inputiso0n_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_inputiso0p_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_inputiso1n_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_inputiso1p_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrc_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrc_16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrc_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrc_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrc_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_isobufsrckapwr_16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__o2111a_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__o211a_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__o211ai_4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__probe_p_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__probec_p_8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/app/pdk/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 296 cells (132 skipped: 63 seq; 13 tri-state; 12 no func; 44 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.14 sec
+ABC: Memory =   19.81 MB. Time =     0.14 sec
+ABC: Warning: Detected 8 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /app/flow/res/abc.constr 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__buf_1".
+ABC: Setting output load to be 5.000000.
+ABC: + source /app/flow/res/sha1_syn.v.abc 
+ABC: WireLoad = "Small"  Gates =   1712 ( 14.4 %)   Cap =  5.4 ff (  6.5 %)   Area =    15360.98 ( 90.7 %)   Delay =  2175.57 ps  (  0.4 %)               
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+12.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       43
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:       45
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:      105
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and2_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__buf_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__buf_2 cells:       40
+ABC RESULTS:   sky130_fd_sc_hd__buf_4 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__buf_6 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__clkbuf_1 cells:      100
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__inv_1 cells:       94
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__mux2_2 cells:       52
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:       62
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:      139
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      134
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      179
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      103
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      184
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:       81
+ABC RESULTS:        internal signals:     2312
+ABC RESULTS:           input signals:     1193
+ABC RESULTS:          output signals:      368
+Removing temp directory.
+Removing global temp directory.
+
+13. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+Removed 0 unused cells and 4826 unused wires.
+<suppressed ~398 debug messages>
+
+15. Executing HILOMAP pass (mapping to constant drivers).
+
+16. Executing INSBUF pass (insert buffer cells for connected wires).
+
+17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha1..
+
+18. Printing statistics.
+
+=== sha1 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4218        - wires
+     4287        - wire bits
+     2754        - public wires
+     2823        - public wire bits
+        8        - ports
+       77        - port bits
+     4243 5.26E+04 cells
+        1   11.261   sky130_fd_sc_hd__a2111o_1
+       28  210.202   sky130_fd_sc_hd__a21o_1
+      143  715.686   sky130_fd_sc_hd__a21oi_1
+        1    8.758   sky130_fd_sc_hd__a221oi_1
+       32  320.307   sky130_fd_sc_hd__a222oi_1
+       45  394.128   sky130_fd_sc_hd__a22o_1
+      105  788.256   sky130_fd_sc_hd__a22oi_1
+        1   12.512   sky130_fd_sc_hd__a22oi_2
+        1    10.01   sky130_fd_sc_hd__a311o_1
+        1    8.758   sky130_fd_sc_hd__a311oi_1
+        2   17.517   sky130_fd_sc_hd__a31o_2
+       40   250.24   sky130_fd_sc_hd__a31oi_1
+       22  220.211   sky130_fd_sc_hd__a32o_1
+        1    8.758   sky130_fd_sc_hd__a32oi_1
+        2   17.517   sky130_fd_sc_hd__a41oi_1
+       13   81.328   sky130_fd_sc_hd__and2_1
+        5    31.28   sky130_fd_sc_hd__and3_1
+        1    8.758   sky130_fd_sc_hd__and4_1
+        1    10.01   sky130_fd_sc_hd__and4b_1
+        7   26.275   sky130_fd_sc_hd__buf_1
+       40  200.192   sky130_fd_sc_hd__buf_2
+        1    7.507   sky130_fd_sc_hd__buf_4
+        4   45.043   sky130_fd_sc_hd__buf_6
+      100   375.36   sky130_fd_sc_hd__clkbuf_1
+        1    3.754   sky130_fd_sc_hd__clkinv_1
+       47 1.18E+03   sky130_fd_sc_hd__dfrtp_1
+        1   26.275   sky130_fd_sc_hd__dfstp_2
+      909 1.82E+04   sky130_fd_sc_hd__dfxtp_1
+       48 1.02E+03   sky130_fd_sc_hd__dlclkp_4
+      137  514.243   sky130_fd_sc_hd__inv_1
+       10  100.096   sky130_fd_sc_hd__maj3_1
+       52  585.562   sky130_fd_sc_hd__mux2_2
+       62  620.595   sky130_fd_sc_hd__mux2i_1
+      139 3.13E+03   sky130_fd_sc_hd__mux4_2
+      337 1.26E+03   sky130_fd_sc_hd__nand2_1
+       11   68.816   sky130_fd_sc_hd__nand2b_1
+       21  105.101   sky130_fd_sc_hd__nand3_1
+        3   18.768   sky130_fd_sc_hd__nand4_1
+        1    8.758   sky130_fd_sc_hd__nand4b_1
+      398 1.49E+03   sky130_fd_sc_hd__nor2_1
+        7   43.792   sky130_fd_sc_hd__nor2b_1
+       15   75.072   sky130_fd_sc_hd__nor3_1
+        1    7.507   sky130_fd_sc_hd__nor3b_1
+        5    31.28   sky130_fd_sc_hd__nor4_1
+        2   17.517   sky130_fd_sc_hd__nor4b_1
+        1   15.014   sky130_fd_sc_hd__nor4b_2
+        1    10.01   sky130_fd_sc_hd__o211a_1
+        9   67.565   sky130_fd_sc_hd__o211ai_1
+        7    52.55   sky130_fd_sc_hd__o21a_1
+      103  515.494   sky130_fd_sc_hd__o21ai_0
+      201 1.01E+03   sky130_fd_sc_hd__o21ai_1
+        1    10.01   sky130_fd_sc_hd__o21ba_2
+        4   45.043   sky130_fd_sc_hd__o221a_2
+       20  175.168   sky130_fd_sc_hd__o221ai_1
+        4   35.034   sky130_fd_sc_hd__o22a_1
+       23  143.888   sky130_fd_sc_hd__o22ai_1
+        2   17.517   sky130_fd_sc_hd__o311ai_0
+        7    52.55   sky130_fd_sc_hd__o31ai_1
+       18  112.608   sky130_fd_sc_hd__or2_2
+        6   37.536   sky130_fd_sc_hd__or3_1
+        1    8.758   sky130_fd_sc_hd__or3b_2
+        3   22.522   sky130_fd_sc_hd__or4_1
+        1    10.01   sky130_fd_sc_hd__or4b_1
+      512 1.35E+04   sky130_fd_sc_hd__sdfxtp_1
+      208 1.82E+03   sky130_fd_sc_hd__xnor2_1
+      307 2.69E+03   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\sha1': 52591.689600
+     of which used for sequential elements: 32852.758400 (62.47%)
+
+19. Executing CHECK pass (checking for obvious problems).
+Checking module sha1...
+Found and reported 0 problems.
+
+20. Executing Verilog backend.
+Dumping module `\sha1'.
+
+End of script. Logfile hash: bde696d9ef, time: 5.10s, user: 2.32s, system: 0.30s, MEM: 64.12 MB peak
+Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)
+Time spent: 50% 1x abc (2 sec), 11% 27x opt_clean (0 sec), ...

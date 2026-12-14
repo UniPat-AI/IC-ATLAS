@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "aoocs-opt",
+  "top": "ocs_audio",
+  "functional": [
+    {
+      "id": "F01_reset",
+      "members": [
+        "initial_state"
+      ]
+    },
+    {
+      "id": "F02_register_protocol",
+      "members": [
+        "decode_and_ack"
+      ]
+    },
+    {
+      "id": "F03_direct_playback",
+      "members": [
+        "samples_and_volume"
+      ]
+    },
+    {
+      "id": "F04_dma_playback",
+      "members": [
+        "enable_transitions"
+      ]
+    },
+    {
+      "id": "F05_multiple_channels",
+      "members": [
+        "four_channels"
+      ]
+    },
+    {
+      "id": "F06_modulation",
+      "members": [
+        "volume_period_chain"
+      ]
+    },
+    {
+      "id": "F07_boundary_lengths",
+      "members": [
+        "length_and_period"
+      ]
+    },
+    {
+      "id": "F08_arbitration",
+      "members": [
+        "priority_and_stalls"
+      ]
+    },
+    {
+      "id": "F09_random_mix",
+      "members": [
+        "operations_900"
+      ]
+    },
+    {
+      "id": "F10_async_reset",
+      "members": [
+        "recovery_and_mix",
+        "offedge_assertion"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "3ebe73ed4f46b3781f4e551ddf807e69b33c36085a1b8ebcbd930ec17ad995d1",
+    "timeout_seconds": 3600
+  }
+}

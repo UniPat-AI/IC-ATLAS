@@ -1,0 +1,35 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+create_clock -name core_clock -period 10.0 [get_ports clk]
+
+
+
+
+
+
+
+set eb_in_ports  [get_ports {rst s_axis_tdata[*] s_axis_tvalid m_axis_tready rxd prescale[*]}]
+set eb_out_ports [get_ports {s_axis_tready m_axis_tdata[*] m_axis_tvalid txd tx_busy rx_busy rx_overrun_error rx_frame_error}]
+if {[llength $eb_in_ports] == 0 || [llength $eb_out_ports] == 0} {
+  error "measure.sdc: I/O port pattern matched no port (in=[llength $eb_in_ports] out=[llength $eb_out_ports]) — refusing to measure with an unconstrained boundary"
+}
+set_input_delay  0.5 -clock core_clock $eb_in_ports
+set_output_delay 0.5 -clock core_clock $eb_out_ports

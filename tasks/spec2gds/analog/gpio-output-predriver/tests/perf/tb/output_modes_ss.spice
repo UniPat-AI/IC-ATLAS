@@ -1,0 +1,270 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice ss
+.option TEMP=27
+.option warn=1
+.option method=gear maxord=2
+
+Vvpwr  vpwr    0 pwl(0 0 20n 0 60n 1.8)
+Vvka   vpwr_ka 0 pwl(0 0 20n 0 60n 1.8)
+Vvcio  vcc_io  0 pwl(0 0 20n 0 60n 5.0)
+Vgnd   vgnd    0 0
+Vgndio vgnd_io 0 0
+
+Vdm2  dm_h[2]   0 pwl(0 0 20n 0 60n 5 1700n 5 1701n 0 3300n 0 3301n 5)
+Vdm1  dm_h[1]   0 pwl(0 0 20n 0 60n 5 1700n 5 1701n 0 2500n 0 2501n 5 3300n 5 3301n 0 4100n 0 4101n 5)
+Vdm0  dm_h[0]   0 pwl(0 0 2100n 0 2101n 5 2500n 5 2501n 0 2900n 0 2901n 5 3300n 5 3301n 0 3700n 0 3701n 5)
+Vdm2n dm_h_n[2] 0 pwl(0 0 1700n 0 1701n 5 3300n 5 3301n 0)
+Vdm1n dm_h_n[1] 0 pwl(0 0 1700n 0 1701n 5 2500n 5 2501n 0 3300n 0 3301n 5 4100n 5 4101n 0)
+Vdm0n dm_h_n[0] 0 pwl(0 0 20n 0 60n 5 2100n 5 2101n 0 2500n 0 2501n 5 2900n 5 2901n 0 3300n 0 3301n 5 3700n 5 3701n 0)
+Vhld  hld_i_h_n   0 pwl(0 0 20n 0 60n 5.0)
+Vovr  hld_i_ovr_h 0 pwl(0 0 20n 0 60n 5 300n 5 301n 0 700n 0 701n 5)
+Vod   od_h        0 pwl(0 0 1100n 0 1101n 5 1500n 5 1501n 0)
+
+Voen  oe_n 0 pwl(0 0 500n 0 501n 1.8 1100n 1.8 1101n 0)
+Vslow slow 0 0
+Vout  out  0 pwl(0 0 80n 0 81n 1.8 320n 1.8 321n 0 900n 0 901n 1.8 1300n 1.8 1301n 0 1900n 0 1901n 1.8 2300n 1.8 2301n 0 2700n 0 2701n 1.8 3100n 1.8 3101n 0 3500n 0 3501n 1.8 3900n 1.8 3901n 0 4300n 0 4301n 1.8)
+
+xdut __SPEC_DUT__
+
+Cpd4 pd_h[4]   0 100f
+Cpd3 pd_h[3]   0 100f
+Cpd2 pd_h[2]   0 100f
+Cpd1 pd_h[1]   0 100f
+Cpd0 pd_h[0]   0 100f
+Cpu3 pu_h_n[3] 0 100f
+Cpu2 pu_h_n[2] 0 100f
+Cpu1 pu_h_n[1] 0 100f
+Cpu0 pu_h_n[0] 0 100f
+Cdrv drvhi_h   0 100f
+Csln slow_h_n  0 100f
+
+.save v(pd_h[4]) v(pu_h_n[3]) v(pd_h[0]) v(pu_h_n[0]) v(pu_h_n[2]) v(pu_h_n[1]) v(pd_h[3]) v(pd_h[2]) v(pd_h[1]) v(drvhi_h)
+
+.control
+tran 0.5n 4.5u
+* One static window per state: the last 50 ns before the next input change.
+meas tran en1_pu3_max max v(pu_h_n[3]) from=250n to=300n
+meas tran en1_pd4_max max v(pd_h[4]) from=250n to=300n
+meas tran en1_pu0_min min v(pu_h_n[0]) from=250n to=300n
+meas tran en1_pd0_max max v(pd_h[0]) from=250n to=300n
+meas tran hold_pu3_max max v(pu_h_n[3]) from=450n to=500n
+meas tran hold_pd4_max max v(pd_h[4]) from=450n to=500n
+meas tran hold_pu0_min min v(pu_h_n[0]) from=450n to=500n
+meas tran hold_pd0_max max v(pd_h[0]) from=450n to=500n
+meas tran holdoe_pu3_max max v(pu_h_n[3]) from=650n to=700n
+meas tran holdoe_pd4_max max v(pd_h[4]) from=650n to=700n
+meas tran holdoe_pu0_min min v(pu_h_n[0]) from=650n to=700n
+meas tran holdoe_pd0_max max v(pd_h[0]) from=650n to=700n
+meas tran oe0_pu3_min min v(pu_h_n[3]) from=850n to=900n
+meas tran oe0_pd4_max max v(pd_h[4]) from=850n to=900n
+meas tran oe0_pu0_min min v(pu_h_n[0]) from=850n to=900n
+meas tran oe0_pd0_max max v(pd_h[0]) from=850n to=900n
+meas tran oe1_pu3_min min v(pu_h_n[3]) from=1050n to=1100n
+meas tran oe1_pd4_max max v(pd_h[4]) from=1050n to=1100n
+meas tran oe1_pu0_min min v(pu_h_n[0]) from=1050n to=1100n
+meas tran oe1_pd0_max max v(pd_h[0]) from=1050n to=1100n
+meas tran od1_pu3_min min v(pu_h_n[3]) from=1250n to=1300n
+meas tran od1_pd4_max max v(pd_h[4]) from=1250n to=1300n
+meas tran od1_pu0_min min v(pu_h_n[0]) from=1250n to=1300n
+meas tran od1_pd0_max max v(pd_h[0]) from=1250n to=1300n
+meas tran od0_pu3_min min v(pu_h_n[3]) from=1450n to=1500n
+meas tran od0_pd4_max max v(pd_h[4]) from=1450n to=1500n
+meas tran od0_pu0_min min v(pu_h_n[0]) from=1450n to=1500n
+meas tran od0_pd0_max max v(pd_h[0]) from=1450n to=1500n
+meas tran en0_pu3_min min v(pu_h_n[3]) from=1650n to=1700n
+meas tran en0_pd4_min min v(pd_h[4]) from=1650n to=1700n
+meas tran en0_pu0_min min v(pu_h_n[0]) from=1650n to=1700n
+meas tran en0_pd0_max max v(pd_h[0]) from=1650n to=1700n
+meas tran dm000_0_pu3_min min v(pu_h_n[3]) from=1850n to=1900n
+meas tran dm000_0_pd4_max max v(pd_h[4]) from=1850n to=1900n
+meas tran dm000_0_pu0_min min v(pu_h_n[0]) from=1850n to=1900n
+meas tran dm000_0_pd0_max max v(pd_h[0]) from=1850n to=1900n
+meas tran dm000_1_pu3_min min v(pu_h_n[3]) from=2050n to=2100n
+meas tran dm000_1_pd4_max max v(pd_h[4]) from=2050n to=2100n
+meas tran dm000_1_pu0_min min v(pu_h_n[0]) from=2050n to=2100n
+meas tran dm000_1_pd0_max max v(pd_h[0]) from=2050n to=2100n
+meas tran dm001_1_pu3_min min v(pu_h_n[3]) from=2250n to=2300n
+meas tran dm001_1_pd4_max max v(pd_h[4]) from=2250n to=2300n
+meas tran dm001_1_pu0_min min v(pu_h_n[0]) from=2250n to=2300n
+meas tran dm001_1_pd0_max max v(pd_h[0]) from=2250n to=2300n
+meas tran dm001_0_pu3_min min v(pu_h_n[3]) from=2450n to=2500n
+meas tran dm001_0_pd4_max max v(pd_h[4]) from=2450n to=2500n
+meas tran dm001_0_pu0_min min v(pu_h_n[0]) from=2450n to=2500n
+meas tran dm001_0_pd0_max max v(pd_h[0]) from=2450n to=2500n
+meas tran dm010_0_pu3_min min v(pu_h_n[3]) from=2650n to=2700n
+meas tran dm010_0_pd4_min min v(pd_h[4]) from=2650n to=2700n
+meas tran dm010_0_pu0_min min v(pu_h_n[0]) from=2650n to=2700n
+meas tran dm010_0_pd0_max max v(pd_h[0]) from=2650n to=2700n
+meas tran dm010_1_pu3_min min v(pu_h_n[3]) from=2850n to=2900n
+meas tran dm010_1_pd4_max max v(pd_h[4]) from=2850n to=2900n
+meas tran dm010_1_pu0_max max v(pu_h_n[0]) from=2850n to=2900n
+meas tran dm010_1_pd0_max max v(pd_h[0]) from=2850n to=2900n
+meas tran dm011_1_pu3_max max v(pu_h_n[3]) from=3050n to=3100n
+meas tran dm011_1_pd4_max max v(pd_h[4]) from=3050n to=3100n
+meas tran dm011_1_pu0_min min v(pu_h_n[0]) from=3050n to=3100n
+meas tran dm011_1_pd0_max max v(pd_h[0]) from=3050n to=3100n
+meas tran dm011_0_pu3_min min v(pu_h_n[3]) from=3250n to=3300n
+meas tran dm011_0_pd4_max max v(pd_h[4]) from=3250n to=3300n
+meas tran dm011_0_pu0_min min v(pu_h_n[0]) from=3250n to=3300n
+meas tran dm011_0_pd0_min min v(pd_h[0]) from=3250n to=3300n
+meas tran dm100_0_pu3_min min v(pu_h_n[3]) from=3450n to=3500n
+meas tran dm100_0_pd4_min min v(pd_h[4]) from=3450n to=3500n
+meas tran dm100_0_pu0_min min v(pu_h_n[0]) from=3450n to=3500n
+meas tran dm100_0_pd0_max max v(pd_h[0]) from=3450n to=3500n
+meas tran dm100_1_pu3_min min v(pu_h_n[3]) from=3650n to=3700n
+meas tran dm100_1_pd4_max max v(pd_h[4]) from=3650n to=3700n
+meas tran dm100_1_pu0_min min v(pu_h_n[0]) from=3650n to=3700n
+meas tran dm100_1_pd0_max max v(pd_h[0]) from=3650n to=3700n
+meas tran dm101_1_pu3_max max v(pu_h_n[3]) from=3850n to=3900n
+meas tran dm101_1_pd4_max max v(pd_h[4]) from=3850n to=3900n
+meas tran dm101_1_pu0_min min v(pu_h_n[0]) from=3850n to=3900n
+meas tran dm101_1_pd0_max max v(pd_h[0]) from=3850n to=3900n
+meas tran dm101_0_pu3_min min v(pu_h_n[3]) from=4050n to=4100n
+meas tran dm101_0_pd4_max max v(pd_h[4]) from=4050n to=4100n
+meas tran dm101_0_pu0_min min v(pu_h_n[0]) from=4050n to=4100n
+meas tran dm101_0_pd0_max max v(pd_h[0]) from=4050n to=4100n
+meas tran dm111_0_pu3_min min v(pu_h_n[3]) from=4250n to=4300n
+meas tran dm111_0_pd4_max max v(pd_h[4]) from=4250n to=4300n
+meas tran dm111_0_pu0_min min v(pu_h_n[0]) from=4250n to=4300n
+meas tran dm111_0_pd0_min min v(pd_h[0]) from=4250n to=4300n
+meas tran dm111_1_pu3_min min v(pu_h_n[3]) from=4450n to=4500n
+meas tran dm111_1_pd4_max max v(pd_h[4]) from=4450n to=4500n
+meas tran dm111_1_pu0_max max v(pu_h_n[0]) from=4450n to=4500n
+meas tran dm111_1_pd0_max max v(pd_h[0]) from=4450n to=4500n
+* The other driver controls (PU_H_N[2:1], PD_H[3:1], DRVHI_H) in the same state windows.
+meas tran en1_pu2_max max v(pu_h_n[2]) from=250n to=300n
+meas tran en1_pu1_max max v(pu_h_n[1]) from=250n to=300n
+meas tran en1_pd3_max max v(pd_h[3]) from=250n to=300n
+meas tran en1_pd2_max max v(pd_h[2]) from=250n to=300n
+meas tran en1_pd1_max max v(pd_h[1]) from=250n to=300n
+meas tran en1_drvhi_min min v(drvhi_h) from=250n to=300n
+meas tran hold_pu2_max max v(pu_h_n[2]) from=450n to=500n
+meas tran hold_pu1_max max v(pu_h_n[1]) from=450n to=500n
+meas tran hold_pd3_max max v(pd_h[3]) from=450n to=500n
+meas tran hold_pd2_max max v(pd_h[2]) from=450n to=500n
+meas tran hold_pd1_max max v(pd_h[1]) from=450n to=500n
+meas tran hold_drvhi_min min v(drvhi_h) from=450n to=500n
+meas tran holdoe_pu2_max max v(pu_h_n[2]) from=650n to=700n
+meas tran holdoe_pu1_max max v(pu_h_n[1]) from=650n to=700n
+meas tran holdoe_pd3_max max v(pd_h[3]) from=650n to=700n
+meas tran holdoe_pd2_max max v(pd_h[2]) from=650n to=700n
+meas tran holdoe_pd1_max max v(pd_h[1]) from=650n to=700n
+meas tran holdoe_drvhi_min min v(drvhi_h) from=650n to=700n
+meas tran oe0_pu2_min min v(pu_h_n[2]) from=850n to=900n
+meas tran oe0_pu1_min min v(pu_h_n[1]) from=850n to=900n
+meas tran oe0_pd3_max max v(pd_h[3]) from=850n to=900n
+meas tran oe0_pd2_max max v(pd_h[2]) from=850n to=900n
+meas tran oe0_pd1_max max v(pd_h[1]) from=850n to=900n
+meas tran oe0_drvhi_max max v(drvhi_h) from=850n to=900n
+meas tran oe1_pu2_min min v(pu_h_n[2]) from=1050n to=1100n
+meas tran oe1_pu1_min min v(pu_h_n[1]) from=1050n to=1100n
+meas tran oe1_pd3_max max v(pd_h[3]) from=1050n to=1100n
+meas tran oe1_pd2_max max v(pd_h[2]) from=1050n to=1100n
+meas tran oe1_pd1_max max v(pd_h[1]) from=1050n to=1100n
+meas tran oe1_drvhi_max max v(drvhi_h) from=1050n to=1100n
+meas tran od1_pu2_min min v(pu_h_n[2]) from=1250n to=1300n
+meas tran od1_pu1_min min v(pu_h_n[1]) from=1250n to=1300n
+meas tran od1_pd3_max max v(pd_h[3]) from=1250n to=1300n
+meas tran od1_pd2_max max v(pd_h[2]) from=1250n to=1300n
+meas tran od1_pd1_max max v(pd_h[1]) from=1250n to=1300n
+meas tran od1_drvhi_max max v(drvhi_h) from=1250n to=1300n
+meas tran od0_pu2_min min v(pu_h_n[2]) from=1450n to=1500n
+meas tran od0_pu1_min min v(pu_h_n[1]) from=1450n to=1500n
+meas tran od0_pd3_max max v(pd_h[3]) from=1450n to=1500n
+meas tran od0_pd2_max max v(pd_h[2]) from=1450n to=1500n
+meas tran od0_pd1_max max v(pd_h[1]) from=1450n to=1500n
+meas tran od0_drvhi_max max v(drvhi_h) from=1450n to=1500n
+meas tran en0_pu2_min min v(pu_h_n[2]) from=1650n to=1700n
+meas tran en0_pu1_min min v(pu_h_n[1]) from=1650n to=1700n
+meas tran en0_pd3_min min v(pd_h[3]) from=1650n to=1700n
+meas tran en0_pd2_min min v(pd_h[2]) from=1650n to=1700n
+meas tran en0_pd1_min min v(pd_h[1]) from=1650n to=1700n
+meas tran en0_drvhi_max max v(drvhi_h) from=1650n to=1700n
+meas tran dm000_0_pu2_min min v(pu_h_n[2]) from=1850n to=1900n
+meas tran dm000_0_pu1_min min v(pu_h_n[1]) from=1850n to=1900n
+meas tran dm000_0_pd3_max max v(pd_h[3]) from=1850n to=1900n
+meas tran dm000_0_pd2_max max v(pd_h[2]) from=1850n to=1900n
+meas tran dm000_0_pd1_max max v(pd_h[1]) from=1850n to=1900n
+meas tran dm000_0_drvhi_max max v(drvhi_h) from=1850n to=1900n
+meas tran dm000_1_pu2_min min v(pu_h_n[2]) from=2050n to=2100n
+meas tran dm000_1_pu1_min min v(pu_h_n[1]) from=2050n to=2100n
+meas tran dm000_1_pd3_max max v(pd_h[3]) from=2050n to=2100n
+meas tran dm000_1_pd2_max max v(pd_h[2]) from=2050n to=2100n
+meas tran dm000_1_pd1_max max v(pd_h[1]) from=2050n to=2100n
+meas tran dm000_1_drvhi_min min v(drvhi_h) from=2050n to=2100n
+meas tran dm001_1_pu2_min min v(pu_h_n[2]) from=2250n to=2300n
+meas tran dm001_1_pu1_min min v(pu_h_n[1]) from=2250n to=2300n
+meas tran dm001_1_pd3_max max v(pd_h[3]) from=2250n to=2300n
+meas tran dm001_1_pd2_max max v(pd_h[2]) from=2250n to=2300n
+meas tran dm001_1_pd1_max max v(pd_h[1]) from=2250n to=2300n
+meas tran dm001_1_drvhi_min min v(drvhi_h) from=2250n to=2300n
+meas tran dm001_0_pu2_min min v(pu_h_n[2]) from=2450n to=2500n
+meas tran dm001_0_pu1_min min v(pu_h_n[1]) from=2450n to=2500n
+meas tran dm001_0_pd3_max max v(pd_h[3]) from=2450n to=2500n
+meas tran dm001_0_pd2_max max v(pd_h[2]) from=2450n to=2500n
+meas tran dm001_0_pd1_max max v(pd_h[1]) from=2450n to=2500n
+meas tran dm001_0_drvhi_max max v(drvhi_h) from=2450n to=2500n
+meas tran dm010_0_pu2_min min v(pu_h_n[2]) from=2650n to=2700n
+meas tran dm010_0_pu1_min min v(pu_h_n[1]) from=2650n to=2700n
+meas tran dm010_0_pd3_min min v(pd_h[3]) from=2650n to=2700n
+meas tran dm010_0_pd2_min min v(pd_h[2]) from=2650n to=2700n
+meas tran dm010_0_pd1_min min v(pd_h[1]) from=2650n to=2700n
+meas tran dm010_0_drvhi_max max v(drvhi_h) from=2650n to=2700n
+meas tran dm010_1_pu2_min min v(pu_h_n[2]) from=2850n to=2900n
+meas tran dm010_1_pu1_min min v(pu_h_n[1]) from=2850n to=2900n
+meas tran dm010_1_pd3_max max v(pd_h[3]) from=2850n to=2900n
+meas tran dm010_1_pd2_max max v(pd_h[2]) from=2850n to=2900n
+meas tran dm010_1_pd1_max max v(pd_h[1]) from=2850n to=2900n
+meas tran dm010_1_drvhi_min min v(drvhi_h) from=2850n to=2900n
+meas tran dm011_1_pu2_max max v(pu_h_n[2]) from=3050n to=3100n
+meas tran dm011_1_pu1_max max v(pu_h_n[1]) from=3050n to=3100n
+meas tran dm011_1_pd3_max max v(pd_h[3]) from=3050n to=3100n
+meas tran dm011_1_pd2_max max v(pd_h[2]) from=3050n to=3100n
+meas tran dm011_1_pd1_max max v(pd_h[1]) from=3050n to=3100n
+meas tran dm011_1_drvhi_min min v(drvhi_h) from=3050n to=3100n
+meas tran dm011_0_pu2_min min v(pu_h_n[2]) from=3250n to=3300n
+meas tran dm011_0_pu1_min min v(pu_h_n[1]) from=3250n to=3300n
+meas tran dm011_0_pd3_max max v(pd_h[3]) from=3250n to=3300n
+meas tran dm011_0_pd2_max max v(pd_h[2]) from=3250n to=3300n
+meas tran dm011_0_pd1_max max v(pd_h[1]) from=3250n to=3300n
+meas tran dm011_0_drvhi_max max v(drvhi_h) from=3250n to=3300n
+meas tran dm100_0_pu2_min min v(pu_h_n[2]) from=3450n to=3500n
+meas tran dm100_0_pu1_min min v(pu_h_n[1]) from=3450n to=3500n
+meas tran dm100_0_pd3_min min v(pd_h[3]) from=3450n to=3500n
+meas tran dm100_0_pd2_min min v(pd_h[2]) from=3450n to=3500n
+meas tran dm100_0_pd1_min min v(pd_h[1]) from=3450n to=3500n
+meas tran dm100_0_drvhi_max max v(drvhi_h) from=3450n to=3500n
+meas tran dm100_1_pu2_min min v(pu_h_n[2]) from=3650n to=3700n
+meas tran dm100_1_pu1_min min v(pu_h_n[1]) from=3650n to=3700n
+meas tran dm100_1_pd3_max max v(pd_h[3]) from=3650n to=3700n
+meas tran dm100_1_pd2_max max v(pd_h[2]) from=3650n to=3700n
+meas tran dm100_1_pd1_max max v(pd_h[1]) from=3650n to=3700n
+meas tran dm100_1_drvhi_min min v(drvhi_h) from=3650n to=3700n
+meas tran dm101_1_pu2_max max v(pu_h_n[2]) from=3850n to=3900n
+meas tran dm101_1_pu1_max max v(pu_h_n[1]) from=3850n to=3900n
+meas tran dm101_1_pd3_max max v(pd_h[3]) from=3850n to=3900n
+meas tran dm101_1_pd2_max max v(pd_h[2]) from=3850n to=3900n
+meas tran dm101_1_pd1_max max v(pd_h[1]) from=3850n to=3900n
+meas tran dm101_1_drvhi_min min v(drvhi_h) from=3850n to=3900n
+meas tran dm101_0_pu2_min min v(pu_h_n[2]) from=4050n to=4100n
+meas tran dm101_0_pu1_min min v(pu_h_n[1]) from=4050n to=4100n
+meas tran dm101_0_pd3_max max v(pd_h[3]) from=4050n to=4100n
+meas tran dm101_0_pd2_max max v(pd_h[2]) from=4050n to=4100n
+meas tran dm101_0_pd1_max max v(pd_h[1]) from=4050n to=4100n
+meas tran dm101_0_drvhi_max max v(drvhi_h) from=4050n to=4100n
+meas tran dm111_0_pu2_min min v(pu_h_n[2]) from=4250n to=4300n
+meas tran dm111_0_pu1_min min v(pu_h_n[1]) from=4250n to=4300n
+meas tran dm111_0_pd3_max max v(pd_h[3]) from=4250n to=4300n
+meas tran dm111_0_pd2_max max v(pd_h[2]) from=4250n to=4300n
+meas tran dm111_0_pd1_max max v(pd_h[1]) from=4250n to=4300n
+meas tran dm111_0_drvhi_max max v(drvhi_h) from=4250n to=4300n
+meas tran dm111_1_pu2_min min v(pu_h_n[2]) from=4450n to=4500n
+meas tran dm111_1_pu1_min min v(pu_h_n[1]) from=4450n to=4500n
+meas tran dm111_1_pd3_max max v(pd_h[3]) from=4450n to=4500n
+meas tran dm111_1_pd2_max max v(pd_h[2]) from=4450n to=4500n
+meas tran dm111_1_pd1_max max v(pd_h[1]) from=4450n to=4500n
+meas tran dm111_1_drvhi_min min v(drvhi_h) from=4450n to=4500n
+quit
+.endc
+.end

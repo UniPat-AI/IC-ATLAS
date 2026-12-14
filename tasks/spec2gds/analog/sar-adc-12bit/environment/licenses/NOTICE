@@ -1,0 +1,22 @@
+Reference layout (solution/layout.gds) and given_netlist.spice derived from:
+  sky130_ef_ip__adc3v_12bit — ChipFoundry / Efabless (originally
+  RTimothyEdwards), https://github.com/chipfoundry/sky130_ef_ip__adc3v_12bit
+  License: Apache-2.0
+The upstream gds/sky130_ef_ip__adc3v_12bit.gds.gz is a complete 57-cell
+hierarchy. Cell 'sky130_ef_ip__adc3v_12bit' was read from that GDS and
+flattened to a single magic cell 'layout'. No device, diffusion, poly or metal
+geometry was changed; seven stray metal4 TEXT LABELS inside the capacitor-bank
+cell EF_BANK_CAP_12 (1x D10, 2x D5, 2x D1, 1x D0, 1x VSS, sitting on other
+nets' riser metal) were deleted, because magic's flat extraction merges
+same-named labels and those strays falsely shorted DAC bit lines
+(D8 with D10; D0/D1/D2/D3/D5 with VSS) in the netlist. The upstream repo's own
+flow masks this with `extract unique`; the physical metal was always correct
+(verified by klayout connectivity analysis: every bit's capacitor count
+matches its binary weight exactly). given_netlist.spice is the fixed flattened
+cell's own extraction with the top cell renamed to 'sar_adc_12bit'.
+Circuit: complete 12-bit charge-redistribution SAR ADC analog slice (3.3V
+domain): split MSB/LSB capacitor banks (32/16/8/4/2/1 units each), bottom-plate
+switch mux array, level shifters, reset/auto-zero and sampling switches, and
+the strobed comparator. Functionally verified in ngspice (tt): samples 1.0V
+and the comparator makes the ideal decision sequence (1,0,0,0) against DAC
+codes 512/1536/2048/3072 (flip threshold code 1241).

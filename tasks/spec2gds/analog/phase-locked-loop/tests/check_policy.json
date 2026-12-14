@@ -1,0 +1,939 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:pll_osc.swing:range",
+      "metric": "pll_osc.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "1:pll_osc.per5:positive",
+      "metric": "pll_osc.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "2:pll_osc.output_response_valid:range",
+      "metric": "pll_osc.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "3:pll_control_080.swing:range",
+      "metric": "pll_control_080.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "4:pll_control_080.per5:positive",
+      "metric": "pll_control_080.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "5:pll_control_080.output_response_valid:range",
+      "metric": "pll_control_080.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "6:pll_control_response.frequency_ratio:range",
+      "metric": "pll_control_response.frequency_ratio",
+      "kind": "range",
+      "bounds": [
+        1.005,
+        1.3
+      ]
+    },
+    {
+      "id": "7:pll_trim_1111.swing:range",
+      "metric": "pll_trim_1111.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "8:pll_trim_1111.per5:positive",
+      "metric": "pll_trim_1111.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "9:pll_trim_1111.output_response_valid:range",
+      "metric": "pll_trim_1111.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "10:pll_trim_response.period_ratio:range",
+      "metric": "pll_trim_response.period_ratio",
+      "kind": "range",
+      "bounds": [
+        1.03,
+        1.35
+      ]
+    },
+    {
+      "id": "11:pll_osc_load.swing:range",
+      "metric": "pll_osc_load.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "12:pll_osc_load.output_response_valid:range",
+      "metric": "pll_osc_load.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "13:pll_lock_p1.swing:range",
+      "metric": "pll_lock_p1.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "14:pll_lock_p1.output_response_valid:range",
+      "metric": "pll_lock_p1.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "15:pll_lock_p1.lock_period_ratio:range",
+      "metric": "pll_lock_p1.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "16:pll_lock_p1.period_spread:range",
+      "metric": "pll_lock_p1.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "17:pll_lock_p1.vcon_drift:abs",
+      "metric": "pll_lock_p1.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "18:pll_lock_p1_ss.swing:range",
+      "metric": "pll_lock_p1_ss.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "19:pll_lock_p1_ss.output_response_valid:range",
+      "metric": "pll_lock_p1_ss.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "20:pll_lock_p1_ss.lock_period_ratio:range",
+      "metric": "pll_lock_p1_ss.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "21:pll_lock_p1_ss.period_spread:range",
+      "metric": "pll_lock_p1_ss.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "22:pll_lock_p1_ss.vcon_drift:abs",
+      "metric": "pll_lock_p1_ss.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "23:pll_lock_p1_ff.swing:range",
+      "metric": "pll_lock_p1_ff.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "24:pll_lock_p1_ff.output_response_valid:range",
+      "metric": "pll_lock_p1_ff.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "25:pll_lock_p1_ff.lock_period_ratio:range",
+      "metric": "pll_lock_p1_ff.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "26:pll_lock_p1_ff.period_spread:range",
+      "metric": "pll_lock_p1_ff.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "27:pll_lock_p1_ff.vcon_drift:abs",
+      "metric": "pll_lock_p1_ff.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "28:pll_lock_p1_fs.swing:range",
+      "metric": "pll_lock_p1_fs.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "29:pll_lock_p1_fs.output_response_valid:range",
+      "metric": "pll_lock_p1_fs.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "30:pll_lock_p1_fs.lock_period_ratio:range",
+      "metric": "pll_lock_p1_fs.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "31:pll_lock_p1_fs.period_spread:range",
+      "metric": "pll_lock_p1_fs.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "32:pll_lock_p1_fs.vcon_drift:abs",
+      "metric": "pll_lock_p1_fs.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "33:pll_lock_p1_sf.swing:range",
+      "metric": "pll_lock_p1_sf.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "34:pll_lock_p1_sf.output_response_valid:range",
+      "metric": "pll_lock_p1_sf.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "35:pll_lock_p1_sf.lock_period_ratio:range",
+      "metric": "pll_lock_p1_sf.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "36:pll_lock_p1_sf.period_spread:range",
+      "metric": "pll_lock_p1_sf.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "37:pll_lock_p1_sf.vcon_drift:abs",
+      "metric": "pll_lock_p1_sf.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "38:pll_lock_p2.swing:range",
+      "metric": "pll_lock_p2.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "39:pll_lock_p2.output_response_valid:range",
+      "metric": "pll_lock_p2.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "40:pll_lock_p2.lock_period_ratio:range",
+      "metric": "pll_lock_p2.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "41:pll_lock_p2.period_spread:range",
+      "metric": "pll_lock_p2.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "42:pll_lock_p2.vcon_drift:abs",
+      "metric": "pll_lock_p2.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "43:pll_lock_p3.swing:range",
+      "metric": "pll_lock_p3.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "44:pll_lock_p3.output_response_valid:range",
+      "metric": "pll_lock_p3.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "45:pll_lock_p3.lock_period_ratio:range",
+      "metric": "pll_lock_p3.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "46:pll_lock_p3.period_spread:range",
+      "metric": "pll_lock_p3.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "47:pll_lock_p3.vcon_drift:abs",
+      "metric": "pll_lock_p3.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "48:pll_lock_p4.swing:range",
+      "metric": "pll_lock_p4.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "49:pll_lock_p4.output_response_valid:range",
+      "metric": "pll_lock_p4.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "50:pll_lock_p4.lock_period_ratio:range",
+      "metric": "pll_lock_p4.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "51:pll_lock_p4.period_spread:range",
+      "metric": "pll_lock_p4.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "52:pll_lock_p4.vcon_drift:abs",
+      "metric": "pll_lock_p4.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "53:pll_lock_p5.swing:range",
+      "metric": "pll_lock_p5.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "54:pll_lock_p5.output_response_valid:range",
+      "metric": "pll_lock_p5.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "55:pll_lock_p5.lock_period_ratio:range",
+      "metric": "pll_lock_p5.lock_period_ratio",
+      "kind": "range",
+      "bounds": [
+        0.999,
+        1.001
+      ]
+    },
+    {
+      "id": "56:pll_lock_p5.period_spread:range",
+      "metric": "pll_lock_p5.period_spread",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        0.015
+      ]
+    },
+    {
+      "id": "57:pll_lock_p5.vcon_drift:abs",
+      "metric": "pll_lock_p5.vcon_drift",
+      "kind": "abs",
+      "bounds": [
+        0.0,
+        0.01
+      ]
+    },
+    {
+      "id": "58:pll_osc_ss.swing:range",
+      "metric": "pll_osc_ss.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "59:pll_osc_ss.per5:positive",
+      "metric": "pll_osc_ss.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "60:pll_osc_ss.output_response_valid:range",
+      "metric": "pll_osc_ss.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "61:pll_control_080_ss.swing:range",
+      "metric": "pll_control_080_ss.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "62:pll_control_080_ss.per5:positive",
+      "metric": "pll_control_080_ss.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "63:pll_control_080_ss.output_response_valid:range",
+      "metric": "pll_control_080_ss.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "64:pll_control_response_ss.frequency_ratio:range",
+      "metric": "pll_control_response_ss.frequency_ratio",
+      "kind": "range",
+      "bounds": [
+        1.005,
+        1.3
+      ]
+    },
+    {
+      "id": "65:pll_trim_1111_ss.swing:range",
+      "metric": "pll_trim_1111_ss.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "66:pll_trim_1111_ss.per5:positive",
+      "metric": "pll_trim_1111_ss.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "67:pll_trim_1111_ss.output_response_valid:range",
+      "metric": "pll_trim_1111_ss.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "68:pll_trim_response_ss.period_ratio:range",
+      "metric": "pll_trim_response_ss.period_ratio",
+      "kind": "range",
+      "bounds": [
+        1.03,
+        1.35
+      ]
+    },
+    {
+      "id": "69:pll_osc_ff.swing:range",
+      "metric": "pll_osc_ff.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "70:pll_osc_ff.per5:positive",
+      "metric": "pll_osc_ff.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "71:pll_osc_ff.output_response_valid:range",
+      "metric": "pll_osc_ff.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "72:pll_control_080_ff.swing:range",
+      "metric": "pll_control_080_ff.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "73:pll_control_080_ff.per5:positive",
+      "metric": "pll_control_080_ff.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "74:pll_control_080_ff.output_response_valid:range",
+      "metric": "pll_control_080_ff.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "75:pll_control_response_ff.frequency_ratio:range",
+      "metric": "pll_control_response_ff.frequency_ratio",
+      "kind": "range",
+      "bounds": [
+        1.005,
+        1.3
+      ]
+    },
+    {
+      "id": "76:pll_trim_1111_ff.swing:range",
+      "metric": "pll_trim_1111_ff.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "77:pll_trim_1111_ff.per5:positive",
+      "metric": "pll_trim_1111_ff.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "78:pll_trim_1111_ff.output_response_valid:range",
+      "metric": "pll_trim_1111_ff.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "79:pll_trim_response_ff.period_ratio:range",
+      "metric": "pll_trim_response_ff.period_ratio",
+      "kind": "range",
+      "bounds": [
+        1.03,
+        1.35
+      ]
+    },
+    {
+      "id": "80:pll_osc_fs.swing:range",
+      "metric": "pll_osc_fs.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "81:pll_osc_fs.per5:positive",
+      "metric": "pll_osc_fs.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "82:pll_osc_fs.output_response_valid:range",
+      "metric": "pll_osc_fs.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "83:pll_control_080_fs.swing:range",
+      "metric": "pll_control_080_fs.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "84:pll_control_080_fs.per5:positive",
+      "metric": "pll_control_080_fs.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "85:pll_control_080_fs.output_response_valid:range",
+      "metric": "pll_control_080_fs.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "86:pll_control_response_fs.frequency_ratio:range",
+      "metric": "pll_control_response_fs.frequency_ratio",
+      "kind": "range",
+      "bounds": [
+        1.005,
+        1.3
+      ]
+    },
+    {
+      "id": "87:pll_trim_1111_fs.swing:range",
+      "metric": "pll_trim_1111_fs.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "88:pll_trim_1111_fs.per5:positive",
+      "metric": "pll_trim_1111_fs.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "89:pll_trim_1111_fs.output_response_valid:range",
+      "metric": "pll_trim_1111_fs.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "90:pll_trim_response_fs.period_ratio:range",
+      "metric": "pll_trim_response_fs.period_ratio",
+      "kind": "range",
+      "bounds": [
+        1.03,
+        1.35
+      ]
+    },
+    {
+      "id": "91:pll_osc_sf.swing:range",
+      "metric": "pll_osc_sf.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "92:pll_osc_sf.per5:positive",
+      "metric": "pll_osc_sf.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "93:pll_osc_sf.output_response_valid:range",
+      "metric": "pll_osc_sf.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "94:pll_control_080_sf.swing:range",
+      "metric": "pll_control_080_sf.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "95:pll_control_080_sf.per5:positive",
+      "metric": "pll_control_080_sf.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "96:pll_control_080_sf.output_response_valid:range",
+      "metric": "pll_control_080_sf.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "97:pll_control_response_sf.frequency_ratio:range",
+      "metric": "pll_control_response_sf.frequency_ratio",
+      "kind": "range",
+      "bounds": [
+        1.005,
+        1.3
+      ]
+    },
+    {
+      "id": "98:pll_trim_1111_sf.swing:range",
+      "metric": "pll_trim_1111_sf.swing",
+      "kind": "range",
+      "bounds": [
+        1.7,
+        2.0
+      ]
+    },
+    {
+      "id": "99:pll_trim_1111_sf.per5:positive",
+      "metric": "pll_trim_1111_sf.per5",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "100:pll_trim_1111_sf.output_response_valid:range",
+      "metric": "pll_trim_1111_sf.output_response_valid",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "101:pll_trim_response_sf.period_ratio:range",
+      "metric": "pll_trim_response_sf.period_ratio",
+      "kind": "range",
+      "bounds": [
+        1.03,
+        1.35
+      ]
+    },
+    {
+      "id": "102:pll_lock_response.device_overstress_thin_v:range",
+      "metric": "pll_lock_response.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "103:pll_lock_response.device_overstress_3v3_v:range",
+      "metric": "pll_lock_response.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "104:pll_lock_response.device_overstress_thick_v:range",
+      "metric": "pll_lock_response.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "lock_jitter": {
+      "metric": "pll_lock_response.worst_period_spread",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    },
+    "tuning_range": {
+      "metric": "pll_control_response.worst_frequency_ratio",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "power": {
+      "metric": "pll_lock_response.worst_settled_input_power_w",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    }
+  }
+}

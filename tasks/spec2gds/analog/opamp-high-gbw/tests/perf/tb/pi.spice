@@ -1,0 +1,28 @@
+* public external fixture: opamp-high-gbw supply-rail integrity (quasi-static av0 offset ramp)
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+x1 avdd vout ibias vinn vinp 0 dvdd 0 dvdd spec_dut
+V_AVDD avdd 0 3.3
+.save i(v_avdd)
+V_DVDD dvdd 0 1.8
+.save i(v_dvdd)
+I_IBIAS avdd ibias 100n
+VCM net1 0 1.65
+R1 vout vout_cm 5k m=1
+C1 vout vout_cm 30p m=1
+V_VOUTCM vout_cm 0 1.65
+.save i(v_voutcm)
+E1 vinn net1 vid 0 -0.5
+VDM vid 0 0
+E2 vinp net1 vid 0 0.5
+
+
+.save all
+
+.control
+save all
+dc VDM -3m 3m 0.1m
+meas dc rails_offset_v FIND v(vid) WHEN v(vout)=1.65 RISE=LAST
+set filetype=binary
+write pi_dc.raw
+.endc
+.end

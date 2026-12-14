@@ -1,0 +1,70 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "prince-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "266e6023170fe8ec9072c8c28f92218b7d3aedb1eaeb25005f45ba42b62a9fd9",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "1ee20ec1961c717695c88868d0642cc5a4f1a21b887478e249aaeba998d911bb",
+      "bytes": 602,
+      "mode": 436
+    },
+    "flow/area.abc": {
+      "sha256": "6f22a1273071d90a7930eb87e5faf0e4f828a7f46ee1f64f29ce3c66a3739d07",
+      "bytes": 99,
+      "mode": 436
+    },
+    "flow/def2gds.py": {
+      "sha256": "1d952a275ebdc5e8092437d679f2a53c8b5fa6be3dc456b49a2353f7fe380356",
+      "bytes": 994,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "b814c378b793ace952e90eb1dac70a968a15824a62537e5d3476d0dc857871c2",
+      "bytes": 5941,
+      "mode": 436
+    },
+    "flow/lvs_dont_use.tcl": {
+      "sha256": "b7c034f9a194d70ace2520f82897affcc3e8d33ef41176f8c1b4328486c0c145",
+      "bytes": 410,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "abe527ec96c86a5ce2519e7d138edb04be811c0e5669348840b417f4355d5ef8",
+      "bytes": 2031,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "266e6023170fe8ec9072c8c28f92218b7d3aedb1eaeb25005f45ba42b62a9fd9",
+      "bytes": 9870351,
+      "mode": 436
+    },
+    "src/prince.v": {
+      "sha256": "c2c4f4cd5bcc039c0ad13ea94fe6b38a4771523a90acb100c2946e345126a6b6",
+      "bytes": 10041,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "266e6023170fe8ec9072c8c28f92218b7d3aedb1eaeb25005f45ba42b62a9fd9"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "266e6023170fe8ec9072c8c28f92218b7d3aedb1eaeb25005f45ba42b62a9fd9",
+      "threshold_mv": 54.0,
+      "policy_sha256": "0577b2cf17f3bd22b35513104521ebc8552a751863b801f7496c723594dcec04",
+      "result_sha256": "ce96d377037e06a480539fa65b35921c1627cddeb9a5344e5e7281dce6d214f5"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "266e6023170fe8ec9072c8c28f92218b7d3aedb1eaeb25005f45ba42b62a9fd9",
+      "ir_policy_sha256": "0577b2cf17f3bd22b35513104521ebc8552a751863b801f7496c723594dcec04",
+      "qualification_sha256": "b447c700811f24fb054afd07ef74306643a5a8b582c5ba8e7759accd60d22013"
+    }
+  }
+}

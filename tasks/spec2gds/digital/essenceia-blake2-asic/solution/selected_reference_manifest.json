@@ -1,0 +1,91 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "essenceia-blake2-asic-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "48140da7255fabdc2982bd09309db98f48025a9308f08fa87819088eabf1866c",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "8bd47d84146b077211bed258232d29f5a261a578a804ff0cd5f6d8cdd19663e1",
+      "bytes": 422,
+      "mode": 420
+    },
+    "flow/reference_config.mk": {
+      "sha256": "3704de408b9f600ced1029f237939a59249ebce8c06a31acdd7a81c50477d868",
+      "bytes": 933,
+      "mode": 420
+    },
+    "flow/reference_flow.sh": {
+      "sha256": "94982a58e031438aee5b7f976fbbd5d6c438d6dd72264e9b2f688c9ce67e5941",
+      "bytes": 6727,
+      "mode": 420
+    },
+    "flow/reference_flow.sha256": {
+      "sha256": "d35ba9d3e9785a01aee08f63255865fa2f364c0d5b6a4cb93399ac1d6cab090d",
+      "bytes": 88,
+      "mode": 420
+    },
+    "flow/reference_flow.tar.gz": {
+      "sha256": "cf5af89a98936a4aa1828ba1a99aa902884bc671b254528d5e5b60a5c1f6c02d",
+      "bytes": 162982,
+      "mode": 420
+    },
+    "flow/run_reference_flow.sh": {
+      "sha256": "dbaf0811c438eb237145b0a0e22d25dbb79f9d8d85378a41c3b8b9febef556a1",
+      "bytes": 525,
+      "mode": 420
+    },
+    "out/6_final.odb": {
+      "sha256": "48140da7255fabdc2982bd09309db98f48025a9308f08fa87819088eabf1866c",
+      "bytes": 18829846,
+      "mode": 420
+    },
+    "src/blake2.v": {
+      "sha256": "855d185f4018a893e375efab8ebebf99b7ee47502b5e98daf67ab3eb21a30635",
+      "bytes": 17668,
+      "mode": 420
+    },
+    "src/blake2_g.v": {
+      "sha256": "a40f3e724af13071f532a06b24eacc8418b0eac011dd6360623cbe3d09f317fa",
+      "bytes": 2842,
+      "mode": 420
+    },
+    "src/blake2_hash.v": {
+      "sha256": "2a7a834143630f9642a3d80c3bbe6affe445ae5dd4a5af3ef4c4430dbcdc8412",
+      "bytes": 1952,
+      "mode": 420
+    },
+    "src/io_inft.v": {
+      "sha256": "66cca524314215e85bf4a3ba2a344708fdcd766ffa92e71b07a6db8263d9125d",
+      "bytes": 6154,
+      "mode": 420
+    },
+    "src/tt_um_essen.v": {
+      "sha256": "0dfb58de9ba1072f3d41d533f0b8a8eb681c22d18c573be93153e6455237beef",
+      "bytes": 1715,
+      "mode": 420
+    }
+  },
+  "reference_kind": "retained_existing_baseline",
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "48140da7255fabdc2982bd09309db98f48025a9308f08fa87819088eabf1866c"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "48140da7255fabdc2982bd09309db98f48025a9308f08fa87819088eabf1866c",
+      "threshold_mv": 54.0,
+      "policy_sha256": "ec2dcfa37d15c6db614943da0abdbc3c249a2496ad327c33bdf1f3b72d42d682",
+      "result_sha256": "93ce314b6ebe28bf99e3d110e472ba4cdd08f3d6a27ebfb3324f87d118adff71"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "48140da7255fabdc2982bd09309db98f48025a9308f08fa87819088eabf1866c",
+      "ir_policy_sha256": "ec2dcfa37d15c6db614943da0abdbc3c249a2496ad327c33bdf1f3b72d42d682",
+      "qualification_sha256": "e531c1b6351dbe16918c1db4125cf420ef0a4132ae4f32f03c599944bf2d400c"
+    }
+  }
+}

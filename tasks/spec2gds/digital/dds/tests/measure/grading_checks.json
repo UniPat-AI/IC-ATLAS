@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "dds-opt",
+  "top": "sine_dds",
+  "functional": [
+    {
+      "id": "F01_handshake",
+      "members": [
+        "reset-handshake",
+        "parked-at-zero",
+        "constellation",
+        "ramp-1024",
+        "ramp-1",
+        "ramp-sub-index",
+        "tone-100",
+        "tone-10000",
+        "wrap-2p32",
+        "offset-midstream",
+        "load-beats-increment",
+        "backpressure-block",
+        "load-while-stalled",
+        "step-while-stalled",
+        "step-timing",
+        "random-flow",
+        "midstream-reset",
+        "rst-glitch",
+        "throughput",
+        "startup-timing"
+      ]
+    },
+    {
+      "id": "F02_data_hold",
+      "members": [
+        "reset-handshake",
+        "parked-at-zero",
+        "constellation",
+        "ramp-1024",
+        "ramp-1",
+        "ramp-sub-index",
+        "tone-100",
+        "tone-10000",
+        "wrap-2p32",
+        "offset-midstream",
+        "load-beats-increment",
+        "backpressure-block",
+        "load-while-stalled",
+        "step-while-stalled",
+        "step-timing",
+        "random-flow",
+        "midstream-reset",
+        "rst-glitch",
+        "throughput",
+        "startup-timing"
+      ]
+    },
+    {
+      "id": "F03_rising_edge",
+      "members": [
+        "reset-handshake",
+        "parked-at-zero",
+        "constellation",
+        "ramp-1024",
+        "ramp-1",
+        "ramp-sub-index",
+        "tone-100",
+        "tone-10000",
+        "wrap-2p32",
+        "offset-midstream",
+        "load-beats-increment",
+        "backpressure-block",
+        "load-while-stalled",
+        "step-while-stalled",
+        "step-timing",
+        "random-flow",
+        "midstream-reset",
+        "rst-glitch",
+        "throughput",
+        "startup-timing"
+      ]
+    },
+    {
+      "id": "F04_numeric_constellation",
+      "members": [
+        "parked-at-zero",
+        "constellation"
+      ]
+    },
+    {
+      "id": "F05_accumulator_numeric",
+      "members": [
+        "ramp-1024",
+        "ramp-1",
+        "ramp-sub-index",
+        "tone-100",
+        "tone-10000",
+        "wrap-2p32"
+      ]
+    },
+    {
+      "id": "F06_phase_load",
+      "members": [
+        "offset-midstream",
+        "load-beats-increment",
+        "load-while-stalled"
+      ]
+    },
+    {
+      "id": "F07_stalled_numeric",
+      "members": [
+        "backpressure-block",
+        "random-flow"
+      ]
+    },
+    {
+      "id": "F08_step_updates",
+      "members": [
+        "step-while-stalled",
+        "step-timing"
+      ]
+    },
+    {
+      "id": "F09_reset_recovery",
+      "members": [
+        "midstream-reset",
+        "rst-glitch"
+      ]
+    },
+    {
+      "id": "F10_throughput",
+      "members": [
+        "throughput",
+        "transfers"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "b56afd5e91f6d4503a2106e7dbd64aef9143cead2d16bf69c494f9ca5cb00106",
+    "timeout_seconds": 3600
+  }
+}

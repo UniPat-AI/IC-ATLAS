@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "cam-opt",
+  "top": "cam",
+  "functional": [
+    {
+      "id": "F01_reset_initialization",
+      "members": [
+        "initial_state",
+        "before_random"
+      ]
+    },
+    {
+      "id": "F02_exact_equality",
+      "members": [
+        "directed_values"
+      ]
+    },
+    {
+      "id": "F03_deletion",
+      "members": [
+        "delete_semantics"
+      ]
+    },
+    {
+      "id": "F04_lowest_priority",
+      "members": [
+        "duplicate_sets"
+      ]
+    },
+    {
+      "id": "F05_overwrite",
+      "members": [
+        "replacement"
+      ]
+    },
+    {
+      "id": "F06_full_occupancy",
+      "members": [
+        "all_rows"
+      ]
+    },
+    {
+      "id": "F07_write_protocol",
+      "members": [
+        "busy_offer",
+        "untargeted_rows",
+        "disabled_offer",
+        "held_query"
+      ]
+    },
+    {
+      "id": "F08_reset_abort",
+      "members": [
+        "interrupt_and_recover"
+      ]
+    },
+    {
+      "id": "F09_random_table_updates",
+      "members": [
+        "round_0",
+        "round_1",
+        "round_2",
+        "round_3",
+        "round_4",
+        "round_5",
+        "round_6",
+        "round_7",
+        "round_8",
+        "round_9",
+        "round_10",
+        "round_11",
+        "round_12",
+        "round_13",
+        "round_14",
+        "round_15",
+        "round_16",
+        "round_17",
+        "round_18",
+        "round_19",
+        "round_20",
+        "round_21",
+        "round_22",
+        "round_23",
+        "round_24",
+        "round_25",
+        "round_26",
+        "round_27",
+        "round_28",
+        "round_29",
+        "round_30",
+        "round_31",
+        "round_32",
+        "round_33",
+        "round_34",
+        "round_35",
+        "round_36",
+        "round_37",
+        "round_38",
+        "round_39",
+        "round_40",
+        "round_41",
+        "round_42",
+        "round_43",
+        "round_44",
+        "round_45",
+        "round_46",
+        "round_47",
+        "final_table"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "cf585601932476c50ab3110c085b1dc1b4f840cc45291cc0cfccafb03cf13b5b",
+    "timeout_seconds": 3600
+  }
+}

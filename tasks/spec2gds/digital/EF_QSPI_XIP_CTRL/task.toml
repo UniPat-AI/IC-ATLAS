@@ -1,0 +1,39 @@
+# Harbor task configuration; runtime and scoring policies are defined by the runner and verifier.
+schema_version = "1.2"
+artifacts = []
+
+[task]
+name = "ic-atlas-spec2gds-digital/EF_QSPI_XIP_CTRL"
+description = "Implement a Quad I/O SPI flash read controller from a frozen spec and author your own Yosys + OpenROAD backend flow on sky130hd, iterating on achieved clock frequency and die area; fixed-workload benchmark energy participates with a benchmark energy-ratio exponent of 1.0."
+keywords = ["ic_atlas", "ppa-optimization", "openroad", "orfs", "sky130", "io", "spi", "flash", "serial-memory", "authored-flow", "implement-from-spec"]
+
+[ic_atlas]
+schema_version = "ic_atlas-task/0.2"
+top_module = "EF_QSPI_XIP_CTRL"
+design_domain = "io"
+sub_domain = "qspi_xip"
+
+[verifier]
+timeout_sec = 743430.0
+user = "root"
+
+[verifier.env]
+
+[agent]
+timeout_sec = 57600.0
+user = "ic_atlas"
+
+[environment]
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 16
+memory_mb = 24576
+storage_mb = 30720
+gpus = 0
+allow_internet = false
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
+

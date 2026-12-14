@@ -1,0 +1,584 @@
+{
+  "schema": "ams.required-analyses.v1",
+  "task": "opamp-high-gbw",
+  "support_decks": [],
+  "support_policy": "Only the listed public external fixture stages are simulation jobs; no target DUT definition is shipped.",
+  "measurement_policy": "Analysis completion and all finite required measurements in functional_contract.json are mandatory for candidate and oracle, including offset and all-port power. Missing or nonfinite required measurements are execution errors. Complete finite responses outside functional bounds remain circuit failures. Conditional diagnostics alone are not required measurements. The av0 complex AC response export is mandatory saved data: 901 finite frequency/real/imag rows on the declared grid. Continuous phase and every unity crossing are qualified by ac_stability.py; principal-phase scalars are diagnostic.",
+  "decks": [
+    {
+      "name": "av0",
+      "stages": [
+        {
+          "source": "av0.spice",
+          "analyses": [
+            {
+              "command": "tran 5m 10",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "run",
+              "kind": "tran",
+              "vector": "time",
+              "reuse_previous_plot": true,
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cmrr",
+      "stages": [
+        {
+          "source": "cmrr.spice",
+          "analyses": [
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pi",
+      "rails_gate": true,
+      "stages": [
+        {
+          "source": "pi.spice",
+          "analyses": [
+            {
+              "command": "dc VDM -3m 3m 0.1m",
+              "kind": "dc",
+              "vector": "v(vid)",
+              "start": -0.003,
+              "stop": 0.003,
+              "rows": 61
+            }
+          ]
+        },
+        {
+          "source": "pi.spice",
+          "rc": true,
+          "seed_from_previous": true,
+          "analyses": [
+            {
+              "command": "dc VDM -3m 3m 0.1m",
+              "kind": "dc",
+              "vector": "v(vid)",
+              "start": -0.003,
+              "stop": 0.003,
+              "rows": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "av0_ss",
+      "stages": [
+        {
+          "source": "av0_ss.spice",
+          "analyses": [
+            {
+              "command": "tran 5m 10",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "run",
+              "kind": "tran",
+              "vector": "time",
+              "reuse_previous_plot": true,
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "cmrr_ss",
+      "stages": [
+        {
+          "source": "cmrr_ss.spice",
+          "analyses": [
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "av0_ff",
+      "stages": [
+        {
+          "source": "av0_ff.spice",
+          "analyses": [
+            {
+              "command": "tran 5m 10",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "run",
+              "kind": "tran",
+              "vector": "time",
+              "reuse_previous_plot": true,
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "cmrr_ff",
+      "stages": [
+        {
+          "source": "cmrr_ff.spice",
+          "analyses": [
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "av0_sf",
+      "stages": [
+        {
+          "source": "av0_sf.spice",
+          "analyses": [
+            {
+              "command": "tran 5m 10",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "run",
+              "kind": "tran",
+              "vector": "time",
+              "reuse_previous_plot": true,
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "cmrr_sf",
+      "stages": [
+        {
+          "source": "cmrr_sf.spice",
+          "analyses": [
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "av0_fs",
+      "stages": [
+        {
+          "source": "av0_fs.spice",
+          "analyses": [
+            {
+              "command": "tran 5m 10",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "run",
+              "kind": "tran",
+              "vector": "time",
+              "reuse_previous_plot": true,
+              "start": 0,
+              "stop": 10
+            },
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "fs"
+    },
+    {
+      "name": "cmrr_fs",
+      "stages": [
+        {
+          "source": "cmrr_fs.spice",
+          "analyses": [
+            {
+              "command": "ac dec 100 1 1000000000",
+              "kind": "ac",
+              "vector": "frequency",
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "run",
+              "kind": "ac",
+              "vector": "frequency",
+              "reuse_previous_plot": true,
+              "start": 1,
+              "stop": 1000000000.0,
+              "rows": 901
+            },
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(avdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ],
+      "corner": "fs"
+    },
+    {
+      "name": "ena_toggle",
+      "stages": [
+        {
+          "source": "ena_toggle.spice",
+          "analyses": [
+            {
+              "command": "tran 10n 82u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 8.2e-05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ena_toggle_ss",
+      "stages": [
+        {
+          "source": "ena_toggle_ss.spice",
+          "analyses": [
+            {
+              "command": "tran 10n 82u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 8.2e-05
+            }
+          ]
+        }
+      ],
+      "corner": "ss"
+    },
+    {
+      "name": "ena_toggle_ff",
+      "stages": [
+        {
+          "source": "ena_toggle_ff.spice",
+          "analyses": [
+            {
+              "command": "tran 10n 82u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 8.2e-05
+            }
+          ]
+        }
+      ],
+      "corner": "ff"
+    },
+    {
+      "name": "ena_toggle_sf",
+      "stages": [
+        {
+          "source": "ena_toggle_sf.spice",
+          "analyses": [
+            {
+              "command": "tran 10n 82u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 8.2e-05
+            }
+          ]
+        }
+      ],
+      "corner": "sf"
+    },
+    {
+      "name": "ena_toggle_fs",
+      "stages": [
+        {
+          "source": "ena_toggle_fs.spice",
+          "analyses": [
+            {
+              "command": "tran 10n 82u",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 8.2e-05
+            }
+          ]
+        }
+      ],
+      "corner": "fs"
+    }
+  ],
+  "ac_stability": {
+    "response_file": "ac_response.data",
+    "columns": [
+      "frequency_hz",
+      "real_H",
+      "imag_H"
+    ],
+    "rows": 901,
+    "points_per_decade": 100,
+    "policy": "continuous phase; all unity crossings; first downward crossing is scored UGF",
+    "margin_degrees": {
+      "exclusive_minimum": 0,
+      "inclusive_maximum": 180
+    }
+  },
+  "max_concurrent_decks": 5,
+  "global_fet_corners": {
+    "corners": [
+      "ss",
+      "ff",
+      "sf",
+      "fs"
+    ],
+    "decks": [
+      "av0",
+      "cmrr",
+      "ena_toggle"
+    ],
+    "policy": "Each listed deck also runs as <deck>_<corner>, identical except the .lib section."
+  },
+  "ena_toggle": {
+    "response_file": "ena_response.data",
+    "columns": [
+      "time_s",
+      "vout_v",
+      "iavdd_a"
+    ],
+    "policy": "Unity-gain follower at vinp 1.65 V, the 5 kohm parallel 30 pF load returned to 1.95 V; ena high from 2 us to 42 us. ena_toggle.py reduces the exported waveform: every completed transient gives finite values, an ena response that is missing, unsettled or still following vinp while disabled reports the whole ena interval and fails the gate."
+  }
+}

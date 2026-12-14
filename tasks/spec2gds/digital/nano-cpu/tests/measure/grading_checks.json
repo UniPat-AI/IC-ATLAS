@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "nano-cpu-opt",
+  "top": "Nano_cpu",
+  "functional": [
+    {
+      "id": "F01_add_program",
+      "members": [
+        "reset_completion_io"
+      ]
+    },
+    {
+      "id": "F02_xor_program",
+      "members": [
+        "reset_completion_io"
+      ]
+    },
+    {
+      "id": "F03_memory_roundtrip",
+      "members": [
+        "reset_completion_io"
+      ]
+    },
+    {
+      "id": "F04_stack_roundtrip",
+      "members": [
+        "reset_completion_io"
+      ]
+    },
+    {
+      "id": "F05_isa_contract",
+      "members": [
+        "signed_add_flags",
+        "unsigned_add_flags",
+        "unsigned_multiply",
+        "signed_multiply",
+        "and_flags",
+        "or_flags",
+        "not_zero_flags",
+        "arithmetic_shift",
+        "shift_count_63",
+        "multiply_accumulate",
+        "nested_call_ret",
+        "call_return_words",
+        "indirect_post_pre_wrap",
+        "indirect_memory",
+        "user_stack_wrap",
+        "user_stack_memory",
+        "counter_compare",
+        "peripheral_read"
+      ]
+    },
+    {
+      "id": "F06_branches",
+      "members": [
+        "branch_2",
+        "branch_3",
+        "branch_4",
+        "branch_5",
+        "branch_6",
+        "branch_7",
+        "branch_8",
+        "branch_9",
+        "branch_10",
+        "branch_11",
+        "branch_12",
+        "branch_13",
+        "branch_14",
+        "branch_15",
+        "branch_16",
+        "branch_17"
+      ]
+    },
+    {
+      "id": "F07_interrupts",
+      "members": [
+        "stopped_priority_int0",
+        "stopped_priority_int1",
+        "stopped_int2",
+        "running_reti_restore"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0,
+    1
+  ],
+  "functional_count_mode": "one_event_per_assertion",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "b4176f065c5afa520aa3b21f44266d79eb01ba174bfad88357a34606c06d2fec",
+    "timeout_seconds": 3600
+  }
+}

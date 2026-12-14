@@ -1,0 +1,59 @@
+* Specification fixture: only external stimulus, loads and observations.
+
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+.option TEMP=27
+.option warn=1
+.option method=gear maxord=2
+
+Vvpwr  vpwr    0 pwl(0 0 20n 0 60n 1.8)
+Vvka   vpwr_ka 0 pwl(0 0 20n 0 60n 1.8)
+Vvcio  vcc_io  0 pwl(0 0 20n 0 60n 5.0)
+.save i(vvcio) i(vvpwr)
+Vgnd   vgnd    0 0
+Vgndio vgnd_io 0 0
+
+Vdm2  dm_h[2]   0 pwl(0 0 20n 0 60n 5.0)
+Vdm1  dm_h[1]   0 pwl(0 0 20n 0 60n 5.0)
+Vdm0  dm_h[0]   0 0
+Vdm2n dm_h_n[2] 0 0
+Vdm1n dm_h_n[1] 0 0
+Vdm0n dm_h_n[0] 0 pwl(0 0 20n 0 60n 5.0)
+Vhld  hld_i_h_n   0 pwl(0 0 20n 0 60n 5.0)
+Vovr  hld_i_ovr_h 0 pwl(0 0 20n 0 60n 5.0)
+Vod   od_h        0 0
+
+Voen  oe_n 0 0
+Vslow slow 0 0
+Vout  out  0 pwl(0 0 100n 0 101n 1.8)
+Ipd 0 pd_h[4] pwl(0 0 210n 0 215n 200u 290n 200u 295n 0)
+
+xdut __SPEC_DUT__
+
+Cpd4 pd_h[4]   0 100f
+Cpd3 pd_h[3]   0 100f
+Cpd2 pd_h[2]   0 100f
+Cpd1 pd_h[1]   0 100f
+Cpd0 pd_h[0]   0 100f
+Cpu3 pu_h_n[3] 0 100f
+Cpu2 pu_h_n[2] 0 100f
+Cpu1 pu_h_n[1] 0 100f
+Cpu0 pu_h_n[0] 0 100f
+Cdrv drvhi_h   0 100f
+Csln slow_h_n  0 100f
+
+.save v(pd_h[4])
+
+.control
+tran 0.5n 300n
+meas tran vpd_base avg v(pd_h[4]) from=180n to=200n
+meas tran vpd_load avg v(pd_h[4]) from=270n to=290n
+let droop_pd_raw = $&vpd_load - $&vpd_base
+let bmag = abs($&vpd_base)
+if $&bmag < 0.05
+  echo droop_pd = $&droop_pd_raw
+else
+  echo baseline insane (vpd_base = $&vpd_base) -- droop_pd withheld, axis fails closed
+end
+quit
+.endc
+.end

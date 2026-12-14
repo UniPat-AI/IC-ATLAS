@@ -1,0 +1,21 @@
+* DC line regulation at VDD = en = 2.2 V; same DUT own nodeset.
+.include ./dut.spice
+X_DUT ldo_out VDD 0 en sgds_interface
+.include ./endpoint_nodeset.spice
+Vs VDD 0 DC 2.2
+Ven en 0 DC 2.2
+R10 ldo_out 0 36k
+IL ldo_out 0 DC 0
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+.option rshunt=1e15
+.option temp=27 method=gear maxord=2 reltol=1e-3 abstol=1e-12 keepopinfo
+.save all
+.control
+set numdgt=17
+set filetype=binary
+optran 1 1 1 0 0 0
+op
+write line_lo.raw all
+quit
+.endc
+.end

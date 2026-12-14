@@ -1,0 +1,87 @@
+# Grading measures delivered ODBs; it never reruns the agent's flow.
+# The read-only /tests/measure/backend_verifier bundle performs all physical
+# checks and the hidden GL simulation once per final or every admitted checkpoint.
+# Subsequent final gates and metrics only consume that run's saved results.
+# Scratch is recreated root-owned by test.sh; /tests/task.toml remains the
+# authority for objective, reference values, work accounting and budget_n.
+schema_version: ic_atlas-rubric/0.4
+task_id: ic-atlas/cam-sky130hd
+
+functional:
+  hard_gates:
+    - name: flow_completed
+      verifier_command: |
+        source /OpenROAD-flow-scripts/env.sh >/dev/null 2>&1 && \
+        python3 /tests/measure/backend_verifier/task_adapter.py \
+          --odb /app/out/6_final.odb --sdc /tests/measure/measure.sdc \
+          --top cam --testbench /tests/measure/reference_tb.v \
+          --glsim-lib "${IC_ATLAS_GLSIM_LIB:-/opt/pdk/sky130hd/verilog/sky130_fd_sc_hd_glsim.v}" \
+          --profile /tests/measure/backend_profile.json \
+          --output "${IC_ATLAS_GRADE_TMP:?}/backend_final" --mode final \
+          --evaluation-inputs-file "${IC_ATLAS_EVALUATION_INPUTS_FILE:?}" \
+          2>&1 | tee "${IC_ATLAS_GRADE_TMP:?}/endorse.log"
+      pass_predicate: marker IC_ATLAS_CHECK=PASS:flow:completed
+      timeout_sec: 14550
+
+    - name: drc_clean
+      verifier_command: |
+        grep -E '^IC_ATLAS_CHECK=(PASS|FAIL):flow:drc_clean$' "${IC_ATLAS_GRADE_TMP:?}/backend_final/gates.log"
+      pass_predicate: marker IC_ATLAS_CHECK=PASS:flow:drc_clean
+      timeout_sec: 60
+
+    # Includes trusted library/identity, placement, hold/DRV/antenna, valid
+    # RCX/PPA, signal and PG metal connectivity, all PG pins, power-grid
+    # connectivity, and device-level GDS/CDL LVS. Setup remains a metric.
+    - name: signoff_clean
+      verifier_command: |
+        grep -E '^IC_ATLAS_CHECK=(PASS|FAIL):signoff:clean$' "${IC_ATLAS_GRADE_TMP:?}/backend_final/gates.log"
+      pass_predicate: marker IC_ATLAS_CHECK=PASS:signoff:clean
+      timeout_sec: 60
+
+  soft_score:
+    name: functional_correctness_gatelevel
+    # Counts from the same hidden GL run. A failed/unfinished process cannot
+    # pass by printing successful counts before it exits or times out.
+    verifier_command: |
+      cat "${IC_ATLAS_GRADE_TMP:?}/backend_final/functional.log"
+      exit "$(cat "${IC_ATLAS_GRADE_TMP:?}/backend_final/functional.exit")"
+    score_formula: pass_count / total_count
+    timeout_sec: 60
+
+otq:
+  source: /logs/agent/checkpoints.jsonl
+  config_from: task_toml
+  final_metrics:
+    verifier_command: |
+      cat "${IC_ATLAS_GRADE_TMP:?}/backend_final/metrics.log"
+  measurement:
+    check_report: "${IC_ATLAS_GRADE_TMP}/endorse_snap_{iter}/checkpoint_checks.json"
+    verifier_command: |
+      IC_ATLAS_GRADER_DIR=/tests/measure \
+      IC_ATLAS_ENDORSE_OUT="${IC_ATLAS_GRADE_TMP:?}/endorse_snap_{iter}" \
+        bash /tests/measure/measure_snapshot.sh {iter} \
+        2>&1 | tee "${IC_ATLAS_GRADE_TMP:?}/measure_snapshot_{iter}.log"
+    timeout_sec: 14550
+
+artifact_hints:
+  - name: artifacts_present
+    paths:
+      - /app/src
+      - /app/flow/synth.tcl
+      - /app/flow/flow.tcl
+      - /app/constraint.sdc
+      - /app/out/6_final.odb
+
+# Complete final qualification is independent of numerical process credit.
+aggregation:
+  functional_gate_threshold: 1.0
+  formula: qualified_trajectory_times_history_qualification_v4
+  task_passed_threshold: 1.01
+  history_discount:
+    check_policy: /tests/measure/grading_checks.json
+    quality_history_policy: qualified_only
+    ratio_scope: all_admitted_history_checkpoints
+    include_implicit_final_in_ratios: false
+    checkpoint_identity_policy: unique_evaluation_inputs
+    qualification_ratio: fully_qualified_over_admitted_unique_checkpoints
+    applies_to_final_states: all

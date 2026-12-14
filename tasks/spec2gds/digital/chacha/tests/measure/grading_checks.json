@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "task": "secworks-chacha-opt",
+  "top": "chacha",
+  "functional": [
+    {
+      "id": "F01_reset",
+      "assertion_count": 24,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 1. reset state, sampled while reset_n is still low"
+    },
+    {
+      "id": "F02_identity",
+      "assertion_count": 3,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 2. identification registers"
+    },
+    {
+      "id": "F03_read_decode",
+      "assertion_count": 223,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 3. read map: every address outside the readable set reads zero."
+    },
+    {
+      "id": "F04_chip_select",
+      "assertion_count": 8,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 4. cs low forces the read bus to zero"
+    },
+    {
+      "id": "F05_register_readback",
+      "assertion_count": 118,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 5. writable-register readback: width, value, and which of the"
+    },
+    {
+      "id": "F06_reset_plaintext",
+      "assertion_count": 19,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 6. reset clears the plaintext registers. Section 5 left non-zero"
+    },
+    {
+      "id": "F07_next_before_init",
+      "assertion_count": 44,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 7. NEXT before any block has been produced is ignored"
+    },
+    {
+      "id": "F08_busy_command",
+      "assertion_count": 19,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 8. a CTRL write while an operation is in flight is ignored"
+    },
+    {
+      "id": "F09_init_priority",
+      "assertion_count": 18,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 9. INIT wins when both command bits are set in one write"
+    },
+    {
+      "id": "F10_idle_hold",
+      "assertion_count": 34,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 10. the result is held until the next accepted command"
+    },
+    {
+      "id": "F11_reset_abort",
+      "assertion_count": 27,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 11. reset during an operation aborts it and restores the reset state"
+    },
+    {
+      "id": "F12_vector_records",
+      "assertion_count": 1460,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "// 12. vector records"
+    },
+    {
+      "id": "F13_capture_contract",
+      "assertion_count": 37,
+      "members": [
+        "all_assertions"
+      ],
+      "source_section": "capture_contract"
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "functional_count_mode": "scenario_aggregate",
+  "functional_exit_codes": [
+    0
+  ],
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "ed5e3976a80c4ea89821996c8ce89ebd78fb2933eac319698b62e55be07f96e4",
+    "timeout_seconds": 3600
+  }
+}

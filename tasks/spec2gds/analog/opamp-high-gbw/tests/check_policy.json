@@ -1,0 +1,525 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:av0.input_offset_voltage:range",
+      "metric": "av0.input_offset_voltage",
+      "kind": "range",
+      "bounds": [
+        -0.001,
+        0.001
+      ]
+    },
+    {
+      "id": "1:av0.av0_lin:positive",
+      "metric": "av0.av0_lin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "2:av0.ugf:positive",
+      "metric": "av0.ugf",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "3:av0.phase_margin:positive",
+      "metric": "av0.phase_margin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "4:av0.phase_margin:range",
+      "metric": "av0.phase_margin",
+      "kind": "range",
+      "bounds": [
+        54.4,
+        180.0
+      ]
+    },
+    {
+      "id": "5:av0.stability_valid:positive",
+      "metric": "av0.stability_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "6:cmrr.cmrr_100k_bounded:range",
+      "metric": "cmrr.cmrr_100k_bounded",
+      "kind": "range",
+      "bounds": [
+        82.1,
+        120.0
+      ]
+    },
+    {
+      "id": "7:pi.rails_valid:positive",
+      "metric": "pi.rails_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "8:pi.rails_offset_v:range",
+      "metric": "pi.rails_offset_v",
+      "kind": "range",
+      "bounds": [
+        -0.0001,
+        0.0001
+      ]
+    },
+    {
+      "id": "9:av0.device_overstress_thin_v:range",
+      "metric": "av0.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "10:av0.device_overstress_3v3_v:range",
+      "metric": "av0.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "11:av0.device_overstress_thick_v:range",
+      "metric": "av0.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "id": "12:cmrr.device_overstress_thin_v:range",
+      "metric": "cmrr.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "13:cmrr.device_overstress_3v3_v:range",
+      "metric": "cmrr.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "14:cmrr.device_overstress_thick_v:range",
+      "metric": "cmrr.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "id": "15:av0_ss.input_offset_voltage:range",
+      "metric": "av0_ss.input_offset_voltage",
+      "kind": "range",
+      "bounds": [
+        -0.001,
+        0.001
+      ]
+    },
+    {
+      "id": "16:av0_ss.av0_lin:positive",
+      "metric": "av0_ss.av0_lin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "17:av0_ss.ugf:positive",
+      "metric": "av0_ss.ugf",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "18:av0_ss.phase_margin:positive",
+      "metric": "av0_ss.phase_margin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "19:av0_ss.phase_margin:range",
+      "metric": "av0_ss.phase_margin",
+      "kind": "range",
+      "bounds": [
+        54.4,
+        180.0
+      ]
+    },
+    {
+      "id": "20:av0_ss.stability_valid:positive",
+      "metric": "av0_ss.stability_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "21:cmrr_ss.cmrr_100k_bounded:range",
+      "metric": "cmrr_ss.cmrr_100k_bounded",
+      "kind": "range",
+      "bounds": [
+        82.1,
+        120.0
+      ]
+    },
+    {
+      "id": "22:av0_ff.input_offset_voltage:range",
+      "metric": "av0_ff.input_offset_voltage",
+      "kind": "range",
+      "bounds": [
+        -0.001,
+        0.001
+      ]
+    },
+    {
+      "id": "23:av0_ff.av0_lin:positive",
+      "metric": "av0_ff.av0_lin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "24:av0_ff.ugf:positive",
+      "metric": "av0_ff.ugf",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "25:av0_ff.phase_margin:positive",
+      "metric": "av0_ff.phase_margin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "26:av0_ff.phase_margin:range",
+      "metric": "av0_ff.phase_margin",
+      "kind": "range",
+      "bounds": [
+        54.4,
+        180.0
+      ]
+    },
+    {
+      "id": "27:av0_ff.stability_valid:positive",
+      "metric": "av0_ff.stability_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "28:cmrr_ff.cmrr_100k_bounded:range",
+      "metric": "cmrr_ff.cmrr_100k_bounded",
+      "kind": "range",
+      "bounds": [
+        82.1,
+        120.0
+      ]
+    },
+    {
+      "id": "29:av0_sf.input_offset_voltage:range",
+      "metric": "av0_sf.input_offset_voltage",
+      "kind": "range",
+      "bounds": [
+        -0.001,
+        0.001
+      ]
+    },
+    {
+      "id": "30:av0_sf.av0_lin:positive",
+      "metric": "av0_sf.av0_lin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "31:av0_sf.ugf:positive",
+      "metric": "av0_sf.ugf",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "32:av0_sf.phase_margin:positive",
+      "metric": "av0_sf.phase_margin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "33:av0_sf.phase_margin:range",
+      "metric": "av0_sf.phase_margin",
+      "kind": "range",
+      "bounds": [
+        54.4,
+        180.0
+      ]
+    },
+    {
+      "id": "34:av0_sf.stability_valid:positive",
+      "metric": "av0_sf.stability_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "35:cmrr_sf.cmrr_100k_bounded:range",
+      "metric": "cmrr_sf.cmrr_100k_bounded",
+      "kind": "range",
+      "bounds": [
+        82.1,
+        120.0
+      ]
+    },
+    {
+      "id": "36:av0_fs.input_offset_voltage:range",
+      "metric": "av0_fs.input_offset_voltage",
+      "kind": "range",
+      "bounds": [
+        -0.001,
+        0.001
+      ]
+    },
+    {
+      "id": "37:av0_fs.av0_lin:positive",
+      "metric": "av0_fs.av0_lin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "38:av0_fs.ugf:positive",
+      "metric": "av0_fs.ugf",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "39:av0_fs.phase_margin:positive",
+      "metric": "av0_fs.phase_margin",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "40:av0_fs.phase_margin:range",
+      "metric": "av0_fs.phase_margin",
+      "kind": "range",
+      "bounds": [
+        54.4,
+        180.0
+      ]
+    },
+    {
+      "id": "41:av0_fs.stability_valid:positive",
+      "metric": "av0_fs.stability_valid",
+      "kind": "positive",
+      "bounds": []
+    },
+    {
+      "id": "42:cmrr_fs.cmrr_100k_bounded:range",
+      "metric": "cmrr_fs.cmrr_100k_bounded",
+      "kind": "range",
+      "bounds": [
+        82.1,
+        120.0
+      ]
+    },
+    {
+      "id": "43:ena_toggle.turn_on_s:range",
+      "metric": "ena_toggle.turn_on_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "44:ena_toggle.turn_off_s:range",
+      "metric": "ena_toggle.turn_off_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5e-06
+      ]
+    },
+    {
+      "id": "45:ena_toggle.iavdd_off_a:range",
+      "metric": "ena_toggle.iavdd_off_a",
+      "kind": "range",
+      "bounds": [
+        -1e-06,
+        1e-06
+      ]
+    },
+    {
+      "id": "46:ena_toggle.device_overstress_thin_v:range",
+      "metric": "ena_toggle.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "47:ena_toggle.device_overstress_3v3_v:range",
+      "metric": "ena_toggle.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    },
+    {
+      "id": "48:ena_toggle.device_overstress_thick_v:range",
+      "metric": "ena_toggle.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "id": "49:ena_toggle_ss.turn_on_s:range",
+      "metric": "ena_toggle_ss.turn_on_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "50:ena_toggle_ss.turn_off_s:range",
+      "metric": "ena_toggle_ss.turn_off_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5e-06
+      ]
+    },
+    {
+      "id": "51:ena_toggle_ss.iavdd_off_a:range",
+      "metric": "ena_toggle_ss.iavdd_off_a",
+      "kind": "range",
+      "bounds": [
+        -1e-06,
+        1e-06
+      ]
+    },
+    {
+      "id": "52:ena_toggle_ff.turn_on_s:range",
+      "metric": "ena_toggle_ff.turn_on_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "53:ena_toggle_ff.turn_off_s:range",
+      "metric": "ena_toggle_ff.turn_off_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5e-06
+      ]
+    },
+    {
+      "id": "54:ena_toggle_ff.iavdd_off_a:range",
+      "metric": "ena_toggle_ff.iavdd_off_a",
+      "kind": "range",
+      "bounds": [
+        -1e-06,
+        1e-06
+      ]
+    },
+    {
+      "id": "55:ena_toggle_sf.turn_on_s:range",
+      "metric": "ena_toggle_sf.turn_on_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "56:ena_toggle_sf.turn_off_s:range",
+      "metric": "ena_toggle_sf.turn_off_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5e-06
+      ]
+    },
+    {
+      "id": "57:ena_toggle_sf.iavdd_off_a:range",
+      "metric": "ena_toggle_sf.iavdd_off_a",
+      "kind": "range",
+      "bounds": [
+        -1e-06,
+        1e-06
+      ]
+    },
+    {
+      "id": "58:ena_toggle_fs.turn_on_s:range",
+      "metric": "ena_toggle_fs.turn_on_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "59:ena_toggle_fs.turn_off_s:range",
+      "metric": "ena_toggle_fs.turn_off_s",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5e-06
+      ]
+    },
+    {
+      "id": "60:ena_toggle_fs.iavdd_off_a:range",
+      "metric": "ena_toggle_fs.iavdd_off_a",
+      "kind": "range",
+      "bounds": [
+        -1e-06,
+        1e-06
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "gain": {
+      "metric": "av0.av0_lin_worst",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "unity_gain_bandwidth": {
+      "metric": "av0.ugf_worst",
+      "direction": "higher",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "power": {
+      "metric": "av0.dut_quiescent_input_power_w",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    }
+  }
+}

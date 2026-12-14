@@ -1,0 +1,24 @@
+* Physical initialization for the TT 2.3 V / 27 C LDO measurement.
+* The supplied DUT is unchanged. All candidates use their own transient state.
+.include ./dut.spice
+X_DUT ldo_out VDD 0 en sgds_interface
+Vs VDD 0 DC 2.3 PWL(0 0 10u 2.3 100u 2.3)
+Ven en 0 DC 2.3 PWL(0 0 10u 2.3 100u 2.3)
+R10 ldo_out 0 36k
+IL ldo_out 0 DC 0
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+.option temp=27 method=gear maxord=2 reltol=1e-3 abstol=1e-12
+.save all
+.control
+set numdgt=17
+set filetype=binary
+* Integrate from zero; retain the complete port-current audit and the 95-100us settling tail.
+tran 100n 100u 0 50n uic
+write startup.raw all
+let startup_final_time = time[length(time)-1]
+print startup_final_time
+meas tran startup_output avg v(ldo_out) from=95u to=100u
+meas tran startup_output_pp pp v(ldo_out) from=95u to=100u
+quit
+.endc
+.end

@@ -1,0 +1,65 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "uart-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "d954d92f955e95d2f2c0611e5d612c2d0f36fa6b953177ed17b8b5e792638e05",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "4ea79efc8cd8cc2a3878fb5752d6b4b79a64cd1db6d5066d0b335603610589e2",
+      "bytes": 413,
+      "mode": 436
+    },
+    "flow/abc.abc": {
+      "sha256": "531999940126ede37eda0d363932437ef836e59dbed4530ac05ecca216e4b815",
+      "bytes": 136,
+      "mode": 436
+    },
+    "flow/dont_use.tcl": {
+      "sha256": "0bbf467b08a2b313741878a9df80dd49eac46ff28994447326debfc7fc615bd4",
+      "bytes": 425,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "483626aff2c3ded40943e1f528f7f71292b46c0d5d8ef163faa39575e57e44e2",
+      "bytes": 8371,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "2b6476f015f5e1272cc5cd3514b9648ac3f9bb744f714309e04637e1cdb12ff3",
+      "bytes": 2282,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "d954d92f955e95d2f2c0611e5d612c2d0f36fa6b953177ed17b8b5e792638e05",
+      "bytes": 2266209,
+      "mode": 436
+    },
+    "src/uart.v": {
+      "sha256": "36f5b9bc4e55056c243fd325c52057e07fba76e9d51ee1cb61d338aba93a3dff",
+      "bytes": 5971,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "d954d92f955e95d2f2c0611e5d612c2d0f36fa6b953177ed17b8b5e792638e05"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "d954d92f955e95d2f2c0611e5d612c2d0f36fa6b953177ed17b8b5e792638e05",
+      "threshold_mv": 54.0,
+      "policy_sha256": "77e7d8af244eba04ecb4f366bc94530677fbc55baf800d1c9511258d13a4f44d",
+      "result_sha256": "78b2354c75b5c7086cf9cc0a40e4c62215f1297298e786f94bccf7163fbc358d"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "d954d92f955e95d2f2c0611e5d612c2d0f36fa6b953177ed17b8b5e792638e05",
+      "ir_policy_sha256": "77e7d8af244eba04ecb4f366bc94530677fbc55baf800d1c9511258d13a4f44d",
+      "qualification_sha256": "4b7cf916ac2b5161967ff25f3c356a5502df4994f30035a52c330e222fc0256b"
+    }
+  }
+}

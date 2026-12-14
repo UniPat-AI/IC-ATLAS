@@ -1,0 +1,228 @@
+`timescale 1ns/1ps
+module reference_tb;
+  reg clk=0, rst_n=0, ena=1;
+  reg [7:0] ui_in=0, uio_in=0;
+  wire [7:0] uo_out, uio_out, uio_oe;
+  integer pass_count=0, total_count=0, total_op_cycles=0, op_count=0;
+  tt_um_rejunity_1_58bit dut(.*);
+  always #10 clk=~clk;
+  task tick; begin @(posedge clk); #1; end endtask
+  task run_case;
+    input integer groups;
+    input [7:0] w0,w1,w2,a0,a1,a2;
+    input [359:0] expected;
+    integer g,i;
+                                                
+    reg [8*40:1] functional_group;
+                                              
+    begin
+      for(g=0;g<groups;g=g+1) begin
+        ui_in=w0; uio_in=a0; tick;
+        ui_in=w1; uio_in=a1; tick;
+        ui_in=w2; uio_in=a2; tick;
+      end
+      ui_in=0; uio_in=0; repeat(3) tick;
+      ena=0; tick; ena=1;
+                                                  
+      if (op_count < 81) functional_group = "F01_ternary_weight_codes";
+      else if (op_count < 167) functional_group = "F02_signed_activation_values";
+      else if (op_count < 170) functional_group = "F03_multigroup_accumulation";
+      else functional_group = "UNKNOWN";
+                                                
+      for(i=0;i<45;i=i+1) begin
+        if(i>0) tick;
+        total_count=total_count+1;
+        if(uo_out===expected[359-i*8 -: 8] && uio_out===0 && uio_oe===0)
+          pass_count=pass_count+1;
+        else $display("matrix mismatch op=%0d byte=%0d got=%02x expected=%02x",op_count,i,uo_out,expected[359-i*8 -: 8]);
+                                                    
+        $display("IC_ATLAS_FUNCTIONAL_CHECK={\"group_id\":\"%0s\",\"check_id\":\"operation_%0d:byte_%0d\",\"passed\":%0s}", functional_group, op_count, i, (uo_out===expected[359-i*8 -: 8] && uio_out===0 && uio_oe===0) ? "true" : "false");
+                                                  
+      end
+      tick;
+      op_count=op_count+1; total_op_cycles=total_op_cycles+groups*3+49;
+    end
+  endtask
+  initial begin
+    repeat(4) tick; rst_n=1;
+    run_case(1,8'h03,8'h04,8'h05,8'h81,8'h3f,8'h7f,360'h000000000000000000ff0000000000000000000000000000ff0000ff0000000000000000000000ff000000ffff);
+    run_case(1,8'h06,8'h07,8'h08,8'h81,8'h3f,8'h7f,360'h00000000000000000000ffff00000000000000000000000000ffffff000000000000000000000000ffff00ffff);
+    run_case(1,8'h09,8'h0a,8'h0b,8'h81,8'h3f,8'h7f,360'h000000000000ff0000000000000000000000000000ff0000000000ff0000000000000000ff000000000000ffff);
+    run_case(1,8'h0c,8'h0d,8'h0e,8'h81,8'h3f,8'h7f,360'h000000000000ff0000ff0000000000000000000000ff0000ff0000ff0000000000000000ff0000ff000000ffff);
+    run_case(1,8'h0f,8'h10,8'h11,8'h81,8'h3f,8'h7f,360'h000000000000ff000000ffff000000000000000000ff000000ffffff0000000000000000ff000000ffff00ffff);
+    run_case(1,8'h12,8'h13,8'h14,8'h81,8'h3f,8'h7f,360'h00000000000000ffff00000000000000000000000000ffff000000ff000000000000000000ffff00000000ffff);
+    run_case(1,8'h15,8'h16,8'h17,8'h81,8'h3f,8'h7f,360'h00000000000000ffffff000000000000000000000000ffffff0000ff000000000000000000ffffff000000ffff);
+    run_case(1,8'h18,8'h19,8'h1a,8'h81,8'h3f,8'h7f,360'h00000000000000ffff00ffff00000000000000000000ffff00ffffff000000000000000000ffff00ffff00ffff);
+    run_case(1,8'h1b,8'h1c,8'h1d,8'h81,8'h3f,8'h7f,360'h000000ff0000000000000000000000000000ff0000000000000000ff0000000000ff000000000000000000ffff);
+    run_case(1,8'h1e,8'h1f,8'h20,8'h81,8'h3f,8'h7f,360'h000000ff0000000000ff0000000000000000ff0000000000ff0000ff0000000000ff0000000000ff000000ffff);
+    run_case(1,8'h21,8'h22,8'h23,8'h81,8'h3f,8'h7f,360'h000000ff000000000000ffff000000000000ff000000000000ffffff0000000000ff000000000000ffff00ffff);
+    run_case(1,8'h24,8'h25,8'h26,8'h81,8'h3f,8'h7f,360'h000000ff0000ff0000000000000000000000ff0000ff0000000000ff0000000000ff0000ff000000000000ffff);
+    run_case(1,8'h27,8'h28,8'h29,8'h81,8'h3f,8'h7f,360'h000000ff0000ff0000ff0000000000000000ff0000ff0000ff0000ff0000000000ff0000ff0000ff000000ffff);
+    run_case(1,8'h2a,8'h2b,8'h2c,8'h81,8'h3f,8'h7f,360'h000000ff0000ff000000ffff000000000000ff0000ff000000ffffff0000000000ff0000ff000000ffff00ffff);
+    run_case(1,8'h2d,8'h2e,8'h2f,8'h81,8'h3f,8'h7f,360'h000000ff000000ffff000000000000000000ff000000ffff000000ff0000000000ff000000ffff00000000ffff);
+    run_case(1,8'h30,8'h31,8'h32,8'h81,8'h3f,8'h7f,360'h000000ff000000ffffff0000000000000000ff000000ffffff0000ff0000000000ff000000ffffff000000ffff);
+    run_case(1,8'h33,8'h34,8'h35,8'h81,8'h3f,8'h7f,360'h000000ff000000ffff00ffff000000000000ff000000ffff00ffffff0000000000ff000000ffff00ffff00ffff);
+    run_case(1,8'h36,8'h37,8'h38,8'h81,8'h3f,8'h7f,360'h00000000ffff00000000000000000000000000ffff000000000000ff000000000000ffff00000000000000ffff);
+    run_case(1,8'h39,8'h3a,8'h3b,8'h81,8'h3f,8'h7f,360'h00000000ffff000000ff000000000000000000ffff000000ff0000ff000000000000ffff000000ff000000ffff);
+    run_case(1,8'h3c,8'h3d,8'h3e,8'h81,8'h3f,8'h7f,360'h00000000ffff00000000ffff00000000000000ffff00000000ffffff000000000000ffff00000000ffff00ffff);
+    run_case(1,8'h3f,8'h40,8'h41,8'h81,8'h3f,8'h7f,360'h00000000ffffff000000000000000000000000ffffff0000000000ff000000000000ffffff000000000000ffff);
+    run_case(1,8'h42,8'h43,8'h44,8'h81,8'h3f,8'h7f,360'h00000000ffffff0000ff000000000000000000ffffff0000ff0000ff000000000000ffffff0000ff000000ffff);
+    run_case(1,8'h45,8'h46,8'h47,8'h81,8'h3f,8'h7f,360'h00000000ffffff000000ffff00000000000000ffffff000000ffffff000000000000ffffff000000ffff00ffff);
+    run_case(1,8'h48,8'h49,8'h4a,8'h81,8'h3f,8'h7f,360'h00000000ffff00ffff00000000000000000000ffff00ffff000000ff000000000000ffff00ffff00000000ffff);
+    run_case(1,8'h4b,8'h4c,8'h4d,8'h81,8'h3f,8'h7f,360'h00000000ffff00ffffff000000000000000000ffff00ffffff0000ff000000000000ffff00ffffff000000ffff);
+    run_case(1,8'h4e,8'h4f,8'h50,8'h81,8'h3f,8'h7f,360'h00000000ffff00ffff00ffff00000000000000ffff00ffff00ffffff000000000000ffff00ffff00ffff00ffff);
+    run_case(1,8'h51,8'h52,8'h53,8'h81,8'h3f,8'h7f,360'hff0000000000000000000000000000ff0000000000000000000000ff0000ff000000000000000000000000ffff);
+    run_case(1,8'h54,8'h55,8'h56,8'h81,8'h3f,8'h7f,360'hff0000000000000000ff0000000000ff0000000000000000ff0000ff0000ff0000000000000000ff000000ffff);
+    run_case(1,8'h57,8'h58,8'h59,8'h81,8'h3f,8'h7f,360'hff000000000000000000ffff000000ff000000000000000000ffffff0000ff000000000000000000ffff00ffff);
+    run_case(1,8'h5a,8'h5b,8'h5c,8'h81,8'h3f,8'h7f,360'hff0000000000ff0000000000000000ff0000000000ff0000000000ff0000ff0000000000ff000000000000ffff);
+    run_case(1,8'h5d,8'h5e,8'h5f,8'h81,8'h3f,8'h7f,360'hff0000000000ff0000ff0000000000ff0000000000ff0000ff0000ff0000ff0000000000ff0000ff000000ffff);
+    run_case(1,8'h60,8'h61,8'h62,8'h81,8'h3f,8'h7f,360'hff0000000000ff000000ffff000000ff0000000000ff000000ffffff0000ff0000000000ff000000ffff00ffff);
+    run_case(1,8'h63,8'h64,8'h65,8'h81,8'h3f,8'h7f,360'hff000000000000ffff000000000000ff000000000000ffff000000ff0000ff000000000000ffff00000000ffff);
+    run_case(1,8'h66,8'h67,8'h68,8'h81,8'h3f,8'h7f,360'hff000000000000ffffff0000000000ff000000000000ffffff0000ff0000ff000000000000ffffff000000ffff);
+    run_case(1,8'h69,8'h6a,8'h6b,8'h81,8'h3f,8'h7f,360'hff000000000000ffff00ffff000000ff000000000000ffff00ffffff0000ff000000000000ffff00ffff00ffff);
+    run_case(1,8'h6c,8'h6d,8'h6e,8'h81,8'h3f,8'h7f,360'hff0000ff0000000000000000000000ff0000ff0000000000000000ff0000ff0000ff000000000000000000ffff);
+    run_case(1,8'h6f,8'h70,8'h71,8'h81,8'h3f,8'h7f,360'hff0000ff0000000000ff0000000000ff0000ff0000000000ff0000ff0000ff0000ff0000000000ff000000ffff);
+    run_case(1,8'h72,8'h73,8'h74,8'h81,8'h3f,8'h7f,360'hff0000ff000000000000ffff000000ff0000ff000000000000ffffff0000ff0000ff000000000000ffff00ffff);
+    run_case(1,8'h75,8'h76,8'h77,8'h81,8'h3f,8'h7f,360'hff0000ff0000ff0000000000000000ff0000ff0000ff0000000000ff0000ff0000ff0000ff000000000000ffff);
+    run_case(1,8'h78,8'h79,8'h7a,8'h81,8'h3f,8'h7f,360'hff0000ff0000ff0000ff0000000000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff000000ffff);
+    run_case(1,8'h7b,8'h7c,8'h7d,8'h81,8'h3f,8'h7f,360'hff0000ff0000ff000000ffff000000ff0000ff0000ff000000ffffff0000ff0000ff0000ff000000ffff00ffff);
+    run_case(1,8'h7e,8'h7f,8'h80,8'h81,8'h3f,8'h7f,360'hff0000ff000000ffff000000000000ff0000ff000000ffff000000ff0000ff0000ff000000ffff00000000ffff);
+    run_case(1,8'h81,8'h82,8'h83,8'h81,8'h3f,8'h7f,360'hff0000ff000000ffffff0000000000ff0000ff000000ffffff0000ff0000ff0000ff000000ffffff000000ffff);
+    run_case(1,8'h84,8'h85,8'h86,8'h81,8'h3f,8'h7f,360'hff0000ff000000ffff00ffff000000ff0000ff000000ffff00ffffff0000ff0000ff000000ffff00ffff00ffff);
+    run_case(1,8'h87,8'h88,8'h89,8'h81,8'h3f,8'h7f,360'hff000000ffff000000000000000000ff000000ffff000000000000ff0000ff000000ffff00000000000000ffff);
+    run_case(1,8'h8a,8'h8b,8'h8c,8'h81,8'h3f,8'h7f,360'hff000000ffff000000ff0000000000ff000000ffff000000ff0000ff0000ff000000ffff000000ff000000ffff);
+    run_case(1,8'h8d,8'h8e,8'h8f,8'h81,8'h3f,8'h7f,360'hff000000ffff00000000ffff000000ff000000ffff00000000ffffff0000ff000000ffff00000000ffff00ffff);
+    run_case(1,8'h90,8'h91,8'h92,8'h81,8'h3f,8'h7f,360'hff000000ffffff0000000000000000ff000000ffffff0000000000ff0000ff000000ffffff000000000000ffff);
+    run_case(1,8'h93,8'h94,8'h95,8'h81,8'h3f,8'h7f,360'hff000000ffffff0000ff0000000000ff000000ffffff0000ff0000ff0000ff000000ffffff0000ff000000ffff);
+    run_case(1,8'h96,8'h97,8'h98,8'h81,8'h3f,8'h7f,360'hff000000ffffff000000ffff000000ff000000ffffff000000ffffff0000ff000000ffffff000000ffff00ffff);
+    run_case(1,8'h99,8'h9a,8'h9b,8'h81,8'h3f,8'h7f,360'hff000000ffff00ffff000000000000ff000000ffff00ffff000000ff0000ff000000ffff00ffff00000000ffff);
+    run_case(1,8'h9c,8'h9d,8'h9e,8'h81,8'h3f,8'h7f,360'hff000000ffff00ffffff0000000000ff000000ffff00ffffff0000ff0000ff000000ffff00ffffff000000ffff);
+    run_case(1,8'h9f,8'ha0,8'ha1,8'h81,8'h3f,8'h7f,360'hff000000ffff00ffff00ffff000000ff000000ffff00ffff00ffffff0000ff000000ffff00ffff00ffff00ffff);
+    run_case(1,8'ha2,8'ha3,8'ha4,8'h81,8'h3f,8'h7f,360'h00ffff00000000000000000000000000ffff000000000000000000ff000000ffff00000000000000000000ffff);
+    run_case(1,8'ha5,8'ha6,8'ha7,8'h81,8'h3f,8'h7f,360'h00ffff000000000000ff000000000000ffff000000000000ff0000ff000000ffff000000000000ff000000ffff);
+    run_case(1,8'ha8,8'ha9,8'haa,8'h81,8'h3f,8'h7f,360'h00ffff00000000000000ffff00000000ffff00000000000000ffffff000000ffff00000000000000ffff00ffff);
+    run_case(1,8'hab,8'hac,8'had,8'h81,8'h3f,8'h7f,360'h00ffff000000ff000000000000000000ffff000000ff0000000000ff000000ffff000000ff000000000000ffff);
+    run_case(1,8'hae,8'haf,8'hb0,8'h81,8'h3f,8'h7f,360'h00ffff000000ff0000ff000000000000ffff000000ff0000ff0000ff000000ffff000000ff0000ff000000ffff);
+    run_case(1,8'hb1,8'hb2,8'hb3,8'h81,8'h3f,8'h7f,360'h00ffff000000ff000000ffff00000000ffff000000ff000000ffffff000000ffff000000ff000000ffff00ffff);
+    run_case(1,8'hb4,8'hb5,8'hb6,8'h81,8'h3f,8'h7f,360'h00ffff00000000ffff00000000000000ffff00000000ffff000000ff000000ffff00000000ffff00000000ffff);
+    run_case(1,8'hb7,8'hb8,8'hb9,8'h81,8'h3f,8'h7f,360'h00ffff00000000ffffff000000000000ffff00000000ffffff0000ff000000ffff00000000ffffff000000ffff);
+    run_case(1,8'hba,8'hbb,8'hbc,8'h81,8'h3f,8'h7f,360'h00ffff00000000ffff00ffff00000000ffff00000000ffff00ffffff000000ffff00000000ffff00ffff00ffff);
+    run_case(1,8'hbd,8'hbe,8'hbf,8'h81,8'h3f,8'h7f,360'h00ffffff000000000000000000000000ffffff0000000000000000ff000000ffffff000000000000000000ffff);
+    run_case(1,8'hc0,8'hc1,8'hc2,8'h81,8'h3f,8'h7f,360'h00ffffff0000000000ff000000000000ffffff0000000000ff0000ff000000ffffff0000000000ff000000ffff);
+    run_case(1,8'hc3,8'hc4,8'hc5,8'h81,8'h3f,8'h7f,360'h00ffffff000000000000ffff00000000ffffff000000000000ffffff000000ffffff000000000000ffff00ffff);
+    run_case(1,8'hc6,8'hc7,8'hc8,8'h81,8'h3f,8'h7f,360'h00ffffff0000ff000000000000000000ffffff0000ff0000000000ff000000ffffff0000ff000000000000ffff);
+    run_case(1,8'hc9,8'hca,8'hcb,8'h81,8'h3f,8'h7f,360'h00ffffff0000ff0000ff000000000000ffffff0000ff0000ff0000ff000000ffffff0000ff0000ff000000ffff);
+    run_case(1,8'hcc,8'hcd,8'hce,8'h81,8'h3f,8'h7f,360'h00ffffff0000ff000000ffff00000000ffffff0000ff000000ffffff000000ffffff0000ff000000ffff00ffff);
+    run_case(1,8'hcf,8'hd0,8'hd1,8'h81,8'h3f,8'h7f,360'h00ffffff000000ffff00000000000000ffffff000000ffff000000ff000000ffffff000000ffff00000000ffff);
+    run_case(1,8'hd2,8'hd3,8'hd4,8'h81,8'h3f,8'h7f,360'h00ffffff000000ffffff000000000000ffffff000000ffffff0000ff000000ffffff000000ffffff000000ffff);
+    run_case(1,8'hd5,8'hd6,8'hd7,8'h81,8'h3f,8'h7f,360'h00ffffff000000ffff00ffff00000000ffffff000000ffff00ffffff000000ffffff000000ffff00ffff00ffff);
+    run_case(1,8'hd8,8'hd9,8'hda,8'h81,8'h3f,8'h7f,360'h00ffff00ffff00000000000000000000ffff00ffff000000000000ff000000ffff00ffff00000000000000ffff);
+    run_case(1,8'hdb,8'hdc,8'hdd,8'h81,8'h3f,8'h7f,360'h00ffff00ffff000000ff000000000000ffff00ffff000000ff0000ff000000ffff00ffff000000ff000000ffff);
+    run_case(1,8'hde,8'hdf,8'he0,8'h81,8'h3f,8'h7f,360'h00ffff00ffff00000000ffff00000000ffff00ffff00000000ffffff000000ffff00ffff00000000ffff00ffff);
+    run_case(1,8'he1,8'he2,8'he3,8'h81,8'h3f,8'h7f,360'h00ffff00ffffff000000000000000000ffff00ffffff0000000000ff000000ffff00ffffff000000000000ffff);
+    run_case(1,8'he4,8'he5,8'he6,8'h81,8'h3f,8'h7f,360'h00ffff00ffffff0000ff000000000000ffff00ffffff0000ff0000ff000000ffff00ffffff0000ff000000ffff);
+    run_case(1,8'he7,8'he8,8'he9,8'h81,8'h3f,8'h7f,360'h00ffff00ffffff000000ffff00000000ffff00ffffff000000ffffff000000ffff00ffffff000000ffff00ffff);
+    run_case(1,8'hea,8'heb,8'hec,8'h81,8'h3f,8'h7f,360'h00ffff00ffff00ffff00000000000000ffff00ffff00ffff000000ff000000ffff00ffff00ffff00000000ffff);
+    run_case(1,8'hed,8'hee,8'hef,8'h81,8'h3f,8'h7f,360'h00ffff00ffff00ffffff000000000000ffff00ffff00ffffff0000ff000000ffff00ffff00ffffff000000ffff);
+    run_case(1,8'hf0,8'hf1,8'hf2,8'h81,8'h3f,8'h7f,360'h00ffff00ffff00ffff00ffff00000000ffff00ffff00ffff00ffffff000000ffff00ffff00ffff00ffff00ffff);
+    run_case(1,8'h00,8'h01,8'h02,8'h81,8'h3f,8'h7f,360'h000000000000000000000000000000000000000000000000000000ff000000000000000000000000000000ffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h00,8'h01,8'h02,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h03,8'h04,8'h05,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h06,8'h07,8'h08,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h09,8'h0a,8'h0b,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h0c,8'h0d,8'h0e,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h0f,8'h10,8'h11,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h12,8'h13,8'h14,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h15,8'h16,8'h17,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h18,8'h19,8'h1a,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h1b,8'h1c,8'h1d,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h1e,8'h1f,8'h20,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h21,8'h22,8'h23,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h24,8'h25,8'h26,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h27,8'h28,8'h29,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h2a,8'h2b,8'h2c,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h2d,8'h2e,8'h2f,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h30,8'h31,8'h32,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h33,8'h34,8'h35,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h36,8'h37,8'h38,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h39,8'h3a,8'h3b,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h3c,8'h3d,8'h3e,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h3f,8'h40,8'h41,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h42,8'h43,8'h44,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h45,8'h46,8'h47,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h48,8'h49,8'h4a,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h4b,8'h4c,8'h4d,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h4e,8'h4f,8'h50,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h51,8'h52,8'h53,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h54,8'h55,8'h56,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h57,8'h58,8'h59,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h5a,8'h5b,8'h5c,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h5d,8'h5e,8'h5f,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h60,8'h61,8'h62,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h63,8'h64,8'h65,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h66,8'h67,8'h68,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h69,8'h6a,8'h6b,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h6c,8'h6d,8'h6e,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h6f,8'h70,8'h71,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h72,8'h73,8'h74,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h75,8'h76,8'h77,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h78,8'h79,8'h7a,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h7b,8'h7c,8'h7d,360'h000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000);
+    run_case(1,8'h79,8'h79,8'h79,8'h7e,8'h7f,8'h80,360'h0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff0000ff);
+    run_case(1,8'h79,8'h79,8'h79,8'h81,8'h82,8'h83,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h84,8'h85,8'h86,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h87,8'h88,8'h89,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h8a,8'h8b,8'h8c,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h8d,8'h8e,8'h8f,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h90,8'h91,8'h92,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h93,8'h94,8'h95,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h96,8'h97,8'h98,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h99,8'h9a,8'h9b,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h9c,8'h9d,8'h9e,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'h9f,8'ha0,8'ha1,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'ha2,8'ha3,8'ha4,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'ha5,8'ha6,8'ha7,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'ha8,8'ha9,8'haa,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hab,8'hac,8'had,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hae,8'haf,8'hb0,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hb1,8'hb2,8'hb3,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hb4,8'hb5,8'hb6,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hb7,8'hb8,8'hb9,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hba,8'hbb,8'hbc,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hbd,8'hbe,8'hbf,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hc0,8'hc1,8'hc2,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hc3,8'hc4,8'hc5,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hc6,8'hc7,8'hc8,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hc9,8'hca,8'hcb,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hcc,8'hcd,8'hce,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hcf,8'hd0,8'hd1,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hd2,8'hd3,8'hd4,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hd5,8'hd6,8'hd7,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hd8,8'hd9,8'hda,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hdb,8'hdc,8'hdd,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hde,8'hdf,8'he0,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'he1,8'he2,8'he3,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'he4,8'he5,8'he6,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'he7,8'he8,8'he9,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hea,8'heb,8'hec,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hed,8'hee,8'hef,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hf0,8'hf1,8'hf2,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hf3,8'hf4,8'hf5,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hf6,8'hf7,8'hf8,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hf9,8'hfa,8'hfb,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hfc,8'hfd,8'hfe,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(1,8'h79,8'h79,8'h79,8'hff,8'hff,8'hff,360'hffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff);
+    run_case(4,8'h79,8'h79,8'h79,8'h7f,8'h7f,8'h7f,360'h010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101);
+    run_case(4,8'hf2,8'hf2,8'hf2,8'h7f,8'h7f,8'h7f,360'hfefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefe);
+    run_case(7,8'ha1,8'h1c,8'he1,8'h80,8'h5b,8'hb3,360'hfc02fd03fd0203fd0203fd0203fd02000000fc02fd000000000000fc02fd03fd0203fd02fc02fd000000000000);
+    $display("IC_ATLAS_METRIC=pass_count=%0d",pass_count);
+    $display("IC_ATLAS_METRIC=total_count=%0d",total_count);
+    $display("IC_ATLAS_METRIC=total_op_cycles=%0d",total_op_cycles);
+    $display("IC_ATLAS_METRIC=op_count=%0d",op_count);
+                                                
+    $display("IC_ATLAS_FUNCTIONAL_SUITE_END={\"schema_version\":1,\"check_count\":%0d,\"passed_count\":%0d}",total_count,pass_count);
+                                              
+    if(pass_count!=total_count) $fatal(1,"matrix output mismatch");
+    $finish;
+  end
+endmodule

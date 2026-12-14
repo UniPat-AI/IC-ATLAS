@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "policy": "fixed-met5-native-pdnsim-v2",
+  "task": "xtea-opt",
+  "top": "xtea",
+  "nominal_voltage_v": 1.8,
+  "threshold_mv": 54.0,
+  "corner": "tt_025C_1v80",
+  "layer": "met5",
+  "dbu_per_um": 1000,
+  "sources": {
+    "VDD": [
+      {
+        "x_um": 35.46,
+        "y_um": 27.88,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 105.46,
+        "y_um": 27.88,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 35.46,
+        "y_um": 109.48,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      },
+      {
+        "x_um": 105.46,
+        "y_um": 109.48,
+        "width_um": 1.0,
+        "voltage": 1.8,
+        "layer": "met5"
+      }
+    ],
+    "VSS": [
+      {
+        "x_um": 35.46,
+        "y_um": 41.48,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 105.46,
+        "y_um": 41.48,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 35.46,
+        "y_um": 95.88,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      },
+      {
+        "x_um": 105.46,
+        "y_um": 95.88,
+        "width_um": 1.0,
+        "voltage": 0.0,
+        "layer": "met5"
+      }
+    ]
+  },
+  "dut_scope": "cf_public_tb.dut",
+  "activity_period_ns": 25.9,
+  "frozen_before_voltage_measurement": true,
+  "baseline_geometry_odb_sha256": "eb3e2d1f05881714ded222f3d297198bfaad19685bb4f33dea728aabb825f855",
+  "selection": "Nearest distinct fully covered met5 resistor node to each die quarter point; geometric distance then coordinates; no voltage, power, or current data read.",
+  "candidate_constraint": "Fully cover each fixed 1 um square with connected same-rail met5 SWire metal. Native sources must belong to disjoint nonempty contact sets, be within 5 um of the center and share local met5 continuity in the centered 10 um square.",
+  "geometry_evidence": {
+    "input_manifest_sha256": "93ae0738ed38e35cda1c308dc9824a01448210f17eb5f9c22739454425a1cffd",
+    "networks": {
+      "VDD": {
+        "resistors": 5356,
+        "nodes": 5014,
+        "sha256": "7652a5b2bf7417d97451cb82f851dce708d658b0e7bc1a7a0e2c9c1dc630cbed"
+      },
+      "VSS": {
+        "resistors": 5368,
+        "nodes": 5044,
+        "sha256": "1c2b77d3359e5bb60d90ec29d0c491f03076addb73538cc6884f9ce23cef8a98"
+      }
+    },
+    "source_sha256": "f203a183a4bac1f1c2e0a74d07f80600249525c5d0a2e857500be30d5994051e"
+  },
+  "source_mapping": {
+    "mode": "openroad-vsrc",
+    "max_center_distance_um": 5.0,
+    "metric": "euclidean",
+    "support": "same-rail-met5-swire-union",
+    "neighborhood": "centered-10um-square",
+    "ownership": "disjoint-nonempty-native-source-sets"
+  }
+}

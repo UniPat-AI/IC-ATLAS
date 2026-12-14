@@ -1,0 +1,441 @@
+{
+  "schema": "ams.required-analyses.v1",
+  "task": "bandgap-reference",
+  "support_decks": [],
+  "support_policy": "Only the listed public external fixture stages are simulation jobs; no target DUT definition is shipped.",
+  "measurement_policy": "Analysis completion is mandatory. Missing threshold crossings and conditional diagnostics retain existing function/axis semantics; only explicit required_samples are data-completeness errors.",
+  "decks": [
+    {
+      "name": "dc_bandgap_simple",
+      "stages": [
+        {
+          "source": "dc_bandgap_simple.spice",
+          "analyses": [
+            {
+              "command": "dc temp -40 125 1.0",
+              "kind": "dc",
+              "vector": "\"temp-sweep\"",
+              "start": -40,
+              "stop": 125,
+              "rows": 166
+            }
+          ]
+        }
+      ],
+      "junction_bias": true
+    },
+    {
+      "name": "line_supply_162",
+      "stages": [
+        {
+          "source": "line_supply_162.spice",
+          "timeout_seconds": 900,
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(vdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "line_supply_17",
+      "stages": [
+        {
+          "source": "line_supply_17.spice",
+          "timeout_seconds": 900,
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(vdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "line_supply_18",
+      "stages": [
+        {
+          "source": "line_supply_18.spice",
+          "timeout_seconds": 900,
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(vdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "line_supply_19",
+      "stages": [
+        {
+          "source": "line_supply_19.spice",
+          "timeout_seconds": 900,
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(vdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "line_supply_198",
+      "stages": [
+        {
+          "source": "line_supply_198.spice",
+          "timeout_seconds": 900,
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "vector": "v(vdd)",
+              "rows": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dc_bandgap_ss",
+      "stages": [
+        {
+          "source": "dc_bandgap_ss.spice",
+          "analyses": [
+            {
+              "command": "dc temp -40 125 1.0",
+              "kind": "dc",
+              "vector": "\"temp-sweep\"",
+              "start": -40,
+              "stop": 125,
+              "rows": 166
+            }
+          ]
+        }
+      ],
+      "junction_bias": true
+    },
+    {
+      "name": "dc_bandgap_ff",
+      "stages": [
+        {
+          "source": "dc_bandgap_ff.spice",
+          "analyses": [
+            {
+              "command": "dc temp -40 125 1.0",
+              "kind": "dc",
+              "vector": "\"temp-sweep\"",
+              "start": -40,
+              "stop": 125,
+              "rows": 166
+            }
+          ]
+        }
+      ],
+      "junction_bias": true
+    },
+    {
+      "name": "dc_bandgap_sf",
+      "stages": [
+        {
+          "source": "dc_bandgap_sf.spice",
+          "analyses": [
+            {
+              "command": "dc temp -40 125 1.0",
+              "kind": "dc",
+              "vector": "\"temp-sweep\"",
+              "start": -40,
+              "stop": 125,
+              "rows": 166
+            }
+          ]
+        }
+      ],
+      "junction_bias": true
+    },
+    {
+      "name": "dc_bandgap_fs",
+      "stages": [
+        {
+          "source": "dc_bandgap_fs.spice",
+          "analyses": [
+            {
+              "command": "dc temp -40 125 1.0",
+              "kind": "dc",
+              "vector": "\"temp-sweep\"",
+              "start": -40,
+              "stop": 125,
+              "rows": 166
+            }
+          ]
+        }
+      ],
+      "junction_bias": true
+    },
+    {
+      "name": "startup_slow_tt_27",
+      "stages": [
+        {
+          "source": "startup_slow_tt_27.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_fast_tt_27",
+      "stages": [
+        {
+          "source": "startup_fast_tt_27.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 2m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.002
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_tt_m40",
+      "stages": [
+        {
+          "source": "startup_slow_tt_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_tt_125",
+      "stages": [
+        {
+          "source": "startup_slow_tt_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_ss_m40",
+      "stages": [
+        {
+          "source": "startup_slow_ss_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_ss_125",
+      "stages": [
+        {
+          "source": "startup_slow_ss_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_ff_m40",
+      "stages": [
+        {
+          "source": "startup_slow_ff_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_ff_125",
+      "stages": [
+        {
+          "source": "startup_slow_ff_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_sf_m40",
+      "stages": [
+        {
+          "source": "startup_slow_sf_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_sf_125",
+      "stages": [
+        {
+          "source": "startup_slow_sf_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_fs_m40",
+      "stages": [
+        {
+          "source": "startup_slow_fs_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_slow_fs_125",
+      "stages": [
+        {
+          "source": "startup_slow_fs_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 3m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_fast_ss_m40",
+      "stages": [
+        {
+          "source": "startup_fast_ss_m40.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 2m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.002
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "startup_fast_ff_125",
+      "stages": [
+        {
+          "source": "startup_fast_ff_125.spice",
+          "timeout_seconds": 3600,
+          "analyses": [
+            {
+              "command": "tran 1u 2m",
+              "kind": "tran",
+              "vector": "time",
+              "start": 0,
+              "stop": 0.002
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

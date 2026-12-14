@@ -1,0 +1,53 @@
+# Provenance
+
+## Source design
+Cell `adc_vcm_generator` from the open-source 12-bit SAR ADC
+**SKY130_SAR-ADC1** (JKU Institute for Integrated Circuits, Apache-2.0,
+https://github.com/iic-jku/SKY130_SAR-ADC1), a design taped out on sky130
+(presented at Austrochip 2023). It is the ADC's switched-capacitor common-mode
+voltage (VDD/2) generator: a std-cell non-overlapping two-phase clock
+generator (inv/buf/nand2/dlymetal delay cells), 0.5/0.5 um switch FETs, and 83
+instances of a stacked capacitor unit cell (`adc_noise_decoup_cell1`: a
+16.4x16 um MOS varactor with a MiM cap_mim_m3_1 on top) used as flying and
+reservoir capacitors of a 2:1 charge-pump divider plus VDD decoupling.
+Extent 111.85 x 380.19 um; 316 primitive devices flat.
+
+## Our modification (DRC repair, 2026-08-15)
+The upstream layout fails magic's default-style DRC with 332 violations, all
+capm.11 (MiM plate closer than 1.34 um to unrelated metal3) and all caused by
+one geometry in `adc_noise_decoup_cell1`: the 17.2 um MiM plate sits 0.55 um
+from the cell-edge metal3 combs of the varactor terminals. We shrank the MiM
+plate 17.2 -> 15.6 um (with its contact and metal4 cap plate, extending the
+two metal4 bridges that tie the top plate to the cell-edge rails), in that one
+cell only. DRC is now 0 in the shipped grader environment; capacitance drops
+~17%, which is functionally negligible for this DC generator. No other
+geometry was touched.
+
+## Given netlist (netlist variant only: environment/given_netlist.spice, tests/given_netlist.spice)
+The repository's own LVS reference netlist (`spice/adc_vcm_generator.mag.lvs.spice`)
+with the MiM capacitor size updated to the modified 15.6 um plate. Hierarchical,
+self-contained down to sky130_fd_pr__ primitives; top cell `adc_vcm_generator`
+(ports VDD VSS clk vcm), 144 hierarchical / 316 flat devices.
+
+## Verification (2026-08-15, shipped grader environment)
+- magic DRC (default style), hierarchical and flattened: 0 violations
+- netgen LVS: flat extraction vs given netlist — unique match; also matches
+  the unmodified upstream reference netlist uniquely (topology unchanged,
+  only the MiM property differs)
+- device inventory: 316 vs 316, total gate area deviation 0.00%
+- ngspice functional (tt, ng42): VDD=1.8 V, clk 5 MHz -> vcm settles to
+  0.8975 V average (ideal VDD/2 = 0.9 V), 1.1 mV pp ripple. Testbench
+  archived at `_functional_sims/tb_vcm.spice`.
+
+Top cell of solution/layout.gds: `layout`, one flat cell (no SREF or AREF
+records); solution/ORACLE.md documents the shipped oracle.
+
+## Power measurement (2026-10-09)
+The standalone VCM stimulus, load, initial condition and functional windows
+are retained. We select Gear order 2 and tight charge tolerance to suppress
+trapezoidal ringing, integrate VDD current over an exact five-period window
+with interpolated boundaries, and require step refinement to agree within
+0.5%. Both task variants score the all-port positive DUT input power
+(`converter_measurements.dut_total_input_power_nw`, which includes the energy
+entering through the clock port); the VDD-source current `idd_na` is a
+diagnostic. See TESTING.md.

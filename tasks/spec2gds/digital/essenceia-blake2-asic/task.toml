@@ -1,0 +1,32 @@
+# Harbor task configuration; runtime and scoring policies are defined by the runner and verifier.
+schema_version = "1.2"
+artifacts = []
+[task]
+name = "ic-atlas-spec2gds-digital/essenceia-blake2-asic"
+top_module = "tt_um_essen"
+description = "Implement and physically optimize a BLAKE2s hash accelerator for post-route delay and die area; fixed-workload benchmark energy participates with a benchmark energy-ratio exponent of 1.0."
+keywords = ["ic_atlas", "physical-optimization", "openroad", "sky130", "blake2s"]
+[ic_atlas]
+schema_version = "ic_atlas-task/0.2"
+top_module = "tt_um_essen"
+design_domain = "cryptography"
+sub_domain = "hash_checksum"
+[verifier]
+timeout_sec = 406830
+user = "root"
+[verifier.env]
+[agent]
+timeout_sec = 57600.0
+user = "ic_atlas"
+[environment]
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 16
+memory_mb = 24576
+storage_mb = 30720
+gpus = 0
+allow_internet = false
+mcp_servers = []
+[environment.env]
+[solution.env]
+

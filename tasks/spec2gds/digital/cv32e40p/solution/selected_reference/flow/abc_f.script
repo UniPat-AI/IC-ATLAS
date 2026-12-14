@@ -1,0 +1,15 @@
+strash
+&get -n
+&st
+&syn2
+&if -g
+&st
+&synch2
+&put
+dch
+map -B 0.9
+topo
+stime -c
+buffer -c
+upsize -c
+dnsize -c

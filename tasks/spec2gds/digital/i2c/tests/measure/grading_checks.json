@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "check_policy_version": "history-check-groups-static-ir-v2",
+  "task": "i2c-opt",
+  "top": "i2c_master_axil",
+  "functional": [
+    {
+      "id": "F01_reset_state",
+      "members": [
+        "assertion_1",
+        "assertion_2",
+        "assertion_4",
+        "assertion_70",
+        "assertion_71",
+        "assertion_75"
+      ]
+    },
+    {
+      "id": "F02_host_responses",
+      "members": [
+        "assertion_3",
+        "assertion_5",
+        "assertion_6",
+        "assertion_80"
+      ]
+    },
+    {
+      "id": "F03_prescale_register",
+      "members": [
+        "assertion_7",
+        "assertion_8",
+        "assertion_9",
+        "assertion_10",
+        "assertion_11",
+        "assertion_12",
+        "assertion_61"
+      ]
+    },
+    {
+      "id": "F04_command_data_registers",
+      "members": [
+        "assertion_13",
+        "assertion_14",
+        "assertion_15",
+        "assertion_16",
+        "assertion_17"
+      ]
+    },
+    {
+      "id": "F05_write_transactions",
+      "members": [
+        "assertion_18",
+        "assertion_19",
+        "assertion_20",
+        "assertion_21",
+        "assertion_22",
+        "assertion_23",
+        "assertion_24",
+        "assertion_28",
+        "assertion_29",
+        "assertion_30",
+        "assertion_31",
+        "assertion_32",
+        "assertion_33",
+        "assertion_62",
+        "assertion_76",
+        "assertion_77"
+      ]
+    },
+    {
+      "id": "F06_bus_timing",
+      "members": [
+        "assertion_25",
+        "assertion_26",
+        "assertion_27",
+        "assertion_63",
+        "assertion_64",
+        "assertion_65"
+      ]
+    },
+    {
+      "id": "F07_read_transactions",
+      "members": [
+        "assertion_34",
+        "assertion_35",
+        "assertion_36",
+        "assertion_37",
+        "assertion_38",
+        "assertion_39",
+        "assertion_40",
+        "assertion_41",
+        "assertion_42",
+        "assertion_43",
+        "assertion_44",
+        "assertion_45",
+        "assertion_46"
+      ]
+    },
+    {
+      "id": "F08_repeated_start",
+      "members": [
+        "assertion_47",
+        "assertion_48",
+        "assertion_49",
+        "assertion_50",
+        "assertion_51"
+      ]
+    },
+    {
+      "id": "F09_missed_ack",
+      "members": [
+        "assertion_52",
+        "assertion_53",
+        "assertion_54",
+        "assertion_55"
+      ]
+    },
+    {
+      "id": "F10_clock_stretch",
+      "members": [
+        "assertion_56",
+        "assertion_57",
+        "assertion_58"
+      ]
+    },
+    {
+      "id": "F11_external_bus",
+      "members": [
+        "assertion_59",
+        "assertion_60"
+      ]
+    },
+    {
+      "id": "F12_queue_overflow",
+      "members": [
+        "assertion_66",
+        "assertion_67",
+        "assertion_68",
+        "assertion_69",
+        "assertion_72",
+        "assertion_73",
+        "assertion_74",
+        "assertion_81",
+        "assertion_82",
+        "assertion_83",
+        "assertion_84",
+        "assertion_85",
+        "assertion_86"
+      ]
+    },
+    {
+      "id": "F13_continuous_monitors",
+      "members": [
+        "assertion_78",
+        "assertion_79"
+      ]
+    },
+    {
+      "id": "F_private_regression",
+      "members": [
+        "supplemental_functional_suite"
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "P01_identity",
+      "members": [
+        "trusted_library",
+        "inputs_unchanged",
+        "design_identity"
+      ]
+    },
+    {
+      "id": "P02_placement",
+      "members": [
+        "placement_complete",
+        "placement_legal"
+      ]
+    },
+    {
+      "id": "P03_routing",
+      "members": [
+        "route_complete",
+        "unrouted_multipin"
+      ]
+    },
+    {
+      "id": "P04_hold",
+      "members": [
+        "hold_tool_ok",
+        "hold_clean"
+      ]
+    },
+    {
+      "id": "P05_drv",
+      "members": [
+        "drv_tool_ok",
+        "drv_clean"
+      ]
+    },
+    {
+      "id": "P06_antenna",
+      "members": [
+        "antenna_tool_ok",
+        "antenna_clean"
+      ]
+    },
+    {
+      "id": "P07_gds_export",
+      "members": [
+        "gds_build_ok",
+        "gds_artifact"
+      ]
+    },
+    {
+      "id": "P08_drc",
+      "members": [
+        "drc_tool_ok",
+        "drc_report",
+        "route_drc_count"
+      ]
+    },
+    {
+      "id": "P09_measurement",
+      "members": [
+        "parasitics_valid",
+        "grader_spef_bytes",
+        "positive_metrics"
+      ]
+    },
+    {
+      "id": "P10_pg_pins",
+      "members": [
+        "pg_pin_coverage"
+      ]
+    },
+    {
+      "id": "P11_pg_network",
+      "members": [
+        "pg_tool_ok",
+        "pg_connectivity"
+      ]
+    },
+    {
+      "id": "P12_signal_metal",
+      "members": [
+        "geometry_export",
+        "signal_connectivity"
+      ]
+    },
+    {
+      "id": "P13_pg_metal",
+      "members": [
+        "geometry_export",
+        "pg_metal_connectivity"
+      ]
+    },
+    {
+      "id": "P14_device_lvs",
+      "members": [
+        "gds_identity",
+        "cdl_identity",
+        "device_lvs"
+      ]
+    },
+    {
+      "id": "P15_static_ir_drop",
+      "members": [
+        "fixed_supply_boundary",
+        "paired_pg_voltage",
+        "activity_load_current"
+      ]
+    }
+  ],
+  "profile": {
+    "setup_policy": "metric",
+    "ir_drop_max_mv": 54.0
+  },
+  "functional_exit_codes": [
+    0
+  ],
+  "functional_count_mode": "one_event_per_assertion",
+  "private_regression": {
+    "schema_version": 1,
+    "testbench": "smoke_tb.v",
+    "sha256": "a843a1b1afa5d8a64dd612b989058a96bb40f598d7f18e3f53ba296b684b8ba7",
+    "timeout_seconds": 3600
+  }
+}

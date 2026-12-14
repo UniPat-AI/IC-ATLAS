@@ -1,0 +1,105 @@
+{
+  "schema": "ic-atlas.private-selected-reference.v1",
+  "task": "i2c-opt",
+  "status": "QUALIFIED_SELECTED_REFERENCE",
+  "agent_capability": false,
+  "odb_sha256": "9cd9a7687fdee664e513d97f512400a46edd9ee9c0f8e259f7e0d3fe4e062949",
+  "files": {
+    "constraint.sdc": {
+      "sha256": "1e38bc19e526951151a618cb97303afc7e482957e32ba7c36bb5070d5c705a3e",
+      "bytes": 424,
+      "mode": 436
+    },
+    "flow/build.sh": {
+      "sha256": "802111fc30f655c536f6b1b1004fb0dd1f5f1ab9de98258dd6e5b4229fca6a57",
+      "bytes": 869,
+      "mode": 436
+    },
+    "flow/clkdepth.py": {
+      "sha256": "72c0d17e4afa2c4e9541897bdd25a00fbf75158b02b147693a6b5c834783a002",
+      "bytes": 4349,
+      "mode": 436
+    },
+    "flow/def2stream.py": {
+      "sha256": "a0a92fe522dd2da9f478b8e8daeb30ed32510457ce221125aa90a727cf1b7028",
+      "bytes": 1126,
+      "mode": 436
+    },
+    "flow/flow.tcl": {
+      "sha256": "5dfa08188d41166bb84043a72a9c0b68762e440bdf110f135cbb64c09b1e65ae",
+      "bytes": 6649,
+      "mode": 436
+    },
+    "flow/lvs_dont_use.tcl": {
+      "sha256": "c80a04b68d987e643fa39cb0c7f68a877e79c78c4fdd647214fd4864950e2b72",
+      "bytes": 375,
+      "mode": 436
+    },
+    "flow/lvsdiag.rb": {
+      "sha256": "b30aba8801a9c1f8f4b2531b9884d99d4a712cf43c78447cf5c560375c45f0f4",
+      "bytes": 1193,
+      "mode": 436
+    },
+    "flow/mkref.py": {
+      "sha256": "13cb9b3f201fee7863304aae3cc4d8af531a90283f34d4a4a14834e23db393f1",
+      "bytes": 1983,
+      "mode": 436
+    },
+    "flow/selfcheck.sh": {
+      "sha256": "8d8278821d7f3876616bdcf2b8f6d0390811121692d01350d51728bc27e99c27",
+      "bytes": 1846,
+      "mode": 436
+    },
+    "flow/sta_check.tcl": {
+      "sha256": "41361691ba9838796eb279139b83c22c7efd67b7ea3d7d2b25b102f0c4c38ca7",
+      "bytes": 1032,
+      "mode": 436
+    },
+    "flow/synth.tcl": {
+      "sha256": "3cd17b5688d04673d7f5f87fb32b3332bc96f0ca4ea7f3d1037424f289754c39",
+      "bytes": 2273,
+      "mode": 436
+    },
+    "out/6_final.odb": {
+      "sha256": "9cd9a7687fdee664e513d97f512400a46edd9ee9c0f8e259f7e0d3fe4e062949",
+      "bytes": 7211752,
+      "mode": 436
+    },
+    "src/i2c_fifo.v": {
+      "sha256": "af0ea263f1be4769f714917d4087bc4b797a8c424342519ab77709d4f7bd4382",
+      "bytes": 2829,
+      "mode": 436
+    },
+    "src/i2c_icg.v": {
+      "sha256": "266d0ecc00ba3d1da8874ee21fceef20eeb80d7cb4201c36a17b36697e4a9632",
+      "bytes": 414,
+      "mode": 436
+    },
+    "src/i2c_master_axil.v": {
+      "sha256": "9f6789093264ae01caa740fbb6b34751c166e1fe485eb6a78076423d649dd01a",
+      "bytes": 15270,
+      "mode": 436
+    }
+  },
+  "point_quality_when_used_as_reference": 1.0,
+  "otq_requires_measured_trajectory": true,
+  "admission": {
+    "candidate_audit": {
+      "approved_before_ir": true,
+      "selected_odb_sha256": "9cd9a7687fdee664e513d97f512400a46edd9ee9c0f8e259f7e0d3fe4e062949"
+    },
+    "ir": {
+      "passed": true,
+      "odb_sha256": "9cd9a7687fdee664e513d97f512400a46edd9ee9c0f8e259f7e0d3fe4e062949",
+      "threshold_mv": 54.0,
+      "policy_sha256": "f2d461e03e3c0316d49c1572f18bc8cb650804b15e2582e96d23270847da9bd4",
+      "result_sha256": "bbeda3640f6fb896b9e78a0ef5dc3b6f329cfe101c97704f134cd4b44bf154a9"
+    },
+    "current_native": {
+      "passed": true,
+      "input_odb_sha256": "9cd9a7687fdee664e513d97f512400a46edd9ee9c0f8e259f7e0d3fe4e062949",
+      "ir_policy_sha256": "f2d461e03e3c0316d49c1572f18bc8cb650804b15e2582e96d23270847da9bd4",
+      "qualification_sha256": "2503c496208f2aa0a27de02fae86d93114f6f77241c9b78a89b442c9e4056303"
+    }
+  }
+}

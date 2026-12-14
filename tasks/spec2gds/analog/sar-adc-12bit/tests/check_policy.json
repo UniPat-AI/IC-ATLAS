@@ -1,0 +1,120 @@
+{
+  "check_policy_version": "history-check-groups-v1",
+  "functional": [
+    {
+      "id": "0:adc_multi_boundary.function_pass:range",
+      "metric": "adc_multi_boundary.function_pass",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "1:adc_multi_boundary.cross_input_order_pass:range",
+      "metric": "adc_multi_boundary.cross_input_order_pass",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "2:adc_multi_boundary.digital_supply_pass:range",
+      "metric": "adc_multi_boundary.digital_supply_pass",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "3:adc_multi_boundary.process_corner_pass:range",
+      "metric": "adc_multi_boundary.process_corner_pass",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "4:adc_multi_boundary.code_monotonic_pass:range",
+      "metric": "adc_multi_boundary.code_monotonic_pass",
+      "kind": "range",
+      "bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": "5:adc_multi_boundary.hold_shift_lsb:range",
+      "metric": "adc_multi_boundary.hold_shift_lsb",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "id": "6:adc_multi_boundary.device_overstress_thin_v:range",
+      "metric": "adc_multi_boundary.device_overstress_thin_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        1.98
+      ]
+    },
+    {
+      "id": "7:adc_multi_boundary.device_overstress_thick_v:range",
+      "metric": "adc_multi_boundary.device_overstress_thick_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "id": "8:adc_multi_boundary.device_overstress_3v3_v:range",
+      "metric": "adc_multi_boundary.device_overstress_3v3_v",
+      "kind": "range",
+      "bounds": [
+        0.0,
+        3.63
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "id": "gds_identity"
+    },
+    {
+      "id": "native_drc"
+    },
+    {
+      "id": "physical_ports"
+    },
+    {
+      "id": "extracted_interface"
+    }
+  ],
+  "axes": {
+    "boundary_error": {
+      "metric": "adc_multi_boundary.boundary_error_max_lsb",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    },
+    "power": {
+      "metric": "adc_multi_boundary.maximum_positive_input_power_w",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "positive"
+    },
+    "process_corner_shift": {
+      "metric": "adc_multi_boundary.process_corner_shift_max_lsb",
+      "direction": "lower",
+      "transform": "identity",
+      "domain": "nonnegative"
+    }
+  }
+}

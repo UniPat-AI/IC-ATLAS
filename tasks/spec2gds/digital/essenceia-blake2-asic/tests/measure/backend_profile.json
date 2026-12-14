@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "platform_dir": "/OpenROAD-flow-scripts/flow/platforms/sky130hd",
+  "tech_lef": "lef/sky130_fd_sc_hd.tlef",
+  "cell_lef": "lef/sky130_fd_sc_hd_merged.lef",
+  "cell_gds": "gds/sky130_fd_sc_hd.gds",
+  "klayout_tech": "sky130hd.lyt",
+  "drc_deck": "drc/sky130hd.lydrc",
+  "lvs_deck": "lvs/sky130hd.lylvs",
+  "cell_cdl": "cdl/sky130hd.cdl",
+  "rcx_rules": "rcx_patterns.rules",
+  "rc_setup_tcl": "setRC.tcl",
+  "gds_utils": "/opt/ic_atlas/gds",
+  "corners": [
+    {
+      "name": "tt_025C_1v80",
+      "liberty": "lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+    }
+  ],
+  "power_nets": [
+    "VDD"
+  ],
+  "ground_nets": [
+    "VSS"
+  ],
+  "power_voltage": 1.8,
+  "setup_policy": "metric",
+  "ir_drop_max_mv": 54.0,
+  "timeouts": {
+    "trusted_odb": 600,
+    "endorse": 1800,
+    "metrics": 600,
+    "power": 600,
+    "geometry_export": 600,
+    "connectivity": 1200,
+    "lvs": 1800,
+    "functional": 300
+  }
+}

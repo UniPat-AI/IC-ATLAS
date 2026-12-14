@@ -1,0 +1,21 @@
+* SAR analog macro boundary scan; generated stimuli are defined in analysis_contract.json.
+XDUT __SPEC_DUT__
+V1 vcm 0 1.65
+V2 vdda 0 3.3
+V3 vccd 0 __VCCD__
+V4 vss 0 0
+V5 vin 0 __VIN__
+__RESET_SOURCE__
+__HOLD_SOURCE__
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice tt
+.option method=gear maxord=2
+
+.include $PDK_ROOT/$PDK/libs.ref/sky130_fd_sc_hvl/spice/sky130_fd_sc_hvl.spice
+.include $PDK_ROOT/$PDK/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+__BIT_SOURCES__
+.save v(vout) i(V2) i(V3)
+__CONTROL__
+
+
+
+.end

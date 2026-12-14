@@ -1,0 +1,19 @@
+Reference layout and given_netlist.spice derived from:
+  ttsky25a-vga-matrix-dac — Anton Maurovic (algofoogle),
+  https://github.com/algofoogle/ttsky25a-vga-matrix-dac
+  License: Apache-2.0
+  (Tiny Tapeout ttsky25a analog shuttle, project address 524,
+  "Analog VGA CSDAC experiments".)
+Circuit: the current-source matrix of an 8-bit current-switching DAC for
+analog VGA output — cell `array255x`, a 16x15 matrix of unit current cells.
+Each unit cell (`icell`) is 8 devices: a 6-transistor row/column AND-select
+front end on 1.8V logic devices plus a 5V unit current sink and its cascode
+switch, so a cell sources one LSB of current into the shared `Iout` rail only
+when its row and column selects are both active. Thermometer coding (the
+row/column decoders, `thermo15`) and the bias generator are NOT part of this
+task: those sit above/beside the matrix upstream and pull in standard cells.
+Modifications: the magic cell `array255x` was extracted hierarchically and its
+top cell renamed to `layout` for the GDS; the netlist is that extraction with
+the top cell renamed `current_dac_8bit`. The shipped reference layout is a resized derivative of that design; see `solution/ORACLE.md`.
+Pins: Rn[14:0] (row selects), Cn[14:0] (column selects), Vbias, Iout,
+VPWR, VGND.

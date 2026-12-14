@@ -1,0 +1,10 @@
+Reference layout (tests/reference_layout.gds) and given_netlist.spice derived from:
+  ttsky25a-mssf-pll — Nahwan Faza Assaify ("24 MHz MSSF PLL", Tiny Tapeout ttsky25a)
+  https://github.com/assaify/ttsky25a-mssf-pll
+  Commit: 7d94ed2d8f7d9de6f644a21078c9d9230db53803
+  License: Apache-2.0 (LICENSE file in the upstream repository).
+The GDS was imported from upstream's tile gds/tt_um_assaify_mssf_pll.gds with
+the top cell renamed 'layout', then modified for this benchmark (2026-10-31 to
+2026-11-02): the loop, oscillator control and divider were redesigned, so the
+oracle is a type-2 charge-pump PLL. solution/ORACLE.md lists the changes. The
+given netlist is the matching netlist of the modified design.

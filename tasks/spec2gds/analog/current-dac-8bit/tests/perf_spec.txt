@@ -1,0 +1,37 @@
+# Exact live-oracle ratios; no score band or ratio/total cap.
+# metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
+# Physical or functional failure0; both passproduct(ratio**exponent, area included); exponents in continuous_score.AXIS_EXPONENTS.
+# higher=c/o; lower=o/c; target=min(c/o,o/c). Period remains a target.
+bench_gds reference_layout.gds
+
+gate   tb_code_sweep.mono_bad      abs    0        0.5
+gate   tb_code_sweep.i_fs          range  514 588.93
+# Endpoint anchors in microamps: reject large offset and vanishing code span.
+gate   tb_code_sweep.i_zero        abs    0 0.01
+gate   tb_code_sweep.i_span        range  500 inf
+gate   tb_code_sweep.select_input_current_max_a range 0 1e-09
+# Global FET corners ss/ff/fs: only the .lib section changes and Vbias is re-adjusted so that
+# I(255) restores the TT full-scale current to within 1 % (i_fs_ratio); i_zero and select keep their TT engineering limits.
+gate tb_code_sweep_ss.mono_bad abs 0 0.5
+gate tb_code_sweep_ss.i_fs_ratio range 0.99 1.01
+gate tb_code_sweep_ss.i_zero abs 0 0.01
+gate tb_code_sweep_ss.select_input_current_max_a range 0 1e-09
+gate tb_code_sweep_ff.mono_bad abs 0 0.5
+gate tb_code_sweep_ff.i_fs_ratio range 0.99 1.01
+gate tb_code_sweep_ff.i_zero abs 0 0.01
+gate tb_code_sweep_ff.select_input_current_max_a range 0 1e-09
+gate tb_code_sweep_fs.mono_bad abs 0 0.5
+gate tb_code_sweep_fs.i_fs_ratio range 0.99 1.01
+gate tb_code_sweep_fs.i_zero abs 0 0.01
+gate tb_code_sweep_fs.select_input_current_max_a range 0 1e-09
+
+metric linearity tb_code_sweep.inl_worst_lsb lower identity nonnegative
+# Sampled DNL over the 21 adjacent code pairs of the 40-code list (all 15 carries).
+metric dnl tb_code_sweep.dnl_worst_lsb lower identity nonnegative
+
+# All actual DUT external port groups; input/reference/load energy cannot bypass power.
+metric power tb_code_sweep.maximum_positive_input_power_w lower identity positive
+
+# Fixed public error offset; no candidate-dependent quantization.
+resolution linearity 0.01
+resolution dnl 0.01

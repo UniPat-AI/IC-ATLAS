@@ -1,0 +1,12 @@
+{
+  "budget_n": 50,
+  "trajectory_axis": "agent_cpu_end_v1",
+  "work_budget_enabled": false,
+  "work_slot_cpu_s": 0,
+  "scoring_policy": "history-qualification-cpu-end-v4",
+  "task_passed_threshold": 1.01,
+  "storage_bytes": 21474836480,
+  "native_timeout_sec": 46800.0,
+  "artifact": "layout.gds",
+  "final_scoring_policy": "direct-ratio-product-qualification-v3"
+}

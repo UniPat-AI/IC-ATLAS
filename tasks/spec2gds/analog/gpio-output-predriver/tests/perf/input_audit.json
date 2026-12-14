@@ -1,0 +1,360 @@
+{
+  "schema": "ams.input-loading-audit.v1",
+  "task": "gpio-output-predriver",
+  "decks": {
+    "drive_droop.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vvpwr",
+          "positive": "vpwr",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvka",
+          "positive": "vpwr_ka",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvcio",
+          "positive": "vcc_io",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vgnd",
+          "positive": "vgnd",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vgndio",
+          "positive": "vgnd_io",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm2",
+          "positive": "dm_h[2]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vdm1",
+          "positive": "dm_h[1]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vdm0",
+          "positive": "dm_h[0]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm2n",
+          "positive": "dm_h_n[2]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm1n",
+          "positive": "dm_h_n[1]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm0n",
+          "positive": "dm_h_n[0]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vhld",
+          "positive": "hld_i_h_n",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vovr",
+          "positive": "hld_i_ovr_h",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vod",
+          "positive": "od_h",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Voen",
+          "positive": "oe_n",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vslow",
+          "positive": "slow",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vout",
+          "positive": "out",
+          "negative": "0",
+          "stimulus": "pwl(0 0 100n 0 101n 1.8)"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "whole existing transient",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "observability only; no input-current/energy gate or tolerance has been qualified",
+      "limitations": [
+        "No calibrated input-loading/energy gate yet; positive/negative energy are reported separately.",
+        "Ideal ammeter insertion is algebraic observation, but numerical closure and alias-loop behavior still need native qualification."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "predrive_dynamics.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vvpwr",
+          "positive": "vpwr",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvka",
+          "positive": "vpwr_ka",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvcio",
+          "positive": "vcc_io",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vgnd",
+          "positive": "vgnd",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vgndio",
+          "positive": "vgnd_io",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm2",
+          "positive": "dm_h[2]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vdm1",
+          "positive": "dm_h[1]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vdm0",
+          "positive": "dm_h[0]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm2n",
+          "positive": "dm_h_n[2]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm1n",
+          "positive": "dm_h_n[1]",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm0n",
+          "positive": "dm_h_n[0]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vhld",
+          "positive": "hld_i_h_n",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vovr",
+          "positive": "hld_i_ovr_h",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vod",
+          "positive": "od_h",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Voen",
+          "positive": "oe_n",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vslow",
+          "positive": "slow",
+          "negative": "0",
+          "stimulus": "pwl(0 0 550n 0 551n 1.8)"
+        },
+        {
+          "name": "Vout",
+          "positive": "out",
+          "negative": "0",
+          "stimulus": "pwl(0 0 200n 0 201n 1.8 400n 1.8 401n 0 600n 0 601n 1.8 800n 1.8 801n 0)"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "whole existing transient",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "observability only; no input-current/energy gate or tolerance has been qualified",
+      "limitations": [
+        "No calibrated input-loading/energy gate yet; positive/negative energy are reported separately.",
+        "Ideal ammeter insertion is algebraic observation, but numerical closure and alias-loop behavior still need native qualification."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    },
+    "output_modes.spice": {
+      "voltage_sources": [
+        {
+          "name": "Vvpwr",
+          "positive": "vpwr",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvka",
+          "positive": "vpwr_ka",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 1.8)"
+        },
+        {
+          "name": "Vvcio",
+          "positive": "vcc_io",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vgnd",
+          "positive": "vgnd",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vgndio",
+          "positive": "vgnd_io",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vdm2",
+          "positive": "dm_h[2]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5 1700n 5 1701n 0 3300n 0 3301n 5)"
+        },
+        {
+          "name": "Vdm1",
+          "positive": "dm_h[1]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5 1700n 5 1701n 0 2500n 0 2501n 5 3300n 5 3301n 0 4100n 0 4101n 5)"
+        },
+        {
+          "name": "Vdm0",
+          "positive": "dm_h[0]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 2100n 0 2101n 5 2500n 5 2501n 0 2900n 0 2901n 5 3300n 5 3301n 0 3700n 0 3701n 5)"
+        },
+        {
+          "name": "Vdm2n",
+          "positive": "dm_h_n[2]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 1700n 0 1701n 5 3300n 5 3301n 0)"
+        },
+        {
+          "name": "Vdm1n",
+          "positive": "dm_h_n[1]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 1700n 0 1701n 5 2500n 5 2501n 0 3300n 0 3301n 5 4100n 5 4101n 0)"
+        },
+        {
+          "name": "Vdm0n",
+          "positive": "dm_h_n[0]",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5 2100n 5 2101n 0 2500n 0 2501n 5 2900n 5 2901n 0 3300n 0 3301n 5 3700n 5 3701n 0)"
+        },
+        {
+          "name": "Vhld",
+          "positive": "hld_i_h_n",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5.0)"
+        },
+        {
+          "name": "Vovr",
+          "positive": "hld_i_ovr_h",
+          "negative": "0",
+          "stimulus": "pwl(0 0 20n 0 60n 5 300n 5 301n 0 700n 0 701n 5)"
+        },
+        {
+          "name": "Vod",
+          "positive": "od_h",
+          "negative": "0",
+          "stimulus": "pwl(0 0 1100n 0 1101n 5 1500n 5 1501n 0)"
+        },
+        {
+          "name": "Voen",
+          "positive": "oe_n",
+          "negative": "0",
+          "stimulus": "pwl(0 0 500n 0 501n 1.8 1100n 1.8 1101n 0)"
+        },
+        {
+          "name": "Vslow",
+          "positive": "slow",
+          "negative": "0",
+          "stimulus": "0"
+        },
+        {
+          "name": "Vout",
+          "positive": "out",
+          "negative": "0",
+          "stimulus": "pwl(0 0 80n 0 81n 1.8 320n 1.8 321n 0 900n 0 901n 1.8 1300n 1.8 1301n 0 1900n 0 1901n 1.8 2300n 1.8 2301n 0 2700n 0 2701n 1.8 3100n 1.8 3101n 0 3500n 0 3501n 1.8 3900n 1.8 3901n 0 4300n 0 4301n 1.8)"
+        }
+      ],
+      "signed_delivered_energy_convention": "-integral(V(pos,neg)*I(source))",
+      "transient_integral_window": "whole existing transient",
+      "dc_power_only": false,
+      "new_circuit_elements": [],
+      "qualification": "observability only; no input-current/energy gate or tolerance has been qualified",
+      "limitations": [
+        "No calibrated input-loading/energy gate yet; positive/negative energy are reported separately.",
+        "Ideal ammeter insertion is algebraic observation, but numerical closure and alias-loop behavior still need native qualification."
+      ],
+      "observer": "per-DUT-port; source list retained only as explicit stimulus inventory",
+      "new_external_observer_elements": "One series ideal 0V ammeter per declared port; candidate DUT bytes unchanged."
+    }
+  },
+  "measurement_scope": "Every actual DUT external port, including grounds, shared references and loads. No fixture-source total is called DUT power.",
+  "implementation": "mk_perf_tb explicit external series 0V ammeters; port_audit.py actual-sample integration",
+  "native_qualified": false
+}

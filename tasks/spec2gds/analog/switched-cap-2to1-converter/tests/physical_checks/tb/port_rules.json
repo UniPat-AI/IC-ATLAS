@@ -1,0 +1,11 @@
+{
+  "schema": "ams.spec-gds.port-rules.v1",
+  "required_distinct_port_groups": [
+    [
+      "VDD",
+      "VSS",
+      "clk"
+    ]
+  ],
+  "allowed_alias_groups": []
+}

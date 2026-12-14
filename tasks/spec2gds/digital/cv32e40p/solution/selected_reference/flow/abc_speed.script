@@ -1,0 +1,23 @@
+&get -n
+&st
+&dch
+&nf
+&put
+&get -n
+&st
+&syn2
+&if -g
+&st
+&synch2
+&nf
+&put
+&get -n
+&st
+&dch
+&nf
+&put
+buffer -c
+topo
+stime -c
+upsize -c
+dnsize -c

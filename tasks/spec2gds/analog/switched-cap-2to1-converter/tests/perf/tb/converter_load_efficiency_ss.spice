@@ -1,0 +1,33 @@
+* Global FET corner ss: identical to converter_load_efficiency.spice except the .lib section (ss instead of tt); run once after the TT refinement pair has been accepted.
+* Same supply, clock, 6 pF output capacitor, initial condition, solver and
+* 25-period transient as converter_measurements.spice; only R1 is lowered from
+* 100 MOhm to 4.5 MOhm (about 200 nA at 0.9 V). It runs once, at a fixed 50 ns
+* maximum step, after the scored refinement pair has been accepted.
+.lib /root/.volare/sky130A/libs.tech/combined/sky130.lib.spice ss
+.include /root/.volare/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+V1 VDD 0 1.8
+V2 clk 0 0 pulse(0 1.8 {0.5/fclk} 10p 10p {0.5/fclk} {1/fclk})
+C1 vcm 0 6p m=1
+R1 vcm 0 4.5Meg m=1
+x1 VDD vcm clk 0 spec_dut
+
+.options method=gear maxord=2 chgtol=1e-17 trtol=1 reltol=1e-3 vntol=1e-6 abstol=1e-12
+.param fclk=32768
+.ic v(vcm)=0
+.tran {1/fclk/20} {25*1/fclk} 0 50n
+.save v(vcm) i(v1)
+.save v(VDD) v(clk) i(V1) i(V2)
+.control
+run
+meas tran vcm_avg_load avg v(vcm) from=610.352u to=762.939u
+print vcm_avg_load
+* Load current and power delivered into the 4.5 MOhm R1, sampled at each point.
+set numdgt=17
+set wr_vecnames
+set wr_singlescale
+let load_vcm_v = v(vcm)
+let load_current_a = v(vcm)/4.5e6
+let load_power_w = v(vcm)*v(vcm)/4.5e6
+wrdata load_output.dat load_vcm_v load_current_a load_power_w
+.endc
+.end
