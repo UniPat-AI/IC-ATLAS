@@ -1,125 +1,80 @@
-# IC-ATLAS Harbor Adapter
+# IC-ATLAS on Harbor
 
-This directory adds IC-ATLAS lifecycle support to an existing **Harbor 0.21.0**
-installation. It does not patch Harbor, install a replacement executable, or
-require installing this adapter as a Python package. Use Linux amd64, Python
-3.12 or newer, and Docker Engine with Compose. Task image dependencies remain
-the responsibility of each task's Dockerfile.
+The Spec-to-GDS adapters record checkpoint timing and run the verifier after the agent finishes. Use Harbor 0.21.0 on Linux amd64 with Python 3.12+, Docker Engine, BuildKit and Compose. For installation and a first digital run, see the [quickstart](../README.md#quickstart).
 
-Keep this directory alongside the task collection when publishing the repository:
-
-```text
-adapters/
-  ic_atlas_harbor/
-digital/
-analog/
-```
-
-The task directories may instead live under `tasks/`; pass their actual paths
-to `--path`. The adapter does not depend on a particular checkout location.
-
-## Select Harbor and Load the Adapter
-
-From the repository root, with the existing Harbor 0.21.0 environment active:
+Run these examples from the repository root. Choose a new trial name on each run.
 
 ```sh
-harbor --version
 export PYTHONPATH="$PWD/adapters${PYTHONPATH:+:$PYTHONPATH}"
-export PYTHONDONTWRITEBYTECODE=1
-export LITELLM_LOCAL_MODEL_COST_MAP=True
+export PYTHONDONTWRITEBYTECODE=1 LITELLM_LOCAL_MODEL_COST_MAP=True
+OUT="$(cd .. && pwd)/ic-atlas-results"
+mkdir -p "$OUT"
 ```
-
-The version must be `0.21.0`. If multiple Harbor installations exist, activate
-the intended environment or use its executable's full path. No change to the
-system-wide `harbor` command is needed.
-
-The adapters preserve the task's CPU and memory limits. Resource overrides,
-disabled limit enforcement, extra host mounts, and additional Compose files
-are rejected. Keep trial outputs outside this collection.
 
 ## Digital Oracle and No-Op
 
-Set `OUT` to a writable results directory outside the task collection. Use a new
-trial name for each invocation.
+To test the empty-submission path, run the AES task with the guarded no-op agent. Use `ic_atlas_harbor.digital:GuardedOracle` to submit the packaged reference.
 
 ```sh
-TASK=digital/aes
-OUT=/path/to/rollout-results
-harbor trials start -p "$TASK" \
+harbor trials start -p tasks/spec2gds/digital/aes \
   --env ic_atlas_harbor.digital:GuardedDockerEnvironment \
   -a ic_atlas_harbor.digital:GuardedNop \
   --trials-dir "$OUT" --trial-name aes-noop
 ```
 
-For the packaged reference, select `ic_atlas_harbor.digital:GuardedOracle` and
-a new trial name. Oracle explicitly makes the reference solution available to
-the reference agent.
-
 ## Analog Oracle and No-Op
 
+Run the Bandgap reference through layout extraction and electrical simulation. To test an empty submission, select `ic_atlas_harbor.analog.agents.offline:OfflineNop`.
+
 ```sh
-TASK=analog/bandgap-reference
-OUT=/path/to/rollout-results
-harbor trials start -p "$TASK" \
+harbor trials start -p tasks/spec2gds/analog/bandgap-reference \
   --env ic_atlas_harbor.analog.agents.analog_environment:AnalogOfflineEnvironment \
-  -a ic_atlas_harbor.analog.agents.offline:OfflineNop \
-  --trials-dir "$OUT" --trial-name bandgap-noop
+  -a ic_atlas_harbor.analog.agents.offline:OfflineOracle \
+  --trials-dir "$OUT" --trial-name bandgap-oracle
 ```
 
-For the packaged reference, select
-`ic_atlas_harbor.analog.agents.offline:OfflineOracle` and a new trial name.
-The adapter reads the target task's verifier CPU and memory allocation and
-applies it after sealing the agent's execution interval.
+If the image build needs host networking, append `--environment-kwarg build_network=host`. The agent and verifier containers still run offline.
 
-Oracle reports only final design quality to Harbor. Digital tasks expose
-`reward`; analog tasks expose `final_score`. Oracle does not publish an OTQ
-reward. Native verification, checkpoint evaluation and detailed audit records
-are retained. Model and no-op reward reporting is unchanged.
+## Black-box tasks
 
-For an analog Dockerfile build that needs host networking, append
-`--environment-kwarg build_network=host` to the Harbor command. This optional
-setting accepts `default`, `host`, or `none` and affects only Docker build steps;
-the agent and verifier containers still run with `network_mode: none`. Omit it
-to retain Docker's normal build networking. It does not apply to prebuilt images
-and does not change the shared Docker daemon configuration.
-
-## Model Trials
-
-The digital launcher accepts a Harbor `TrialConfig` JSON for a host-side agent:
+Use Harbor's built-in `oracle` or `nop`. Harbor starts the reference service, then grades the submitted netlist in a separate verifier. Both image builds need working Docker networking. The NVDLA verifier requests 32 CPUs and 100 GiB of RAM.
 
 ```sh
-python -m ic_atlas_harbor.digital.runner --config /path/to/trial.json
+harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
+  --trials-dir "$OUT" --trial-name nvdla-oracle
 ```
 
-For analog native Claude Code or Codex, keep the model endpoint and API key in
-the host environment as `IC_ATLAS_MODEL_BASE_URL` and `IC_ATLAS_MODEL_API_KEY`.
-Only the fixed inference relay is reachable from the offline agent container.
-The agent executable must already be available locally; the adapter does not
-download it.
+For a model trial, select your configured Harbor agent and model. Each circuit has an `-anonymous` and an `-anotated` directory. The latter includes descriptions of the circuit and its ports.
+
+## Model trials
+
+**Digital.** Use a host-side Harbor agent that can operate the offline container. Create `$OUT/trial.json` and replace the example agent import path and model ID with your own.
+
+```json
+{
+  "task": {"path": "tasks/spec2gds/digital/gcd"},
+  "agent": {"import_path": "your_agent_package:YourAgent", "model_name": "provider/model-id"},
+  "trials_dir": "../ic-atlas-results",
+  "trial_name": "gcd-model"
+}
+```
 
 ```sh
-python -m ic_atlas_harbor.analog.run_analog analog/bandgap-reference \
-  --agent claude-code --runtime /path/to/claude --model MODEL \
-  --jobs-dir /path/to/rollout-results/jobs --job-name bandgap-model --run
+python -m ic_atlas_harbor.digital.runner --config "$OUT/trial.json"
 ```
 
-For Codex, use `--agent codex` and a vendor directory containing `bin/codex` as
-`--runtime`. Omitting `--run` previews the command. `--validate-only` checks the
-task without a model executable, credentials, or Docker execution.
+**Analog.** Set `IC_ATLAS_MODEL_BASE_URL` and `IC_ATLAS_MODEL_API_KEY` on the host. The offline agent reaches inference through the adapter's relay. Set `CLAUDE_BIN` to your local Linux amd64 Claude Code executable and `MODEL` to your model ID.
 
-## Lifecycle and Scoring
+```sh
+python -m ic_atlas_harbor.analog.run_analog tasks/spec2gds/analog/bandgap-reference \
+  --agent claude-code --runtime "$CLAUDE_BIN" --model "$MODEL" \
+  --jobs-dir "$OUT/jobs" --job-name bandgap-model --run
+```
 
-Use the paired adapter environment and agent shown above. The built-in
-`-a nop` or `-a oracle` alone does not establish IC-ATLAS timing evidence.
+Omit `--run` to preview the command. For Codex, use `--agent codex` and point `--runtime` to a vendor directory containing `bin/codex`. `--validate-only` checks the task without starting a model or Docker.
 
-The adapter records and seals the agent CPU interval, closes agent execution
-before grading, and preserves the existing offline and hidden-test policies.
-An unsuccessful interval seal aborts grading and produces no reward.
-Digital tasks additionally bind the staged tests and root manifest to the
-trusted guard. Analog tasks retain the existing shared-container resource
-transition. The `otq_score` and `final_score` definitions, reference designs,
-checkpoint budgets, and task timeouts are unchanged.
+## Results
 
-This adapter targets single-step task execution. It does not add regrading,
-resuming a sealed trial, or a separate-verifier migration. A successful import
-or command preview is not a substitute for full image and EDA validation.
+Open `$OUT/<trial-name>/result.json` for the trial outcome and `verifier/` in the trial directory for individual checks. A completed trial has `exception_info: null`. A Spec-to-GDS oracle reports final quality under `reward` (digital) or `final_score` (analog). The reference scores 1. A better qualified design can score higher.
+
+Optimization Trajectory Quality (OTQ) averages the best verified checkpoint quality over the agent's actual CPU time, then multiplies it by the fraction of admitted unique checkpoints that qualified. The adapters seal the single-step agent interval before grading. Keep the task's resource limits and mounts when using these adapters.
