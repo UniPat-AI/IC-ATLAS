@@ -26,7 +26,7 @@ export PYTHONPATH="$PWD/adapters${PYTHONPATH:+:$PYTHONPATH}"
 export PYTHONDONTWRITEBYTECODE=1 LITELLM_LOCAL_MODEL_COST_MAP=True
 ```
 
-**Digital Spec-to-GDS: GCD** (16 CPUs, 24 GiB)
+**Digital Spec-to-GDS**
 
 ```sh
 harbor trials start -p tasks/spec2gds/digital/gcd \
@@ -35,7 +35,7 @@ harbor trials start -p tasks/spec2gds/digital/gcd \
   --trials-dir ../ic-atlas-results --trial-name gcd-oracle
 ```
 
-**Analog Spec-to-GDS: Bandgap reference**
+**Analog Spec-to-GDS**
 
 ```sh
 harbor trials start -p tasks/spec2gds/analog/bandgap-reference \
@@ -44,7 +44,7 @@ harbor trials start -p tasks/spec2gds/analog/bandgap-reference \
   --trials-dir ../ic-atlas-results --trial-name bandgap-oracle
 ```
 
-**Black-box reconstruction: NVDLA** (32 CPUs, 100 GiB for the verifier)
+**Black-box reconstruction**
 
 ```sh
 harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
