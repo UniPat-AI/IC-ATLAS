@@ -1,15 +1,13 @@
 {
- "format": "chip-wlm-stage-config-v1",
  "family": "harbor_entry",
  "wire_load_model": "5K_hvratio_1_1",
  "sta": "/opt/chip/technology-power-v34/bin/sta",
  "sta_timeout_sec": 7200,
  "max_parallel": 8,
- "rule": "2026-11-25: delay and power use set_wire_load_model 5K_hvratio_1_1; the hold check uses ideal clocks with the same wire load and constraints and covers hold, removal, clock-gating hold and minimum output delay; any negative slack => PPA 0",
+ "rule": "Delay and power use the 5K_hvratio_1_1 wire-load model. Ideal-clock hold checks use the same wire-load model and constraints. A negative slack on a hold, removal, clock-gating hold, or minimum output-delay check gives zero PPA credit.",
  "reference_metrics": {
   "area": 6904.828,
   "delay": 6.134234,
   "power": 0.0002667350415263971
- },
- "reference_oracle_run": "original"
+ }
 }
