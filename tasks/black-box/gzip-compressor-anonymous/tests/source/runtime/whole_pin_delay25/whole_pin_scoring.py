@@ -19,7 +19,7 @@ PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'
-POWER_SHA = 'f841a81202f2ce636933a590bffb4eb00258db0cd7ad0b72a4c4a69bc6b9d6cd'
+POWER_SHA = '436aa5c6b4736f158ed12d1e88fedec3382a61c22d97056b80dd0e14c7b3bb11'
 RUNTIME_SHA = '14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981'
 
 
