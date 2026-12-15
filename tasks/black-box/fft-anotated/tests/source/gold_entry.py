@@ -1,8 +1,4 @@
-"""Load an unchanged common entry with the guarded current-gold scoring API.
-
-Only private Python import wiring is adapted. Existing entry/core source files,
-functional verdicts, numerical functions and raw metrics remain unchanged.
-"""
+"""Verify the reference corpus and grade the submitted netlist."""
 import argparse
 import hashlib
 import importlib.util
@@ -10,14 +6,13 @@ from pathlib import Path
 import sys
 import types
 
+sys.path.insert(0, "/p3")
 import gold_production as gold
 import baseline_rebind as rebind
 from gold_transport_support import canonical, remove_leaf
 
 
 def run(settings_path, config_path, *, log_root=Path('/logs/verifier')):
-    # This must precede settings/source/producer reads: a missing guard cannot
-    # leave an earlier numeric reward behind before the old entry starts.
     root = canonical(Path(log_root))
     root.mkdir(parents=True, exist_ok=True)
     for name in ('reward.txt', 'reward.json'):
@@ -33,8 +28,6 @@ def run(settings_path, config_path, *, log_root=Path('/logs/verifier')):
         '3d02518643e01f721649392fa120119f92e5cc9a5e97aa4ccecd7db3546c4b81',
         'd32340acb11f4be39933344ce9f0bc7e87377e0e1068db0c966ecf4b502e4110',
     }
-    # Other frozen transport profiles can be supplied with an explicit exact
-    # expected pin; this does not change their source or score semantics.
     gold.require(entry_ref['sha256'] in allowed or
                  entry_ref['sha256'] == settings.get('expected_frozen_entry_sha256'),
                  'unsupported frozen outer entry')

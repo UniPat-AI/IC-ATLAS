@@ -77,8 +77,6 @@ def validate_ppa_config(ppa, root, functional_report):
 
 def _source(record, role, path, deadline):
     path = canonical(path)
-    # v2 pilot: 32 MiB (v1: 8 MiB), the change approved for rs_decoder. PPA metrics grow with the sequential cell count
-    # (the fft v2 reference metrics are 6.1 MB); a correct core with more flops must not lose its reward to this cap.
     # The entry audit stays <= 64 MiB.
     raw = read_bytes(path, 32*1024*1024, deadline)
     record.setdefault('scoring_source_paths', {})[role] = str(path)

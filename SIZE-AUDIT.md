@@ -1,6 +1,6 @@
 # Black-box task sizes
 
-The 36 black-box tasks contain 18,672 files totaling 8.31 GiB in a checkout. Counting identical contents once gives 3.95 GiB before Git compression.
+The 36 black-box tasks contain 18,328 files totaling 8.14 GiB in a checkout. Counting identical contents once gives 3.88 GiB before Git compression.
 
 The largest file is the 91.16 MiB OpenSTA source archive used by VeriGPU. [Archive](tasks/black-box/verigpu-anonymous/tests/source/private/generic-ad-deps/c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0)
 
@@ -8,23 +8,23 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 
 | Circuit | Anonymous task | Annotated task | Reference | Verifier |
 | --- | ---: | ---: | ---: | ---: |
-| camellia | 30.39 | 30.39 | 3.63 | 19.46 |
-| cv32e40p | 29.40 | 29.40 | 5.30 | 14.84 |
-| ddr3-axi | 19.52 | 19.53 | 0.86 | 14.53 |
-| ethernet | 103.75 | 103.75 | 1.53 | 97.77 |
-| fft | 303.13 | 303.13 | 2.23 | 294.98 |
-| fpga-foc | 913.43 | 913.43 | 5.03 | 902.72 |
-| gzip-compressor | 427.20 | 427.20 | 5.99 | 412.86 |
-| ita | 193.83 | 193.83 | 33.55 | 152.10 |
-| jpeg-decoder | 310.39 | 310.39 | 5.50 | 294.60 |
-| jpegls-encoder | 142.22 | 142.22 | 3.91 | 132.99 |
-| nvdla | 106.82 | 106.82 | 5.95 | 95.21 |
-| opentpu16 | 325.45 | 325.46 | 9.18 | 308.40 |
-| redmule | 78.92 | 78.92 | 3.20 | 38.22 |
-| rs-decoder | 278.05 | 278.05 | 0.54 | 273.73 |
-| veer-eh1 | 431.10 | 431.12 | 20.03 | 389.66 |
-| verigpu | 382.76 | 382.76 | 1.08 | 377.59 |
-| vortex | 130.63 | 130.64 | 50.50 | 16.51 |
-| wb-dma | 47.86 | 47.86 | 4.70 | 34.56 |
+| camellia | 29.35 | 29.35 | 3.62 | 18.43 |
+| cv32e40p | 29.12 | 29.12 | 5.30 | 14.56 |
+| ddr3-axi | 19.48 | 19.48 | 0.85 | 14.49 |
+| ethernet | 103.51 | 103.52 | 1.52 | 97.54 |
+| fft | 297.23 | 297.23 | 2.22 | 289.07 |
+| fpga-foc | 904.69 | 904.70 | 5.02 | 894.00 |
+| gzip-compressor | 426.94 | 426.94 | 5.98 | 412.60 |
+| ita | 193.80 | 193.80 | 33.53 | 152.09 |
+| jpeg-decoder | 268.87 | 268.87 | 5.49 | 253.08 |
+| jpegls-encoder | 142.01 | 142.01 | 3.90 | 132.79 |
+| nvdla | 97.15 | 97.15 | 5.93 | 85.56 |
+| opentpu16 | 325.15 | 325.16 | 9.16 | 308.12 |
+| redmule | 78.70 | 78.70 | 3.19 | 38.01 |
+| rs-decoder | 274.12 | 274.12 | 0.53 | 269.80 |
+| veer-eh1 | 430.80 | 430.82 | 20.02 | 389.36 |
+| verigpu | 381.51 | 381.51 | 1.08 | 376.35 |
+| vortex | 130.32 | 130.33 | 50.48 | 16.21 |
+| wb-dma | 37.25 | 37.26 | 4.69 | 23.96 |
 
 For NVDLA, 109 distinct input files contain 264,156 stimulus rows and occupy 72.55 MiB. The two probe drivers compile separate models for batch replay and interactive experiments.

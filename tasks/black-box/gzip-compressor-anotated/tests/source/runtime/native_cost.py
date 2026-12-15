@@ -8,7 +8,6 @@ import signal
 import sys
 
 HERE = Path(__file__).resolve().parent
-# clx-tpl2-B-v1: the fixed power cases and windows come from the pinned source plan
 PRODUCTION_SHA = '09c66005b9f643ddf017685e2d69916d6963f7690ec611cd76430fa134782722'
 RUNTIME_SHA = '14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981'
 
@@ -80,7 +79,6 @@ def main():
         settings = json.loads(checked(cfg['functional_settings']).read_text())
         plan = json.loads(checked(cfg['source_power_plan']).read_text())
         planned_ids = plan.get('expected_case_ids')
-        # clx-tpl2-B-v1: every fixed power case of the pinned source plan, each with its own window
         if (plan.get('format') != 'chip-ppa-power-plan-v1' or type(planned_ids) is not list or not planned_ids
                 or len(set(planned_ids)) != len(planned_ids)
                 or [c.get('id') for c in plan.get('cases', [])] != planned_ids):

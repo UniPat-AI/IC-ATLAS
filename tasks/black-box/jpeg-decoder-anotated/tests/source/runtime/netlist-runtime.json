@@ -1,13 +1,7 @@
 {
   "PPA_enabled": true,
-  "actual_performance_ancestor": {
-    "path": "W/v2all/jpeg_decoder/package/evidence",
-    "scope": "v2 (SRAM boundary): budgets re-measured on the v2 oracle in the v2 verifier; see package REPORT-B.md",
-    "sha256": null
-  },
   "budget_basis": {
-    "case_timeout_headroom": "v2 per-case budget: max(v1 2400 s, 3x the slowest v2 oracle case)",
-    "evidence": "package/evidence/oracle-timing.json",
+    "case_timeout_headroom": "Maximum of 2400 seconds and three times the slowest reference case.",
     "verifier_cpus": 16,
     "workers": 16
   },
@@ -18,13 +12,6 @@
   "format": "chip-jpeg-native-two-phase-runtime-v1",
   "full_suite_actual_qualified": true,
   "mode": "native_two_phase_sram_boundary_same_graph_F_then_P",
-  "numeric_baseline": {
-    "fixed_power_windows": 4,
-    "original_case_count": 168,
-    "power_config_sha256": "7dd2cfe7ce755d32c645062e759a2c5549004a3dcf17a5ef3b16f130126ed0c7",
-    "reference_metric_sha256": "261bc298cb6cc77c9be7c95fc9f3d6e16b4f8d6f5002cc412e180190f20af3e4",
-    "status": "v2_baseline_measured_in_verifier"
-  },
   "performance_budget_established": true,
   "response_seconds": 10,
   "stage_lifecycle": "F process finishes and reaps before separate P process; one qualified manager within each stage",

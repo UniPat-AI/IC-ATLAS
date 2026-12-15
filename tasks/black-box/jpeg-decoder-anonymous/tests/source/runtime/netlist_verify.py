@@ -59,7 +59,7 @@ def main():
         config = ROLE/'netlist-config.json'
         runtime=json.loads((ROLE/'netlist-runtime.json').read_text())
         if runtime.get('performance_budget_established') is not True:
-            raise RuntimeError('new-boundary mapped performance qualification pending')
+            raise RuntimeError('missing verifier performance budget')
         snapshot=load(ROLE/'netlist_engine/safe_snapshot.py','r4_safe_snapshot')
         try:
             copied=snapshot.snapshot_netlist(Path(os.environ.get('SUBMISSION','/app/submission')),

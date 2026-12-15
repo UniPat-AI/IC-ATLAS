@@ -19,7 +19,7 @@ opt/chip/functional_registry/gold-production-attachment.json	f	0o640	0	1002	2310
 opt/chip/functional_registry/historical-source-evidence.json	f	0o640	0	1002	86566	0df38993dc8881bd4a1611a88313c56169d0bf5aaa44bac021e91a4736321e92
 opt/chip/interface.json	f	0o640	0	1002	5417	47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6
 opt/chip/native-cost-config.json	f	0o640	0	1002	5633	67fd971cf90889643a8ca72b7910b01e64a28522c910d1817b884077bfa41e9b
-opt/chip/native_cost.py	f	0o640	0	1002	11245	357396ffe9ff6df3ac42e7e19247d4b118f14667fd3977a26b8345fc1ffeef91
+opt/chip/native_cost.py	f	0o640	0	1002	11061	9ceb44f7942fb9342884063de76007acc758be3df38bbcf8073384299c65a928
 opt/chip/netlist-config.json	f	0o640	0	1002	305558	9d9dc50cca91fc88cc303a2ea01a1829cfcf7d9f97a67b247410920b5151bb6b
 opt/chip/netlist_binding	d	0o750	0	1002	0	-
 opt/chip/netlist_binding/functional_binding.py	f	0o640	0	1002	12252	be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f
@@ -56,7 +56,7 @@ opt/chip/power_startup.py	f	0o640	0	1002	3252	24b02619eff5333431a28e88ebf635a393
 opt/chip/ppa_measure.py	f	0o640	0	1002	70287	3f1decac640b8eb92256795dfc18476347567dd8567cf75b7846bafb09e0adec
 opt/chip/ppa_private	d	0o750	0	1002	0	-
 opt/chip/ppa_private/reference-functional-binding.json	f	0o640	0	1002	666	ff610472893f6a44e63b849b0e877f7ee2341ce1dad2b90f8fd0031f5341f48f
-opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1002	267610	bbdabaca189b977eb1a6883423511e931987c345ddd35fa5cfd07bde69733958
+opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1002	13071	f60831574dac973fc69da8e34b38c4c3b7be4cae4a46996fa425196a625724e5
 opt/chip/ppa_private/workload-plan-native.json	f	0o640	0	1002	7647	4f44b5dfe099c4a6d51a5e6e5b7854b9726e0f478b7cd08c417be9e2a215dd1a
 opt/chip/scoring	d	0o750	0	1002	0	-
 opt/chip/scoring/ppa_scoring.py	f	0o640	0	1002	40926	1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529
@@ -2320,10 +2320,10 @@ tests/baseline_rebind.py	f	0o644	0	0	29772	10e41ba9f25e1a3f8ca264521368aa012c52f
 tests/cycle_weighting.py	f	0o444	0	0	3443	66f2beac6c8c0706d83d7b83e09111b9040aab8476984803313326d784b09ca8
 tests/cycle_weights.json	f	0o444	0	0	55120	a40c81f8fe05e3f28c6cb40edbed59baa95d4798ca9626f0be7cd0b0be1c401e
 tests/entry.json	f	0o644	0	0	3751	67b4a60e82455169e8b117c267a5adccb8d2800dc9a5332b1ce8b5d35d5c45d1
-tests/gold-entry-settings.json	f	0o644	0	0	4324	274f4575fb6f0ac3001c9978c673dd84ea827e4efcd36f7b05153df3fa21011c
-tests/gold_entry.py	f	0o644	0	0	2922	a97683d582edee87c5c8d7673fcf49556d057554c7c67748e142f49006410f6e
+tests/gold-entry-settings.json	f	0o644	0	0	4324	948bffd080889134a8c4ae53afdf4802e6c0416c028bb4ad48901187d4928a91
+tests/gold_entry.py	f	0o644	0	0	2593	51a4100daf6710245c261b3d0aee17dff043d414da558f9487a69aba4e1eac13
 tests/gold_production.py	f	0o644	0	0	31941	3684bcda7db333926e4b36842e3a4827ca5108e800f782901b7a8961958868d9
-tests/harbor_entry.py	f	0o644	0	0	24096	3d02518643e01f721649392fa120119f92e5cc9a5e97aa4ccecd7db3546c4b81
+tests/harbor_entry.py	f	0o644	0	0	23858	ae5f33108c208858f944b47297ea58dcb0598a70b9a9356faed6b66f8222c8a1
 tests/ppa-policy-v5.json	f	0o644	0	0	247	8478ac4504bd18254ccefe37053d32fde87700c253cfae4f8099766dd9162590
 tests/ppa_scoring.py	f	0o644	0	0	40926	1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529
 tests/runtime_support.py	f	0o644	0	0	22389	a5c25dfc455dbdba329cd898e7d2c847d4c983f07b925596979cb8bdcec0c6af

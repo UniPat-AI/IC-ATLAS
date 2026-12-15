@@ -26,7 +26,7 @@ opt/chip/native_capture.py	f	0o640	0	1000	11141	15f9c9cf0e4a0b66129200e639e4eb03
 opt/chip/native_cost.py	f	0o640	0	1000	4989	45784b19005e345762b5cc5269cb4ff585a42c5f67e93cb7cf6d4aad178738d0
 opt/chip/native_functional.py	f	0o640	0	1000	2591	e67fee85309f5915f28b382afbda147a2f2e25cc75e43a7b201a78321e371ca7
 opt/chip/netlist-config.json	f	0o640	0	1000	304524	bf02f56e3a8eed476396ee828c8b346f2c7772b215e472ca433d7deab794dbbe
-opt/chip/netlist-runtime.json	f	0o640	0	1000	1306	3b8a8c34aaabe1db97b95753d4c119ddd3be245e4baf40dcb27e3cf420c8fbcd
+opt/chip/netlist-runtime.json	f	0o640	0	1000	690	5de60b23ec738a94e94c4724a65025800876ada0966b6757c5b7e48e25fb4691
 opt/chip/netlist_binding	d	0o750	0	1000	0	-
 opt/chip/netlist_binding/functional_binding.py	f	0o640	0	1000	12252	be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f
 opt/chip/netlist_engine	d	0o750	0	1000	0	-
@@ -46,7 +46,7 @@ opt/chip/netlist_ppa/direct_power.py	f	0o640	0	1000	23527	72e88faf22abc2369305b4
 opt/chip/netlist_ppa/native_scoring.py	f	0o640	0	1000	23870	db7b2f66d51a2c6c45ae730f79d2dd53240b96287c28c148a9eea72a635af36b
 opt/chip/netlist_ppa/official_native.py	f	0o640	0	1000	16318	fe15a4582a077c42bcb631998cd03e24047ece015e4a9c7cb71714e92265aaeb
 opt/chip/netlist_ppa/power_core.py	f	0o640	0	1000	35588	f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54
-opt/chip/netlist_verify.py	f	0o644	0	0	10475	4298b638fb572c7c5e9fb162c0006eaf722b66867ba5603a48036cbd2a625c10
+opt/chip/netlist_verify.py	f	0o644	0	0	10457	f3663599314089112988ac0adc91052f6762625f867206b74dd9d63c53668926
 opt/chip/observer.py	f	0o640	0	1000	2204	ecddcad646fb58fb4e67dec43f4d275f5237206cdc0ccbb9754e5c6bf8140a2e
 opt/chip/original_tb.sv	f	0o640	0	1000	3194	3240dccf08b1691d238bf2b02e2ce5dd1290fbedbdffa0db57172ee6702ddbf9
 opt/chip/output-qualification.json	f	0o640	0	1000	2004	fb10c97dc5141c75e9943a0ea0f8d9bf52e1b5414a394350427e50e7302b6ef6
@@ -62,8 +62,7 @@ opt/chip/power_view.py	f	0o640	0	1000	8149	97929121598a35eaa7bf431b2f337a4acc41c
 opt/chip/ppa_measure.py	f	0o440	0	1000	53508	f3542e5b6402f37a6d6620099a3261c1c2a5a503652f16df5fcd11fac2ab2fd6
 opt/chip/ppa_private	d	0o750	0	1000	0	-
 opt/chip/ppa_private/reference-functional-binding.json	f	0o640	0	1000	666	b486b033cfe2330cfb7e151eeac86b1eacce34cb4991687b03707bd1d05e8194
-opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1000	43532212	cb30bcd4417d055fc11402ad82189b42448bf958683f790999f2d3e869fc11ee
-opt/chip/ppa_private/reference-provenance.json	f	0o640	0	1000	4243	c91210321c1dde2b13d30ac9fb3c54c273c6bc41fe16eb1ea521a83977a523b2
+opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1000	15188	4222ac784dfabb032d236afab9973a9eaae93e5c3b7556ab1c45c5ddace922ef
 opt/chip/ppa_private/workload-plan-native.json	f	0o640	0	1000	5144	ff67f865732ad54b9637540472ab1b9fbfdd605ce5c1f7417892a2dab4316b01
 opt/chip/ppa_scoring.py	f	0o640	0	1000	41356	e83930c2ef3dd8cee99ff47f783ef0e0a5d4a017fdd41be32023460ce9f30b2a
 opt/chip/projection.py	f	0o640	0	1000	6323	ddd64e1126f49d03d12bbd830d08cfe89fdd74b93b7ace17eeba0a24befadbc0

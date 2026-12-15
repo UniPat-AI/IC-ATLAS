@@ -52,7 +52,7 @@ COPY --from=compile --chown=0:0 --chmod=0755 /opt/chip_reference/model/replay.vv
 COPY --from=compile --chown=0:0 --chmod=0755 /opt/chip_reference/session/pins.vvp /opt/chip_reference/session/pins.vvp
 COPY --chown=1001:1001 --chmod=0600 source/service/build_reference.py source/service/extract_native.py source/service/gate_probe_adapter.py source/service/gate_runtime.py source/service/gate_shell.py source/service/healthcheck.py source/service/instance_quota.py source/service/interface.json source/service/native_pin_protocol.py source/service/oracle.py source/service/output_qualification.py source/service/qualification.json source/service/row_codec.py /opt/chip_reference/
 COPY --chown=0:0 --chmod=0644 source/payload/model/batch-driver.sv source/payload/model/functional.v source/payload/model/identity.json source/payload/model/named_settle.vpi source/payload/model/official-batch-compile.json source/payload/model/simulation.json source/payload/model/state-policy.json /opt/chip_reference/model/
-COPY --chown=0:0 --chmod=0644 source/rebuild/files/opt/chip_reference/session/compile-receipt.json source/rebuild/files/opt/chip_reference/session/compile.stderr source/rebuild/files/opt/chip_reference/session/compile.stdout source/rebuild/files/opt/chip_reference/session/pins.sv source/rebuild/files/opt/chip_reference/session/profile.json /opt/chip_reference/session/
+COPY --chown=0:0 --chmod=0644 source/rebuild/files/opt/chip_reference/session/compile-receipt.json source/rebuild/files/opt/chip_reference/session/pins.sv source/rebuild/files/opt/chip_reference/session/profile.json /opt/chip_reference/session/
 ENV PROBE_MAX_SESSIONS=1 PROBE_MAX_RUNS=1 PROBE_MAX_PARALLEL=1
 WORKDIR /scratch
 ENV REFERENCE_DIAGNOSTICS=/scratch/reference-diagnostics

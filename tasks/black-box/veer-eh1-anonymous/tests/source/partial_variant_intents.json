@@ -1,5 +1,0 @@
-{
-  "dma_read_low_byte_zero": "Clear the low byte of the DMA slave read data output of the unchanged core; every other pin is untouched.",
-  "external_irq_ignored": "Tie the external interrupt request inputs of the unchanged core to zero; every other input and output is untouched.",
-  "jtag_tdo_stuck_low": "Force the JTAG data output of the unchanged core to zero; every other pin is untouched."
-}

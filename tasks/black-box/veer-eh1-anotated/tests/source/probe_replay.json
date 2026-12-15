@@ -1,8 +1,0 @@
-{
-  "format": "chip-probe-replay-v1",
-  "adapter": "probe_replay_adapter.py",
-  "private_dir": "/opt/grader",
-  "command": ["probe", "run", "{stimulus}", "-o", "{output}"],
-  "timeout_sec": 3600,
-  "parallel": 1
-}

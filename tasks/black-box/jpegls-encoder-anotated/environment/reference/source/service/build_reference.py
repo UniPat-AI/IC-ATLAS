@@ -54,8 +54,6 @@ def main():
     inputs = {str(path): sha(path) for path in [HERE / 'model/functional.v', HERE / 'model/cells.v', harness]}
     completed = subprocess.run(argv, cwd=directory, stdin=subprocess.DEVNULL,
                                capture_output=True, timeout=120)
-    (directory / 'compile.stdout').write_bytes(completed.stdout)
-    (directory / 'compile.stderr').write_bytes(completed.stderr)
     if completed.returncode:
         raise RuntimeError('private pin/time shell compile failed: ' + completed.stderr.decode(errors='replace')[-2000:])
     profile = {
@@ -79,7 +77,6 @@ def main():
         'exit_code': completed.returncode, 'input_sha256': inputs,
         'inputs_unchanged': all(sha(path) == digest for path, digest in inputs.items()),
         'compiler': profile['compiler'], 'model': profile['model'],
-        'stdout': ref(directory / 'compile.stdout'), 'stderr': ref(directory / 'compile.stderr'),
         'mapping_executed': False, 'hidden_data_used': False,
     }
     if not receipt['inputs_unchanged']:
