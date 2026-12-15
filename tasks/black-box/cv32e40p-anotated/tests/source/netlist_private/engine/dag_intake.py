@@ -219,7 +219,7 @@ def export_mapped_oracle(config_path,mapped_json,work,result_path):
                       exporter_sha256=m.sha(__file__),module_count=len(graph['modules']),definition_cell_count=sum(len(v['cells']) for v in graph['modules'].values()),cell_count=sum(cells.values()),cell_counts=dict(sorted(cells.items())),
                       state_count=sum(states.values()),known_state_count=sum(count for (typ,value),count in states.items() if value!='x'),source_init_transport=m.artifact(work/'source-init-transport.json'),
                       hierarchy_flattened=False,projection='Only per-definition structural aliases/INIT metadata normalized. Repeated instances retain full exact multiplicity and state. No raw RTL, synthesis, optimization, ABC or hierarchy flatten executed.',
-                      next='Use oracle.v through the same preserve_dag intake, then actual complete original F. No prior generic F or partial P case extrapolation.')
+                      next='Run preserve_dag intake on oracle.v and run the full functional test suite.')
         code=0
     except Exception as exc:result.update(error_type=type(exc).__name__,error=str(exc));code=3
     m.dump(result_path,result);return code

@@ -5,7 +5,7 @@ opt/cad	l	0o777	0	0	0	/opt/ppa-cad
 opt/chip	d	0o755	0	0	0	-
 opt/chip/netlist_private	d	0o755	0	0	0	-
 opt/chip/netlist_private/base-cells.v	f	0o600	0	0	220307	7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363
-opt/chip/netlist_private/baseline-grader-config.json	f	0o644	0	0	84794	f03d7bc69edc539997588b72f17376e864ccb8ca9c93eab1410ba12ae4f5ffd5
+opt/chip/netlist_private/baseline-grader-config.json	f	0o644	0	0	84794	90e0105b27068e09d89190a830c7f89df52f1986316b934640fe4395f083a500
 opt/chip/netlist_private/binding	d	0o700	0	0	0	-
 opt/chip/netlist_private/binding/functional_binding.py	f	0o600	0	0	12252	be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f
 opt/chip/netlist_private/case-records	d	0o700	0	0	0	-
@@ -36,14 +36,12 @@ opt/chip/netlist_private/current_gold/output-qualification.json	f	0o600	0	0	845	
 opt/chip/netlist_private/current_gold/registry.json	f	0o600	0	0	356406	ed898669b36874d181e319e5221bba369eb819609f66023139f75319e966d88e
 opt/chip/netlist_private/current_gold/release.json	f	0o600	0	0	243202	2d60af61b004e1790c0ef5f6463eac07666fdf0588496d824d9d73498ab06e81
 opt/chip/netlist_private/current_gold/runtime_guard.py	f	0o600	0	0	15565	d7dfda14dc4492c16e5fb47a94b048fb52cb90d43e7278a9f6eaf1e7d90e586d
-opt/chip/netlist_private/direct-power-plan.json	f	0o644	0	0	4247	ba04bd7a87150c4f04736714d4c436e39fd86340b2ae3e8c16cef0beceebcd52
+opt/chip/netlist_private/direct-power-plan.json	f	0o644	0	0	4247	38a286b7ee81afbf9e9774e39b2a2d230ca2d87a0668ea0d7114a3754a127d87
 opt/chip/netlist_private/direct_plan.py	f	0o600	0	0	3963	d7ddc55e7ce3204a6152553cc27f2814989ab6d72f253c2ec15ab35da8bba4f8
 opt/chip/netlist_private/engine	d	0o700	0	0	0	-
-opt/chip/netlist_private/engine/API.private.md	f	0o400	0	0	3257	520f281b1630bd00ee2ead67db950e6c6b3b05ad4c68909998dff0089843dfd0
+opt/chip/netlist_private/engine/API.private.md	f	0o400	0	0	763	f5558c5ded724acd7202c33e183b770c49e5cf50c06daff757122179aa044178
 opt/chip/netlist_private/engine/README.private.md	f	0o600	0	0	753	9d567cc235d1279380d8624e2f287fc79a631bc54056cb87aabaf58c6436dadb
-opt/chip/netlist_private/engine/actual-artifacts.json	f	0o400	0	0	141070	e6e3aa7adb1f66f0e6bf41211a87ddf21c90aeca2b31a168438b2c685ac77c3a
-opt/chip/netlist_private/engine/actual-qualification.json	f	0o400	0	0	1691	8984b5cad9e4d90ff29d7ebd8fce8ce9e2e359ebf5306463f722a46de8ab776a
-opt/chip/netlist_private/engine/dag_intake.py	f	0o600	0	0	25550	cd00e197eb216d368ea5e6ed3a051d08ea6865459ea9f0a8c17051802510dbd1
+opt/chip/netlist_private/engine/dag_intake.py	f	0o600	0	0	25490	3215cb125797003362ed24e4f7ba9430abd59ed111e654024e929bbe4aee62c1
 opt/chip/netlist_private/engine/direct_ad.py	f	0o400	0	0	13666	94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd
 opt/chip/netlist_private/engine/interface-contract.json	f	0o600	0	0	4496	e8cba4a743bd0efb5e762bf380cf581e91cdc36c80e3159e5360ff92327e8476
 opt/chip/netlist_private/engine/netlist_intake.py	f	0o600	0	0	32656	424975ffd161c7ed90c51ef3ec650d78bed8f11889fe6ab3bbd2d7ab747c0a75
@@ -60,8 +58,8 @@ opt/chip/netlist_private/event_runtime/cycle_replay.py	f	0o600	0	0	12133	0938103
 opt/chip/netlist_private/event_runtime/event_replay.py	f	0o600	0	0	12462	17ad4373e2f0b94796b7d5239801647bf834f1c15adbd1767283ff74fd0317e1
 opt/chip/netlist_private/event_runtime/recorded_event_alignment.py	f	0o600	0	0	14261	3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906
 opt/chip/netlist_private/event_scoring.py	f	0o644	0	0	27812	e96ebea4ac4467525764047e4df40e8a60d60127f391c401d517a096de083ee0
-opt/chip/netlist_private/grader-config.json	f	0o644	0	0	84470	a4ca1ca38b04d7549aea250d62523477eb02e54e3cfdcee3c16bdae6eabee7e0
-opt/chip/netlist_private/intake-config.json	f	0o644	0	0	177114	46c14c0ac4c976f2033aa93d8ed6dc4e821ae7621fc2a9021ed5f70f353ff31a
+opt/chip/netlist_private/grader-config.json	f	0o644	0	0	84470	1ee36973b26e65a0bc31262472540feeef560bd8a33ae529d47fe46d4dbab319
+opt/chip/netlist_private/intake-config.json	f	0o644	0	0	177114	8bf7ae88d731c58f229eb03d69437272399b3957e9f2bb7750c1cc1be83cb26b
 opt/chip/netlist_private/models	d	0o700	0	0	0	-
 opt/chip/netlist_private/models/base-cells.v	f	0o600	0	0	220307	7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363
 opt/chip/netlist_private/models/cells.v	f	0o600	0	0	220307	7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363
@@ -73,7 +71,7 @@ opt/chip/netlist_private/original-cases/continuous_workloads_00.json	f	0o600	0	0
 opt/chip/netlist_private/original-cases/div_rem_04.json	f	0o600	0	0	745	289f96b3e767c3546fd1ad011339d891bb1452930d04659dd62f5f730358ca1a
 opt/chip/netlist_private/original-cases/extension_fp_dynamic_frm_dependency.json	f	0o600	0	0	821	881396ca781210062a22e718cd50a63be9d5ebd36426be825bf22304bf750a97
 opt/chip/netlist_private/port-bijection.json	f	0o600	0	0	3982	718f364440879aa71b487e6159868fd9cd46c7fdadda7238f0df3cb5a5f1a5ed
-opt/chip/netlist_private/power-config.json	f	0o644	0	0	424906	87395fde2fed302c81b3c3d202992a51ddda8ed378ec2bf99c8db1184ec1581e
+opt/chip/netlist_private/power-config.json	f	0o644	0	0	424566	e4e0044f42e1934b72d1fb2b7988702f9a4ab53be16026c34525412305a21899
 opt/chip/netlist_private/power-startup-policy.json	f	0o600	0	0	2316	3e3a17c023b09a30e5b8be8dae6dbb392bc18c04bde0517bdb3c5329d218dd01
 opt/chip/netlist_private/power-stimuli	d	0o700	0	0	0	-
 opt/chip/netlist_private/power-stimuli/continuous_workloads_00.stim	f	0o600	0	0	111807	c3ed7f9c245588a677638cf08e21aa8102aea709c8eaa4ff91b92c17bf7124ec
@@ -97,8 +95,8 @@ opt/chip/netlist_runtime/grade_netlist.py	f	0o600	0	0	21058	432e271d386385b4e06a
 opt/chip/netlist_runtime/recorded_input_consumer.py	f	0o600	0	0	6869	7146d63a11ed31a887ec8ddf61743a580a23e43cf53072b71b48c80f610c1896
 opt/chip/ppa_private	d	0o755	0	0	0	-
 opt/chip/ppa_private/baseline	d	0o755	0	0	0	-
-opt/chip/ppa_private/baseline/functional-binding-v2.json	f	0o644	0	0	666	a5e526ecc1173bf2d83baac97f8b5b223199f7365e159e291738852e04ab3f7d
-opt/chip/ppa_private/baseline/metrics.json	f	0o644	0	0	14908	99050f6c6565676f4bda5a454b2f71b5172d1d6e8d8917b82ae253653228f12c
+opt/chip/ppa_private/baseline/functional-binding-v2.json	f	0o644	0	0	666	9984fe86158335645bb1f0ede650392068e779191ceda541503ef3dbd79a369d
+opt/chip/ppa_private/baseline/metrics.json	f	0o644	0	0	14908	88d3a18e36bdf78a9d65a4b8dca9db9c62bfe4caf76eef928cbaab67b66efa4b
 opt/chip/ppa_private/boundary-contract	d	0o700	0	0	0	-
 opt/chip/ppa_private/boundary-contract/canonical-policy.json	f	0o400	0	0	838	c7de6544d19594803c6132ddb9e1bf176185d9efb9b51dbfc592d56ad6a19cce
 opt/chip/ppa_private/boundary-contract/canonical_input.py	f	0o400	0	0	14206	82fe034d02e001734eaf4c015600d7302d0d7617c2ab5b31a3abcc73b4db045f
