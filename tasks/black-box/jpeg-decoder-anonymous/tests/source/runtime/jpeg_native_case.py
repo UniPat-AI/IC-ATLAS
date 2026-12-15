@@ -21,12 +21,12 @@ import tempfile
 
 TB_SHA = '3240dccf08b1691d238bf2b02e2ce5dd1290fbedbdffa0db57172ee6702ddbf9'
 COMPARER_SHA = 'dc9c3bc0097e6bf4852a4fc870c45030a8dfc93de5fc661708f18940117c491a'
-REGISTRY_SHA = 'ba8c50583c4e9521db86c14ef76d57595811f791a81fe3e82109a2def6f4aea3'
+REGISTRY_SHA = 'fe1230cedc688cd5356d25a8d9e153d6130b5f37cf144e2affb81c8aa90768b7'
 DESCRIPTOR_SHA = '1ae4de354e098982f2792c1011cf6b53e42e74d637d5de3842fb345aa7c8585c'
 CELLS_SHA = '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363'
 BINDING_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 RENDERER_SHA = 'ecddcad646fb58fb4e67dec43f4d275f5237206cdc0ccbb9754e5c6bf8140a2e'
-PROJECTION_SHA = 'ddd64e1126f49d03d12bbd830d08cfe89fdd74b93b7ace17eeba0a24befadbc0'
+PROJECTION_SHA = 'a3da168c3ab2dda994eee414d96faa272bdff471a1ac691ee12ab7ff1a2380a2'
 CANONICAL_API_SHA = '82fe034d02e001734eaf4c015600d7302d0d7617c2ab5b31a3abcc73b4db045f'
 CANONICAL_POLICY_FILE_SHA = 'c7de6544d19594803c6132ddb9e1bf176185d9efb9b51dbfc592d56ad6a19cce'
 CANONICAL_POLICY_SHA = '5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679'
@@ -259,7 +259,7 @@ def verify_native_case(execution_ref, input_provenance):
     require(type(o['runner_uid']) is int and o['runner_uid'] >= 0, 'trusted runner UID required')
     a = Artifacts()
     refs = {k:a.ref(v,k) for k,v in o.items() if isinstance(v,dict)}
-    pinned = {'power_view_helper':'97929121598a35eaa7bf431b2f337a4acc41c9290911769844d29fd57219441a','power_init_rule':'0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8','power_stimulus_helper':'6280889a181e853db594dcb0db12aebcdfc7b099a498f40736059e0d5c4ead3f','original_testbench':TB_SHA, 'comparer':COMPARER_SHA,
+    pinned = {'power_view_helper':'fc279634f12239fd4bed89dd3f330bf72075c5b6ea59b049bdc8378a02441a61','power_init_rule':'a28434c41135643db6efb5765547df74112031d08ab0efb6f53942a209f60858','power_stimulus_helper':'6280889a181e853db594dcb0db12aebcdfc7b099a498f40736059e0d5c4ead3f','original_testbench':TB_SHA, 'comparer':COMPARER_SHA,
               'power_startup':'914682a55962016b6eddb77eb98b528b4e68467fd0c6c95ed90752448bd14699',
               'functional_registry':REGISTRY_SHA, 'configuration':DESCRIPTOR_SHA,
               'binding_validator':BINDING_SHA, 'observer_renderer':RENDERER_SHA,

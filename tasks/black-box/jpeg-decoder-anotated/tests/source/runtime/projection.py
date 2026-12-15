@@ -65,7 +65,7 @@ def verify_compile_projection(f_compile_ref,p_compile_ref,observer_ref,renderer_
  F=doc(f_compile_ref);P=doc(p_compile_ref)
  if 'power_view' in P:
   helper=load(P['power_view_helper'],'_native_power_view_projection')
-  if P['power_view_helper']['sha256']!='97929121598a35eaa7bf431b2f337a4acc41c9290911769844d29fd57219441a':raise ValueError('unqualified power-view projection helper')
+  if P['power_view_helper']['sha256']!='fc279634f12239fd4bed89dd3f330bf72075c5b6ea59b049bdc8378a02441a61':raise ValueError('unqualified power-view projection helper')
   return helper.projection(f_compile_ref,p_compile_ref,observer_ref,renderer_ref,scope,original_tb_ref,binding_validator_ref)
  precision_fs=vvp_precision_fs(F['model'])
  if vvp_precision_fs(P['model'])!=precision_fs:raise ValueError('observer compilation changed global simulator precision/default timeformat')

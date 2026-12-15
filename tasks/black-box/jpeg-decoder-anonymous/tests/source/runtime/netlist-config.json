@@ -162,7 +162,7 @@
   },
   "functional_profile": {
     "path": "/opt/chip/models/functional-profile.json",
-    "sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81"
+    "sha256": "ee4a10978cf034b4137d6b4782abf2fac513b626536923286919c5421cf42b4f"
   },
   "init_cells": [],
   "input_format": "rtlil",
@@ -180,7 +180,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/opt/chip/models/model-contract.json",
-    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+    "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
   },
   "pinned_files": [
     {
@@ -7069,7 +7069,7 @@
     },
     {
       "path": "/opt/chip/models/model-contract.json",
-      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+      "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
     },
     {
       "path": "/opt/chip/netlist_binding/functional_binding.py",
@@ -7125,7 +7125,7 @@
     },
     {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "ba8c50583c4e9521db86c14ef76d57595811f791a81fe3e82109a2def6f4aea3"
+      "sha256": "fe1230cedc688cd5356d25a8d9e153d6130b5f37cf144e2affb81c8aa90768b7"
     },
     {
       "path": "/opt/chip/output_qualification.py",
@@ -7141,11 +7141,11 @@
     },
     {
       "path": "/opt/grader/boundary/release-gold.json",
-      "sha256": "e0b67859ecb638d97512fc330962ae376053f080c74d9bf119cdb0b767e4e0fa"
+      "sha256": "c30fd23537a70b30c3d73fec6109e5818424b2df59de1f0d4ebb048c4d37c736"
     },
     {
       "path": "/opt/chip/models/functional-profile.json",
-      "sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81"
+      "sha256": "ee4a10978cf034b4137d6b4782abf2fac513b626536923286919c5421cf42b4f"
     }
   ],
   "ports": {

@@ -60,8 +60,8 @@
       "current_gold_guard": "c26df03e07467602575aa600235d0375e57385128e39a6ad7e2139ef292a0793",
       "direct_ad": "94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "d7904af376784567101cf546c990c3b26dcaf973bbe4023848758abb38b52764",
-      "power_capture_producer": "e65a487598a1bc9ae3d03ebca0e7e97d5c5ab595b4faff02795d33ebd8d27fb5",
+      "native_case_validator": "bb08fd0ba4f5c237ecd065c3274f6bad51562502fb09243e16ae85cbf4b7eb36",
+      "power_capture_producer": "b10059a3c324da6c5ef66d8ac89a58280b5cc8dff8ea400430700150965961b5",
       "power_compile_producer": "484b5229af47c2c20c95ed9660d451d8a9ba9bad9febe4d33cd9fa1a5dad097f",
       "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
       "power_init": "5fe12be2592f8cd10d908b5ba02c247b8f5128a3619de45af273b5edb1a16063",
@@ -75,7 +75,7 @@
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "023f6976739393fdeec858aef08f56a8e6161d3456cda04c7972252108087b61",
+    "power_config_sha256": "d6fada7d7c846cff51025663023f4dba233818b52e992a07ca58e12882182639",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -86,9 +86,9 @@
     "reset_long_assertion"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "57fd027240f1cbc2e00610ab6bea9de73ad9fcc90afa9d95a0b78b8ab137d140",
+  "functional_workload_sha256": "d29184781f69a9be2dcf3b08a7367a7e6620229ab6e59d4402971f2a94503ed1",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "86c20b2a8857a7542f81c55e762e8df7725d4c6589e235543f5137150d0e5ddf",
+  "power_context_id": "6c963de47b257aeac3c5329014436900241789e5201ea9dfb60afeb856138267",
   "source_context": {
     "cases": [
       {
@@ -149,7 +149,7 @@
   },
   "source_plan": {
     "path": "/opt/chip/source-plan.json",
-    "sha256": "cf489f847e30c203b5a2e8048c85e6dcf3868df388b9ff178af7ff0bc0b6563d"
+    "sha256": "f7404c3a0724c463203fe317a124049e9a6eabb784f451f772fdbbc271511b6d"
   },
   "status": "fixed_true_workload_before_common_direct_plan_seal; no numerical P or native physical-pin qualification"
 }

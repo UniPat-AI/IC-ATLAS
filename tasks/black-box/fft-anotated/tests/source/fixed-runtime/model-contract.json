@@ -1,6 +1,5 @@
 {
   "INIT_Q_supported_cell_types": [],
-  "P_initialization": "Old generated-model state helper is not qualified for official UDPs; separate validated P-only mechanism pending.",
   "agent_oracle_symmetric": true,
   "format": "chip-official-nangate-private-intake-catalog-v1",
   "functional_compile_profile": {
@@ -11,7 +10,7 @@
       "-DTETRAMAX",
       "-gno-specify"
     ],
-    "formal_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
+    "formal_profile_sha256": "ee4a10978cf034b4137d6b4782abf2fac513b626536923286919c5421cf42b4f",
     "macros": [
       "TETRAMAX"
     ],
@@ -19,7 +18,6 @@
   },
   "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "official_source": {
-    "author_path": "external-evidence/ab546c9f3fcdb952ef3184c6",
     "sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363"
   },
   "other_instance_parameters_allowed": false,

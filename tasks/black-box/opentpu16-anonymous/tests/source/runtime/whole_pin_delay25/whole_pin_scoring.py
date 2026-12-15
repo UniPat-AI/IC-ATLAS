@@ -19,7 +19,7 @@ PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'
-POWER_SHA = '3a48f8f3d6421fb87a8ee2bc127365a04d46182e291811fedc1db3499855f51a'
+POWER_SHA = 'aee5ceadb1c55ba9bd12069863013d5bfbfc08c9a37bb72a468f692e11827ee8'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,8 +75,8 @@ class Reader:
 
 
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
-INPUT_SHA = 'f12204de1fa48cd1afc5a8b48262d76dddaea405bd370470d72d92b77c60d49e'
-REGISTRY_SHA = 'ba15fa0a62c1eb96e550dcb099f6d07b2ded6d13c56f314cbeeb1f1420e40848'
+INPUT_SHA = 'ece3d970172fb66986545bb1500e55b59368f868d0be6a5be4b7bccdf75515f5'
+REGISTRY_SHA = '88a0732208787fe3c39f94488073235c375425bf06bd6ac56b00fbfbfd787fa0'
 REFERENCE_QUALIFICATION_SHA = 'b88db8787b88b7eb83eb0ab43cd6f03b64bed5feb51f85545f9f6176470f18e6'
 
 

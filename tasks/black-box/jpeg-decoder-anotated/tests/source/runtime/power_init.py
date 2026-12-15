@@ -12,7 +12,7 @@ import re
 
 MODEL_SHA = '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363'
 LIBERTY_SHA = '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1'
-PROFILE_SHA = 'b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81'
+PROFILE_SHA = 'ee4a10978cf034b4137d6b4782abf2fac513b626536923286919c5421cf42b4f'
 RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 FORMAT = 'chip-official-udp-power-initial-state-estimation-v1'
 PREFIX = '__chip_p_'

@@ -1594,7 +1594,6 @@
         "complete_input_sha256": "34090c7c2f325419ba2be679854d7c1bedbacccfe0a1434428695396832cc653",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "external-evidence/6a329845e6e797ed70b7b91c",
         "zero_edge_case": false
       },
       "id": "cold_start_no_reset_128"
@@ -1607,7 +1606,6 @@
         "complete_input_sha256": "714220ea3a167e47db686a078c627d9b8df6d490929df0c579d4270a17616305",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "external-evidence/02d9e204f2fc0cd0ea03d72e",
         "zero_edge_case": false
       },
       "id": "cold_start_no_reset_192"
@@ -1620,7 +1618,6 @@
         "complete_input_sha256": "1bc98e37beaffd690a1ee7d467e36c5ae983b2198845dad0828e96bddb90695f",
         "method": "count_fixed_primary_clock_rising_edges",
         "offset": 0,
-        "source": "external-evidence/7530da3609c38babf815292a",
         "zero_edge_case": false
       },
       "id": "cold_start_sparse_valid_256"
@@ -1634,7 +1631,7 @@
   "source_entry_sha256": "db927532aa93c2a88a1758c0fba07b4a4a7994ecf740f47285d387fb1a368464",
   "source_registry": {
     "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-    "sha256": "363aa335867adb1064efd26a15894d7d07808eedaf1feb59915efcb55cd42498"
+    "sha256": "ef86e4552ae0de523d0edb2e562708b8b0513b4eae7f756c8321e8467f65ad1c"
   },
   "task": "camellia",
   "total_cycles": 8799,

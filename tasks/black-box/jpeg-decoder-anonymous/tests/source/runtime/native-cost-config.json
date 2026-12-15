@@ -10,16 +10,16 @@
   "format": "chip-jpeg-native-cost-v1",
   "power_plan": {
     "path": "/opt/chip/ppa_private/workload-plan-native.json",
-    "sha256": "4af859c86c7d02d2c2975599ba931acefbdbf859e0a4cd51033d13c7aca449b7"
+    "sha256": "b66890fcd2104d1c8e7f1f94b8d3087cf71fb3239ba4fc7899cc3c72d85abd4e"
   },
   "production": {
     "path": "/opt/chip/netlist_ppa/official_native.py",
-    "sha256": "3ec6a7e95607c532731c9fc58ff76ee60ceb3b43e0034196f497d817b2112106"
+    "sha256": "0be4f160f9855cbac950da64d24b74eace8b3be924102facb407599a3cb7578c"
   },
   "production_inputs": {
     "ad_config": {
       "path": "/opt/chip/ad-config.json",
-      "sha256": "a06d4961f210338defbccce13e6f4b459a816e9677ef88dc855657ff3e5e6e8a"
+      "sha256": "a156b38fc3b584b4a25eade28bd4d9ad7b0a8c2588ef3d4e0d6842361b5b4497"
     },
     "ad_engine": {
       "path": "/opt/chip/netlist_engine/direct_ad.py",
@@ -35,7 +35,7 @@
     },
     "composer": {
       "path": "/opt/chip/netlist_ppa/native_scoring.py",
-      "sha256": "04563bc71d7d0264d88457b1813809c4b9a662e6b20be828c544e7dc1cd9e640"
+      "sha256": "916507d17e5288d04274aaaaebb08b5cc50fa42e292a82503b1a3255e9354f09"
     },
     "expected_functional_case_ids": [
       "mono_flat_continuous",
@@ -209,11 +209,11 @@
     ],
     "functional_workload_evidence": {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "ba8c50583c4e9521db86c14ef76d57595811f791a81fe3e82109a2def6f4aea3"
+      "sha256": "fe1230cedc688cd5356d25a8d9e153d6130b5f37cf144e2affb81c8aa90768b7"
     },
     "input_validator": {
       "path": "/opt/chip/jpeg_native_case.py",
-      "sha256": "35c6601932ee5b0a3434b4d2ce53986a8fef78681e86162f9a39f9f49bc3db2e"
+      "sha256": "7036731db1600b99325c9ce606a33359d54cde6fb8aed87770534a5da0d89244"
     },
     "policy": {
       "cost_metrics": [
@@ -229,11 +229,11 @@
     },
     "power_adapter": {
       "path": "/opt/chip/netlist_ppa/direct_power.py",
-      "sha256": "4bc89fbfca7d0121cc8bf724ff1ab518ae2226f38afa4d1eff442bfbe2a0f565"
+      "sha256": "92468e02f3b41c35fb2026574213c6bea68909362ac077d4b7c09bc8701fcc05"
     },
     "power_config": {
       "path": "/opt/chip/power-config.json",
-      "sha256": "8a0ca29d7353aa3c9bf4f2cf6e7483ad8afa6558a7e654a35f29cdf0f7db1923"
+      "sha256": "8c897e472cb45b00116feb938ae1cd35e8f00139c0bf3f0c2c5c6fc7ac5206d6"
     },
     "power_core": {
       "path": "/opt/chip/netlist_ppa/power_core.py",
@@ -246,6 +246,6 @@
   },
   "source_power_plan": {
     "path": "/opt/chip/source-plan.json",
-    "sha256": "b2a250f40ff1915601813c3fbf418e008faa33b1a4e8c085bc1aff7873b88465"
+    "sha256": "cf8ac90877eead0059226c0c5ca3e850c2041c131e335dce4dd2c1a3956dcfe0"
   }
 }

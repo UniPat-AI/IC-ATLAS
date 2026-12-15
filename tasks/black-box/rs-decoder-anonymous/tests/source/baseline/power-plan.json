@@ -77,58 +77,7 @@
   "power_context_id": "22ff13ae980a01b42821e5265ed8e10c82e2c8bec1cdebbad4b375cd43300756",
   "source_plan": {
     "path": "/P-inputs/source-plan-expanded.unsealed.json",
-    "sha256": "d2b148c46188ddf04141498cb72ca3bb3d48f10b7a846a6653d55099046edfd5"
+    "sha256": "9320e68b04e448144e10eacaa4dff1e8868e26d563f0dfe1bc85429addee1893"
   },
-  "source_proposal": {
-    "path": "external-evidence/773f0ae4c604798b02902f44",
-    "sha256": "1beb8f5adda5f1aa46cf5cabcba5dc4a68fd398b073dc5c1c02705c0dd61a6f2"
-  },
-  "unsealed_direct_context": true,
-  "window_revision": {
-    "audit": {
-      "path": "/var/tmp/hubwork/power-window-audit/AUDIT.json",
-      "sha256": "67244a27270baed98fdcbe7fd40e9721458efa0f76038f0c6b184e9fa121dca8"
-    },
-    "changes": [
-      {
-        "case": "errors_8_0",
-        "functional_span_rows": [
-          7,
-          7861
-        ],
-        "new_rows": [
-          5000,
-          7861
-        ],
-        "old_rows": [
-          5000,
-          8500
-        ],
-        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
-      },
-      {
-        "case": "mixed_stream_0",
-        "functional_span_rows": [
-          7,
-          12749
-        ],
-        "new_rows": [
-          10000,
-          12749
-        ],
-        "old_rows": [
-          10000,
-          13000
-        ],
-        "reason": "post-output idle tail removed: the window now ends at the last output change of the case"
-      }
-    ],
-    "date": "2026-11-13",
-    "rule": "owner 2026-11-13: power windows must be functional workload (v2all/WINDOW-FIX.md)",
-    "window_metrics": {
-      "path": "external-evidence/6ed2bd7299fbc83bb8a4ad1a",
-      "sha256": "28e9bcea9290bd56452977bb6cba6af347756fa43d9446b32e55642baa025838"
-    }
-  },
-  "workload_revision": "v2-upstream-sram-functional-windows-r3"
+  "unsealed_direct_context": true
 }

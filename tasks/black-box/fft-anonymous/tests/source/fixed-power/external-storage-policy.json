@@ -16,7 +16,7 @@
     7
   ],
   "out_of_range_rule": "addresses >= words read x and ignore writes",
-  "pin_provenance": "Complete unchanged F capture. At each rising edge (row +5 ns) SRAM k reads word raddr when re=1 (old contents) and then writes wdata to waddr when we=1, using the requests sampled at row +4 ns; rdata is replayed at row +6 ns and holds when re is not 1.",
+  "pin_provenance": "At each rising edge (row +5 ns) SRAM k reads word raddr when re=1 (old contents) and then writes wdata to waddr when we=1, using the requests sampled at row +4 ns; rdata is replayed at row +6 ns and holds when re is not 1.",
   "rdata_holds_unless_re_is_1": true,
   "read_before_write_same_edge": true,
   "read_response_offsets_ns": [
@@ -28,7 +28,6 @@
   "reset_clears_arrays": false,
   "rising_edge_offset_ns": 5,
   "source_memory_model": {
-    "author_path": "external-evidence/18e9905bb79902db1ad44d9d",
     "parameters": "WORDS 512/256/128, ABITS 9/8/7, WIDTH 34/36/34, INIT_ZERO 0",
     "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
   },
