@@ -1,6 +1,6 @@
 {
   "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
-  "configuration_context_sha256": "4a5378874b8d0b7cc618b62ae3d93b0a2ff3ca0448e3a260583df2b51fdde67d",
+  "configuration_context_sha256": "cef793ee7700e05a1cbee59ce6c44ea3f732340686219dcd16a85eab106ec95f",
   "configuration_id": "default",
   "context": {
     "boundary": "v2: the core without its 4 SRAMs; every SRAM interface pin is a core port; hidden replay drives the recorded sram<k>_rdata at 6 ns of each row",
@@ -792,7 +792,7 @@
       "top": "dut"
     },
     "source_group_semantics": "previous row clk-fall precedes the next row fscanf and host-concat assignment at the same timestamp in one sequential active block; SRAM read-data drives at 6 ns have no extra evaluation barrier",
-    "startup_prefix_policy": "no startup prefix; v1 case ids, rows and phases kept",
+    "startup_prefix_policy": "No startup prefix.",
     "state_lifecycle": "one fresh independent four-state Icarus process at t=0 per complete case; clk/host statically 0, SRAM read data statically X until the first row drives it; source-declared core initialization only; no forced FF initialization; state retained within case",
     "task_kind": "jpeg_decoder",
     "whitespace_token_grouping": true

@@ -10,7 +10,7 @@ import tempfile
 
 import official_native as production
 
-PRODUCTION_SHA = 'ee92d6a2363e436bbf0089e0d7c87bf58f40c1323b48ff1d2fee7eb407ec7e33'
+PRODUCTION_SHA = '3bed13d59bcee3bd191624e739d26ca961af61293ceb9f95f26a4d54e7dd6225'
 
 
 def require(value, message):
