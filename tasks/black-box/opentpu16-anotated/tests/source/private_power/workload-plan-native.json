@@ -82,20 +82,20 @@
       "current_gold_guard": "c26df03e07467602575aa600235d0375e57385128e39a6ad7e2139ef292a0793",
       "direct_ad": "219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "7079d9e637df63a37515b3c64b6b637cd1fcb5148d1b1607d67d154ed94b4d1a",
+      "native_case_validator": "b231d590ee28e4788c8d840e79ae3411de46809d631a34da961b288b29dbfca5",
       "power_core": "90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821",
       "power_init": "1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3",
       "power_warmup": "64b66b97b81c44cf1d48eb2508f0856a537543e46c2f9c832c3d2243441725d5",
       "power_warmup_policy": "6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
-      "startup_policy": "d46821f8bbcafa5850254a7def7a4375514ec9b5371dd000991ad088067e34e8",
+      "startup_policy": "d2f38c958b49892c0efb30ece17aaa1931131b83692b2ad7e63d0355328d3f72",
       "startup_transform": "30c230bae42a4887f2dfce79291ed08779301f918c3a2b297302f11b7ff27a04"
     },
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "a6fa5814e8a46aa730ddb5ca3b42822288f43bfd38a05d4e17e091877051fdf9",
+    "power_config_sha256": "4306eb6f9cd08a32295aa559c778e881da7e172957c1bb505cdc03bfe413ef4c",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -108,22 +108,7 @@
   "format": "chip-ppa-power-plan-v1",
   "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "measurement_revision": {
-    "absolute_shift_ns": 116900,
-    "format": "chip-real-pin-power-warmup-measurement-revision-v1",
-    "original_body_inputs_gold_rows_windows_durations_and_weights_preserved": true,
-    "original_source_context_retained": true,
-    "original_source_plan": {
-      "path": "/opt/chip/power-warmup-original-plan.json",
-      "sha256": "0fb54cf69f0dba19edc9efe3e041a535800cff353fd5f11e484640a03ab2f9d6"
-    },
-    "policy": {
-      "path": "/opt/chip/power-warmup-policy.json",
-      "sha256": "6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572"
-    },
-    "prefix_rows": 4676
-  },
-  "power_context_id": "b54daec36117ffd2d7b3284575880ed1595562aad70a427ba57111d6af37dfda",
+  "power_context_id": "2ebff1fa22845bfa6b24154b494ef2549594e1b7373f7c74793c718eb94e329d",
   "source_context": {
     "cases": [
       {
@@ -196,7 +181,18 @@
   },
   "source_plan": {
     "path": "/opt/chip/source-plan.json",
-    "sha256": "0846cc5d1c5f89e7b6dcffac20cf3e8a4734a0e2b7c6081e3ffbe984457a9d00"
+    "sha256": "3e9550c34771dbd5b01451d7b6194a4010dd17a7ec84c2f4281efc0b2126c36d"
   },
-  "status": "frozen_measurement_specification; v2 closed-loop SRAM gold and inputs; fixed_real_pin_power_prefix; functional power windows"
+  "warmup": {
+    "absolute_shift_ns": 116900,
+    "policy": {
+      "path": "/opt/chip/power-warmup-policy.json",
+      "sha256": "6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572"
+    },
+    "prefix_rows": 4676,
+    "window_plan": {
+      "path": "/opt/chip/power-warmup-original-plan.json",
+      "sha256": "4c853427ece71df11a0c568888c76beba790f650d0310962648fcc2bf18d5756"
+    }
+  }
 }

@@ -19,7 +19,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | jpeg-decoder | 268.87 | 268.87 | 5.49 | 253.08 |
 | jpegls-encoder | 142.00 | 142.01 | 3.90 | 132.79 |
 | nvdla | 97.15 | 97.15 | 5.93 | 85.56 |
-| opentpu16 | 325.15 | 325.16 | 9.16 | 308.12 |
+| opentpu16 | 325.15 | 325.16 | 9.16 | 308.11 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |
 | rs-decoder | 274.11 | 274.11 | 0.53 | 269.80 |
 | veer-eh1 | 430.80 | 430.81 | 20.02 | 389.36 |

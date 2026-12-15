@@ -82,21 +82,6 @@
   "format": "chip-ppa-power-plan-v1",
   "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "measurement_revision": {
-    "absolute_shift_ns": 116900,
-    "format": "chip-real-pin-power-warmup-measurement-revision-v1",
-    "original_body_inputs_gold_rows_windows_durations_and_weights_preserved": true,
-    "original_source_context_retained": true,
-    "original_source_plan": {
-      "path": "/opt/chip/power-warmup-original-plan.json",
-      "sha256": "0fb54cf69f0dba19edc9efe3e041a535800cff353fd5f11e484640a03ab2f9d6"
-    },
-    "policy": {
-      "path": "/opt/chip/power-warmup-policy.json",
-      "sha256": "6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572"
-    },
-    "prefix_rows": 4676
-  },
   "power_context_id": "8aeef44375ceb66f189066a508b5f00597a8a1f7b111ea1911cc79af19d2b3b6",
   "source_context": {
     "cases": [
@@ -168,5 +153,16 @@
     "interface_sha256": "ce5c0e141ba2ada033bee5f3a8f1d6a1d05cb5620c7d793b26254886a48c6443",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
   },
-  "status": "frozen_measurement_specification; v2 closed-loop SRAM gold and inputs; fixed_real_pin_power_prefix; functional power windows"
+  "warmup": {
+    "absolute_shift_ns": 116900,
+    "policy": {
+      "path": "/opt/chip/power-warmup-policy.json",
+      "sha256": "6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572"
+    },
+    "prefix_rows": 4676,
+    "window_plan": {
+      "path": "/opt/chip/power-warmup-original-plan.json",
+      "sha256": "4c853427ece71df11a0c568888c76beba790f650d0310962648fcc2bf18d5756"
+    }
+  }
 }

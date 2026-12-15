@@ -16,7 +16,7 @@ import re
 from decimal import Decimal
 
 PINS = {
-    'startup_policy': 'd46821f8bbcafa5850254a7def7a4375514ec9b5371dd000991ad088067e34e8',
+    'startup_policy': 'd2f38c958b49892c0efb30ece17aaa1931131b83692b2ad7e63d0355328d3f72',
     'startup_transform': '30c230bae42a4887f2dfce79291ed08779301f918c3a2b297302f11b7ff27a04',
     'official_helper': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8',
     'private_catalog': '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe',
@@ -29,7 +29,7 @@ PINS = {
     'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd',
     'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1',
     'reference_source_qualification': 'b88db8787b88b7eb83eb0ab43cd6f03b64bed5feb51f85545f9f6176470f18e6',
-    'fixed_plan': '0846cc5d1c5f89e7b6dcffac20cf3e8a4734a0e2b7c6081e3ffbe984457a9d00',
+    'fixed_plan': '3e9550c34771dbd5b01451d7b6194a4010dd17a7ec84c2f4281efc0b2126c36d',
     'power_warmup': '64b66b97b81c44cf1d48eb2508f0856a537543e46c2f9c832c3d2243441725d5',
     'power_warmup_policy': '6b1b97833e564e1f9cbfc43f5167863f5b9741a1c529e0614ac8ef83f95b3572',
     'storage_responses': '798bd35498445f8b851dbc8e1052c568fd7057472f43220a17f182c2aaa15f9c',

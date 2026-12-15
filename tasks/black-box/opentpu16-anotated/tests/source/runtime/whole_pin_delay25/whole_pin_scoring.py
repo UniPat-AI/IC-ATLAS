@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '349fefc649c2b57f3549991a4f6809d0d58c9def0acca63609ec4832b7f70b80'
+BASELINE_SHA = '81ca0e299b2878318d9efde0abc7af0458bd948aebf1ba0598c58528127fa860'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = '90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821'
@@ -19,7 +19,7 @@ PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'  # clx-tpl2-B-v1
-POWER_SHA = 'b253d5a4a1271b94e6c2dee2f0df0f5f1d8b4a07a610e418d55f6d6b4fa50f5e'
+POWER_SHA = 'dee13184bdc10fca4033688a4c3b69f7fc4236e58bfbcfc42e18eaccfcd18ab3'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,7 +75,7 @@ class Reader:
 
 
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
-INPUT_SHA = '7079d9e637df63a37515b3c64b6b637cd1fcb5148d1b1607d67d154ed94b4d1a'
+INPUT_SHA = 'b231d590ee28e4788c8d840e79ae3411de46809d631a34da961b288b29dbfca5'
 REGISTRY_SHA = 'f23610f22cd89a00a278e227f975ea6d40011661ecdff960d424e82de2d4f835'
 REFERENCE_QUALIFICATION_SHA = 'b88db8787b88b7eb83eb0ab43cd6f03b64bed5feb51f85545f9f6176470f18e6'
 
@@ -379,13 +379,12 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=manifest['power_plan'],
-        context_only_migration=False,
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
         mapping_executed=False, reference_only=reference,
         functional_qualification=manifest['full_functional_result'],
         ordinary_functional_F=None if reference else 1,
         compilation_relation='F_submitted_INIT_Q_model_P_power_only_x_to_0_model',
-        composition_scope='Read-only whole-pin delay25 receipts; unchanged product-v5 reducer. Controlled portfolio retains F/P null.')
+        composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,
