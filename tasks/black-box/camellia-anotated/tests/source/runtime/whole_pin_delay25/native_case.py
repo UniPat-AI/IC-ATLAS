@@ -17,8 +17,8 @@ import tempfile
 
 PINS = {
     'startup_transform': 'd26383d80539258268e80a6084d521a4e8d1b76603e76d10d3c46473ff33223d',
-    'startup_inventory': 'e906428a749858a01d2a6ff0e6ba62f1e7eeceaca84af927fe525289ee82a328',
-    'startup_policy': '50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8',
+    'startup_inventory': '66dd2b326a8a9b7539e4856e41f8b39308914db39f563a8befd9067a7e255494',
+    'startup_policy': '5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa',
     'power_warmup': 'e21d0b2fe8e2d2517e6dc0fcfe989b655845e26a050786265f837699934b6d90',
     'power_warmup_policy': '894ed929029b5cd3b06d167b247471b3ca2f1ceb02650e93c1b1055bcad9bf8a',
     'driver': '6901425b3c2b202fac4c11d6dd02775d4ade380c4d3f4ecac3903ef7263ec37c',

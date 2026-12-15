@@ -134,11 +134,11 @@
     },
     "native_case_validator": {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614"
+      "sha256": "952a55aa5b62d3029aa82e36903dd07041cb2e12ca7b2efebf9fb2904ba644ab"
     },
     "power_capture_producer": {
       "path": "/opt/chip/native_cost.py",
-      "sha256": "5cfb01c3731db23921f05a52149147a1302b492e345555253e93568e62190daf"
+      "sha256": "d74e52657c04b3c33813a1c84a6c21fd9cb1e72dac7bb0470f2964e4916f9af3"
     },
     "power_compile_producer": {
       "path": "/opt/chip/pin_functional.py",
@@ -154,11 +154,11 @@
     },
     "power_startup_inventory": {
       "path": "/opt/chip/power_init/startup-inventory.json",
-      "sha256": "e906428a749858a01d2a6ff0e6ba62f1e7eeceaca84af927fe525289ee82a328"
+      "sha256": "66dd2b326a8a9b7539e4856e41f8b39308914db39f563a8befd9067a7e255494"
     },
     "power_startup_policy": {
       "path": "/opt/chip/power_init/startup-policy.json",
-      "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+      "sha256": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa"
     },
     "power_startup_source_driver": {
       "path": "/opt/chip/pin_replay.v",
@@ -201,7 +201,7 @@
   },
   "native_power_adapter": {
     "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-    "sha256": "4e5258790a51e5ec2e4ccc25df41e23fba882d56a8ef7cea1ccaa2a33b1b0c4c"
+    "sha256": "cf8bcc7a946997992fd53f03d19004411d5bca34c29c6358224307614b339301"
   },
   "pinned_files": [
     {
@@ -7154,11 +7154,11 @@
     },
     {
       "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-      "sha256": "4e5258790a51e5ec2e4ccc25df41e23fba882d56a8ef7cea1ccaa2a33b1b0c4c"
+      "sha256": "cf8bcc7a946997992fd53f03d19004411d5bca34c29c6358224307614b339301"
     },
     {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614"
+      "sha256": "952a55aa5b62d3029aa82e36903dd07041cb2e12ca7b2efebf9fb2904ba644ab"
     },
     {
       "path": "/opt/chip/power_init/power_init.py",
@@ -7346,11 +7346,11 @@
     },
     {
       "path": "/opt/chip/power_init/startup-inventory.json",
-      "sha256": "e906428a749858a01d2a6ff0e6ba62f1e7eeceaca84af927fe525289ee82a328"
+      "sha256": "66dd2b326a8a9b7539e4856e41f8b39308914db39f563a8befd9067a7e255494"
     },
     {
       "path": "/opt/chip/power_init/startup-policy.json",
-      "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+      "sha256": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa"
     },
     {
       "path": "/opt/chip/pin_replay.v",
@@ -7362,7 +7362,7 @@
     },
     {
       "path": "/opt/chip/native_cost.py",
-      "sha256": "5cfb01c3731db23921f05a52149147a1302b492e345555253e93568e62190daf"
+      "sha256": "d74e52657c04b3c33813a1c84a6c21fd9cb1e72dac7bb0470f2964e4916f9af3"
     }
   ],
   "ports": {
