@@ -1,4 +1,4 @@
-"""Read the sealed baseline and verify its measurement context."""
+"""Bind reference measurements to a verified output corpus."""
 import ast
 from copy import deepcopy
 import hashlib
@@ -21,7 +21,7 @@ def _doc(ref):
 
 def _core(scorer_ref, *, current_check=None):
     path = _path(scorer_ref)
-    gold.require(scorer_ref['sha256'] == CORE_SHA256, 'original 1fc numerical source required')
+    gold.require(scorer_ref['sha256'] == CORE_SHA256, 'unexpected numerical scorer identity')
     tree = ast.parse(path.read_text(), filename=str(path))
     original_math = {node.name: ast.dump(node, include_attributes=False) for node in tree.body
                      if isinstance(node, ast.FunctionDef)}
@@ -96,12 +96,7 @@ def _current_registry(registry, ids, check):
                          'current gold registry changed canonical stimulus: ' + fid)
 
 def scoring_api(scorer_ref, current_gold_check):
-    """1fc numerical API plus honest guarded verified-netlist provenance.
-
-    Only the existing provenance validator's two literals and one guard call
-    differ. All other complete original function ASTs remain byte-equivalent.
-    The original 1fc module and serialized registry are never modified.
-    """
+    """Build the scoring API for the verified reference netlist."""
     return _core(scorer_ref, current_check=current_gold_check)
 
 

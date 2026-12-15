@@ -12,7 +12,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | cv32e40p | 29.12 | 29.12 | 5.30 | 14.56 |
 | ddr3-axi | 19.48 | 19.48 | 0.85 | 14.49 |
 | ethernet | 103.51 | 103.52 | 1.52 | 97.54 |
-| fft | 297.22 | 297.23 | 2.22 | 289.07 |
+| fft | 297.22 | 297.22 | 2.22 | 289.07 |
 | fpga-foc | 902.92 | 902.92 | 5.02 | 892.22 |
 | gzip-compressor | 426.92 | 426.92 | 5.98 | 412.58 |
 | ita | 193.79 | 193.80 | 33.53 | 152.08 |

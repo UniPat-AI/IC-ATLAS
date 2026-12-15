@@ -1,10 +1,10 @@
-"""Canonical current-gold provenance facade; original 1fc owns numerical math."""
+"""Validate the verified-netlist scoring module."""
 from pathlib import Path
 import hashlib as _hashlib
 _HERE = Path(__file__).resolve().parent
 if _hashlib.sha256((_HERE / 'gold_production.py').read_bytes()).hexdigest() != 'aa4efb9064b60b4b70f9c64ae24032f2d021f91dd5759997c6e347b3d4e9a89e':
     raise RuntimeError('frozen current-gold API dependency changed')
-if _hashlib.sha256((_HERE / 'baseline_rebind.py').read_bytes()).hexdigest() != 'f52d287cb7b089c7b7a9a1a02aafa939e49326e17f36b3000c7e91326ea7a96d':
+if _hashlib.sha256((_HERE / 'baseline_rebind.py').read_bytes()).hexdigest() != 'b387d95919ca0c6308043f116afa1a016fad1176282cd4b8b97e8908fb565b58':
     raise RuntimeError('frozen current-gold API dependency changed')
 import gold_production as _gold
 import baseline_rebind as _rebind
