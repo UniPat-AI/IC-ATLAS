@@ -36,7 +36,7 @@
     "target_config_sha256": "49a7b5510d9f9439386662ac6dd87bb8020232a8606c548f8b3c1eb97511b73f"
   },
   "exit_code": 0,
-  "format": "cpb-v2-coreopt-fft-reference-compile-v1",
+  "format": "ic-atlas-reference-compilation-v1",
   "inputs": [
     {
       "path": "/opt/oracle/model/dut.v",
@@ -67,6 +67,5 @@
   "model": {
     "path": "/opt/oracle/model/functional.vvp",
     "sha256": "789af8a24d6cdf5b666f8a64379860c9fb329d821caa4d7f1d281a4431853cd1"
-  },
-  "seconds": 1.3648864477872849
+  }
 }

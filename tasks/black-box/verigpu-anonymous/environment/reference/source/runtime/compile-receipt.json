@@ -1,7 +1,6 @@
 {
-  "candidate": "hybrid16_alu",
   "source_sha256": "65fb6b929906e5d86022627adbac323d7991ad3c95fa9ca46f382858b6d17629",
-  "compiler_image": "127.0.0.1:5000/black-box/verigpu-reference-c086@sha256:3d5dde7b2b84eeb1394a9b8389b767ffffdb0c24e11e44bb3203b717fcbafd7d",
+  "compiler_image": "sha256:3d5dde7b2b84eeb1394a9b8389b767ffffdb0c24e11e44bb3203b717fcbafd7d",
   "compiles": [
     {
       "argv": [
@@ -41,7 +40,6 @@
         "/input/hardware/cells.v"
       ],
       "exit_code": 0,
-      "seconds": 0.8215766809880733,
       "model_sha256": "172bbd0c15b7ad79a332f9326ca678265e6258975dd6c8f1f202936a6c4584c4",
       "driver_sha256": "3087e327659da5cd3811bcd61adeda45b07efaf51d5201527e10178bba5dcef3",
       "source_sha256": "65fb6b929906e5d86022627adbac323d7991ad3c95fa9ca46f382858b6d17629",
@@ -85,7 +83,6 @@
         "/input/hardware/cells.v"
       ],
       "exit_code": 0,
-      "seconds": 0.641713191056624,
       "model_sha256": "a74fa394f6d1530054b3887e8470d928b3f4ce211af0022c60056da34949ac43",
       "driver_sha256": "4b6ae472e324befeb1f81708f89f7360c2f9e494ea305a45a9af3893de4bf3be",
       "source_sha256": "65fb6b929906e5d86022627adbac323d7991ad3c95fa9ca46f382858b6d17629",
@@ -97,7 +94,5 @@
     "-gno-specify",
     "-DTETRAMAX"
   ],
-  "free_functional_initialization": false,
-  "drivers_changed": false,
-  "library_changed": false
+  "free_functional_initialization": false
 }

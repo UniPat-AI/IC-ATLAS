@@ -3,7 +3,7 @@
   "format": "chip-netlist-reference-runtime-v1",
   "identity": {
     "black_box_sha256": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370",
-    "compile_receipt_sha256": "3737c08eaceaa1791e849365c83325bbc5b6fcc92cfc9931ccd8cc7e72246f24",
+    "compile_receipt_sha256": "d4019acf338f564a42cd2621f5ae0d435a3f3b896264af808d3d401fc3c53b76",
     "driver_sha256": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23",
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "full_functional_qualification_sha256": "640a833743d8cabd9790748fc9797611d60b0c89e9ad932bf8c8213d8f9245a5",
@@ -12,7 +12,6 @@
     "initial_state_sha256": "14886ceb235cbd013bc6182e8fa9382ca7df4c16c8ff898767b9594ce9410b57",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "public_simulation_profile_sha256": "e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15",
-    "qualification_scope": "Exact functional projection of the retained submitted hardware graph and initial-state record. The same compiled model passed all 396 public probe replays byte-for-byte, including X, and batch/session/VCD checks; the canonical oracle passed stock Harbor oracle=1 and nop=0.",
     "submitted_oracle_sha256": "ce4e0d5f96f32852e4956ce1e497ade8eb1449ff0d69180036ed0c360b6d6b78"
   },
   "input_port_order": [
