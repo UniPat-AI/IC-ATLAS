@@ -198,7 +198,7 @@ RUN mkdir -p /opt/chip/private /opt/chip/private/probe /opt/oracle /run/oracle /
 COPY --from=compile --chown=1001:1001 --chmod=0600 /out/model.vvp /opt/chip/private/probe/model.vvp
 COPY --from=compile --chown=1001:1001 --chmod=0600 /out/session.vvp /opt/chip/private/probe/session.vvp
 COPY --from=nangate --chown=1001:1001 --chmod=0400 /dl/NangateOpenCellLibrary.v /opt/oracle/NangateOpenCellLibrary.v
-COPY --chown=1001:1001 --chmod=0600 source/runtime/chip_replay.v source/runtime/chip_session.v source/runtime/model-receipt.json source/runtime/output-qualify.json source/runtime/output_qualify.py source/runtime/ports.json source/runtime/ports.py source/runtime/probe.py source/runtime/replay_runtime.py source/runtime/replay_service.py source/runtime/service-config.json /opt/chip/private/probe/
+COPY --chown=1001:1001 --chmod=0600 source/runtime/chip_replay.v source/runtime/chip_session.v source/runtime/output-qualify.json source/runtime/output_qualify.py source/runtime/ports.json source/runtime/ports.py source/runtime/probe.py source/runtime/replay_runtime.py source/runtime/replay_service.py source/runtime/service-config.json /opt/chip/private/probe/
 COPY --chown=1001:1001 --chmod=0400 source/hardware/simulation.json /opt/oracle/
 COPY --chown=1001:1001 --chmod=0600 source/hardware/chip_model.v /opt/oracle/
 USER 1001:1001
