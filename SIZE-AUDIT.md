@@ -18,7 +18,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | ita | 193.79 | 193.79 | 33.53 | 152.08 |
 | jpeg-decoder | 268.86 | 268.86 | 5.49 | 253.08 |
 | jpegls-encoder | 142.00 | 142.00 | 3.90 | 132.79 |
-| nvdla | 95.38 | 95.38 | 5.93 | 83.79 |
+| nvdla | 96.43 | 96.43 | 5.93 | 84.85 |
 | opentpu16 | 325.09 | 325.10 | 9.16 | 308.05 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |
 | rs-decoder | 274.06 | 274.06 | 0.53 | 269.75 |
