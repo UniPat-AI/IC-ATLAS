@@ -40,7 +40,6 @@ COPY --from=nangate --chown=1001:1001 --chmod=0600 /dl/NangateOpenCellLibrary.v 
 COPY --from=compile --chown=1001:1001 --chmod=0700 /opt/chip-reference/model/stream.vvp /opt/chip-reference/model/stream.vvp
 COPY --chown=1001:1001 --chmod=0600 source/driver/replay_tb.v /opt/chip-reference/driver/
 COPY --chown=1001:1001 --chmod=0600 source/hardware/chip.v source/hardware/oracle.v source/rebuild/files/opt/chip-reference/hardware/simulation.json source/hardware/sram_dp.v /opt/chip-reference/hardware/
-COPY --chown=1001:1001 --chmod=0600 source/model/stream-compile-receipt.json /opt/chip-reference/model/
 COPY --chown=1001:1001 --chmod=0600 source/service/build_reference.py source/service/oracle.py source/service/qualify_trace.py source/service/vcd_view.py /opt/chip-reference/service/
 ENV PROBE_MAX_RUNS=1
 ENV REFERENCE_SPOOL=/var/lib/chip-reference/spool
