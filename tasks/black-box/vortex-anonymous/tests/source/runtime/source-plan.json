@@ -71,12 +71,12 @@
     "power-real-warm-integrated-simt-control-4-threads-seed-3"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "779a3f6d5f4b92750696edcf104050eb09bf93dff0a075146f67ea0ba68db6a3",
+  "functional_workload_sha256": "ce91f9b98fdd2075c89247a8c7c36a1d8d6520e71a5b8bed4dfa60847b9c1bec",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "b9d8e6ffd1e449e4f358300629fc48498b98c05daf064e2272a66de3fc8a72cd",
+  "power_context_id": "f6b22c215961e9e4aa9ff92e348a2505d75ecf9927d7e0d78228ac32be8baee7",
   "source_context": {
-    "F_scoring_registry_file_sha256": "308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc",
-    "P_validation_registry_sha256": "2f05c13ecfaece36847ccb4757cba25fb8299aba512c19b441ac85a95e80c085",
+    "F_scoring_registry_file_sha256": "f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661",
+    "P_validation_registry_sha256": "8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb",
     "cases": [
       {
         "canonical_stimulus_sha256": "f1c0f2173b2209f39c50b57d7fb0ef7438e08595f26eab297d43e5e9f644e96b",
@@ -142,12 +142,12 @@
     "constraints_sha256": "1bbc6c1dd1748b97132c624277ff4636e67ee4db32502843a3ae8a847f50cde0",
     "driver_sha256": "b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159",
     "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
-    "functional_workload_sha256": "779a3f6d5f4b92750696edcf104050eb09bf93dff0a075146f67ea0ba68db6a3",
+    "functional_workload_sha256": "ce91f9b98fdd2075c89247a8c7c36a1d8d6520e71a5b8bed4dfa60847b9c1bec",
     "interface_sha256": "8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "output_qualification_engine_sha256": "61714e486c8c40b812c00ccff65d1625be6734fe0edd3799c66d47fe2ae9b90f",
     "output_qualification_spec_sha256": "cba50f38ae38513dac01cea0e29081d5e6cd98eab5060d575ef2454957d8f514",
-    "warm_targets_sha256": "ae4db62b33850f84047bf4f3cb86cf3b4f43ce401a460600f730233f9ebe7442"
+    "warm_targets_sha256": "3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914"
   },
   "status": "v2 closed-loop SRAM black box; the same five fixed 20 us real-pin warm windows; reference PPA re-measured in the v2 verifier"
 }

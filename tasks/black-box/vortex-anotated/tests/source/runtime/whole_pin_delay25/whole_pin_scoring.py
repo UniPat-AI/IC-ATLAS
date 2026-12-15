@@ -11,15 +11,15 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '81ca0e299b2878318d9efde0abc7af0458bd948aebf1ba0598c58528127fa860'
+BASELINE_SHA = '2a45ba0f3205c8c5fb0a0da7c80bbccea5cb2d774a52473b0ec911621b4faa62'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'  # clx-tpl2-B-v1
-POWER_SHA = '30c55e1a4856e8a7930feca01c5568b5bd25321adfa5ed0b1e17d5e2594eb1b2'
+POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'
+POWER_SHA = 'a453e5bf1d961d16225746d9218e90d26bfeff184e5301c8587e6410a1458cf8'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,8 +75,8 @@ class Reader:
 
 
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
-INPUT_SHA = '7a04621aaaa5204b477f8e867265f8abb6e614591fb975ffd4e9c8723d5d3730'
-REGISTRY_SHA = '308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc'
+INPUT_SHA = '54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605'
+REGISTRY_SHA = 'f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661'
 
 
 def _full_functional(helpers, reader, manifest, binding, binding_ref, score, *, reference=False):
@@ -287,7 +287,7 @@ def _power_case(reader, item, planned, fcase, registry, binding, manifest,
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()

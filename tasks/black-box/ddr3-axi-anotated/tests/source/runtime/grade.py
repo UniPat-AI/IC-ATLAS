@@ -188,8 +188,8 @@ def measure(manager,intake_path,intake,manifest,binding,work,*,power_fill='0',po
     area_delay=json.loads(ad_path.read_text())
     plan=json.loads((Q/'replay-power-plan.json').read_text())
     if plan['functional_manifest_sha256']!=sha(H/'cases.json'):
-        from functional_extension import verify_legacy_manifest
-        verify_legacy_manifest(manifest,plan['functional_manifest_sha256'])
+        from functional_extension import verify_base_manifest
+        verify_base_manifest(manifest,plan['functional_manifest_sha256'])
     selected={c['name']:c for c in manifest['cases']};measurements=[]
     preparation=json.loads((Q/'power-preparation.json').read_text())
     if plan['preparation_manifest_sha256']!=sha(Q/'power-preparation.json')or preparation['functional_manifest_sha256']!=plan['functional_manifest_sha256']:

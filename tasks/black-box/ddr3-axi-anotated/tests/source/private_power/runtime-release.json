@@ -180,13 +180,12 @@
     "clock_high_low_after_reset",
     "four_state_aw_head_control_precision"
   ],
-  "cases_manifest_sha256": "238d826328d68dad0d47a7f47a67351e8f014065b576255b97a8db48cc9f62b2",
+  "cases_manifest_sha256": "c196cf009a989498429382e668bf77ee50c1103d715acc09be742df527f1f28b",
   "current_oracle_binding": {
     "functional_netlist_sha256": "67402279279ebfbb9e4af19926beec4886ec0af48fbeeda27dd4e6b7343b865b",
     "hardware_graph_sha256": "5f476b354006d7459b5b82a7fa789db25872cb76f18a13b241f5b2230c0d5808",
-    "kind": "v2 reference core (v1 solution netlist plus the nine moved FIFO payload arrays as standard cells)",
+    "kind": "Reference core with nine standard-cell FIFO payload arrays.",
     "official_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-    "stage_a_check_sha256": "953f9cc54cb1eb6cc737abc495f9b730738cc76dfe6380436e89856d23bdc8aa",
     "submitted_source_sha256": "74d3e8037dfd73f61398d9ac360dfc678c57e5421ee479d404c99d374b30eb2a"
   },
   "driver_sha256": "85d00e42c485c72dce51d0e89d774d5f38593f8740182571eeda8e5829644e2d",
@@ -207,7 +206,7 @@
   "format": "chip-native-runtime-release-v1",
   "interface_sha256": "18f772b78ec63b3032982b7a253a9ff95951e94d5ea3097e4a690051ec2e1f90",
   "qualification_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
-  "registry_sha256": "11de74f8a6848e9a5fa5c1d5fee82b782acae43e1ab5063358981fb63cf3e7cd",
+  "registry_sha256": "46b333c39c8802a25b8edc360e7c2e2e8f3b5b1280a245b6719e5907dcce1376",
   "stimulus_encoding": {
     "clock": {
       "fall_ns": 10,

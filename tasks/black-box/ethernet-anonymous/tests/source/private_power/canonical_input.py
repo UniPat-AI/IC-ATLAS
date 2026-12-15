@@ -103,7 +103,7 @@ def inspect_gold(gold,configuration):
 def inspect_functional_case(source,*,gold,configuration,configuration_id='default',case_id=None,input_format='functional_trace'):
  facts=inspect_gold(gold,configuration)
  c=configuration['context'];canonical,counts=_canonical_scan(source,configuration=configuration,configuration_id=configuration_id,input_format=input_format,case_id=case_id);_need(facts['gold_records']==counts['cycles']*c['samples_per_cycle'],'Input cycle/gold record count mismatch');facts.update(counts)
- facts.update({'functional_case_id':case_id,'configuration_id':configuration_id,'canonical_stimulus_sha256':canonical,'canonical_stimulus_policy_sha256':policy_sha256(),'configuration_context_sha256':configuration['configuration_context_sha256'],'raw_stimulus_sha256':_sha(source),'case_kind':'external_memory_boundary_migration'})
+ facts.update({'functional_case_id':case_id,'configuration_id':configuration_id,'canonical_stimulus_sha256':canonical,'canonical_stimulus_policy_sha256':policy_sha256(),'configuration_context_sha256':configuration['configuration_context_sha256'],'raw_stimulus_sha256':_sha(source),'case_kind':'external_memory_boundary'})
  return facts
 
 
@@ -176,7 +176,7 @@ def inspect_event_case(source,*,configuration,configuration_id='default',case_id
   if event['op']=='drive':counts['drive_events']+=1
   if event['op']=='sample':
    counts['sample_events']+=1;counts['samples']+=1;counts['gold_records']+=1;counts['oracle_defined_bits']+=sum(sum(w.count(x) for x in c.get('defined_reference_symbols','01')) for w in words)
- return {**counts,'functional_case_id':case_id,'configuration_id':configuration_id,'canonical_stimulus_sha256':h.hexdigest(),'canonical_stimulus_policy_sha256':policy_sha256(),'configuration_context_sha256':d['configuration_context_sha256'],'oracle_gold_sha256':_sha(source),'raw_stimulus_sha256':_sha(source),'case_kind':'external_memory_boundary_migration'}
+ return {**counts,'functional_case_id':case_id,'configuration_id':configuration_id,'canonical_stimulus_sha256':h.hexdigest(),'canonical_stimulus_policy_sha256':policy_sha256(),'configuration_context_sha256':d['configuration_context_sha256'],'oracle_gold_sha256':_sha(source),'raw_stimulus_sha256':_sha(source),'case_kind':'external_memory_boundary'}
 
 if __name__=='__main__':
  import argparse

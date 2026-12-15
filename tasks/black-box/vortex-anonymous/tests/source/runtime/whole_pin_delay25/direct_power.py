@@ -17,13 +17,13 @@ from types import SimpleNamespace
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 BINDING_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
-READER_SHA = '7a04621aaaa5204b477f8e867265f8abb6e614591fb975ffd4e9c8723d5d3730'
+READER_SHA = '54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
 BOUNDED_RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 FOURSTATE_RUNTIME_SHA = 'bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 GOLD_SHA = 'c26df03e07467602575aa600235d0375e57385128e39a6ad7e2139ef292a0793'
-GOLD_API_SHA = '3c97cb81a5a268ff28505c3312e5956647ebf125c4ecc173cb05127f4e61c6c6'
+GOLD_API_SHA = 'da57a6cd92a600cd7388bebb843dea8612713a2b723adb1c6e9e022840de9b43'
 
 def sha(path):
     value = hashlib.sha256()
@@ -100,7 +100,7 @@ def _cold_current_score(support, scorer_ref, check):
     return api.scoring_api(scorer_ref, check)
 
 
-WARM_DIGESTS = {'power_warm_guard': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'power_warm_target_manifest': 'ae4db62b33850f84047bf4f3cb86cf3b4f43ce401a460600f730233f9ebe7442', 'power_validation_registry': '2f05c13ecfaece36847ccb4757cba25fb8299aba512c19b441ac85a95e80c085', 'warm_entry_api': 'e04e41cf97cd0423eecb90649debd9a65ce88b30c805d79344e4375d9ed710f5', 'original_F_registry': '308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc'}
+WARM_DIGESTS = {'power_warm_guard': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'power_warm_target_manifest': '3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914', 'power_validation_registry': '8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb', 'warm_entry_api': 'e04e41cf97cd0423eecb90649debd9a65ce88b30c805d79344e4375d9ed710f5', 'original_F_registry': 'f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661'}
 
 _SCORE_FACTORY_LOCK = threading.RLock()
 

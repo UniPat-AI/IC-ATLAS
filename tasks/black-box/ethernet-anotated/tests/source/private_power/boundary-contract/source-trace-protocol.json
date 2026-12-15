@@ -98,7 +98,7 @@
     "h",
     "b"
   ],
-  "functional_inputs": "v1 functional inputs unchanged (v2 names, v1 hexadecimal encoding)",
+  "functional_inputs": "Hexadecimal fields in the declared order.",
   "memory_responses": "sram0_rdata: exact-width binary 0/1/x, the SRAM read register after the row edge, recorded in closed loop",
   "clock_ns": {
     "period": 10,
@@ -528,7 +528,7 @@
   "comparison": "every gold-defined bit of the 73 functional outputs (4 ns) and of the SRAM requests at 4 ns and 9 ns",
   "masks": {
     "sram_requests": "waddr/wdata x unless we=1; raddr x unless re=1 (per sample)",
-    "v1_functional_rules": [
+    "functional_rules": [
       {
         "enable": "output40",
         "data": [
@@ -608,10 +608,9 @@
         ]
       }
     ],
-    "v1_unknown_copy": "v1-defined same-signal fields keep v1 x positions"
+    "unknown_bits": "Each undefined bit of the expected trace is excluded from that sample comparison."
   },
   "black_box": "core (dut) + sram_dp #(WORDS=2048, ABITS=11, WIDTH=10, INIT_ZERO=0) on clk",
-  "stage_a_check_sha256": "26fca60567632652161e6d799b56affd7e10ec194a50899aa0be033793156c65",
-  "replay_testbench": "boundary-contract/source-replay-tb.sv (stage-A tb_core.v; rdata starts unknown, byte-identical traces with rdata starting 0)",
+  "replay_testbench": "boundary-contract/source-replay-tb.sv",
   "consumption": "Replay opens the exact entire rowfile; no output-derived input, repacking or unknown coercion"
 }

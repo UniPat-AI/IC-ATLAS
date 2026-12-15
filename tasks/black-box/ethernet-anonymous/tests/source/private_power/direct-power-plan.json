@@ -1,7 +1,7 @@
 {
   "cases": [
     {
-      "canonical_stimulus_sha256": "a7a8b48d1c40211d0c4d151abe9a79f084cfe47739abac1ef9724686356203ed",
+      "canonical_stimulus_sha256": "9d96d6519f6687e4b2d3c0e11fa977fadcfede0a3ce9cd9b53ab9caa10b45d9f",
       "functional_case_id": "frontdoor_udp_full_capacity_warmup_v1",
       "id": "frontdoor_full_capacity_active",
       "oracle_gold_sha256": "5494f365b17978ceb8a08af1762ef068fa92d825676cd8b102a044c627fa5049",
@@ -13,7 +13,7 @@
       }
     },
     {
-      "canonical_stimulus_sha256": "6c17fbb9097c564ac45a82a4c5c4d7b926cc0ce79e26515e1c81cfc02701877b",
+      "canonical_stimulus_sha256": "fca5e2cc8f325967fc8ea49abd6a50619407fca782d7db3269123e2c78d32a32",
       "functional_case_id": "cache_collide_01",
       "id": "native_cache_collide_01",
       "oracle_gold_sha256": "48120db0cc266ddc5754e8842d4070c74f015a88b0e2c12791348f3f13496434",
@@ -25,7 +25,7 @@
       }
     },
     {
-      "canonical_stimulus_sha256": "d332bcf0bfde0ac0f3e1290469573ae6455c73aca5820cca01c7913650669a64",
+      "canonical_stimulus_sha256": "322f8587e7e0d1c9c84d99765d2ea0db7f5ee6267cb5dd70f6da804e66981f29",
       "functional_case_id": "udp_long_tx_02",
       "id": "native_udp_long_tx_02",
       "oracle_gold_sha256": "27920d2b177d044e9505c7505bb92b27fb521614e706c2fabc25ea39a2a5dfe6",
@@ -37,7 +37,7 @@
       }
     },
     {
-      "canonical_stimulus_sha256": "87c5134d9434472acb40c9e3cc346a4a927126b0c63a67e06979df0916269f73",
+      "canonical_stimulus_sha256": "0fcad72131c61aacc87bb9b9a7f40e294770033d29710f9f4da8c33a8f2ab9bf",
       "functional_case_id": "udp_long_rx_01",
       "id": "native_udp_long_rx_01",
       "oracle_gold_sha256": "d2711120cebf494feea020ca6353459d4e79f28a2edf1b904b9313e62983f06a",
@@ -66,13 +66,13 @@
       "power_warmup": "8c8f012e36e9695db2a7197fb2916d6f7004628123534ac65fa126cf845d1e3e",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
       "typed_input_validator": "8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce",
-      "typed_transport_profile": "77331d5f1b3b177c8d132fc6a13cbe3b30d651d88c06af1a46f6a8a0684b5829"
+      "typed_transport_profile": "35733a38c5ddad1f2eab2963f47ac205c182a6ad69410d947bbd04fa820b6db2"
     },
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "67983cecb9f2f64aa8514e786abd750ad86a4926135ec309ca1265f245297b63",
+    "power_config_sha256": "02879b4683fb8b6fa689b0ae26badf98aacd22f6665211166920958fa30dd370",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -83,11 +83,11 @@
     "native_udp_long_rx_01"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "06b565c6729a25016c017111f40da33b86ee879a0534d548c9813e3d5ef429d0",
+  "functional_workload_sha256": "5405b274dd13c2ea72f2a92541b60fd82eb06b5e4d93433f688cb1b425b0fb91",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "60001198b379b735f18e17d2ba84ff19528bc979f0c6c4b1657d99d832b3f8b7",
+  "power_context_id": "319527dd09703d8f3c961e8d8b273de292ca9c089cedcda0118988ce2f764b92",
   "source_plan": {
     "path": "/opt/private_power/native-source-power-plan.json",
-    "sha256": "518326ab0a737f781510edeff6f2ca86808d097deded63b7270f572d7525e5f8"
+    "sha256": "22b61f5461618d5290067f9637141cf9b34cee158cadc8dc1ff04df2e65efb50"
   }
 }

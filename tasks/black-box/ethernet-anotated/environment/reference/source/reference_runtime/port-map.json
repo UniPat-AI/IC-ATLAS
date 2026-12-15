@@ -1,6 +1,5 @@
 {
   "format": "private-boundary-bijection-v1",
-  "seed_sha256": null,
   "old_to_new": {
     "clk": "clk",
     "rst": "rst",
@@ -258,6 +257,5 @@
     "sram0_rdata": "sram0_rdata"
   },
   "row_field_order_preserved": true,
-  "sampling_changed": true,
-  "note": "v2: the reference model uses the public names directly (identity map)"
+  "sampling_changed": true
 }

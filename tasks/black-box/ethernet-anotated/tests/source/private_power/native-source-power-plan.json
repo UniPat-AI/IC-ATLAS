@@ -1,7 +1,7 @@
 {
   "cases": [
     {
-      "canonical_stimulus_sha256": "a7a8b48d1c40211d0c4d151abe9a79f084cfe47739abac1ef9724686356203ed",
+      "canonical_stimulus_sha256": "9d96d6519f6687e4b2d3c0e11fa977fadcfede0a3ce9cd9b53ab9caa10b45d9f",
       "functional_case_id": "frontdoor_udp_full_capacity_warmup_v1",
       "id": "frontdoor_full_capacity_active",
       "oracle_gold_sha256": "5494f365b17978ceb8a08af1762ef068fa92d825676cd8b102a044c627fa5049",
@@ -17,7 +17,7 @@
       "functional_case_id": "cache_collide_01",
       "stimulus_sha256": "f5884ad314b0b276fcf877332271a4838576d143434c267fbc53019744ad2f9c",
       "oracle_gold_sha256": "48120db0cc266ddc5754e8842d4070c74f015a88b0e2c12791348f3f13496434",
-      "canonical_stimulus_sha256": "6c17fbb9097c564ac45a82a4c5c4d7b926cc0ce79e26515e1c81cfc02701877b",
+      "canonical_stimulus_sha256": "fca5e2cc8f325967fc8ea49abd6a50619407fca782d7db3269123e2c78d32a32",
       "window": {
         "start_tick": 430000,
         "end_tick": 3230000,
@@ -29,7 +29,7 @@
       "functional_case_id": "udp_long_tx_02",
       "stimulus_sha256": "e8b57274f4020a9085aab4eeb4aafeaac9e14e5f209bc99667cc16e8f18a8b1b",
       "oracle_gold_sha256": "27920d2b177d044e9505c7505bb92b27fb521614e706c2fabc25ea39a2a5dfe6",
-      "canonical_stimulus_sha256": "d332bcf0bfde0ac0f3e1290469573ae6455c73aca5820cca01c7913650669a64",
+      "canonical_stimulus_sha256": "322f8587e7e0d1c9c84d99765d2ea0db7f5ee6267cb5dd70f6da804e66981f29",
       "window": {
         "start_tick": 6110000,
         "end_tick": 15110000,
@@ -41,7 +41,7 @@
       "functional_case_id": "udp_long_rx_01",
       "stimulus_sha256": "70ba8f5cd6586c117a207ed0ccc5a2c682f173376a2fb556a1d5fb29a384edac",
       "oracle_gold_sha256": "d2711120cebf494feea020ca6353459d4e79f28a2edf1b904b9313e62983f06a",
-      "canonical_stimulus_sha256": "87c5134d9434472acb40c9e3cc346a4a927126b0c63a67e06979df0916269f73",
+      "canonical_stimulus_sha256": "0fcad72131c61aacc87bb9b9a7f40e294770033d29710f9f4da8c33a8f2ab9bf",
       "window": {
         "start_tick": 1030000,
         "end_tick": 13030000,
@@ -58,7 +58,7 @@
     "native_udp_long_rx_01"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "06b565c6729a25016c017111f40da33b86ee879a0534d548c9813e3d5ef429d0",
+  "functional_workload_sha256": "5405b274dd13c2ea72f2a92541b60fd82eb06b5e4d93433f688cb1b425b0fb91",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "power_context_id": "4c58f537d644db5eea74db308f166c14e77468d1e969b393572a4f858425dfa9"
 }

@@ -2,7 +2,6 @@
   "format": "chip-qualified-gold-release-origin-v1",
   "producer": "verified_oracle_netlist_with_output_qualification",
   "source_release_identity": "a452f421a4e0872cb882e8598e46cf698a484313d0d122c98f887fd73f0c25fc",
-  "author_production_audit_sha256": "26fca60567632652161e6d799b56affd7e10ec194a50899aa0be033793156c65",
   "raw_source_equivalence_sha256": "1bf7c88b5057a71304ab0a7d87623ecf1e2bd82a14bdc10583dd7f3e92a7617b",
   "producer_binding": {
     "functional_model_sha256": "5e15d33f7ced0fde728d458bb850b3fd2177736f673819f85183fbb6d23fdefd",
@@ -17,5 +16,5 @@
   "case_count": 169,
   "samples": 84275,
   "oracle_defined_bits": 4879941,
-  "scope": "closed-loop black box (v2 reference core + SRAM model) on the v1 functional inputs; gold = raw trace with SRAM request masks, the v1 functional masks and the v1 same-signal unknowns; stage-A CHECK.json is the audit"
+  "scope": "Closed-loop reference core and SRAM simulation with request and functional output masks."
 }

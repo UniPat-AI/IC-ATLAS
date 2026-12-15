@@ -77,7 +77,6 @@ def validate_ppa_config(ppa, root, functional_report):
 
 def _source(record, role, path, deadline):
     path = canonical(path)
-    # v2: 32 MiB (v1: 8 MiB) for every scoring source read here, including the P/A/D metrics (PITFALLS 20).
     raw = read_bytes(path, 32*1024*1024, deadline)
     record.setdefault('scoring_source_paths', {})[role] = str(path)
     record.setdefault('scoring_source_sha256', {})[role] = hashlib.sha256(raw).hexdigest()

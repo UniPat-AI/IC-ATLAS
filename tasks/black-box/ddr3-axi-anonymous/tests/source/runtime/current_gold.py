@@ -3,7 +3,7 @@ from pathlib import Path
 from copy import deepcopy
 import gzip,hashlib,json,re
 
-RELEASE_SHA256='a7167dbaa5de390d14ea39dd36d3066e139ca28e8d201cac0a8e7b8bac37d4bc'
+RELEASE_SHA256='8ba133b7bdd2db6d0aac028a95f7b72c1adbb2796300f6b997a174f62df88f7c'
 
 def sha(path):
     with Path(path).open('rb')as stream:return hashlib.file_digest(stream,'sha256').hexdigest()

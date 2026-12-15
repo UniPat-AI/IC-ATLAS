@@ -1,17 +1,17 @@
-"""Exact legacy workload projection; no testcase, time, bit or P-window omission."""
+"""Verify the base cases of a functional workload."""
 from pathlib import Path
 import copy
 import hashlib
 import json
 
 
-def verify_legacy_manifest(manifest, expected_sha256):
+def verify_base_manifest(manifest, expected_sha256):
     contract = json.loads(Path('/opt/chip/ppa_private/functional-extension.json').read_text())
-    if contract['format'] != 'chip-exact-legacy-functional-manifest-projection-v1':
+    if contract['format'] != 'chip-functional-manifest-projection-v1':
         raise RuntimeError('unsupported workload extension contract')
-    if expected_sha256 != contract['legacy_manifest_sha256']:
-        raise RuntimeError('workload does not bind the recorded legacy manifest')
-    count = contract['legacy_case_count']
+    if expected_sha256 != contract['manifest_sha256']:
+        raise RuntimeError('workload does not bind the base manifest')
+    count = contract['case_count']
     if manifest['expected_cases'] != count + len(contract['added_cases']):
         raise RuntimeError('functional extension denominator changed')
     extension = manifest['cases'][count:]

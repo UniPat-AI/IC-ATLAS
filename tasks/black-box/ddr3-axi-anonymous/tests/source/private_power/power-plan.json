@@ -61,7 +61,6 @@
           "path": "/opt/chip/ppa_private/prepared-power/warm_all_arrays_then_mixed_traffic/stimulus.txt.gz",
           "sha256": "d3e1d560534014b1926a67c7553ae6fc644d8bef60d888cb9ee05928570dd8fe"
         },
-        "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
         "window_ns": [
           607430,
           619830
@@ -112,7 +111,6 @@
           "path": "/opt/chip/ppa_private/prepared-power/write_length_256/stimulus.txt.gz",
           "sha256": "08e4cacf0aad19f0fd70e2bf86195712cc3c4dba96b864a512163e63be6950e4"
         },
-        "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
         "window_ns": [
           1208510,
           1211430
@@ -163,7 +161,6 @@
           "path": "/opt/chip/ppa_private/prepared-power/read_length_256/stimulus.txt.gz",
           "sha256": "6b278ac04b27b0c15aa7164cb13243195c3bb678d9dc1d11e7a977ca8ad279ec"
         },
-        "v2_derivation": "v1 prepared rows minus the nine moved-array read-data fields; target = qualified v2 core replay, v1 x kept x",
         "window_ns": [
           1208510,
           1211260
@@ -214,7 +211,6 @@
           "path": "/opt/chip/ppa_private/prepared-power/sequence_queue_wrap/stimulus.txt.gz",
           "sha256": "bb29fc1eeaaba909557014f7a5feaff9193b2ca667692e4477c12802cd229e45"
         },
-        "v2_derivation": "window-fix 2026-11-13: rows [0, 60743) of warm_all_arrays_then_mixed_traffic (the same warm-up prefix as the other prefixed windows) followed by gen/sequence_queue_wrap.stim; target = qualified v2 reference-core replay (tests/runtime/driver.v, verifier compile flags), v1 functional masks; the suffix keeps every defined bit of the hidden gold",
         "window_ns": [
           1218740,
           1240740
@@ -237,9 +233,9 @@
     "sequence_queue_wrap"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "be3c20ab8e4b592f61822396fc3ddc7d0f6854ab4a81f474f3ad5039ab3b09c9",
+  "functional_workload_sha256": "3878191fc1b350a28810d7e0c50c241f7307266d9f6950150a1b1d088561f220",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "fcf540350a5bcb220deae7965f3e99c3f8925c25ffc2be1687fe602202fe412c",
+  "power_context_id": "9781cd8fb785f38c92391175ba39d1b75fcc13592bc829e6ac6d2ddfa8359155",
   "power_initial_state_rule": {
     "applies_to": "Separate P-derived dut and controlled UDP-initial-value clone source only, before real reset/writes/warm-up; original official cell model unchanged; F/probe/gold unspecified.",
     "module": {
@@ -255,7 +251,7 @@
   "power_preparation": {
     "manifest": {
       "path": "/opt/chip/ppa_private/power-preparation.json",
-      "sha256": "b8ea6c38c701f0a5f8e300a15c84175b8cad8951bd9fc5339a194d1b57d62716"
+      "sha256": "4acb43954eab8f8f1f3a73f2384e51565ddb0135e6a76dd23512cd83fffcfc4f"
     },
     "rule": "public-pin-reset-writes-v1"
   },
@@ -267,7 +263,7 @@
     },
     "roles": {
       "path": "/opt/chip/ppa_private/power-stimulus-storage.json",
-      "sha256": "5cbec2148a1eca8ddfc3f584c0af4910f1dcc38d0e2de98827966b91b19cebd1"
+      "sha256": "4fd5584a3df3b1090d58552d9da4420c7e10d8aef8ae11cfc7dbfbb29fb2f15a"
     },
     "rule": "chip-power-only-declared-storage-X-estimate-v1"
   }

@@ -1,8 +1,8 @@
-"""Authenticate an immutable released oracle corpus; source audits stay at author/seal time."""
+"""Authenticate an immutable released oracle corpus."""
 import hashlib,importlib.util,json,re
 from pathlib import Path
 
-RELEASE_SHA256 = 'b98f5fc5540ddf9af06e59fe377484fa6d9db15188781065712bbbef4559264c'
+RELEASE_SHA256 = '18767ab51dab020e9f40f98a292790ed8c3e75e021c99adcdb4387bc4aad09cb'
 
 def sha(path):
     with Path(path).open('rb') as stream:
@@ -125,11 +125,9 @@ def check(private, hidden, expected_ids):
     return {'format': 'chip-fixed-qualified-oracle-release-check-v1', 'passed': True,
             'producer': origin['producer'], 'case_ids': ids, 'case_count': len(ids),
             'release_manifest_sha256': RELEASE_SHA256, 'origin_receipt_sha256': sha(origin_path),
-            'author_production_audit_sha256': origin['author_production_audit_sha256'],
             'configuration_context_sha256': configuration['configuration_context_sha256'],
             'canonical_stimulus_policy_sha256': canonical.policy_sha256(),
             'descriptor_sha256': manifest['descriptor_sha256'],
             'policy_sha256': manifest['output_qualification_sha256'],
             'samples': manifest['samples'], 'current_defined_bits': manifest['oracle_defined_bits'],
-            'cases': rows,
-            'source_validation_scope': 'Exact raw producer and qualification transform validated at author/seal time; fixed final release, descriptor and all canonical inputs/gold authenticated here.'}
+            'cases': rows}

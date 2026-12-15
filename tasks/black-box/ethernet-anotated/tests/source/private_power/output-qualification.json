@@ -202,5 +202,5 @@
     }
   ],
   "unknown_enable": "functional rules keep the data when the enable is unknown; SRAM rules mask it",
-  "v1_unknown_copy": "the 73 functional outputs and the 4 ns sram0_we/waddr/wdata/raddr are also x wherever the v1 gold of the same signal was x (recorded in the released gold; it cannot be recomputed from one row)"
+  "unknown_bits": "The expected trace records unknown bits on functional outputs and on the 4 ns SRAM write enable, addresses and data. Only defined bits participate in comparisons."
 }

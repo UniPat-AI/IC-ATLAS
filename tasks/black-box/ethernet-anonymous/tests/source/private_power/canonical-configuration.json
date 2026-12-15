@@ -17,7 +17,6 @@
     },
     "defines": [],
     "include_dirs": [],
-    "boundary_revision": "v2-upstream-sram-boundary-r1",
     "input_format": "ethernet-v2-sram-rows-v1",
     "inputs": [
       [
@@ -1980,7 +1979,7 @@
       },
       {
         "path": "tests/private_power/boundary-contract/source-trace-protocol.json",
-        "sha256": "cf39ec3c97e3d26d5541761bd08529900040445d0cca8953992b957080be191a"
+        "sha256": "2cb21922ec033cedce598c14744c68e01026e5a345f0dbd9be86db6382244e1f"
       }
     ],
     "gold_columns": [
@@ -2410,5 +2409,5 @@
       "no_model_text_patches": true
     }
   },
-  "configuration_context_sha256": "1bc0139f4b69865e75cbc4549671bf3cb224c71170f8c055bdfe8f85ed9bb694"
+  "configuration_context_sha256": "d1a8611ca340b10d4f270b59a8ab1e6470a3f4dd617832254b312598a4fe1f6c"
 }

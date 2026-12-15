@@ -71,7 +71,7 @@ def grade(package):
     raise
   passed=sum(r['passed']is True for r in records.values());full=dict(format='chip-direct-netlist-full-functional-v1',binding_sha256=ref(OUT/'functional-binding.json')['sha256'],case_results=results,cases=[records[n]for n in ids],ppa_functional_workload_evidence_sha256=sha(PRIVATE/'functional-workload-evidence.json'));save(OUT/'full-functional.json',full)
   report=dict(status='graded',score=passed/len(ids),passed=passed,total=len(ids),cases=[records[n]for n in ids],intake=ref(intake_path),submitted_netlist_sha256=intake['submitted_netlist_sha256'],mapping_executed=False,full_functional_result=ref(OUT/'full-functional.json'),direct_functional_binding=ref(OUT/'functional-binding.json'),seconds=time.monotonic()-started,ppa_functional_workload_evidence_sha256=sha(PRIVATE/'functional-workload-evidence.json'),verifier_producer_sha256=sha(__file__))
-  report.update(current_gold_origin='verified_oracle_netlist',current_gold_production=ref(OUT/'current-gold-check.json'),historical_registry_role='Immutable qualified final release; exact raw producer/source validation is retained at author/seal time. Runtime authenticates final gold, complete canonical inputs and descriptor.')
+  report.update(current_gold_origin='verified_oracle_netlist',current_gold_production=ref(OUT/'current-gold-check.json'))
   if passed==len(ids):report.update(binding['ppa_fields'])
   return report
  finally:

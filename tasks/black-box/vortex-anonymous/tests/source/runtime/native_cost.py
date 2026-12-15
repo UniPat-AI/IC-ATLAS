@@ -8,9 +8,9 @@ import signal
 import sys
 
 HERE = Path(__file__).resolve().parent
-PRODUCTION_SHA = '826bcfc4fdf7280341fde303ff068a24337dc79109897e2c652cefd96fa1cb0a'
-INPUT_READER_SHA = '7a04621aaaa5204b477f8e867265f8abb6e614591fb975ffd4e9c8723d5d3730'
-WARM_DIGESTS = {'guard_module': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'target_manifest': 'ae4db62b33850f84047bf4f3cb86cf3b4f43ce401a460600f730233f9ebe7442', 'validation_registry': '2f05c13ecfaece36847ccb4757cba25fb8299aba512c19b441ac85a95e80c085'}
+PRODUCTION_SHA = 'b71de785d462ddd9f36e430bd9b26e16b72dacfdf924563fcca1510aaff63f07'
+INPUT_READER_SHA = '54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605'
+WARM_DIGESTS = {'guard_module': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'target_manifest': '3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914', 'validation_registry': '8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb'}
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 BUDGET_SHA = '8771e43efeab73accbe9974f0b2c4e5fa5e511eb09d9430533ef169b4e167061'
 SCHEDULER_SHA = 'fa8a06978161a04a389c2817b9bd791b9fea7a5bebd7a405881045b66b5788c4'
@@ -83,7 +83,6 @@ def main():
         settings = json.loads(checked(cfg['functional_settings']).read_text())
         plan = json.loads(checked(cfg['source_power_plan']).read_text())
         planned_ids = plan.get('expected_case_ids')
-        # clx-tpl2-B-v1: every fixed power case of the pinned source plan, each with its own window
         if (plan.get('format') != 'chip-ppa-power-plan-v1' or type(planned_ids) is not list or not planned_ids
                 or len(set(planned_ids)) != len(planned_ids)
                 or [c.get('id') for c in plan.get('cases', [])] != planned_ids):

@@ -1,4 +1,4 @@
-"""Private output qualification for the v2 black box (the same masks as the hidden gold).
+"""Private output qualification for the reference model.
 
 Functional rules: data become x when their enable is exactly binary 0 (an unknown enable keeps the data).
 SRAM request rules: data become x when their enable is not exactly 1 (waddr/wdata need we = 1, raddr needs re = 1).
