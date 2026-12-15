@@ -1,7 +1,7 @@
 """Private native fixed-cell cycle transport; no synthesis or initialization.
 
 One compiled submitted netlist serves F and optional own-waveform capture.
-This first pilot implements the existing 0/4/5/10 ns single-clock protocol.
+The driver implements the 0/4/5/10 ns single-clock protocol.
 The original task comparator remains responsible for whole-case verdicts.
 """
 import hashlib

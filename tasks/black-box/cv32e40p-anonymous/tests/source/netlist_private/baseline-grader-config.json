@@ -448,7 +448,7 @@
     },
     "cycle_runtime": {
       "path": "/opt/chip/netlist_private/event_runtime/cycle_replay.py",
-      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+      "sha256": "0938103ab39c0599cbba71631663847b2ae518064cb284656eba99d5edca996c"
     },
     "event_alignment": {
       "path": "/opt/chip/netlist_private/event_runtime/recorded_event_alignment.py",
@@ -456,11 +456,11 @@
     },
     "event_manager": {
       "path": "/opt/chip/netlist_private/process_runtime/event_manager.py",
-      "sha256": "408e95870e6ee9916b37471f56d4af670561b89fb6842c256df12805fd10d4a6"
+      "sha256": "9d95402ad921a6f8f28308ec925c0389c1b187c62e5de4fd6b62b13dd5e338ec"
     },
     "event_runtime": {
       "path": "/opt/chip/netlist_private/event_runtime/event_replay.py",
-      "sha256": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab"
+      "sha256": "17ad4373e2f0b94796b7d5239801647bf834f1c15adbd1767283ff74fd0317e1"
     },
     "expected_case_ids": [
       "arithmetic_store_00",
@@ -862,13 +862,13 @@
     ],
     "frozen_input_sha256": {
       "/opt/chip/netlist_private/binding/functional_binding.py": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "/opt/chip/netlist_private/event_runtime/cycle_replay.py": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7",
-      "/opt/chip/netlist_private/event_runtime/event_replay.py": "4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab",
+      "/opt/chip/netlist_private/event_runtime/cycle_replay.py": "0938103ab39c0599cbba71631663847b2ae518064cb284656eba99d5edca996c",
+      "/opt/chip/netlist_private/event_runtime/event_replay.py": "17ad4373e2f0b94796b7d5239801647bf834f1c15adbd1767283ff74fd0317e1",
       "/opt/chip/netlist_private/event_runtime/recorded_event_alignment.py": "3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906",
       "/opt/chip/netlist_private/models/cells.v": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
       "/opt/chip/netlist_private/process_runtime/bounded_runtime.py": "a8b2ffc134d04db97428f42933adb7795054e7ff0b61ab1a1823905ba20fd34f",
       "/opt/chip/netlist_private/process_runtime/classify.py": "4e4832d3038ea6729dda03e477be11a85300793051cd6ba0498c3e64b42b452c",
-      "/opt/chip/netlist_private/process_runtime/event_manager.py": "408e95870e6ee9916b37471f56d4af670561b89fb6842c256df12805fd10d4a6",
+      "/opt/chip/netlist_private/process_runtime/event_manager.py": "9d95402ad921a6f8f28308ec925c0389c1b187c62e5de4fd6b62b13dd5e338ec",
       "/opt/chip/netlist_private/runtime/named_settle.vpi": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff",
       "/opt/circuit_cases/corpus.json": "4ad7b8137bf30786ac95d97fc12c5b5ea94f1502bfbe51ed24c7b24ef7882e6f",
       "/opt/circuit_cases/traces/arithmetic_store_00.events.gz": "a268bf190a6e9d83b970914d021e44d12063d1cfaaab29e2820ac3ae240cc571",
@@ -1334,21 +1334,21 @@
   "power_case_templates": {
     "continuous_workloads_00": {
       "path": "/opt/chip/netlist_private/case-records/continuous_workloads_00.json",
-      "sha256": "ef718efcfc292d12f6a4e285dfe662d72603faccec479bf66d769aab126dd430"
+      "sha256": "4df41dc9855c4369092800c080e2b3b0f94cc615daaab84d6b2f8e1ccd566ab3"
     },
     "div_rem_04": {
       "path": "/opt/chip/netlist_private/case-records/div_rem_04.json",
-      "sha256": "d1496d115aeba0c39a49a49e577d38ab7397666054885fed8febfc688419c584"
+      "sha256": "8f3e1af67f418c211f7079afd20f1c8933d81f2a567b696ff2c911290b1236ce"
     },
     "extension_fp_dynamic_frm_dependency": {
       "path": "/opt/chip/netlist_private/case-records/extension_fp_dynamic_frm_dependency.json",
-      "sha256": "6b995775a482e26ae8acf41034b2f15c5c1d9389b22cfda5a8aab764d2a4cb7e"
+      "sha256": "fe1446a9b3169da35782028cc0475c8ee230ee11ecef18b025bc606782cbaafd"
     }
   },
   "production_job": {
     "ad_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "fef0d4c293db697bd00f099dd253c55dff935add6ed23aa5a53ed378195d3585"
+      "sha256": "98bcf916cb13cd8e5f3507dff631d5f899eb74286ae3336a4dbb4f6d5216bf44"
     },
     "ad_engine": {
       "path": "/opt/chip/netlist_private/engine/direct_ad.py",
@@ -1360,7 +1360,7 @@
     },
     "composer": {
       "path": "/opt/chip/netlist_private/event_scoring.py",
-      "sha256": "6524c6087543a98ac34113c3c448f367a0952c07f7c8f0fac655cfbed2801296"
+      "sha256": "e96ebea4ac4467525764047e4df40e8a60d60127f391c401d517a096de083ee0"
     },
     "functional_workload_evidence": {
       "path": "/opt/chip/netlist_private/current_gold/registry.json",
@@ -1368,11 +1368,11 @@
     },
     "input_validator": {
       "path": "/opt/chip/netlist_private/event_power/event_input_binding.py",
-      "sha256": "da2483a8dfd9b7f0ba2b2397a1a4270c2e85750877ec74d60068f061e5b2e379"
+      "sha256": "3a04216b79e49697edb97607e3923d5e9c23c243c7634296f107a442cc996694"
     },
     "plan_sealer": {
       "path": "/opt/chip/netlist_private/direct_plan.py",
-      "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
+      "sha256": "d7ddc55e7ce3204a6152553cc27f2814989ab6d72f253c2ec15ab35da8bba4f8"
     },
     "policy": {
       "cost_metrics": [
@@ -1388,7 +1388,7 @@
     },
     "power_adapter": {
       "path": "/opt/chip/netlist_private/event_power/direct_power.py",
-      "sha256": "c473e4c377c6bd9b626e966d840769bf8002c5d440f55ac4e302266a57f93877"
+      "sha256": "8892bb18b3cafb070d4fbd6a614ea7471778fae0ad3df76a4cca9672ada15f96"
     },
     "power_catalog": {
       "path": "/opt/chip/netlist_private/models/model-contract.json",
@@ -1396,7 +1396,7 @@
     },
     "power_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "fef0d4c293db697bd00f099dd253c55dff935add6ed23aa5a53ed378195d3585"
+      "sha256": "98bcf916cb13cd8e5f3507dff631d5f899eb74286ae3336a4dbb4f6d5216bf44"
     },
     "power_core": {
       "path": "/opt/chip/netlist_private/core/power_core.py",
@@ -1416,7 +1416,7 @@
     },
     "startup_policy": {
       "path": "/opt/chip/netlist_private/power-startup-policy.json",
-      "sha256": "126c744cb59ba6f5d13dbf60b3ec69e0d9d832726ce1304bcbce6911a3e917ab"
+      "sha256": "3e3a17c023b09a30e5b8be8dae6dbb392bc18c04bde0517bdb3c5329d218dd01"
     },
     "startup_transform": {
       "path": "/opt/chip/netlist_private/power_startup.py",

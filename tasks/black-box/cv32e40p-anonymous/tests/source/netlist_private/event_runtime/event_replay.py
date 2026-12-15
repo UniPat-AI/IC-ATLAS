@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 import re
 
-CYCLE_SHA = 'f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7'
+CYCLE_SHA = '0938103ab39c0599cbba71631663847b2ae518064cb284656eba99d5edca996c'
 
 
 def runtime(ref):

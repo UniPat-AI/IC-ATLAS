@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 EVENT_SOURCES={
- '7aa594c4869e9fc88497a96caa6b7793ab1a70b5be18a0d616af6b2177c3f702','4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab',
+ '7aa594c4869e9fc88497a96caa6b7793ab1a70b5be18a0d616af6b2177c3f702','17ad4373e2f0b94796b7d5239801647bf834f1c15adbd1767283ff74fd0317e1',
  '7f61f0166ce7dc972673e0ccf45053ee0ec40b1e29a1df8b21e59818a21713aa'}
 ALIGNMENT_SOURCE='3ba0bf6d08f2587a64dc6ebedbf3126e8a85dd5225684edf80e0181830516906'
 
@@ -39,7 +39,7 @@ def validate_event_execution_argv(reader,execution,binding,*,event_runtime_sha=N
     if event_runtime_sha not in EVENT_SOURCES:raise ValueError('actual qualified event source must select the execution protocol')
     last=execution.get('original_final_time_fs')
     require(type(last)is int and last>=0,'actual original final event time missing')
-    if event_runtime_sha in {'7aa594c4869e9fc88497a96caa6b7793ab1a70b5be18a0d616af6b2177c3f702','4dbd8c9a105f3b379474cdca86be3af57aed064742a108b5fc25b1a09c51bbab'}:
+    if event_runtime_sha in {'7aa594c4869e9fc88497a96caa6b7793ab1a70b5be18a0d616af6b2177c3f702','17ad4373e2f0b94796b7d5239801647bf834f1c15adbd1767283ff74fd0317e1'}:
         require(not any(key in execution for key in ('requested_finish_time_fs','actual_finish_time_fs','post_event_hold_fs')),'v1 actual event source cannot produce v2 finish/hold metadata')
     else:
         require(all(key in execution for key in ('requested_finish_time_fs','actual_finish_time_fs','post_event_hold_fs')),'v2 actual finish metadata absent')
