@@ -14,7 +14,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | ethernet | 103.42 | 103.43 | 1.52 | 97.45 |
 | fft | 297.22 | 297.22 | 2.22 | 289.07 |
 | fpga-foc | 902.92 | 902.92 | 5.02 | 892.22 |
-| gzip-compressor | 426.92 | 426.92 | 5.98 | 412.58 |
+| gzip-compressor | 426.89 | 426.89 | 5.98 | 412.55 |
 | ita | 193.79 | 193.79 | 33.53 | 152.08 |
 | jpeg-decoder | 268.86 | 268.86 | 5.49 | 253.08 |
 | jpegls-encoder | 142.00 | 142.00 | 3.90 | 132.79 |

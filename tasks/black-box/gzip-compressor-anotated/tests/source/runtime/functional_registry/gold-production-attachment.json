@@ -119,10 +119,6 @@
           "+OUTPUT=/runs/out/cases/align_0/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/align_0",
-        "elapsed_seconds": 4.882065400946885,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/align_0/observed.bits",
@@ -135,7 +131,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "577204df1eb91c0d2578fb0b37101be8177a47485a12325c6dd316c3f3e9163d",
         "timed_out": false
       },
@@ -165,10 +160,6 @@
           "+OUTPUT=/runs/out/cases/align_1/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/align_1",
-        "elapsed_seconds": 3.734542486956343,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/align_1/observed.bits",
@@ -181,7 +172,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d9e732a3695adda4daa2f7e9797f49d3a8a0b46dc04b4fdc15b3b54a775d927b",
         "timed_out": false
       },
@@ -211,10 +201,6 @@
           "+OUTPUT=/runs/out/cases/align_2/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/align_2",
-        "elapsed_seconds": 3.8344487689901143,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/align_2/observed.bits",
@@ -227,7 +213,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3e8f5e584c2c9636444f07a82b4c7c6d050d769fb8c8262039d1b304e13f3893",
         "timed_out": false
       },
@@ -257,10 +242,6 @@
           "+OUTPUT=/runs/out/cases/align_3/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/align_3",
-        "elapsed_seconds": 3.83100233389996,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/align_3/observed.bits",
@@ -273,7 +254,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "e5b24b6ac8dbcfba672a00abe91a380f2b55a0f4dbee908d6960547852973a29",
         "timed_out": false
       },
@@ -303,10 +283,6 @@
           "+OUTPUT=/runs/out/cases/alphabet3_2k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/alphabet3_2k",
-        "elapsed_seconds": 12.468982245074585,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/alphabet3_2k/observed.bits",
@@ -319,7 +295,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "93157ed7748225e84fe4c48ed5086e5231ecaa1abbb8a4ae533d905e5c684fcd",
         "timed_out": false
       },
@@ -349,10 +324,6 @@
           "+OUTPUT=/runs/out/cases/block_16383/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_16383",
-        "elapsed_seconds": 72.39716070494615,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_16383/observed.bits",
@@ -365,7 +336,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "1d7b9747f1aad6d8e58bd76f36ee2a2fe3265d47bd37579a635854893b851665",
         "timed_out": false
       },
@@ -395,10 +365,6 @@
           "+OUTPUT=/runs/out/cases/block_16384/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_16384",
-        "elapsed_seconds": 79.58746903017163,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_16384/observed.bits",
@@ -411,7 +377,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6cf3b7bb9594bee9452042a017bab965506e5a062144c335c3ad480fde9482d7",
         "timed_out": false
       },
@@ -441,10 +406,6 @@
           "+OUTPUT=/runs/out/cases/block_16384_plus_40/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_16384_plus_40",
-        "elapsed_seconds": 95.59037351515144,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_16384_plus_40/observed.bits",
@@ -457,7 +418,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d7d11f968a40446a5a20e2d6deb52f9ac5d957cc668264b37534370d71ac37f0",
         "timed_out": false
       },
@@ -487,10 +447,6 @@
           "+OUTPUT=/runs/out/cases/block_16385/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_16385",
-        "elapsed_seconds": 67.9242210809607,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_16385/observed.bits",
@@ -503,7 +459,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f6114bfdc2d55bdf14a3f2c9a4c80d24a493ba608c72093fe2269dddb03dff93",
         "timed_out": false
       },
@@ -533,10 +488,6 @@
           "+OUTPUT=/runs/out/cases/block_boundary_match/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_boundary_match",
-        "elapsed_seconds": 86.20966643211432,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_boundary_match/observed.bits",
@@ -549,7 +500,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "47d60ad2e796730eb7d7192e3b29a85c6af058e8e6206c0224426c5f80dd5423",
         "timed_out": false
       },
@@ -579,10 +529,6 @@
           "+OUTPUT=/runs/out/cases/block_then_short_packet/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_then_short_packet",
-        "elapsed_seconds": 92.03621511696838,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_then_short_packet/observed.bits",
@@ -595,7 +541,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "991662045675124fa6e3ae046059dbe55d719d2c1019761ab8e81864b81be95f",
         "timed_out": false
       },
@@ -625,10 +570,6 @@
           "+OUTPUT=/runs/out/cases/block_two_dynamic/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/block_two_dynamic",
-        "elapsed_seconds": 135.43171411799267,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/block_two_dynamic/observed.bits",
@@ -641,7 +582,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d05a64e352b77914750391ea958c7aa2642ca1fb4f1bfcfd725329fec0e3a88a",
         "timed_out": false
       },
@@ -671,10 +611,6 @@
           "+OUTPUT=/runs/out/cases/both_sides_random/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/both_sides_random",
-        "elapsed_seconds": 48.308931899024174,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/both_sides_random/observed.bits",
@@ -687,7 +623,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "479913c20ed33ffe29a9b0f03ec28dca86d580626212ce95ec3fd2b1728840f6",
         "timed_out": false
       },
@@ -717,10 +652,6 @@
           "+OUTPUT=/runs/out/cases/const_ff_1k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/const_ff_1k",
-        "elapsed_seconds": 5.048368185991421,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/const_ff_1k/observed.bits",
@@ -733,7 +664,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d0ca183f862e6be89b696fe2a1a35a44145755d0863831d86a64535f641905cb",
         "timed_out": false
       },
@@ -763,10 +693,6 @@
           "+OUTPUT=/runs/out/cases/dyn_all_codes_16k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_all_codes_16k",
-        "elapsed_seconds": 65.5293899399694,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_all_codes_16k/observed.bits",
@@ -779,7 +705,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "30c3bad638d39c9665ca1570c45e3aba92e7bd1f8cea223597f742d04069d12b",
         "timed_out": false
       },
@@ -809,10 +734,6 @@
           "+OUTPUT=/runs/out/cases/dyn_alphabet2_8k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_alphabet2_8k",
-        "elapsed_seconds": 40.48875686293468,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_alphabet2_8k/observed.bits",
@@ -825,7 +746,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "70ff5afd8ed238c2877f5dc80bc4f10e1c431e0fe041b60bc0fa4a1064108b2f",
         "timed_out": false
       },
@@ -855,10 +775,6 @@
           "+OUTPUT=/runs/out/cases/dyn_alphabet4_8k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_alphabet4_8k",
-        "elapsed_seconds": 56.53571838699281,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_alphabet4_8k/observed.bits",
@@ -871,7 +787,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "86c6137a9377dc24f6cbb54c3e66db7e4899f5696b4499334b55aff044741aec",
         "timed_out": false
       },
@@ -901,10 +816,6 @@
           "+OUTPUT=/runs/out/cases/dyn_deep_literal_tree/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_deep_literal_tree",
-        "elapsed_seconds": 87.39778060815297,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_deep_literal_tree/observed.bits",
@@ -917,7 +828,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f543e36550000418d471588caac62126117a00187a2b1aac972a062059bc1b9b",
         "timed_out": false
       },
@@ -947,10 +857,6 @@
           "+OUTPUT=/runs/out/cases/dyn_dist_skew/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_dist_skew",
-        "elapsed_seconds": 48.044775845017284,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_dist_skew/observed.bits",
@@ -963,7 +869,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ea1a1f9269966184d8901258295b0ec51ca6e842157ec7ef7028da00f639fc4b",
         "timed_out": false
       },
@@ -993,10 +898,6 @@
           "+OUTPUT=/runs/out/cases/dyn_highlit_range/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_highlit_range",
-        "elapsed_seconds": 47.23578673787415,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_highlit_range/observed.bits",
@@ -1009,7 +910,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a37b1b8b533ce045ba7896f2d470e827337ef50cd556ba026cdacb6c7b5aea80",
         "timed_out": false
       },
@@ -1039,10 +939,6 @@
           "+OUTPUT=/runs/out/cases/dyn_lowlit_range/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_lowlit_range",
-        "elapsed_seconds": 41.96348516596481,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_lowlit_range/observed.bits",
@@ -1055,7 +951,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "88f805777d882819f3e7d301f62048eb0495c62f61cd35d1db02f56faa939d35",
         "timed_out": false
       },
@@ -1085,10 +980,6 @@
           "+OUTPUT=/runs/out/cases/dyn_maxlen_runs/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_maxlen_runs",
-        "elapsed_seconds": 64.83233274891973,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_maxlen_runs/observed.bits",
@@ -1101,7 +992,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "cbbad5d7f67949dac7e2b5d75f2ed1d08d758da9aa5dba4a18afb43559d922c7",
         "timed_out": false
       },
@@ -1131,10 +1021,6 @@
           "+OUTPUT=/runs/out/cases/dyn_mixed_12k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_mixed_12k",
-        "elapsed_seconds": 57.21975802211091,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_mixed_12k/observed.bits",
@@ -1147,7 +1033,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "40771018225119c0b840ee7c2effc064431aa92cda9e18bc55c8839db5b0fdc4",
         "timed_out": false
       },
@@ -1177,10 +1062,6 @@
           "+OUTPUT=/runs/out/cases/dyn_no_match/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_no_match",
-        "elapsed_seconds": 32.95235476712696,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_no_match/observed.bits",
@@ -1193,7 +1074,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f25a8f77b3ce960624395a0b1d84dfa05cec56a201376d12549129741dea45f2",
         "timed_out": false
       },
@@ -1223,10 +1103,6 @@
           "+OUTPUT=/runs/out/cases/dyn_one_distance/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_one_distance",
-        "elapsed_seconds": 39.08773364382796,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_one_distance/observed.bits",
@@ -1239,7 +1115,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ba1ac28093daf979c110f0a8ac6fca03ac0756ec831ea05cb2a2d9a27d6ecb27",
         "timed_out": false
       },
@@ -1269,10 +1144,6 @@
           "+OUTPUT=/runs/out/cases/dyn_rand_6k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_rand_6k",
-        "elapsed_seconds": 37.141200029989704,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_rand_6k/observed.bits",
@@ -1285,7 +1156,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "97a3b2c0117bbbe1bc0c87456c458f9b50da19f6f03f29f6b0f23a2e39f4111d",
         "timed_out": false
       },
@@ -1315,10 +1185,6 @@
           "+OUTPUT=/runs/out/cases/dyn_skew_lit_wide/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_skew_lit_wide",
-        "elapsed_seconds": 41.03891010116786,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_skew_lit_wide/observed.bits",
@@ -1331,7 +1197,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a84bbc41d59e2cec32caad5c30fa098d9a82acdc6c618a79884998687e0b8a23",
         "timed_out": false
       },
@@ -1361,10 +1226,6 @@
           "+OUTPUT=/runs/out/cases/dyn_text_14k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/dyn_text_14k",
-        "elapsed_seconds": 69.43476807884872,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/dyn_text_14k/observed.bits",
@@ -1377,7 +1238,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "251629d86efa01e46c1e34fa9eb94786ff1be8fb9727b5c3498d93e8140ab8e3",
         "timed_out": false
       },
@@ -1407,10 +1267,6 @@
           "+OUTPUT=/runs/out/cases/far_distance_16000_len258/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/far_distance_16000_len258",
-        "elapsed_seconds": 92.04238340398297,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/far_distance_16000_len258/observed.bits",
@@ -1423,7 +1279,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "33a4a6aa327d0f66d952c34eb09c36ba27f1a7737c988d323b7fd00d2dd42438",
         "timed_out": false
       },
@@ -1453,10 +1308,6 @@
           "+OUTPUT=/runs/out/cases/far_distance_16380/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/far_distance_16380",
-        "elapsed_seconds": 86.77265948103741,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/far_distance_16380/observed.bits",
@@ -1469,7 +1320,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "bec4379bca9efc25c394f8295494b4a6879200fe694744633f078e2592aa0135",
         "timed_out": false
       },
@@ -1499,10 +1349,6 @@
           "+OUTPUT=/runs/out/cases/far_distance_8193/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/far_distance_8193",
-        "elapsed_seconds": 52.60866848984733,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/far_distance_8193/observed.bits",
@@ -1515,7 +1361,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "1d0c00281f36f91508dbd0a3ebeacb43a0e0288449d8f6d35002e4b418b99ed9",
         "timed_out": false
       },
@@ -1545,10 +1390,6 @@
           "+OUTPUT=/runs/out/cases/hash_collisions/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/hash_collisions",
-        "elapsed_seconds": 13.603465416003019,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/hash_collisions/observed.bits",
@@ -1561,7 +1402,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "26e018029ec5ae9e150a75c7177d46f4852d52cb84ea898aca22dc612ea4fbb5",
         "timed_out": false
       },
@@ -1591,10 +1431,6 @@
           "+OUTPUT=/runs/out/cases/idle_data_noise/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/idle_data_noise",
-        "elapsed_seconds": 12.435586833162233,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/idle_data_noise/observed.bits",
@@ -1607,7 +1443,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6fdd0b9409f9d370e86a10ae21c8a045117265c266aa45a95585f971317a0cb2",
         "timed_out": false
       },
@@ -1637,10 +1472,6 @@
           "+OUTPUT=/runs/out/cases/len32_min/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/len32_min",
-        "elapsed_seconds": 3.1216255528852344,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/len32_min/observed.bits",
@@ -1653,7 +1484,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b1f01a3ac441c3a5b804e6b1ce943bd041ab2d9b451fab3d5a310605b5b9b809",
         "timed_out": false
       },
@@ -1683,10 +1513,6 @@
           "+OUTPUT=/runs/out/cases/len32_zeros/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/len32_zeros",
-        "elapsed_seconds": 3.0729714361950755,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/len32_zeros/observed.bits",
@@ -1699,7 +1525,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "efdccfc3c2dfbf0ad7d3228df18bc372d1266625dd4eae3ea8a5407db4b1915e",
         "timed_out": false
       },
@@ -1729,10 +1554,6 @@
           "+OUTPUT=/runs/out/cases/len33/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/len33",
-        "elapsed_seconds": 3.1251094778999686,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/len33/observed.bits",
@@ -1745,7 +1566,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3966ccaf2ed18ee39fe16f609a63633e75f802aab464e9bff6ac4ffbbc44ab70",
         "timed_out": false
       },
@@ -1775,10 +1595,6 @@
           "+OUTPUT=/runs/out/cases/match_at_stream_end/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/match_at_stream_end",
-        "elapsed_seconds": 3.68177289981395,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/match_at_stream_end/observed.bits",
@@ -1791,7 +1607,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0ebd94ddf6a08a6194b28d24dc168a543b5f8b6632ea388c03e0088ebcc318f0",
         "timed_out": false
       },
@@ -1821,10 +1636,6 @@
           "+OUTPUT=/runs/out/cases/match_len3/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/match_len3",
-        "elapsed_seconds": 7.798163207015023,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/match_len3/observed.bits",
@@ -1837,7 +1648,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "57248d54afbeafc0f4679fcb609510a7bcb8186f4eaec42dbca210f0e1a8b586",
         "timed_out": false
       },
@@ -1867,10 +1677,6 @@
           "+OUTPUT=/runs/out/cases/match_len4/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/match_len4",
-        "elapsed_seconds": 7.19536988902837,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/match_len4/observed.bits",
@@ -1883,7 +1689,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "272acdd86b09bae8bb91fd4d2573a3f923f9ee9590e8bf7bf16f7bea6519a708",
         "timed_out": false
       },
@@ -1913,10 +1718,6 @@
           "+OUTPUT=/runs/out/cases/match_then_literal_end/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/match_then_literal_end",
-        "elapsed_seconds": 3.6347695849835873,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/match_then_literal_end/observed.bits",
@@ -1929,7 +1730,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0ebd94ddf6a08a6194b28d24dc168a543b5f8b6632ea388c03e0088ebcc318f0",
         "timed_out": false
       },
@@ -1959,10 +1759,6 @@
           "+OUTPUT=/runs/out/cases/mixed_3k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/mixed_3k",
-        "elapsed_seconds": 11.763979209121317,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/mixed_3k/observed.bits",
@@ -1975,7 +1771,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4d676582046f9b35f48fd3bbc0eef68f6ec827e25827dc2bf5c677ccd5657eda",
         "timed_out": false
       },
@@ -2005,10 +1800,6 @@
           "+OUTPUT=/runs/out/cases/otready_burst_short/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_burst_short",
-        "elapsed_seconds": 3.336957585066557,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_burst_short/observed.bits",
@@ -2021,7 +1812,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2d275dded174d62ee0a92daf70cbcaee7cc7ab569f85d77257f7bb2973b38700",
         "timed_out": false
       },
@@ -2051,10 +1841,6 @@
           "+OUTPUT=/runs/out/cases/otready_bursts_dyn/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_bursts_dyn",
-        "elapsed_seconds": 50.26574019086547,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_bursts_dyn/observed.bits",
@@ -2067,7 +1853,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f825a87410be4f901a02ca5ce6ec7f0d337becf69eb9e4606fcb9effe5766f21",
         "timed_out": false
       },
@@ -2097,10 +1882,6 @@
           "+OUTPUT=/runs/out/cases/otready_half/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_half",
-        "elapsed_seconds": 26.04820416192524,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_half/observed.bits",
@@ -2113,7 +1894,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dd6c7ab900439f78ce6dd1507c834f45723885ac2cf3f81362411fd98b93a1ad",
         "timed_out": false
       },
@@ -2143,10 +1923,6 @@
           "+OUTPUT=/runs/out/cases/otready_late_last/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_late_last",
-        "elapsed_seconds": 10.135498297167942,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_late_last/observed.bits",
@@ -2159,7 +1935,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a672c087c97edaba6a5e7cc7b592794c4f43c95066e39886cb0863bb829f5564",
         "timed_out": false
       },
@@ -2189,10 +1964,6 @@
           "+OUTPUT=/runs/out/cases/otready_off_fifo_full/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_off_fifo_full",
-        "elapsed_seconds": 42.77782359300181,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_off_fifo_full/observed.bits",
@@ -2205,7 +1976,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ce9cce4a9a552caaf271127dc584b044764aa7713b6b58c64208b034ed25f242",
         "timed_out": false
       },
@@ -2235,10 +2005,6 @@
           "+OUTPUT=/runs/out/cases/otready_off_first_word/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_off_first_word",
-        "elapsed_seconds": 4.134277218952775,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_off_first_word/observed.bits",
@@ -2251,7 +2017,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "cd90053933be81730a722f9851c164aaa9ce8c8d9d9ce5b67c54a09a1f974e2a",
         "timed_out": false
       },
@@ -2281,10 +2046,6 @@
           "+OUTPUT=/runs/out/cases/otready_off_long_buffer/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_off_long_buffer",
-        "elapsed_seconds": 175.96246392303146,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_off_long_buffer/observed.bits",
@@ -2297,7 +2058,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f8fdcd98a287e6949c30f67fa7db2a033cb8af0d561d13cb2895a93776942e7f",
         "timed_out": false
       },
@@ -2327,10 +2087,6 @@
           "+OUTPUT=/runs/out/cases/otready_off_release_early/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_off_release_early",
-        "elapsed_seconds": 13.74260241095908,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_off_release_early/observed.bits",
@@ -2343,7 +2099,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ec9a1509f6463a0e65f66773787808352c2ebf70498b948a4c2686c681bf4bb6",
         "timed_out": false
       },
@@ -2373,10 +2128,6 @@
           "+OUTPUT=/runs/out/cases/otready_sparse/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_sparse",
-        "elapsed_seconds": 11.639574605040252,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_sparse/observed.bits",
@@ -2389,7 +2140,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6776e2f80e4c9cae635d8234b4a9e34a8d34cfcb0090208b347b8cde7e449b00",
         "timed_out": false
       },
@@ -2419,10 +2169,6 @@
           "+OUTPUT=/runs/out/cases/otready_toggle/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/otready_toggle",
-        "elapsed_seconds": 18.081180786015466,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/otready_toggle/observed.bits",
@@ -2435,7 +2181,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b124ab3a7bb49ce69c197979d13f9b88c8ce2dc0c5524370c2a3f996e8b03683",
         "timed_out": false
       },
@@ -2465,10 +2210,6 @@
           "+OUTPUT=/runs/out/cases/period1000_3k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period1000_3k",
-        "elapsed_seconds": 13.726191916037351,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period1000_3k/observed.bits",
@@ -2481,7 +2222,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f68040d4e371d0f01380de44284e6ca3f9b6f999cf64160e8109d7a3a0487c90",
         "timed_out": false
       },
@@ -2511,10 +2251,6 @@
           "+OUTPUT=/runs/out/cases/period255_1500/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period255_1500",
-        "elapsed_seconds": 7.046711132163182,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period255_1500/observed.bits",
@@ -2527,7 +2263,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "03875b7b4567ee46d2ce5eea76a4b9dd17028c6486ddd547eb5e2490d4809c59",
         "timed_out": false
       },
@@ -2557,10 +2292,6 @@
           "+OUTPUT=/runs/out/cases/period256_1500/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period256_1500",
-        "elapsed_seconds": 7.1473965109325945,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period256_1500/observed.bits",
@@ -2573,7 +2304,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "03875b7b4567ee46d2ce5eea76a4b9dd17028c6486ddd547eb5e2490d4809c59",
         "timed_out": false
       },
@@ -2603,10 +2333,6 @@
           "+OUTPUT=/runs/out/cases/period2_600/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period2_600",
-        "elapsed_seconds": 4.329662944888696,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period2_600/observed.bits",
@@ -2619,7 +2345,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "df10dbb15defb25ae687f143c47d3e592f72e82b816a5c078cd89056d128cfa1",
         "timed_out": false
       },
@@ -2649,10 +2374,6 @@
           "+OUTPUT=/runs/out/cases/period3_600/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period3_600",
-        "elapsed_seconds": 4.380480217048898,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period3_600/observed.bits",
@@ -2665,7 +2386,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3da25cf9765389a63195f015b723301a4dd5e7f3d19cbc766a545806efacf83a",
         "timed_out": false
       },
@@ -2695,10 +2415,6 @@
           "+OUTPUT=/runs/out/cases/period7_900/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/period7_900",
-        "elapsed_seconds": 5.086423221044242,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/period7_900/observed.bits",
@@ -2711,7 +2427,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7e3f4700131be97833f25ec692bd8c13d32cf44dfc2501e62defc6598a314d78",
         "timed_out": false
       },
@@ -2741,10 +2456,6 @@
           "+OUTPUT=/runs/out/cases/pk_back_to_back3/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_back_to_back3",
-        "elapsed_seconds": 8.39816985395737,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_back_to_back3/observed.bits",
@@ -2757,7 +2468,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "93f3966ff88712c0250ceb35f86cc28d36e6e8a0db7930dc64786661fed900e1",
         "timed_out": false
       },
@@ -2787,10 +2497,6 @@
           "+OUTPUT=/runs/out/cases/pk_dyn_then_static/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_dyn_then_static",
-        "elapsed_seconds": 39.60646013915539,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_dyn_then_static/observed.bits",
@@ -2803,7 +2509,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0613b9abfdb08587c9056dc74e7f0a4ca4ecb2ffdc7655c98ca8d67d7d4bc13d",
         "timed_out": false
       },
@@ -2833,10 +2538,6 @@
           "+OUTPUT=/runs/out/cases/pk_idle_gap/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_idle_gap",
-        "elapsed_seconds": 14.877148665953428,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_idle_gap/observed.bits",
@@ -2849,7 +2550,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dcc4afc05db3e9ddcf0de294c74921830536b60d22190d3377b98972d510dfb7",
         "timed_out": false
       },
@@ -2879,10 +2579,6 @@
           "+OUTPUT=/runs/out/cases/pk_len1_runs/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_len1_runs",
-        "elapsed_seconds": 4.3349988830741495,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_len1_runs/observed.bits",
@@ -2895,7 +2591,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "bcfbb1567c043a0a7fad8ceef0452cb25b6691787b44e2c14b3be1c9e757e036",
         "timed_out": false
       },
@@ -2925,10 +2620,6 @@
           "+OUTPUT=/runs/out/cases/pk_many_small/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_many_small",
-        "elapsed_seconds": 12.574129350017756,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_many_small/observed.bits",
@@ -2941,7 +2632,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6808bd4b88ff57d26ba9fcbb612c9bc30c9963b90c862f9debcf69cd155f0abb",
         "timed_out": false
       },
@@ -2971,10 +2661,6 @@
           "+OUTPUT=/runs/out/cases/pk_short_between_dynamic/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_short_between_dynamic",
-        "elapsed_seconds": 32.67895923205651,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_short_between_dynamic/observed.bits",
@@ -2987,7 +2673,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "cff92e6ddb393c9c4518cf5b4ee0f2d636e09ae27dc5e3399c79eee96f2caf37",
         "timed_out": false
       },
@@ -3017,10 +2702,6 @@
           "+OUTPUT=/runs/out/cases/pk_static_then_dyn/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_static_then_dyn",
-        "elapsed_seconds": 32.80673303199001,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_static_then_dyn/observed.bits",
@@ -3033,7 +2714,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4738f139664b93470ceae246343851d7f6e30365e315f90ae37d9903a8c9e53f",
         "timed_out": false
       },
@@ -3063,10 +2743,6 @@
           "+OUTPUT=/runs/out/cases/pk_two_dynamic/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/pk_two_dynamic",
-        "elapsed_seconds": 58.23570690001361,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/pk_two_dynamic/observed.bits",
@@ -3079,7 +2755,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f186ed5da54043bfc4ea82c76f77757ccc5e63c4371a919782baba4123cd5991",
         "timed_out": false
       },
@@ -3109,10 +2784,6 @@
           "+OUTPUT=/runs/out/cases/ramp_bytes/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/ramp_bytes",
-        "elapsed_seconds": 6.796595152001828,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/ramp_bytes/observed.bits",
@@ -3125,7 +2796,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8752a74714c05ec3f7763ef4a16ce2b80143d9239fff287b9344f84741e699c3",
         "timed_out": false
       },
@@ -3155,10 +2825,6 @@
           "+OUTPUT=/runs/out/cases/rand_1k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/rand_1k",
-        "elapsed_seconds": 7.89836232480593,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/rand_1k/observed.bits",
@@ -3171,7 +2837,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8d27fbd3bad6437e49e80bf3cc4d383fadfb87281cfe0704377b72a559105647",
         "timed_out": false
       },
@@ -3201,10 +2866,6 @@
           "+OUTPUT=/runs/out/cases/reset_after_complete/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_after_complete",
-        "elapsed_seconds": 9.60869515989907,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_after_complete/observed.bits",
@@ -3217,7 +2878,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "e3b4ae9f827ad4ec1b86f70729b79d42613ff0d574bbb50785734f410cb5d920",
         "timed_out": false
       },
@@ -3247,10 +2907,6 @@
           "+OUTPUT=/runs/out/cases/reset_between_packets/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_between_packets",
-        "elapsed_seconds": 11.929278307128698,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_between_packets/observed.bits",
@@ -3263,7 +2919,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "925615fd664bdfa556b848dfb3c28befcccded01183b3f6f6c4875cf5e660591",
         "timed_out": false
       },
@@ -3293,10 +2948,6 @@
           "+OUTPUT=/runs/out/cases/reset_during_output/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_during_output",
-        "elapsed_seconds": 12.919150544097647,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_during_output/observed.bits",
@@ -3309,7 +2960,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "37c949d2ee5699713bf7056f7ee83a993911bc36a51d6dbe51389ae8b6de50e1",
         "timed_out": false
       },
@@ -3339,10 +2989,6 @@
           "+OUTPUT=/runs/out/cases/reset_during_second_block/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_during_second_block",
-        "elapsed_seconds": 69.50407068803906,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_during_second_block/observed.bits",
@@ -3355,7 +3001,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "cac22f3b058e65f741eb61c1456f78a14044ccb3b4a96fe7caa394cf626b66ce",
         "timed_out": false
       },
@@ -3385,10 +3030,6 @@
           "+OUTPUT=/runs/out/cases/reset_during_tree/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_during_tree",
-        "elapsed_seconds": 36.34440132789314,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_during_tree/observed.bits",
@@ -3401,7 +3042,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ec322722e8be4480a2338bef4984466b1da77908cf91428b4d7023727e86ee70",
         "timed_out": false
       },
@@ -3431,10 +3071,6 @@
           "+OUTPUT=/runs/out/cases/reset_long/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_long",
-        "elapsed_seconds": 5.888944796053693,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_long/observed.bits",
@@ -3447,7 +3083,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7939636650856c3d9d9eaac3011bf780ee96ee058c63e9e4d472168a1729bac3",
         "timed_out": false
       },
@@ -3477,10 +3112,6 @@
           "+OUTPUT=/runs/out/cases/reset_mid_dyn_input/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_mid_dyn_input",
-        "elapsed_seconds": 20.830512664979324,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_mid_dyn_input/observed.bits",
@@ -3493,7 +3124,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ec3e7e583c72b3e9f003b3fb8bdb57e76c8a79e43f1efa5e923dcbfebd0dc8ad",
         "timed_out": false
       },
@@ -3523,10 +3153,6 @@
           "+OUTPUT=/runs/out/cases/reset_mid_input/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_mid_input",
-        "elapsed_seconds": 7.172904587117955,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_mid_input/observed.bits",
@@ -3539,7 +3165,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4408f92a35f7e774dc059a08bbd5bae2813a89841a7254f2605414cee9e631ca",
         "timed_out": false
       },
@@ -3569,10 +3194,6 @@
           "+OUTPUT=/runs/out/cases/reset_one_cycle/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_one_cycle",
-        "elapsed_seconds": 9.508900325046852,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_one_cycle/observed.bits",
@@ -3585,7 +3206,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "37a4edf07b7e32a98781dc46eeb1a5ea4db4622e0885cab4b0f32690c4dce007",
         "timed_out": false
       },
@@ -3615,10 +3235,6 @@
           "+OUTPUT=/runs/out/cases/reset_same_data_again/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_same_data_again",
-        "elapsed_seconds": 20.914305164013058,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_same_data_again/observed.bits",
@@ -3631,7 +3247,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7ffe66a9aaf0160f35d10eb901f395c2f7bad5af4f44d6cbfc7f0c3797562869",
         "timed_out": false
       },
@@ -3661,10 +3276,6 @@
           "+OUTPUT=/runs/out/cases/reset_short_initial/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_short_initial",
-        "elapsed_seconds": 6.605255834991112,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_short_initial/observed.bits",
@@ -3677,7 +3288,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2af761c580566836ef5db7ea7833f03634784ab382b33cd5f9b5448ccec4c8c5",
         "timed_out": false
       },
@@ -3707,10 +3317,6 @@
           "+OUTPUT=/runs/out/cases/reset_stalled_output/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/reset_stalled_output",
-        "elapsed_seconds": 22.04873053682968,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/reset_stalled_output/observed.bits",
@@ -3723,7 +3329,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7372a652b06ebb77f6d1121eb21797eb51ad94b04b47edcf61a8c9cc404a9fbf",
         "timed_out": false
       },
@@ -3753,10 +3358,6 @@
           "+OUTPUT=/runs/out/cases/short_len1/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len1",
-        "elapsed_seconds": 3.4773999529425055,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len1/observed.bits",
@@ -3769,7 +3370,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a9be1ab55202e19f421ab6015d8f2da5a40a5969c67d268b00883630c0414618",
         "timed_out": false
       },
@@ -3799,10 +3399,6 @@
           "+OUTPUT=/runs/out/cases/short_len16/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len16",
-        "elapsed_seconds": 3.232938609085977,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len16/observed.bits",
@@ -3815,7 +3411,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "5fc63da48a60007539fabb15f65f17b74651f19e563292caf29ab9f8d6676c9f",
         "timed_out": false
       },
@@ -3845,10 +3440,6 @@
           "+OUTPUT=/runs/out/cases/short_len2/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len2",
-        "elapsed_seconds": 3.2250175359658897,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len2/observed.bits",
@@ -3861,7 +3452,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b230ad84265c7f21ebfef6ac8cbe47aa9512c363e393138a50b5279ce746cd11",
         "timed_out": false
       },
@@ -3891,10 +3481,6 @@
           "+OUTPUT=/runs/out/cases/short_len24/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len24",
-        "elapsed_seconds": 3.3305755290202796,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len24/observed.bits",
@@ -3907,7 +3493,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "acb7aa47638bded5e4b467e3c01718981d4285c27d9ee69bf5d5bacacc098e95",
         "timed_out": false
       },
@@ -3937,10 +3522,6 @@
           "+OUTPUT=/runs/out/cases/short_len3/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len3",
-        "elapsed_seconds": 3.2205516640096903,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len3/observed.bits",
@@ -3953,7 +3534,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "77c2cb11111977b5a685bc32ace961643099a63a55b682fd3da59ba195e41a51",
         "timed_out": false
       },
@@ -3983,10 +3563,6 @@
           "+OUTPUT=/runs/out/cases/short_len30/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len30",
-        "elapsed_seconds": 3.328008075011894,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len30/observed.bits",
@@ -3999,7 +3575,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a912cca84c4d1f23b9e928d724aa44ed5bf54437362022596f7e84473a2811f5",
         "timed_out": false
       },
@@ -4029,10 +3604,6 @@
           "+OUTPUT=/runs/out/cases/short_len31/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len31",
-        "elapsed_seconds": 3.684714199975133,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len31/observed.bits",
@@ -4045,7 +3616,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "22c4860b9aa0c57a4ef19d7dd578a9d359a728929c7d7593440f8ab7a3ef7955",
         "timed_out": false
       },
@@ -4075,10 +3645,6 @@
           "+OUTPUT=/runs/out/cases/short_len4/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len4",
-        "elapsed_seconds": 3.323053824948147,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len4/observed.bits",
@@ -4091,7 +3657,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "5fc63da48a60007539fabb15f65f17b74651f19e563292caf29ab9f8d6676c9f",
         "timed_out": false
       },
@@ -4121,10 +3686,6 @@
           "+OUTPUT=/runs/out/cases/short_len5/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len5",
-        "elapsed_seconds": 3.28010751795955,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len5/observed.bits",
@@ -4137,7 +3698,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8bd05e762d125be21e21d5e9d420933e6eec3c6ea4d84c96ab18fc6528e68d4e",
         "timed_out": false
       },
@@ -4167,10 +3727,6 @@
           "+OUTPUT=/runs/out/cases/short_len6/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len6",
-        "elapsed_seconds": 3.227110381005332,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len6/observed.bits",
@@ -4183,7 +3739,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "e5e4831bd2030c02baf7d0a5a873555097271c76da144a7eebf5ac4c58fc6d58",
         "timed_out": false
       },
@@ -4213,10 +3768,6 @@
           "+OUTPUT=/runs/out/cases/short_len7/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len7",
-        "elapsed_seconds": 3.2268264410085976,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len7/observed.bits",
@@ -4229,7 +3780,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "40f7602793b767eaef903f1026b651016dfaf7554607938d80e4b78da6584d72",
         "timed_out": false
       },
@@ -4259,10 +3809,6 @@
           "+OUTPUT=/runs/out/cases/short_len8/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len8",
-        "elapsed_seconds": 3.17022210592404,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len8/observed.bits",
@@ -4275,7 +3821,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "c0f4f6d252d389c4e22cd0271f7f17790cd6e36292bf35b970d6373c6411de4c",
         "timed_out": false
       },
@@ -4305,10 +3850,6 @@
           "+OUTPUT=/runs/out/cases/short_len9/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_len9",
-        "elapsed_seconds": 3.220532263163477,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_len9/observed.bits",
@@ -4321,7 +3862,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "359745d8b15e8d4ecf03282a099d1764b00ba4820d19a249033bc190d8014224",
         "timed_out": false
       },
@@ -4351,10 +3891,6 @@
           "+OUTPUT=/runs/out/cases/short_mix_train/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/short_mix_train",
-        "elapsed_seconds": 3.9427436320111156,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/short_mix_train/observed.bits",
@@ -4367,7 +3903,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "11a5ce7fd2c8feb905f3f5af74a2276c4a54664d9b739daaf8af9957db8690a8",
         "timed_out": false
       },
@@ -4397,10 +3932,6 @@
           "+OUTPUT=/runs/out/cases/stale_hash_later_pos/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/stale_hash_later_pos",
-        "elapsed_seconds": 16.541870610089973,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/stale_hash_later_pos/observed.bits",
@@ -4413,7 +3944,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "04b4c9a5284139c02edc206a6953b690d963caa0d0db28422edabed094fe9559",
         "timed_out": false
       },
@@ -4443,10 +3973,6 @@
           "+OUTPUT=/runs/out/cases/stale_hash_two_streams/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/stale_hash_two_streams",
-        "elapsed_seconds": 12.527576992055401,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/stale_hash_two_streams/observed.bits",
@@ -4459,7 +3985,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7f1f0ada84e756ac69d1bccf48bb597e0b799006ce5edc7c5cd4557c6fc073b1",
         "timed_out": false
       },
@@ -4489,10 +4014,6 @@
           "+OUTPUT=/runs/out/cases/text_2k/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/text_2k",
-        "elapsed_seconds": 12.532637991942465,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/text_2k/observed.bits",
@@ -4505,7 +4026,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8b5a263b2e04dca53aa99f5682b12a45a8b2ca3b672aa9223211d2a2cf4b9c7c",
         "timed_out": false
       },
@@ -4535,10 +4055,6 @@
           "+OUTPUT=/runs/out/cases/threshold_dynamic_4097/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/threshold_dynamic_4097",
-        "elapsed_seconds": 35.48400742886588,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/threshold_dynamic_4097/observed.bits",
@@ -4551,7 +4067,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "775ef96711f3fbee34729bbf30e829fcac310c6cc08c70c109ba9219b2838a58",
         "timed_out": false
       },
@@ -4581,10 +4096,6 @@
           "+OUTPUT=/runs/out/cases/threshold_fixed_4096/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/threshold_fixed_4096",
-        "elapsed_seconds": 20.090295891975984,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/threshold_fixed_4096/observed.bits",
@@ -4597,7 +4108,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d36e39fbb4bc3be8252271800828f18cd69a4560b5f8ebc6aeafc83c41564e44",
         "timed_out": false
       },
@@ -4627,10 +4137,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_bursts/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_bursts",
-        "elapsed_seconds": 40.45301897008903,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_bursts/observed.bits",
@@ -4643,7 +4149,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b310c8f9adcd44c3bc567a08cf95ef6b355e4bb8b5dfab665d4050627c650fb2",
         "timed_out": false
       },
@@ -4673,10 +4178,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_gap_before_last/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_gap_before_last",
-        "elapsed_seconds": 5.3520691730082035,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_gap_before_last/observed.bits",
@@ -4689,7 +4190,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "82c669e24e939f8be356fb37af17de408f4b4cb5b4e099e8c4a2f65b3a69ef15",
         "timed_out": false
       },
@@ -4719,10 +4219,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_gaps_dyn/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_gaps_dyn",
-        "elapsed_seconds": 63.6577143650502,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_gaps_dyn/observed.bits",
@@ -4735,7 +4231,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7b114eba27c657f7add268d1c77e527cb0f2bcd896b33f1d3ce0440d5893b0be",
         "timed_out": false
       },
@@ -4765,10 +4260,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_half/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_half",
-        "elapsed_seconds": 25.237897811923176,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_half/observed.bits",
@@ -4781,7 +4272,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "31fe776caecc50978de90245ea54913656822ea984e37d8ec646d15c51ea0630",
         "timed_out": false
       },
@@ -4811,10 +4301,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_long_gap_mid_match/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_long_gap_mid_match",
-        "elapsed_seconds": 7.5419489671476185,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_long_gap_mid_match/observed.bits",
@@ -4827,7 +4313,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "417533500fb6fe3b9f9b670b5bafdcac15aa6a5306a07ec3ec6cdb2d7bc8f512",
         "timed_out": false
       },
@@ -4857,10 +4342,6 @@
           "+OUTPUT=/runs/out/cases/tvalid_sparse/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/tvalid_sparse",
-        "elapsed_seconds": 23.287466996116564,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/tvalid_sparse/observed.bits",
@@ -4873,7 +4354,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7de5a779400a5d5a90213644cd5a85413c84fc2d58060eff7fcfc1604ea8a6ce",
         "timed_out": false
       },
@@ -4903,10 +4383,6 @@
           "+OUTPUT=/runs/out/cases/zeros_259/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/zeros_259",
-        "elapsed_seconds": 3.480928384931758,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/zeros_259/observed.bits",
@@ -4919,7 +4395,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9207f2b596987c42292d42c0062700e983d6d92091fc5789355a0578407c58b3",
         "timed_out": false
       },
@@ -4949,10 +4424,6 @@
           "+OUTPUT=/runs/out/cases/zeros_262/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/zeros_262",
-        "elapsed_seconds": 3.5367127400822937,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/zeros_262/observed.bits",
@@ -4965,7 +4436,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ab4886d227bfdde39f0429679c50bdc71671b4cc81b2d9bd8ef4cc27947e1cf8",
         "timed_out": false
       },
@@ -4995,10 +4465,6 @@
           "+OUTPUT=/runs/out/cases/zeros_300/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/zeros_300",
-        "elapsed_seconds": 3.5788255620282143,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/zeros_300/observed.bits",
@@ -5011,7 +4477,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "05cc35855372feebfaf400daa2ca1476ae60456d9d5444007569002683e8ec45",
         "timed_out": false
       },
@@ -5041,10 +4506,6 @@
           "+OUTPUT=/runs/out/cases/zeros_520/observed.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/runs/out/cases/zeros_520",
-        "elapsed_seconds": 4.33872598502785,
         "exit_code": 0,
         "output": {
           "path": "/runs/out/cases/zeros_520/observed.bits",
@@ -5057,7 +4518,6 @@
         },
         "runtime_source_sha256": "14f5e2c2170580501603b0fef9ecf1dfa2e3246e69c14c57c2c08033aad71981",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "02651d77e5e0b011f9ac9ab895d2406e70cf1225895b40996dcc0bf45640dd66",
         "timed_out": false
       },
@@ -5082,7 +4542,7 @@
   "format": "chip-verified-oracle-netlist-gold-attachment-v1",
   "historical_registry": {
     "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-    "sha256": "e246fea82c1f29e150c2634270ed8676159aba2eca5b2cd7fb1a6ad78c2f1d18"
+    "sha256": "c3ce649c57815c26dbcf9c3731d13be753e7f0e308b0ec4f33cc2ea36970c6c2"
   },
   "producer": "verified_oracle_netlist",
   "producer_binding": {

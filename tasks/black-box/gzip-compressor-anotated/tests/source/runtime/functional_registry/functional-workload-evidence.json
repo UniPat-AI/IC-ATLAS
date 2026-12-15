@@ -1634,22 +1634,13 @@
     "oracle_rtl_sha256": "9f408d4a80e8ddc203d3299a30fe35ef8d5d087d59e4ed4588abf6b22c17b67b",
     "registry": {
       "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-      "sha256": "e246fea82c1f29e150c2634270ed8676159aba2eca5b2cd7fb1a6ad78c2f1d18"
+      "sha256": "c3ce649c57815c26dbcf9c3731d13be753e7f0e308b0ec4f33cc2ea36970c6c2"
     }
-  },
-  "mapped_qualification_receipt": {
-    "path": "external-evidence/65fb139530c70d337d4ee7e2",
-    "sha256": "3754ef79d8941abec524967d04ae68c95c4997bd44522da4709f060414d813e1"
   },
   "oracle_comparator_sha256": "e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf",
   "oracle_netlist_sha256": "af9ff0aec858a59783f7968a8ba07606262f2e507704bcf8b36f334cebd1c0ee",
   "oracle_origin": "verified_oracle_netlist",
   "output_qualification": {
-    "cases_affected": 108,
-    "cases_total": 108,
-    "compared_bits_after": 295671238,
-    "compared_bits_before": 837970546,
-    "compared_bits_removed": 542299308,
     "engine": {
       "path": "/opt/chip/output_qualify/output_qualify.py",
       "sha256": "1f9d0ee9a3acf7f3f9b3f8593a4a5ddc56398d38e43ddddc165a2a641da7309b"
@@ -1664,9 +1655,5 @@
     "v2_rules": "Use the closed-loop trace, the SRAM request masks, the functional valid masks, and the fixed per-signal unknown-bit masks."
   },
   "qualification_scope": "Each case compares the fixed closed-loop reference trace against the core replay with ten zero-initialized external SRAMs.",
-  "retired_case_ids": [],
-  "source_qualification_receipt": {
-    "path": "external-evidence/65fb139530c70d337d4ee7e2",
-    "sha256": "3754ef79d8941abec524967d04ae68c95c4997bd44522da4709f060414d813e1"
-  }
+  "retired_case_ids": []
 }
