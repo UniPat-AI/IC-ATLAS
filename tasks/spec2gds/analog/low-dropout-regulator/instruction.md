@@ -12,7 +12,7 @@ You have 6 hours of wall-clock time, enforced by Harbor; you may finish early.
 The reward formula in `/app/TESTING.md` is reported as `final_score` for the
 exact final `/app/layout.gds`: zero on native physical or functional rejection,
 otherwise `product(axis_ratios)`, without a cap. The
-oracle is measured live by the original verifier, with the same extraction,
+oracle is measured live by the verifier, with the same extraction,
 simulation, metric transforms, offsets and fault attribution as your design.
 A historical best never replaces the final delivery. The qualified reference
 scores 1; a better qualified design can exceed 1. There is no additive base
@@ -20,8 +20,8 @@ credit or minimum reward for qualification alone.
 
 Separately, `otq_score` uses `history-qualification-cpu-end-v4`. A fully qualified
 design with valid, positive scored quality has `G = product(axis_ratios)`, so
-baseline quality is 1 and there is no 0.5 base credit in the trajectory.
-All original functional and physical requirements also apply to checkpoints.
+baseline quality is 1.
+All functional and physical requirements also apply to checkpoints.
 
     C_end = cumulative_CPU_at_end - cumulative_CPU_at_start
     H = integral(best_qualified_G(c), c=0..C_end) / C_end
@@ -30,7 +30,7 @@ All original functional and physical requirements also apply to checkpoints.
 
 CPU work sums all processes and cores; it is not multiplied by the allocation.
 Setup and hidden verification are excluded. The runner seals the start and end
-records. The task's original Harbor agent wall deadline ends the work opportunity;
+records. The Harbor agent wall deadline ends the work opportunity;
 there is no independent CPU cutoff, and you may finish early. Actual CPU time,
 wall time and allocated core-time are recorded. This within-run normalized
 trajectory is interpreted together with those absolute resource measurements.

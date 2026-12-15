@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "axis-arb-mux-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/axis-arb-mux",
+  "flow_format": "tcl",
   "odb_sha256": "6d8d8af60fe7c80eace58e88649788bc3c89459c16be7ebe88622fc1551483e0",
   "files": {
     "constraint.sdc": {
@@ -91,25 +90,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "6d8d8af60fe7c80eace58e88649788bc3c89459c16be7ebe88622fc1551483e0"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "6d8d8af60fe7c80eace58e88649788bc3c89459c16be7ebe88622fc1551483e0",
-      "threshold_mv": 54.0,
-      "policy_sha256": "088f3161e557caf697e4efaa86a12e27a26ba0f88996a23a202f1639963644ac",
-      "result_sha256": "d3fbf1336ac7aa73b5d749c703d9db726e3fd1400015829828a9eb0f20cc76d5"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "6d8d8af60fe7c80eace58e88649788bc3c89459c16be7ebe88622fc1551483e0",
-      "ir_policy_sha256": "088f3161e557caf697e4efaa86a12e27a26ba0f88996a23a202f1639963644ac",
-      "qualification_sha256": "8856211c8a2dc28d6699cb4c3b395f406c671730c8243d7d9997a4133c4498ec"
-    }
+  "verification": {
+    "input_odb_sha256": "6d8d8af60fe7c80eace58e88649788bc3c89459c16be7ebe88622fc1551483e0",
+    "functional_groups_passed": 11,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "088f3161e557caf697e4efaa86a12e27a26ba0f88996a23a202f1639963644ac",
+    "worst_effective_loss_mv": 0.573,
+    "limit_mv": 54.0
   }
 }

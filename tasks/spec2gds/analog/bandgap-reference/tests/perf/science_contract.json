@@ -904,11 +904,11 @@
     },
     "bias_port_current": {
       "unit": "A",
-      "definition": "Original all-port temperature table and port-observation record retain signed current into the bias port; diagnostic only, no new axis or threshold."
+      "definition": "Signed current into the bias port for each temperature point."
     }
   },
-  "scoring_policy": "Outside the shared simulation. Both adapters score area, power (dc_bandgap_simple.dut_total_input_power_w), temperature span (dc_bandgap_simple.delta_worst) and line regulation (line_supply_19.line_regulation) with their own normalizations and reward formulas. The common live oracle must satisfy both adapters' reference domains: spans and line regulation must be positive because the fixed-netlist relative-band formula has no absolute zero-reference band; a candidate zero span or zero line regulation remains legal.",
-  "oracle_policy": "One root-owned oracle GDS and the same common simulation protocol. Common measurement.measure_pair owns invocation-local timestamp-only identity reuse after one complete function- and domain-qualified live oracle measurement; no branch or role selects a different scientific path and no cross-job cache exists here.",
+  "scoring_policy": "The score uses area, DUT power, worst temperature span and line regulation as specified in perf_spec.txt.",
+  "oracle_policy": "Candidate and reference use the same extraction and fixtures. When GDS geometry and labels match, the complete reference observation may be reused within the same invocation.",
   "startup_dc_reference": {
     "startup_slow_tt_27": "dc_bandgap_simple.vbg_27",
     "startup_fast_tt_27": "dc_bandgap_simple.vbg_27",

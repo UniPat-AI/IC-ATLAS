@@ -1,13 +1,17 @@
-"""Deliver the private, hash-bound reference; never an agent capability."""
+"""Install the packaged reference design and verify the delivered ODB."""
 
 import argparse
 import hashlib
 import json
+import math
 import os
 from pathlib import Path, PurePosixPath
 import shutil
 import stat
 import tempfile
+
+
+REFERENCE_MANIFEST_SHA256 = "003e08c5dbe9ebe80f907aed43cf6098ea9dfd117475b4186f022095a28e4ac9"
 
 
 def require(condition, message):
@@ -34,12 +38,16 @@ def safe_relative(name):
 
 
 def verify(solution):
-    manifest = json.loads((solution / "selected_reference_manifest.json").read_bytes())
-    require(manifest["schema"] == "ic-atlas.private-selected-reference.v1", "unknown payload schema")
+    manifest_path = solution / "selected_reference_manifest.json"
+    require(manifest_path.is_file() and not manifest_path.is_symlink(), "reference manifest unavailable")
+    data = manifest_path.read_bytes()
+    require(hashlib.sha256(data).hexdigest() == REFERENCE_MANIFEST_SHA256, "reference manifest hash mismatch")
+    manifest = json.loads(data)
+    require(manifest["schema"] == "ic-atlas.routed-reference.v1", "unknown reference manifest")
     root = solution / "selected_reference"
     require(root.is_dir() and not root.is_symlink(), "private payload missing or symlinked")
     files = manifest["files"]
-    flow_present = ("flow/reference_flow.sh" in files if manifest.get("reference_kind") == "retained_existing_baseline"
+    flow_present = ("flow/reference_flow.sh" in files if manifest["flow_format"] == "shell"
                     else "flow/flow.tcl" in files and "flow/synth.tcl" in files)
     require(isinstance(files, dict) and "out/6_final.odb" in files
             and "constraint.sdc" in files and flow_present and any(name.startswith("src/") for name in files),
@@ -62,33 +70,19 @@ def verify(solution):
         require(((actual_mode ^ record["mode"]) & stable_mode_bits) == 0,
                 "private payload mode changed: " + name)
     require(files["out/6_final.odb"]["sha256"] == manifest["odb_sha256"], "reference ODB identity differs")
+    evidence = manifest["verification"]
+    require(evidence["input_odb_sha256"] == manifest["odb_sha256"]
+            and all(type(evidence[field]) is int and evidence[field] > 0
+                    for field in ("functional_groups_passed", "physical_groups_passed"))
+            and type(evidence["worst_effective_loss_mv"]) in (int, float)
+            and math.isfinite(evidence["worst_effective_loss_mv"])
+            and 0 <= evidence["worst_effective_loss_mv"] <= evidence["limit_mv"] == 54.0,
+            "reference verification does not match the delivered design")
     return manifest
-
-
-def require_approved(manifest):
-    admission = manifest["admission"]
-    audit = admission["candidate_audit"]
-    require(audit["approved_before_ir"] is True and audit["selected_odb_sha256"] == manifest["odb_sha256"],
-            "reference candidate audit unavailable")
-    require(manifest["status"] in ("CANDIDATE_STAGED_PENDING_IR", "QUALIFIED_SELECTED_REFERENCE"),
-            "unknown reference admission status")
-    # A staged private control must be runnable to obtain its native qualification.
-    if manifest["status"] == "CANDIDATE_STAGED_PENDING_IR":
-        return
-    ir = admission["ir"]
-    require(ir["passed"] is True and ir["odb_sha256"] == manifest["odb_sha256"]
-            and ir["threshold_mv"] == 54 and len(ir["policy_sha256"]) == 64
-            and len(ir["result_sha256"]) == 64, "reference IR admission unavailable")
-    native = admission["current_native"]
-    require(native["passed"] is True and native["input_odb_sha256"] == manifest["odb_sha256"]
-            and native["ir_policy_sha256"] == ir["policy_sha256"]
-            and len(native["qualification_sha256"]) == 64,
-            "reference current native qualification unavailable")
 
 
 def deliver(solution, app):
     manifest = verify(solution)
-    require_approved(manifest)
     require(app.is_dir() and not app.is_symlink(), "delivery directory must already exist")
     require(not app.resolve().is_relative_to(solution.resolve())
             and not solution.resolve().is_relative_to(app.resolve()),
@@ -119,13 +113,9 @@ def deliver(solution, app):
                 previous[name] = archive.name
             os.rename(prepared / name, target)
     require(sha(app / "out/6_final.odb") == manifest["odb_sha256"], "delivered reference ODB changed")
-    result = {"schema": "ic-atlas.private-reference-delivery.v1", "task": manifest["task"],
-              "odb_sha256": manifest["odb_sha256"], "payload_manifest_sha256": sha(solution / "selected_reference_manifest.json"),
-              "delivered_files": len(manifest["files"]), "previous_workspace": previous,
-              "new_synthesis": False, "new_place_and_route": False,
-              "runtime_timestamps": "payload restored in full; ODB copied last",
-              "packaged_admission_status": manifest["status"],
-              "hidden_qualification_in_this_run": "pending", "otq_score": None}
+    result = {"schema": "ic-atlas.reference-delivery.v1", "task": manifest["task"],
+              "odb_sha256": manifest["odb_sha256"], "delivered_files": len(manifest["files"]),
+              "payload_manifest_sha256": REFERENCE_MANIFEST_SHA256, "previous_workspace": previous}
     (app / "reference_delivery.json").write_text(json.dumps(result, indent=2) + "\n")
     return result
 
@@ -139,7 +129,7 @@ def main():
     if args.validate_only:
         manifest = verify(solution)
         print(json.dumps({"task": manifest["task"], "payload_verified": True,
-                          "status": manifest["status"], "odb_sha256": manifest["odb_sha256"]}))
+                          "odb_sha256": manifest["odb_sha256"]}))
     else:
         print(json.dumps(deliver(solution, args.app_dir)))
 

@@ -3,7 +3,6 @@ artifacts = [ "/app/layout.gds",]
 
 [task]
 name = "ic-atlas-spec2gds-analog/switched-cap-2to1-converter"
-version = "5.0.0"
 description = "Design a sky130 layout from the public interface and behavioral specification; submit only GDS."
 keywords = [ "analog", "layout", "sky130", "magic", "netgen", "drc", "lvs",]
 

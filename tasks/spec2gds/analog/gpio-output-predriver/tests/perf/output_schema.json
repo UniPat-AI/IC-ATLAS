@@ -246,7 +246,9 @@
     "predrive_dynamics.device_overstress_thick_vgs_v",
     "predrive_dynamics.device_overstress_thick_vds_v"
   ],
-  "nonnegative": ["predrive_dynamics.positive_input_power_w"],
+  "nonnegative": [
+    "predrive_dynamics.positive_input_power_w"
+  ],
   "response_complete_flag": "predrive_dynamics.responses_ok",
   "response_delays": [
     "predrive_dynamics.td_rise_pu",
@@ -259,23 +261,80 @@
     "predrive_dynamics.td_fall_puoff_slow"
   ],
   "derived_differences": {
-    "predrive_dynamics.bbm_rise": ["predrive_dynamics.td_rise_pu", "predrive_dynamics.td_rise_pdoff"],
-    "predrive_dynamics.bbm_fall": ["predrive_dynamics.td_fall_pd", "predrive_dynamics.td_fall_puoff"],
-    "predrive_dynamics.bbm_rise_slow": ["predrive_dynamics.td_rise_pu_slow", "predrive_dynamics.td_rise_pdoff_slow"],
-    "predrive_dynamics.bbm_fall_slow": ["predrive_dynamics.td_fall_pd_slow", "predrive_dynamics.td_fall_puoff_slow"],
-    "predrive_dynamics.slow_added_delay": ["predrive_dynamics.td_rise_pu_slow", "predrive_dynamics.td_rise_pu"]
+    "predrive_dynamics.bbm_rise": [
+      "predrive_dynamics.td_rise_pu",
+      "predrive_dynamics.td_rise_pdoff"
+    ],
+    "predrive_dynamics.bbm_fall": [
+      "predrive_dynamics.td_fall_pd",
+      "predrive_dynamics.td_fall_puoff"
+    ],
+    "predrive_dynamics.bbm_rise_slow": [
+      "predrive_dynamics.td_rise_pu_slow",
+      "predrive_dynamics.td_rise_pdoff_slow"
+    ],
+    "predrive_dynamics.bbm_fall_slow": [
+      "predrive_dynamics.td_fall_pd_slow",
+      "predrive_dynamics.td_fall_puoff_slow"
+    ],
+    "predrive_dynamics.slow_added_delay": [
+      "predrive_dynamics.td_rise_pu_slow",
+      "predrive_dynamics.td_rise_pu"
+    ]
   },
   "derived_extrema": {
-    "predrive_dynamics.turn_on_delay": {"reducer": "max", "operands": ["predrive_dynamics.td_rise_pu", "predrive_dynamics.td_fall_pd"]}
+    "predrive_dynamics.turn_on_delay": {
+      "reducer": "max",
+      "operands": [
+        "predrive_dynamics.td_rise_pu",
+        "predrive_dynamics.td_fall_pd"
+      ]
+    }
   },
   "derived_ratios": {
-    "predrive_dynamics.slow_rise_ratio": ["predrive_dynamics.td_rise_pu_slow", "predrive_dynamics.td_rise_pu"],
-    "predrive_dynamics.slow_fall_ratio": ["predrive_dynamics.td_fall_pd_slow", "predrive_dynamics.td_fall_pd"]
+    "predrive_dynamics.slow_rise_ratio": [
+      "predrive_dynamics.td_rise_pu_slow",
+      "predrive_dynamics.td_rise_pu"
+    ],
+    "predrive_dynamics.slow_fall_ratio": [
+      "predrive_dynamics.td_fall_pd_slow",
+      "predrive_dynamics.td_fall_pd"
+    ]
   },
-  "corners": ["ss", "ff", "sf", "fs"],
-  "corner_decks": ["predrive_dynamics", "output_modes", "drive_droop"],
-  "tt_only": ["predrive_dynamics.positive_input_power_w", "predrive_dynamics.device_overstress_thin_v", "predrive_dynamics.device_overstress_3v3_v", "predrive_dynamics.device_overstress_thick_vgs_v", "predrive_dynamics.device_overstress_thick_vds_v"],
-  "derived_worst": {"predrive_dynamics.turn_on_delay_worst": ["predrive_dynamics.turn_on_delay", "predrive_dynamics_ss.turn_on_delay", "predrive_dynamics_ff.turn_on_delay", "predrive_dynamics_sf.turn_on_delay", "predrive_dynamics_fs.turn_on_delay"], "drive_droop.droop_pd_worst": ["drive_droop.droop_pd", "drive_droop_ss.droop_pd", "drive_droop_ff.droop_pd", "drive_droop_sf.droop_pd", "drive_droop_fs.droop_pd"]},
+  "corners": [
+    "ss",
+    "ff",
+    "sf",
+    "fs"
+  ],
+  "corner_decks": [
+    "predrive_dynamics",
+    "output_modes",
+    "drive_droop"
+  ],
+  "tt_only": [
+    "predrive_dynamics.positive_input_power_w",
+    "predrive_dynamics.device_overstress_thin_v",
+    "predrive_dynamics.device_overstress_3v3_v",
+    "predrive_dynamics.device_overstress_thick_vgs_v",
+    "predrive_dynamics.device_overstress_thick_vds_v"
+  ],
+  "derived_worst": {
+    "predrive_dynamics.turn_on_delay_worst": [
+      "predrive_dynamics.turn_on_delay",
+      "predrive_dynamics_ss.turn_on_delay",
+      "predrive_dynamics_ff.turn_on_delay",
+      "predrive_dynamics_sf.turn_on_delay",
+      "predrive_dynamics_fs.turn_on_delay"
+    ],
+    "drive_droop.droop_pd_worst": [
+      "drive_droop.droop_pd",
+      "drive_droop_ss.droop_pd",
+      "drive_droop_ff.droop_pd",
+      "drive_droop_sf.droop_pd",
+      "drive_droop_fs.droop_pd"
+    ]
+  },
   "droop": {
     "baseline": "drive_droop.vpd_base",
     "loaded": "drive_droop.vpd_load",
@@ -285,8 +344,8 @@
   },
   "failure_semantics": {
     "unconditional_missing_or_nonfinite": "measurement error",
-    "finite_gate_out_of_range": "functional failure under the unchanged gates",
+    "finite_gate_out_of_range": "functional failure",
     "response_delay_undefined_with_response_flag_zero": "valid complete-trace functional-failure representation; neither absent nor nonfinite conditional delays are forced finite",
-    "candidate_power_zero": "valid measured data; original score domain treatment unchanged"
+    "candidate_power_zero": "valid measured data evaluated by the power score domain"
   }
 }

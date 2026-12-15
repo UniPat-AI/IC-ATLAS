@@ -4,7 +4,7 @@ See `instruction.md` for the CPU-end trajectory, 50 checkpoints and offline poli
 Use the shared [Harbor 0.21.0 adapter](../../../../adapters/README.md) to record trusted
 CPU time and switch to the declared verifier resources after the agent exits.
 
-# sar-adc-12bit — spec to GDS, version 3.0.0
+# sar-adc-12bit — spec to GDS
 
 Design a 12-bit SAR charge-DAC/comparator core in sky130 with a topology of
 your choice and submit only `/app/layout.gds` (one top-level cell `layout`).

@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "secworks-aes-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/aes",
+  "flow_format": "tcl",
   "odb_sha256": "405e73313e0c09f49a534b7bf7c77e9ce0d760dca85e014404e00ce8f59a1478",
   "files": {
     "constraint.sdc": {
@@ -81,25 +80,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "405e73313e0c09f49a534b7bf7c77e9ce0d760dca85e014404e00ce8f59a1478"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "405e73313e0c09f49a534b7bf7c77e9ce0d760dca85e014404e00ce8f59a1478",
-      "threshold_mv": 54.0,
-      "policy_sha256": "46a1402163bca71edf43546f2f0a8feef9de687188bcc995bf89c0bc05ee9cd2",
-      "result_sha256": "c365a4edcd0cb15f2d823fe8d25a4a29b9dc9623314970b387c04f98d19fd726"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "405e73313e0c09f49a534b7bf7c77e9ce0d760dca85e014404e00ce8f59a1478",
-      "ir_policy_sha256": "46a1402163bca71edf43546f2f0a8feef9de687188bcc995bf89c0bc05ee9cd2",
-      "qualification_sha256": "1cc836408e04c0c65e7fc4dd805ca2418e41f07522aa99856b0f167e956c5b3f"
-    }
+  "verification": {
+    "input_odb_sha256": "405e73313e0c09f49a534b7bf7c77e9ce0d760dca85e014404e00ce8f59a1478",
+    "functional_groups_passed": 18,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "46a1402163bca71edf43546f2f0a8feef9de687188bcc995bf89c0bc05ee9cd2",
+    "worst_effective_loss_mv": 1.608,
+    "limit_mv": 54.0
   }
 }

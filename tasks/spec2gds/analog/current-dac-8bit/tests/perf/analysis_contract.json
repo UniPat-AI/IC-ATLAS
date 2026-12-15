@@ -1,427 +1,427 @@
 {
- "decks": [
-  {
-   "name": "tb_code_sweep",
-   "stages": [
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "codes": [
-      0,
-      1,
-      2,
-      3,
-      8,
-      15,
-      16,
-      17,
-      31,
-      32,
-      47,
-      48,
-      63,
-      64,
-      79,
-      80,
-      95,
-      96,
-      111,
-      112,
-      127,
-      128,
-      143,
-      144,
-      159,
-      160,
-      175,
-      176,
-      191,
-      192,
-      207,
-      208,
-      223,
-      224,
-      239,
-      240,
-      247,
-      253,
-      254,
-      255
-     ],
-     "source": "tb_code_sweep.spice"
-    }
-   ]
-  },
-  {
-   "name": "tb_code_sweep_ss",
-   "publish": [
-    "i_fs_target_ua",
-    "vbias_v",
-    "bias_i_fs_ua",
-    "bias_error"
-   ],
-   "stages": [
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "codes": [
-      255
-     ],
-     "source": "tb_fs_target.spice",
-     "timeout_seconds": 1800
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
-     },
-     "codes": [
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255
-     ],
-     "source": "tb_code_sweep_ss_bias.spice",
-     "timeout_seconds": 7200
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
-     },
-     "codes": [
-      0,
-      1,
-      2,
-      3,
-      8,
-      15,
-      16,
-      17,
-      31,
-      32,
-      47,
-      48,
-      63,
-      64,
-      79,
-      80,
-      95,
-      96,
-      111,
-      112,
-      127,
-      128,
-      143,
-      144,
-      159,
-      160,
-      175,
-      176,
-      191,
-      192,
-      207,
-      208,
-      223,
-      224,
-      239,
-      240,
-      247,
-      253,
-      254,
-      255
-     ],
-     "source": "tb_code_sweep_ss.spice"
-    }
-   ]
-  },
-  {
-   "name": "tb_code_sweep_ff",
-   "publish": [
-    "i_fs_target_ua",
-    "vbias_v",
-    "bias_i_fs_ua",
-    "bias_error"
-   ],
-   "stages": [
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "codes": [
-      255
-     ],
-     "source": "tb_fs_target.spice",
-     "timeout_seconds": 1800
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
-     },
-     "codes": [
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255
-     ],
-     "source": "tb_code_sweep_ff_bias.spice",
-     "timeout_seconds": 7200
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
-     },
-     "codes": [
-      0,
-      1,
-      2,
-      3,
-      8,
-      15,
-      16,
-      17,
-      31,
-      32,
-      47,
-      48,
-      63,
-      64,
-      79,
-      80,
-      95,
-      96,
-      111,
-      112,
-      127,
-      128,
-      143,
-      144,
-      159,
-      160,
-      175,
-      176,
-      191,
-      192,
-      207,
-      208,
-      223,
-      224,
-      239,
-      240,
-      247,
-      253,
-      254,
-      255
-     ],
-     "source": "tb_code_sweep_ff.spice"
-    }
-   ]
-  },
-  {
-   "name": "tb_code_sweep_fs",
-   "publish": [
-    "i_fs_target_ua",
-    "vbias_v",
-    "bias_i_fs_ua",
-    "bias_error"
-   ],
-   "stages": [
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "codes": [
-      255
-     ],
-     "source": "tb_fs_target.spice",
-     "timeout_seconds": 1800
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
-     },
-     "codes": [
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255
-     ],
-     "source": "tb_code_sweep_fs_bias.spice",
-     "timeout_seconds": 7200
-    },
-    {
-     "analyses": [
-      {
-       "command": "op",
-       "kind": "op",
-       "rows": 1,
-       "vector": "i(Viout)"
-      }
-     ],
-     "carry_in": {
-      "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
-     },
-     "codes": [
-      0,
-      1,
-      2,
-      3,
-      8,
-      15,
-      16,
-      17,
-      31,
-      32,
-      47,
-      48,
-      63,
-      64,
-      79,
-      80,
-      95,
-      96,
-      111,
-      112,
-      127,
-      128,
-      143,
-      144,
-      159,
-      160,
-      175,
-      176,
-      191,
-      192,
-      207,
-      208,
-      223,
-      224,
-      239,
-      240,
-      247,
-      253,
-      254,
-      255
-     ],
-     "source": "tb_code_sweep_fs.spice"
-    }
-   ]
-  }
- ],
- "measurement_policy": "Analysis completion is mandatory. Missing threshold crossings and conditional diagnostics retain existing function/axis semantics; only explicit required_samples are data-completeness errors.",
- "power_measurement": {
-  "formula": "max_declared40codes(sum_port max(Vport*I_into_DUT,0))",
-  "initialOP_precharge_energy": "not an energy objective; steady operating-point power only",
-  "metric": "tb_code_sweep.maximum_positive_input_power_w",
-  "not_complete_ADC_conversion_FoM": null,
-  "scope": "All real DUT physical port groups; including supplies, inputs/references/clocks and output/load-return energy. Fixture-source totals are not substituted.",
-  "window_s": null
- },
- "process_corners": {
-  "bias_adjustment": "before the corner code sweep, Vbias is set by a fixed 12-OP bisection in [0,1.8] V at code 255 towards the same design's TT full-scale current (a fresh TT OP at code 255); the evaluated Vbias closest to the target is used for the sweep",
-  "change": "only the .lib section and the adjusted Vbias differ from the nominal tb_code_sweep deck",
   "decks": [
-   "tb_code_sweep_ss",
-   "tb_code_sweep_ff",
-   "tb_code_sweep_fs"
+    {
+      "name": "tb_code_sweep",
+      "stages": [
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "codes": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            15,
+            16,
+            17,
+            31,
+            32,
+            47,
+            48,
+            63,
+            64,
+            79,
+            80,
+            95,
+            96,
+            111,
+            112,
+            127,
+            128,
+            143,
+            144,
+            159,
+            160,
+            175,
+            176,
+            191,
+            192,
+            207,
+            208,
+            223,
+            224,
+            239,
+            240,
+            247,
+            253,
+            254,
+            255
+          ],
+          "source": "tb_code_sweep.spice"
+        }
+      ]
+    },
+    {
+      "name": "tb_code_sweep_ss",
+      "publish": [
+        "i_fs_target_ua",
+        "vbias_v",
+        "bias_i_fs_ua",
+        "bias_error"
+      ],
+      "stages": [
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "codes": [
+            255
+          ],
+          "source": "tb_fs_target.spice",
+          "timeout_seconds": 1800
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
+          },
+          "codes": [
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255
+          ],
+          "source": "tb_code_sweep_ss_bias.spice",
+          "timeout_seconds": 7200
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
+          },
+          "codes": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            15,
+            16,
+            17,
+            31,
+            32,
+            47,
+            48,
+            63,
+            64,
+            79,
+            80,
+            95,
+            96,
+            111,
+            112,
+            127,
+            128,
+            143,
+            144,
+            159,
+            160,
+            175,
+            176,
+            191,
+            192,
+            207,
+            208,
+            223,
+            224,
+            239,
+            240,
+            247,
+            253,
+            254,
+            255
+          ],
+          "source": "tb_code_sweep_ss.spice"
+        }
+      ]
+    },
+    {
+      "name": "tb_code_sweep_ff",
+      "publish": [
+        "i_fs_target_ua",
+        "vbias_v",
+        "bias_i_fs_ua",
+        "bias_error"
+      ],
+      "stages": [
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "codes": [
+            255
+          ],
+          "source": "tb_fs_target.spice",
+          "timeout_seconds": 1800
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
+          },
+          "codes": [
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255
+          ],
+          "source": "tb_code_sweep_ff_bias.spice",
+          "timeout_seconds": 7200
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
+          },
+          "codes": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            15,
+            16,
+            17,
+            31,
+            32,
+            47,
+            48,
+            63,
+            64,
+            79,
+            80,
+            95,
+            96,
+            111,
+            112,
+            127,
+            128,
+            143,
+            144,
+            159,
+            160,
+            175,
+            176,
+            191,
+            192,
+            207,
+            208,
+            223,
+            224,
+            239,
+            240,
+            247,
+            253,
+            254,
+            255
+          ],
+          "source": "tb_code_sweep_ff.spice"
+        }
+      ]
+    },
+    {
+      "name": "tb_code_sweep_fs",
+      "publish": [
+        "i_fs_target_ua",
+        "vbias_v",
+        "bias_i_fs_ua",
+        "bias_error"
+      ],
+      "stages": [
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "codes": [
+            255
+          ],
+          "source": "tb_fs_target.spice",
+          "timeout_seconds": 1800
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_TARGET": "set target = {i_fs_target_ua}"
+          },
+          "codes": [
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255,
+            255
+          ],
+          "source": "tb_code_sweep_fs_bias.spice",
+          "timeout_seconds": 7200
+        },
+        {
+          "analyses": [
+            {
+              "command": "op",
+              "kind": "op",
+              "rows": 1,
+              "vector": "i(Viout)"
+            }
+          ],
+          "carry_in": {
+            "PERF_CARRY_VBIAS": "alter Vvbias = {vbias_v}"
+          },
+          "codes": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            15,
+            16,
+            17,
+            31,
+            32,
+            47,
+            48,
+            63,
+            64,
+            79,
+            80,
+            95,
+            96,
+            111,
+            112,
+            127,
+            128,
+            143,
+            144,
+            159,
+            160,
+            175,
+            176,
+            191,
+            192,
+            207,
+            208,
+            223,
+            224,
+            239,
+            240,
+            247,
+            253,
+            254,
+            255
+          ],
+          "source": "tb_code_sweep_fs.spice"
+        }
+      ]
+    }
   ],
-  "execution": "each corner chain is independent and runs concurrently with the nominal deck",
-  "library": "/root/.volare/sky130A/libs.tech/ngspice/sky130.lib.spice",
-  "library_sections": [
-   "ss",
-   "ff",
-   "fs"
-  ],
-  "omitted": {
-   "sf": "not simulated: its OPs need repeated dynamic gmin stepping; on the oracle a single OP took over 13 minutes even with the bias re-adjusted (other corners about 2.5 minutes), so a 50-OP corner chain is impractical within the verifier budget"
-  }
- },
- "schema": "ams.required-analyses.v1",
- "support_decks": [],
- "support_policy": "Only listed fixture-only SPICE stages are simulator jobs; no target topology or internal-node bindings are supplied.",
- "task": "current-dac-8bit"
+  "measurement_policy": "All analyses must complete. Missing required_samples cause a measurement error. Functional gates and score axes define how to handle absent threshold crossings and conditional diagnostics.",
+  "power_measurement": {
+    "formula": "max_declared40codes(sum_port max(Vport*I_into_DUT,0))",
+    "initialOP_precharge_energy": "not an energy objective; steady operating-point power only",
+    "metric": "tb_code_sweep.maximum_positive_input_power_w",
+    "not_complete_ADC_conversion_FoM": null,
+    "scope": "All real DUT physical port groups; including supplies, inputs/references/clocks and output/load-return energy. Fixture-source totals are not substituted.",
+    "window_s": null
+  },
+  "process_corners": {
+    "bias_adjustment": "before the corner code sweep, Vbias is set by a fixed 12-OP bisection in [0,1.8] V at code 255 towards the same design's TT full-scale current (a fresh TT OP at code 255); the evaluated Vbias closest to the target is used for the sweep",
+    "change": "only the .lib section and the adjusted Vbias differ from the nominal tb_code_sweep deck",
+    "decks": [
+      "tb_code_sweep_ss",
+      "tb_code_sweep_ff",
+      "tb_code_sweep_fs"
+    ],
+    "execution": "each corner chain is independent and runs concurrently with the nominal deck",
+    "library": "/root/.volare/sky130A/libs.tech/ngspice/sky130.lib.spice",
+    "library_sections": [
+      "ss",
+      "ff",
+      "fs"
+    ],
+    "omitted": {
+      "sf": "not simulated: its OPs need repeated dynamic gmin stepping; on the oracle a single OP took over 13 minutes even with the bias re-adjusted (other corners about 2.5 minutes), so a 50-OP corner chain is impractical within the verifier budget"
+    }
+  },
+  "schema": "ams.required-analyses.v1",
+  "support_decks": [],
+  "support_policy": "Only listed fixture-only SPICE stages are simulator jobs; no target topology or internal-node bindings are supplied.",
+  "task": "current-dac-8bit"
 }

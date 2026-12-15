@@ -1,7 +1,6 @@
 {
   "schema": "ams.shared-simulation-contract.v1",
   "task": "opamp-high-gbw",
-  "branch_selector": null,
   "scoring_policy": "external",
   "oracle_policy": "one private canonical GDS; measurement.measure_pair uses the same single-input contract and validates the complete live reference before timestamp-only within-call reuse; no cross-job cache",
   "input_kinds": {
@@ -12,7 +11,6 @@
     "magic_version": "8.3.483",
     "executable": "/usr/local/bin/magic",
     "mode": "native full C-only, coupling enabled, cthresh=0, extresist off",
-    "capacitance_incidence_audited": true,
     "physical_support": "../physical_checks",
     "target_netlist_used_for_pex_or_wrapper": false
   },
@@ -29,70 +27,215 @@
     "global_fet_corner_copies": "av0, cmrr and ena_toggle also run at ss, ff, sf and fs as <deck>_<corner>",
     "temperature_celsius": 27,
     "temperature_declaration": "av0 .option TEMP=27; cmrr pinned native default 27 C, also witnessed in retained native logs",
-    "tolerance_or_integration_overrides": ["ena_toggle: .option method=gear maxord=2"],
+    "tolerance_or_integration_overrides": [
+      "ena_toggle: .option method=gear maxord=2"
+    ],
     "branch_specific_initialization": false
   },
   "fixtures": {
-    "common": {"avdd_volts": 3.3, "dvdd_volts": 1.8, "enabled": "ena tied to dvdd, except in ena_toggle", "ground": "avss and dvss driven at global 0", "output_load": "5 kohm parallel 30 pF to a 1.65 V load reference (1.95 V in ena_toggle)"},
+    "common": {
+      "avdd_volts": 3.3,
+      "dvdd_volts": 1.8,
+      "enabled": "ena tied to dvdd, except in ena_toggle",
+      "ground": "avss and dvss driven at global 0",
+      "output_load": "5 kohm parallel 30 pF to a 1.65 V load reference (1.95 V in ena_toggle)"
+    },
     "av0": {
       "dut_instances": 1,
-      "bias_current_ampere": 1e-7,
+      "bias_current_ampere": 1e-07,
       "input_common_mode_volts": 1.65,
-      "offset_sweep": {"differential_pwl_volts": [-0.01, 0.01], "time_seconds": [0, 10], "tran_command": "tran 5m 10", "crossing": "last rising vout=1.65 V"},
-      "history": ["offset transient", "run observes existing transient plot", "remove differential PWL and set DC to measured offset", "AC", "run observes existing AC plot", "save complete complex H=vout/vid", "warm OP without reset or new cold initialization"],
-      "ac": {"points_per_decade": 100, "start_hz": 1, "stop_hz": 1000000000, "rows": 901, "differential_ac_volts": 1},
-      "power": {"key": "av0.dut_quiescent_input_power_w", "phase": "post_measurement_dc_x1", "samples": 1, "formula": "sum_p max(V_p * I_into_DUT_p, 0)", "reference": "global 0 V", "scope": "all nine physical ports, using proven native port quotient groups", "returned_power_credit": false, "dynamic_average": false}
+      "offset_sweep": {
+        "differential_pwl_volts": [
+          -0.01,
+          0.01
+        ],
+        "time_seconds": [
+          0,
+          10
+        ],
+        "tran_command": "tran 5m 10",
+        "crossing": "last rising vout=1.65 V"
+      },
+      "history": [
+        "offset transient",
+        "run observes existing transient plot",
+        "remove differential PWL and set DC to measured offset",
+        "AC",
+        "run observes existing AC plot",
+        "save complete complex H=vout/vid",
+        "warm OP without reset or new cold initialization"
+      ],
+      "ac": {
+        "points_per_decade": 100,
+        "start_hz": 1,
+        "stop_hz": 1000000000,
+        "rows": 901,
+        "differential_ac_volts": 1
+      },
+      "power": {
+        "key": "av0.dut_quiescent_input_power_w",
+        "phase": "post_measurement_dc_x1",
+        "samples": 1,
+        "formula": "sum_p max(V_p * I_into_DUT_p, 0)",
+        "reference": "global 0 V",
+        "scope": "all nine physical ports, using proven native port quotient groups",
+        "returned_power_credit": false,
+        "dynamic_average": false
+      }
     },
     "cmrr": {
       "dut_instances": 2,
-      "bias_current_ampere_per_copy": 1e-7,
-      "bias_nodes": ["ibias1", "ibias2"],
+      "bias_current_ampere_per_copy": 1e-07,
+      "bias_nodes": [
+        "ibias1",
+        "ibias2"
+      ],
       "input_dc_volts": 1.65,
       "dc_servo": "each copy is a unity-gain follower at DC: vout -> 1 GOhm -> vinn; vinn -> 1 F -> AC node, so the loop is open over the sweep",
       "excitation": "AC node V1 = 1.65 V DC + AC 1 V; x1 (common mode) vinp on the AC node; x2 (differential) vinp on the 1.65 V DC source, vinn gets the AC",
-      "ac": {"points_per_decade": 100, "start_hz": 1, "stop_hz": 1000000000, "rows": 901},
-      "reported_samples_hz": [1, 100000],
+      "ac": {
+        "points_per_decade": 100,
+        "start_hz": 1,
+        "stop_hz": 1000000000,
+        "rows": 901
+      },
+      "reported_samples_hz": [
+        1,
+        100000
+      ],
       "definition_db": "db(vout_dm)-db(vout_cm_ac)",
       "reporting_ceiling_db": 120,
       "gated_definition": "cmrr_100k_bounded = min(cmrr_100k, 120 dB): stated measurement ceiling of this mismatch-free simulation (cmrr_ceiling.py); the native cmrr_100k stays published. Functional gate: cmrr_100k_bounded range 82.1 120 dB, i.e. at least 82.1 dB at 100 kHz (2 dB below the oracle's worst corner); CMRR is not a scored axis",
-      "history": ["AC at the disclosed CMRR fixture DC point", "run observes existing AC plot", "CMRR scalar measurements", "warm OP and per-instance all-port diagnostics"]
+      "history": [
+        "AC at the disclosed CMRR fixture DC point",
+        "run observes existing AC plot",
+        "CMRR scalar measurements",
+        "warm OP and per-instance all-port diagnostics"
+      ]
     },
     "ena_toggle": {
       "dut_instances": 1,
       "corners": "tt and the global FET corners; device-voltage stress at tt only, same rule and limits as av0 and cmrr",
       "connection": "unity-gain follower: vinn tied to vout, vinp at 1.65 V (the av0 operating common mode), load returned to 1.95 V so the enabled and disabled output levels differ and the amplifier sinks the load current (60 uA)",
-      "bias_current_ampere": 1e-7,
+      "bias_current_ampere": 1e-07,
       "ena_pwl": "0 V until 2 us, 1.8 V from 2.01 us to 42 us, 0 V from 42.01 us; a proven ena = dvdd short has no enable driver and stays at dvdd",
       "tran_command": "tran 10n 82u",
-      "settled_windows_seconds": {"enabled": [3.5e-5, 4.1e-5], "disabled": [7.2e-5, 8.2e-5]},
+      "settled_windows_seconds": {
+        "enabled": [
+          3.5e-05,
+          4.1e-05
+        ],
+        "disabled": [
+          7.2e-05,
+          8.2e-05
+        ]
+      },
       "definitions": "ena_toggle.py: turn_on_s and turn_off_s run from the 50 % ena point to the last entry into +-10 mV of the mean vout of the settled window; iavdd_off_a is the mean avdd source current over the disabled window, including the 100 nA bias source. The enabled level must be within 100 mV of vinp and the disabled level must not; otherwise, or if vout has not settled, the time is the whole ena interval.",
       "functional_limits": "turn_on_s range 0 20e-6, turn_off_s range 0 5e-6, iavdd_off_a range -1e-6 1e-6 (engineering limits), at tt and every corner"
     }
   },
   "measurement_superset": [
-    {"key": "av0.av0_lin", "unit": "V/V"},
-    {"key": "av0.av0_db", "unit": "dB", "role": "conditional diagnostic"},
-    {"key": "av0.input_offset_voltage", "unit": "V", "missing_measurement": "execution error, not fabricated zero or ordinary gate failure"},
-    {"key": "av0.fp1", "unit": "Hz", "role": "diagnostic"},
-    {"key": "av0.ugf", "unit": "Hz", "definition": "first downward unity crossing from complete complex response"},
-    {"key": "av0.phase_margin", "unit": "degrees", "definition": "minimum continuous-phase margin over every unity crossing"},
-    {"key": "av0.stability_valid", "unit": "boolean numeric", "definition": "every crossing margin in (0,180], correct endpoints and no phase/crossing ambiguity"},
-    {"key": "cmrr.cmrr_dc", "unit": "dB", "role": "conditional diagnostic"},
-    {"key": "cmrr.cmrr_100k", "unit": "dB", "definition": "native mismatch-free 100 kHz result"},
-    {"key": "cmrr.cmrr_100k_bounded", "unit": "dB", "definition": "min(cmrr.cmrr_100k, 120 dB); the gated common-mode rejection (>= 82.1 dB)"},
-    {"key": "av0.dut_quiescent_input_power_w", "unit": "W"},
-    {"key": "ena_toggle.turn_on_s", "unit": "s"},
-    {"key": "ena_toggle.turn_off_s", "unit": "s"},
-    {"key": "ena_toggle.iavdd_off_a", "unit": "A"},
-    {"key": "ena_toggle.iavdd_on_a", "unit": "A", "role": "diagnostic"},
-    {"key": "ena_toggle.vout_on_v", "unit": "V", "role": "diagnostic"},
-    {"key": "ena_toggle.vout_off_v", "unit": "V", "role": "diagnostic"},
-    {"key": "ena_toggle.device_overstress_thin_v", "unit": "V"},
-    {"key": "ena_toggle.device_overstress_3v3_v", "unit": "V"},
-    {"key": "ena_toggle.device_overstress_thick_v", "unit": "V"}
+    {
+      "key": "av0.av0_lin",
+      "unit": "V/V"
+    },
+    {
+      "key": "av0.av0_db",
+      "unit": "dB",
+      "role": "conditional diagnostic"
+    },
+    {
+      "key": "av0.input_offset_voltage",
+      "unit": "V",
+      "missing_measurement": "execution error, not fabricated zero or ordinary gate failure"
+    },
+    {
+      "key": "av0.fp1",
+      "unit": "Hz",
+      "role": "diagnostic"
+    },
+    {
+      "key": "av0.ugf",
+      "unit": "Hz",
+      "definition": "first downward unity crossing from complete complex response"
+    },
+    {
+      "key": "av0.phase_margin",
+      "unit": "degrees",
+      "definition": "minimum continuous-phase margin over every unity crossing"
+    },
+    {
+      "key": "av0.stability_valid",
+      "unit": "boolean numeric",
+      "definition": "every crossing margin in (0,180], correct endpoints and no phase/crossing ambiguity"
+    },
+    {
+      "key": "cmrr.cmrr_dc",
+      "unit": "dB",
+      "role": "conditional diagnostic"
+    },
+    {
+      "key": "cmrr.cmrr_100k",
+      "unit": "dB",
+      "definition": "native mismatch-free 100 kHz result"
+    },
+    {
+      "key": "cmrr.cmrr_100k_bounded",
+      "unit": "dB",
+      "definition": "min(cmrr.cmrr_100k, 120 dB); the gated common-mode rejection (>= 82.1 dB)"
+    },
+    {
+      "key": "av0.dut_quiescent_input_power_w",
+      "unit": "W"
+    },
+    {
+      "key": "ena_toggle.turn_on_s",
+      "unit": "s"
+    },
+    {
+      "key": "ena_toggle.turn_off_s",
+      "unit": "s"
+    },
+    {
+      "key": "ena_toggle.iavdd_off_a",
+      "unit": "A"
+    },
+    {
+      "key": "ena_toggle.iavdd_on_a",
+      "unit": "A",
+      "role": "diagnostic"
+    },
+    {
+      "key": "ena_toggle.vout_on_v",
+      "unit": "V",
+      "role": "diagnostic"
+    },
+    {
+      "key": "ena_toggle.vout_off_v",
+      "unit": "V",
+      "role": "diagnostic"
+    },
+    {
+      "key": "ena_toggle.device_overstress_thin_v",
+      "unit": "V"
+    },
+    {
+      "key": "ena_toggle.device_overstress_3v3_v",
+      "unit": "V"
+    },
+    {
+      "key": "ena_toggle.device_overstress_thick_v",
+      "unit": "V"
+    }
   ],
   "functional_contract": "functional_contract.json",
   "measurement_completeness": "The common required_measurements list is checked for presence and finiteness in the public runner before publishing and in measurement.run before either score adapter. The same full required set applies to candidate/oracle and both score policies, including unscored power. Finite values outside gate bounds remain functional failures; conditional diagnostics are explicitly separate.",
   "analysis_completion_contract": "analysis_contract.json",
-  "retention": {"runner_mib": 60, "outer_harness_mib": 4, "ac_response_and_stability_each_max_mib": 1, "scope": "automatically retained persistent audit, excluding running workspace and user-selected output", "required_evidence_missing": "execution error"}
+  "retention": {
+    "runner_mib": 60,
+    "outer_harness_mib": 4,
+    "ac_response_and_stability_each_max_mib": 1,
+    "scope": "automatically retained persistent audit, excluding running workspace and user-selected output",
+    "required_evidence_missing": "execution error"
+  }
 }

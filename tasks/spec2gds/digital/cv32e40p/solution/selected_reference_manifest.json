@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "cv32e40p-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/cv32e40p",
+  "flow_format": "tcl",
   "odb_sha256": "611804f797d52ddeeb92f8a36ec17b72b17f78b493bd95de031676133940fdb5",
   "files": {
     "constraint.sdc": {
@@ -140,11 +139,6 @@
       "bytes": 891,
       "mode": 436
     },
-    "flow/util/try_synth.sh": {
-      "sha256": "e3ec6efea5895ff6455fc85046728748b81a33b64c9d8ae0328e05465e13a9b5",
-      "bytes": 530,
-      "mode": 436
-    },
     "flow/util/write_cdl.tcl": {
       "sha256": "116fddcf572ab3af7dbfb201712fe412aa24b77a6dbef677233028ec5dc08c6b",
       "bytes": 772,
@@ -191,25 +185,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "611804f797d52ddeeb92f8a36ec17b72b17f78b493bd95de031676133940fdb5"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "611804f797d52ddeeb92f8a36ec17b72b17f78b493bd95de031676133940fdb5",
-      "threshold_mv": 54.0,
-      "policy_sha256": "3b916841dae4508dd68d47fece94916aa3efc6d20e54e6964a86c538b01c15d3",
-      "result_sha256": "7461ed0b805786352220fd529cbb173d8b6b4a6cf251e9dc3b75240473c9ca4c"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "611804f797d52ddeeb92f8a36ec17b72b17f78b493bd95de031676133940fdb5",
-      "ir_policy_sha256": "3b916841dae4508dd68d47fece94916aa3efc6d20e54e6964a86c538b01c15d3",
-      "qualification_sha256": "f1cd7afc29c1d21ea7a2bbbb987969585ff82240a80cb480ef68952631b74b20"
-    }
+  "verification": {
+    "input_odb_sha256": "611804f797d52ddeeb92f8a36ec17b72b17f78b493bd95de031676133940fdb5",
+    "functional_groups_passed": 8,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "3b916841dae4508dd68d47fece94916aa3efc6d20e54e6964a86c538b01c15d3",
+    "worst_effective_loss_mv": 0.752,
+    "limit_mv": 54.0
   }
 }

@@ -3,7 +3,6 @@ artifacts = [ "/app/layout.gds",]
 
 [task]
 name = "ic-atlas-spec2gds-analog/gpio-output-predriver"
-version = "5.0.0"
 description = "Design a circuit from its interface and electrical specification; submit GDS only, with free topology and physical/function qualification and exact-ratio product performance scoring."
 keywords = [ "analog", "layout", "sky130", "magic", "drc", "io", "level-shifter", "predriver",]
 

@@ -3,7 +3,6 @@ artifacts = [ "/app/layout.gds",]
 
 [task]
 name = "ic-atlas-spec2gds-analog/phase-locked-loop"
-version = "5.0.0"
 description = "Integer-N PLL frequency-synthesizer macro: design a circuit from its interface and electrical specification; submit GDS only, with free topology, physical, open-loop and closed-loop lock function qualification, and exact-ratio product performance scoring."
 keywords = [ "analog", "layout", "sky130", "magic", "drc", "pll", "oscillator",]
 

@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "wb-adapter-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/wb-adapter",
+  "flow_format": "tcl",
   "odb_sha256": "a5eef8a52188695cba8c2dbf63a4c7afcfffb30da7d247f43e703cf09812af4b",
   "files": {
     "constraint.sdc": {
@@ -76,25 +75,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "a5eef8a52188695cba8c2dbf63a4c7afcfffb30da7d247f43e703cf09812af4b"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "a5eef8a52188695cba8c2dbf63a4c7afcfffb30da7d247f43e703cf09812af4b",
-      "threshold_mv": 54.0,
-      "policy_sha256": "4792bbdcd87fd92310f1568e3dea13ebf3ab0d235e1553421ec7232dea14a8bc",
-      "result_sha256": "e26f314326776624147f58c5b49ae06924110ccd030a5114cdfaa057fc6f64e5"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "a5eef8a52188695cba8c2dbf63a4c7afcfffb30da7d247f43e703cf09812af4b",
-      "ir_policy_sha256": "4792bbdcd87fd92310f1568e3dea13ebf3ab0d235e1553421ec7232dea14a8bc",
-      "qualification_sha256": "d491d48d85fc4df6a502f692eadc57e160ab8cb87184aeeac9b53b32e48cce43"
-    }
+  "verification": {
+    "input_odb_sha256": "a5eef8a52188695cba8c2dbf63a4c7afcfffb30da7d247f43e703cf09812af4b",
+    "functional_groups_passed": 17,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "4792bbdcd87fd92310f1568e3dea13ebf3ab0d235e1553421ec7232dea14a8bc",
+    "worst_effective_loss_mv": 0.57,
+    "limit_mv": 54.0
   }
 }

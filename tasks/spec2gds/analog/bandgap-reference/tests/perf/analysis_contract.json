@@ -3,7 +3,7 @@
   "task": "bandgap-reference",
   "support_decks": [],
   "support_policy": "Only the listed public external fixture stages are simulation jobs; no target DUT definition is shipped.",
-  "measurement_policy": "Analysis completion is mandatory. Missing threshold crossings and conditional diagnostics retain existing function/axis semantics; only explicit required_samples are data-completeness errors.",
+  "measurement_policy": "All analyses must complete. Missing required_samples cause a measurement error. Functional gates and score axes define how to handle absent threshold crossings and conditional diagnostics.",
   "decks": [
     {
       "name": "dc_bandgap_simple",

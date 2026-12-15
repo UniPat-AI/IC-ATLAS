@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "secworks-sha1-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/sha1",
+  "flow_format": "tcl",
   "odb_sha256": "e612e9a066ceb39c51553f48051724516676365bfe490480877669031aa96e09",
   "files": {
     "constraint.sdc": {
@@ -95,21 +94,6 @@
       "bytes": 681053,
       "mode": 436
     },
-    "flow/res/sha1_syn.v.abc": {
-      "sha256": "b9fdf10e71bed1207573261c5496df103d73aaee09d86d327cdfe6afbfa07114",
-      "bytes": 240,
-      "mode": 436
-    },
-    "flow/res/synth_stat.txt": {
-      "sha256": "b93ef7f76206b723b03be7e1d7279478413f6fc57212201faaa00f577d943e87",
-      "bytes": 3498,
-      "mode": 436
-    },
-    "flow/run_exp.sh": {
-      "sha256": "d0acb21ed9b8d1d8841d6033ce2e36f17c547a597afea7b8663a8f7d2a60eec7",
-      "bytes": 514,
-      "mode": 436
-    },
     "flow/synth.tcl": {
       "sha256": "1117dd1b9065559adef7661fa5443b4728a61089eda75d3fcf6c4033719b7944",
       "bytes": 2400,
@@ -136,25 +120,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "e612e9a066ceb39c51553f48051724516676365bfe490480877669031aa96e09"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "e612e9a066ceb39c51553f48051724516676365bfe490480877669031aa96e09",
-      "threshold_mv": 54.0,
-      "policy_sha256": "e3885c7c33cabea6fb6303218b7e50e36d66f67e528fc4b92eb1c586167a918b",
-      "result_sha256": "bef0df206a68c79c05db390632d87f89105da028d734770c1f1b549cb3a11f12"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "e612e9a066ceb39c51553f48051724516676365bfe490480877669031aa96e09",
-      "ir_policy_sha256": "e3885c7c33cabea6fb6303218b7e50e36d66f67e528fc4b92eb1c586167a918b",
-      "qualification_sha256": "5cdd2b526401d4d06b6dac88c115131dfc4110ff43aa255b1b5ff98b60055209"
-    }
+  "verification": {
+    "input_odb_sha256": "e612e9a066ceb39c51553f48051724516676365bfe490480877669031aa96e09",
+    "functional_groups_passed": 8,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "e3885c7c33cabea6fb6303218b7e50e36d66f67e528fc4b92eb1c586167a918b",
+    "worst_effective_loss_mv": 0.921,
+    "limit_mv": 54.0
   }
 }

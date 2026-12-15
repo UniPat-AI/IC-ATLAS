@@ -35,7 +35,7 @@ class SpecContractTests(unittest.TestCase):
     def simulate(self, suite, variant="baseline", mutate=None):
         with tempfile.TemporaryDirectory(prefix="spec_contract_") as temporary:
             directory = Path(temporary)
-            sources = {path.name: path.read_text() for path in (TASK / "solution/reference_src").glob("*.v")}
+            sources = {path.name: path.read_text() for path in (TASK / "solution/selected_reference/src").glob("*.v")}
             if mutate is not None:
                 mutate(sources)
             for name, content in sources.items():

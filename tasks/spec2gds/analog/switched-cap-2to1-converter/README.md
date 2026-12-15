@@ -4,7 +4,7 @@ See `instruction.md` for the CPU-end trajectory, 50 checkpoints and offline poli
 Use the shared [Harbor 0.21.0 adapter](../../../../adapters/README.md) to record trusted
 CPU time and switch to the declared verifier resources after the agent exits.
 
-# switched-cap-2to1-converter — specification to GDS, version 3.0.0
+# switched-cap-2to1-converter — specification to GDS
 
 Design a SKY130 midrail generator that produces approximately 0.9 V from 1.8 V, clocked at 32768 Hz. Choose topology, devices, sizes and hierarchy; there is no target netlist, fixed inventory or reference LVS. Submit only `/app/layout.gds`, with exactly one nonempty top-level cell `layout` and physical ports `VDD`, `VSS`, `clk`, `vcm`.
 

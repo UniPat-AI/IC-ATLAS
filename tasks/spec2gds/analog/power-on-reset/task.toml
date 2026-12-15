@@ -3,7 +3,6 @@ artifacts = [ "/app/layout.gds",]
 
 [task]
 name = "ic-atlas-spec2gds-analog/power-on-reset"
-version = "5.0.0"
 description = "Design a sky130 circuit from its external specification; submit only GDS, with DRC, function and unbounded product physical-performance scoring."
 keywords = [ "analog", "layout", "sky130", "magic", "netgen", "drc", "power-management",]
 

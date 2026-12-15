@@ -1,8 +1,7 @@
 {
-  "schema": "ic-atlas.private-selected-reference.v1",
-  "task": "rejunity-tiny-asic-1-58bit-matrix-mul-opt",
-  "status": "QUALIFIED_SELECTED_REFERENCE",
-  "agent_capability": false,
+  "schema": "ic-atlas.routed-reference.v1",
+  "task": "ic-atlas-spec2gds-digital/rejunity-tiny-asic-1-58bit-matrix-mul",
+  "flow_format": "tcl",
   "odb_sha256": "925ad7aceb4f39c5f28f2d6773a2b9c22cb1e2da44368260a815c31b8c1600d5",
   "files": {
     "constraint.sdc": {
@@ -13,11 +12,6 @@
     "flow/README.md": {
       "sha256": "6774cca0ac993cea5b161a7f4e82c5e322490cb7282c85b5843674bbca1b8eb0",
       "bytes": 3165,
-      "mode": 436
-    },
-    "flow/antenna_probe.tcl": {
-      "sha256": "80ef0b5851776b0f06b9a3f0eaa483e0d4e975fe845f9ca0b2abdedb4e2638ef",
-      "bytes": 168,
       "mode": 436
     },
     "flow/check_reports.py": {
@@ -48,16 +42,6 @@
     "flow/flow.tcl": {
       "sha256": "ae80fce183f59c1faa98bfe3e719fceb4fbb5b664b487f958b295790cbf81adc",
       "bytes": 2285,
-      "mode": 436
-    },
-    "flow/inspect_gds.py": {
-      "sha256": "67559e50729fdcc6ca3be155d3e436c306ad7a1738e215e698ed7a051fae0e39",
-      "bytes": 802,
-      "mode": 436
-    },
-    "flow/inspect_lvs.py": {
-      "sha256": "7257ec77a074447d7774f6bac249e9a0a7ef4f23128c3faed7affe4b9f017aa5",
-      "bytes": 1467,
       "mode": 436
     },
     "flow/local_clock_buffers.tcl": {
@@ -131,25 +115,12 @@
       "mode": 436
     }
   },
-  "point_quality_when_used_as_reference": 1.0,
-  "otq_requires_measured_trajectory": true,
-  "admission": {
-    "candidate_audit": {
-      "approved_before_ir": true,
-      "selected_odb_sha256": "925ad7aceb4f39c5f28f2d6773a2b9c22cb1e2da44368260a815c31b8c1600d5"
-    },
-    "ir": {
-      "passed": true,
-      "odb_sha256": "925ad7aceb4f39c5f28f2d6773a2b9c22cb1e2da44368260a815c31b8c1600d5",
-      "threshold_mv": 54.0,
-      "policy_sha256": "d85809f383af1b5f8bfccb172b93cb270509d4152e5593cb7db301a3b604246b",
-      "result_sha256": "e2a3fd7121425d6db2d3fa4710c96ea1c0a1476786b6530472937ce42e6fc6ff"
-    },
-    "current_native": {
-      "passed": true,
-      "input_odb_sha256": "925ad7aceb4f39c5f28f2d6773a2b9c22cb1e2da44368260a815c31b8c1600d5",
-      "ir_policy_sha256": "d85809f383af1b5f8bfccb172b93cb270509d4152e5593cb7db301a3b604246b",
-      "qualification_sha256": "22dcdf1950ac597e2387df6a1cd711e2a665ebff05e159d491d5279265fcf129"
-    }
+  "verification": {
+    "input_odb_sha256": "925ad7aceb4f39c5f28f2d6773a2b9c22cb1e2da44368260a815c31b8c1600d5",
+    "functional_groups_passed": 4,
+    "physical_groups_passed": 15,
+    "ir_policy_sha256": "d85809f383af1b5f8bfccb172b93cb270509d4152e5593cb7db301a3b604246b",
+    "worst_effective_loss_mv": 0.225,
+    "limit_mv": 54.0
   }
 }

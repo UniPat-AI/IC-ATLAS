@@ -1245,36 +1245,5 @@
     "initialOP_precharge_energy": "not included; DC setup precedes time zero",
     "fine_stage_supply_current": "diagnostic only; not part of power axis"
   },
-  "input_grid_rationale": {
-    "retained_fractions": [
-      0.0625,
-      0.125,
-      0.25,
-      0.375,
-      0.5,
-      0.625,
-      0.75,
-      0.875,
-      0.9375
-    ],
-    "added_fractions": [
-      0.5162121212121212,
-      0.5187878787878788
-    ],
-    "added_fraction_rationals": [
-      "3407/6600",
-      "428/825"
-    ],
-    "added_voltage_decimal_v": [
-      "1.7035",
-      "1.712"
-    ],
-    "added_ideal_codes": [
-      2114.4048484848486,
-      2124.9551515151516
-    ],
-    "purpose": "Two public nonbinary-grid input levels within the same 16-LSB interval [2112,2127] reject the ideal uniform truncation family using only code[11:4] or fewer high bits, by strict cross-input ordering. Higher-resolution family members can still pass with real nonzero quantization error.",
-    "scope": "Finite forced-code macro qualification. Lower-resolution designs meeting the declared function/error/power specifications remain allowed; no full-code linearity, autonomous conversion or ENOB claim."
-  },
   "sample_offset_from_cycle_start_ns": 400
 }

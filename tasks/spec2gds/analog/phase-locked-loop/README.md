@@ -4,7 +4,7 @@ See `instruction.md` for the CPU-end trajectory, 50 checkpoints and offline poli
 Use the shared [Harbor 0.21.0 adapter](../../../../adapters/README.md) to record trusted
 CPU time and switch to the declared verifier resources after the agent exits.
 
-# phase-locked-loop — spec to GDS, version 3.0.0
+# phase-locked-loop — spec to GDS
 
 Design a sky130 integer-N PLL frequency-synthesizer macro with a topology of
 your choice and submit only `/app/layout.gds` (one nonempty top-level cell

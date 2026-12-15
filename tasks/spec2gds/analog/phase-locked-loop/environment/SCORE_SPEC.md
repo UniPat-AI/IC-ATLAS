@@ -1,4 +1,4 @@
-# phase-locked-loop: spec-input scoring, version 3.0.0
+# Phase-locked loop scoring
 
 The shared experiment is TESTING.md. The spec agent chooses topology,
 devices and dimensions while implementing the exact external interface. It has
