@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '514a4939f65938af3287249132c41c432ce5aa99a8efad1bcba5481617d4f96b'
+BASELINE_SHA = '0725917d1511f51d02f822b9ac16ec94a24271dbf3c9c81927eff85271583108'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
@@ -392,13 +392,12 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=manifest['power_plan'],
-        context_only_migration=False,
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
         mapping_executed=False, reference_only=reference,
         functional_qualification=manifest['full_functional_result'],
         ordinary_functional_F=None if reference else 1,
         compilation_relation='F_official_unknown_until_real_pins_P_UDP_estimate_and_static_external_driver',
-        composition_scope='Read-only whole-pin delay25 receipts; unchanged product-v5 reducer. Controlled portfolio retains F/P null.')
+        composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,

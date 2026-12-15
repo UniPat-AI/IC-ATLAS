@@ -18,8 +18,8 @@ opt/chip/functional_registry/gold-producer-binding.json	f	0o640	0	1002	857	acdbf
 opt/chip/functional_registry/gold-production-attachment.json	f	0o640	0	1002	230976	3d65a5d4e8f29fd80fd8810c314cb27a2990d2115993bd192aad0d519a05ad2c
 opt/chip/functional_registry/historical-source-evidence.json	f	0o640	0	1002	82196	e246fea82c1f29e150c2634270ed8676159aba2eca5b2cd7fb1a6ad78c2f1d18
 opt/chip/interface.json	f	0o640	0	1002	5417	47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6
-opt/chip/native-cost-config.json	f	0o640	0	1002	5633	2b2d9a1d0e5328c4385e21f38843ce35ab777dfd32532af70174dcd59b699b9e
-opt/chip/native_cost.py	f	0o640	0	1002	11061	edc46d6a3cb72f50e3bcf9b464b4858a0daf3fc679ac5baff000ff7c8171b4b6
+opt/chip/native-cost-config.json	f	0o640	0	1002	5633	23c348f5024083913b3ca03e57f650a65222733a71f467b3ed009d694692e3df
+opt/chip/native_cost.py	f	0o640	0	1002	11061	4ea86967bfc21743f559c091386a4c8d33de9c24272e3af06b59e5c1c2386ad7
 opt/chip/netlist-config.json	f	0o640	0	1002	305558	9d9dc50cca91fc88cc303a2ea01a1829cfcf7d9f97a67b247410920b5151bb6b
 opt/chip/netlist_binding	d	0o750	0	1002	0	-
 opt/chip/netlist_binding/functional_binding.py	f	0o640	0	1002	12252	be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f
@@ -56,7 +56,7 @@ opt/chip/power_startup.py	f	0o640	0	1002	3252	24b02619eff5333431a28e88ebf635a393
 opt/chip/ppa_measure.py	f	0o640	0	1002	70287	3f1decac640b8eb92256795dfc18476347567dd8567cf75b7846bafb09e0adec
 opt/chip/ppa_private	d	0o750	0	1002	0	-
 opt/chip/ppa_private/reference-functional-binding.json	f	0o640	0	1002	666	b91b11dc253731e4cc2dd4b4899a08f2ebd352d33172f8f521623d42e2c6a4ea
-opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1002	13071	b862a8acbecf689b5920e72a2d14bdaa1a5f805a9ed64cae09dc0d8cea071a35
+opt/chip/ppa_private/reference-metrics.json	f	0o640	0	1002	13071	66b7a0c4096c4220f791edbbd44c6be5a628416271232dde3d109ebf794f726c
 opt/chip/ppa_private/workload-plan-native.json	f	0o640	0	1002	7543	6f455bc6e12eb7992c29e60fd6dcbf624e9968aabc1fb867b6415ed7c7d60ae1
 opt/chip/scoring	d	0o750	0	1002	0	-
 opt/chip/scoring/ppa_scoring.py	f	0o640	0	1002	40926	1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529
@@ -797,11 +797,11 @@ opt/chip/verified_gold	d	0o750	0	1002	0	-
 opt/chip/verified_gold/baseline_rebind.py	f	0o640	0	1002	17329	3c97cb81a5a268ff28505c3312e5956647ebf125c4ecc173cb05127f4e61c6c6
 opt/chip/verified_gold/gold_production.py	f	0o640	0	1002	23875	c26df03e07467602575aa600235d0375e57385128e39a6ad7e2139ef292a0793
 opt/chip/whole_pin_delay25	d	0o750	0	1002	0	-
-opt/chip/whole_pin_delay25/baseline_helpers.py	f	0o640	0	1002	26715	349fefc649c2b57f3549991a4f6809d0d58c9def0acca63609ec4832b7f70b80
+opt/chip/whole_pin_delay25/baseline_helpers.py	f	0o640	0	1002	26589	81ca0e299b2878318d9efde0abc7af0458bd948aebf1ba0598c58528127fa860
 opt/chip/whole_pin_delay25/direct_power.py	f	0o640	0	1002	15921	76688005d88b64ed642c748e504968e796011162dd9fb8376ffbc19575d9858a
 opt/chip/whole_pin_delay25/native_case.py	f	0o640	0	1002	36876	9d0eaba5c29a547c60db994bf24624f84a1e42fb94d567d117582b2414e632af
-opt/chip/whole_pin_delay25/official_whole_pin.py	f	0o640	0	1002	16413	a14807dc3cdc78abb99e30ed1cef4d04259915c9defba9696cd726216329a5e3
-opt/chip/whole_pin_delay25/whole_pin_scoring.py	f	0o640	0	1002	27158	66afb041e99c185bf4fb2da82c941686182b99dbb1750a4d0285c625ad97a81b
+opt/chip/whole_pin_delay25/official_whole_pin.py	f	0o640	0	1002	16413	8fb09ede934cfe7b0e0b762331d26ad64cac533946af65715d57d04f5e3586b5
+opt/chip/whole_pin_delay25/whole_pin_scoring.py	f	0o640	0	1002	27046	a262ace0f39b778809bb8e48fe234e48bf98f0195f65cd91125bc44263f31d68
 opt/grader	d	0o750	0	1002	0	-
 opt/grader/cases	d	0o750	0	1002	0	-
 opt/grader/cases/align_0	d	0o750	0	1002	0	-
