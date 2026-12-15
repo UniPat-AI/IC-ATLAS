@@ -16,7 +16,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | fpga-foc | 904.69 | 904.70 | 5.02 | 894.00 |
 | gzip-compressor | 426.92 | 426.93 | 5.98 | 412.59 |
 | ita | 193.79 | 193.80 | 33.53 | 152.08 |
-| jpeg-decoder | 268.87 | 268.87 | 5.49 | 253.08 |
+| jpeg-decoder | 268.86 | 268.87 | 5.49 | 253.08 |
 | jpegls-encoder | 142.00 | 142.01 | 3.90 | 132.79 |
 | nvdla | 95.38 | 95.39 | 5.93 | 83.80 |
 | opentpu16 | 325.15 | 325.16 | 9.16 | 308.11 |
