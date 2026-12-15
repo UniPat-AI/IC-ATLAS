@@ -186,7 +186,7 @@ def validate_current(*, producer_path, gold_root, historical_registry_path,
     """Verify the pinned published release and every complete runtime payload."""
     import importlib.util
     helper = Path(__file__).resolve().with_name('gold_release.py')
-    require(sha(helper) == '40dd110a8b6d4e098209aaf3764dae00129f650e0f58b187159f281b4ac4c00e', 'published gold guard source changed')
+    require(sha(helper) == '68ab120f0e1f5546208be40d4e2b45f35e54230f9ca46d1d852859fd5aa6f240', 'published gold guard source changed')
     spec = importlib.util.spec_from_file_location('_current_published_gold_guard', helper)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

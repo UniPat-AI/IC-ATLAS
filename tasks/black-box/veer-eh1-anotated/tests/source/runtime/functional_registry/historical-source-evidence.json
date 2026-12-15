@@ -2017,7 +2017,6 @@
       "sha256": "9155bf90f8477909a73c4cc21a6c3e4f038596818ef972e32d7b83447f1f16fe"
     }
   },
-  "qualification_scope": "v2: the actual verifier replay of the reference core on every case equals the stage-A closed-loop black-box trace byte for byte; the gold is that trace with the known-zero-only qualification (per-SRAM write data unless its write enable, v1 functional valid pairs).",
   "real_pin_initialization": {
     "all_original_case_body_rows_retained": true,
     "duration_ns": 100,

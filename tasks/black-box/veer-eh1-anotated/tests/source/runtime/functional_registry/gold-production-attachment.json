@@ -2451,6 +2451,5 @@
     "row_step_ns": 25,
     "sample": "after_each_row",
     "sram_rdata_drive_ns": "2+25*k"
-  },
-  "source_proof_scope": "Every complete raw sample of the v2 reference core, replayed by the verifier chain with the v2 stimulus (functional inputs at 1+25k ns, SRAM read data at 2+25k ns), equals the closed-loop black-box (core + SRAMs) trace. Gold is that trace with the identical known-zero-only qualifier. Case ids, rows and sampling are those of v1."
+  }
 }

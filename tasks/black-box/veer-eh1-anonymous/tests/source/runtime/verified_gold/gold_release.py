@@ -1,7 +1,7 @@
 """Private published gold guard; author raw captures remain outside the task."""
 from pathlib import Path
 import hashlib,json,stat
-EXPECTED_RELEASE_SHA256 = 'b8380081b74f71d1db10920fb9d12ec15288ced9da6c87a221897a7b63c1c8eb'
+EXPECTED_RELEASE_SHA256 = 'f94b0f4c0ef8d010e62a69d080d77e620d94860d2bfec75f3d134d63f67a3427'
 FORMAT='chip-current-verified-netlist-gold-check-v1'
 def require(test,reason):
  if not test:raise RuntimeError(reason)

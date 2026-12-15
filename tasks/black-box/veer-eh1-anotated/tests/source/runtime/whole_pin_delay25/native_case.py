@@ -21,7 +21,7 @@ PINS = {
     'interface': '3aaf2857b3b2cc509ded36ee82f915fdcdb5a4961489697e9b8f5f6368a908d7',
     'original_comparer': '1e63b70d2d507015a33d018aa536b27b140732767797229f4456793b294678c7',
     'fixed_cells': '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363',
-    'functional_registry': 'db1c25b9d7310ff78b81dd957933713873df9cd34b45db43d07148f26b94fc2c',
+    'functional_registry': 'c729c4b4bea863f05148b4619f89560b1ee284b440a238835487bb6eec3fc441',
     'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd',
     'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1',
     'reference_source_qualification': '33321469c21c274f8c8660263d02dd6dd8149c62cd24d9eaaa5ae88cc5bb2fc4',
