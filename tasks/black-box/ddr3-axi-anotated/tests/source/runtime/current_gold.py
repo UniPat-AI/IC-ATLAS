@@ -3,7 +3,7 @@ from pathlib import Path
 from copy import deepcopy
 import gzip,hashlib,json,re
 
-RELEASE_SHA256='b8455f9b534f6d4b674970c55065ef05232d69c5b2cdbd75c9ed89fc724efef7'
+RELEASE_SHA256='a7167dbaa5de390d14ea39dd36d3066e139ca28e8d201cac0a8e7b8bac37d4bc'
 
 def sha(path):
     with Path(path).open('rb')as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
@@ -91,7 +91,7 @@ def validate(private,hidden,runtime,output):
         checked.append({'case_id':name,'samples':count,'defined_bits':defined,'gold':{'path':str(gold),'sha256':case['expected']['sha256']},'payload_sha256':digest.hexdigest(),'canonical_stimulus_sha256':case['normalized_stimulus_sha256']})
     require(total_samples==release['total_samples']and total_defined==release['total_defined_bits'],'complete release totals changed')
     require(sha(release_path)==RELEASE_SHA256 and all(sha(path)==release[field]for field,path in bindings.items()),'trusted release changed during validation')
-    result={'format':'chip-authoritative-gate-gold-check-v1','passed':True,'producer':'verified_oracle_netlist','case_ids':ids,'case_count':len(ids),'cases':checked,'qualified_registry':{'path':str(private/'functional-workload-evidence.json'),'sha256':release['registry_sha256']},'qualification_sha256':release['qualification_sha256'],'runtime_release':{'path':str(release_path),'sha256':RELEASE_SHA256},'all_complete_gate_payloads_checked':True,'same_native_samples':True,'provenance_scope':'Raw oracle-to-final-gold conversion is authoring evidence outside the runtime Task; this guard verifies every complete published final target and stimulus.'}
+    result={'format':'chip-authoritative-gate-gold-check-v1','passed':True,'producer':'verified_oracle_netlist','case_ids':ids,'case_count':len(ids),'cases':checked,'qualified_registry':{'path':str(private/'functional-workload-evidence.json'),'sha256':release['registry_sha256']},'qualification_sha256':release['qualification_sha256'],'runtime_release':{'path':str(release_path),'sha256':RELEASE_SHA256},'all_complete_gate_payloads_checked':True,'same_native_samples':True}
     Path(output).write_text(json.dumps(result,indent=2)+'\n');return result
 
 def validate_report_targets(report,check):

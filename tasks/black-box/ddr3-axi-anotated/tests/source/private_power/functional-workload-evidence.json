@@ -2174,13 +2174,10 @@
     "default"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "historical_gold_producer_netlist_sha256": "74d3e8037dfd73f61398d9ac360dfc678c57e5421ee479d404c99d374b30eb2a",
   "oracle_comparator_sha256": "c56c8fbc66574fdd1ca31c7b9dc07828df7ad4fe0c098aa3a5f370c7e57921f9",
   "oracle_netlist_sha256": "67402279279ebfbb9e4af19926beec4886ec0af48fbeeda27dd4e6b7343b865b",
   "oracle_origin": "verified_oracle_netlist",
   "oracle_rtl_sha256": "74d3e8037dfd73f61398d9ac360dfc678c57e5421ee479d404c99d374b30eb2a",
-  "qualification": "Complete v2 reference-core traces (closed loop = core, no SRAM) masked by the unchanged v1 functional validity relations and by every v1 x; identical native sample grid, case ids, cycles and denominator as v1.",
   "retired_case_ids": [],
-  "role": "v2 final targets: the 178 v1 cases, functional outputs only; the moved arrays are internal.",
   "source_registry_sha256": "aba2deac7c7e4e018318ec41afa1b123a0bf1abfc87a1eaaddaf25bd65da78a5"
 }

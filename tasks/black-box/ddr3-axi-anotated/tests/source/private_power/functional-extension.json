@@ -1,10 +1,8 @@
 {
-  "P_preparation_replay_plan_and_four_workloads_unchanged": true,
   "added_cases": [],
   "format": "chip-exact-legacy-functional-manifest-projection-v1",
   "legacy_case_count": 178,
   "legacy_manifest_sha256": "238d826328d68dad0d47a7f47a67351e8f014065b576255b97a8db48cc9f62b2",
   "new_manifest_sha256": "238d826328d68dad0d47a7f47a67351e8f014065b576255b97a8db48cc9f62b2",
-  "new_registry_sha256": "4201e08cd94d31269fac821b38c249228bceabf0ceaa50b90e5d6c859101f52e",
-  "note": "v2: no extension. The power replay plan and preparation manifest bind the complete v2 manifest directly, so grade.measure never calls verify_legacy_manifest; the record is the identity projection (178 of 178 cases). The four P workloads and windows are the v1 ones, re-derived without the moved-array read-data fields."
+  "new_registry_sha256": "11de74f8a6848e9a5fa5c1d5fee82b782acae43e1ab5063358981fb63cf3e7cd"
 }
