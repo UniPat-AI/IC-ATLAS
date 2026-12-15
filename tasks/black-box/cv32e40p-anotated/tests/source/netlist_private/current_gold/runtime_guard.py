@@ -1,4 +1,4 @@
-"""Admit exact released native gold; raw production proofs remain in private QC."""
+"""Validate the reference corpus and its native event traces."""
 import gzip
 import hashlib
 import importlib.util
@@ -56,7 +56,7 @@ def module(item, name):
 
 
 def release_context(grader, config):
-    """Bind the unchanged canonical descriptor after author-time source closure proof."""
+    """Bind the canonical descriptor to the reference implementation and port map."""
     release = document(config['producer'])
     require(release.get('format') == 'chip-native-final-gold-release-v5'
             and release.get('producer') == 'verified_oracle_netlist_then_output_qualification'
@@ -249,6 +249,5 @@ def attach(report, full, grader, config, guard, guard_ref):
                   current_gold_complete_cases=len(ids), current_gold_all_targets_checked=True,
                   current_gold_producer_binding=dict(config['producer_binding']),
                   historical_PPA_qualification=dict(registry=grader['functional_registry'], oracle_origin='reference_rtl',
-                    scope='Independent source/gate qualification retained in private authoring QC; '
-                          'current final gold, canonical inputs and full target accounting checked at runtime.'))
+                    scope='The verifier checks the reference outputs, canonical inputs and all functional targets.'))
     return result
