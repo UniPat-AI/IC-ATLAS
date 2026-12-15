@@ -17,7 +17,7 @@ from types import SimpleNamespace
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 BINDING_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
-READER_SHA = '54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605'
+READER_SHA = '56b57bf0b02abd7b42d83d83a2fd38d7d27ff5cfc0995fc41afe5b58803ba030'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
 BOUNDED_RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
@@ -100,7 +100,7 @@ def _cold_current_score(support, scorer_ref, check):
     return api.scoring_api(scorer_ref, check)
 
 
-WARM_DIGESTS = {'power_warm_guard': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'power_warm_target_manifest': '3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914', 'power_validation_registry': '8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb', 'warm_entry_api': 'e04e41cf97cd0423eecb90649debd9a65ce88b30c805d79344e4375d9ed710f5', 'original_F_registry': 'f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661'}
+WARM_DIGESTS = {'power_warm_guard': '2b6e83e4005f0162c2578c25816706f871d1a973cb6a13be0f413a4b16a29f21', 'power_warm_target_manifest': '46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2', 'power_validation_registry': '2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b', 'warm_entry_api': 'e04e41cf97cd0423eecb90649debd9a65ce88b30c805d79344e4375d9ed710f5', 'original_F_registry': '165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2'}
 
 _SCORE_FACTORY_LOCK = threading.RLock()
 

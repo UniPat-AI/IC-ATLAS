@@ -37,7 +37,6 @@ RUN rm -rf /tmp
 FROM scratch AS system
 COPY --from=base-rootfs / /
 ENV PATH=/opt/cad/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin PROBE_MAX_INSTANCES=1 PROBE_MAX_SESSIONS=1 PROBE_MAX_RUNS=1 DEBIAN_FRONTEND=noninteractive TMPDIR=/scratch PYTHONDONTWRITEBYTECODE=1 MAKEFLAGS=-j2 REFERENCE_DIAGNOSTICS=/scratch/reference
-LABEL chip.runtime_base=task-free-native-v58
 CMD ["sleep", "infinity"]
 RUN mkdir -p /scratch /tmp && chmod 1777 /scratch /tmp
 
@@ -63,7 +62,6 @@ RUN python3 -I -B /opt/ref_replay/build_replay.py
 USER 1001:1001
 WORKDIR /scratch
 ENTRYPOINT ["python3", "/opt/ref_runtime/oracle.py"]
-LABEL chip.owner="anonymous-circuit"
 
 FROM circuit-base
 USER root

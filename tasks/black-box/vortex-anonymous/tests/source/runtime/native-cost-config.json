@@ -15,35 +15,35 @@
   },
   "parallel_budget_policy": {
     "path": "/opt/chip/parallel-budget.json",
-    "sha256": "a4301ee057e7f4c6d6b9905ac6407a8ddc37b850a9f7e8184d81966f26469b3a"
+    "sha256": "d10dcd6defa8104741a8eb65036ddd5bd20b4652a8ff001e3648878b1f4175b6"
   },
   "power_capture_timeout_sec": 8192,
   "power_plan": {
     "path": "/opt/chip/ppa_private/workload-plan-native.json",
-    "sha256": "9b85a5cac988f2141533f40058f6dea45356abdf61d415f9fed191151b55b8a1"
+    "sha256": "39766177e8188d5f80273935bfc9921eddf3743f78adecadbcaba2124df8cb9d"
   },
   "power_warm": {
     "guard_module": {
       "path": "/opt/chip/power-warm/warm_guard.py",
-      "sha256": "9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931"
+      "sha256": "2b6e83e4005f0162c2578c25816706f871d1a973cb6a13be0f413a4b16a29f21"
     },
     "target_manifest": {
       "path": "/opt/chip/power-warm/targets.json",
-      "sha256": "3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914"
+      "sha256": "46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2"
     },
     "validation_registry": {
       "path": "/opt/chip/power-warm/validation-registry.json",
-      "sha256": "8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb"
+      "sha256": "2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b"
     }
   },
   "production": {
     "path": "/opt/chip/whole_pin_delay25/official_whole_pin.py",
-    "sha256": "b71de785d462ddd9f36e430bd9b26e16b72dacfdf924563fcca1510aaff63f07"
+    "sha256": "fc06e05a8a52965f3148c373025487d37838d799cd6295a06981eaf943561d97"
   },
   "production_inputs": {
     "ad_config": {
       "path": "/opt/chip/netlist-config.json",
-      "sha256": "ffde5b9d8c3c04d34dcbb6c65085e49de33568e44a625e8c138799d75af5bd83"
+      "sha256": "23c1a3a1fbf408a6f6025487479903a768770ca570e5f27cdd108841023d1902"
     },
     "ad_engine": {
       "path": "/opt/chip/netlist_engine/direct_ad.py",
@@ -59,7 +59,7 @@
     },
     "composer": {
       "path": "/opt/chip/whole_pin_delay25/whole_pin_scoring.py",
-      "sha256": "c3b66cec4311cb8dd236d68e2e8491c227d090530cbb3e8578a229256b0c1f93"
+      "sha256": "776cb7ec16a46dec561e8179810745844c9af618fd5903545c3f9cd647dae19e"
     },
     "expected_functional_case_ids": [
       "corner-nested-divergence-4",
@@ -228,11 +228,11 @@
     ],
     "functional_workload_evidence": {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661"
+      "sha256": "165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2"
     },
     "input_validator": {
       "path": "/opt/chip/whole_pin_delay25/native_case.py",
-      "sha256": "54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605"
+      "sha256": "56b57bf0b02abd7b42d83d83a2fd38d7d27ff5cfc0995fc41afe5b58803ba030"
     },
     "numeric_scheduler": {
       "path": "/opt/chip/whole_pin_delay25/parallel_windows.py",
@@ -245,7 +245,7 @@
     },
     "parallel_budget_policy": {
       "path": "/opt/chip/parallel-budget.json",
-      "sha256": "a4301ee057e7f4c6d6b9905ac6407a8ddc37b850a9f7e8184d81966f26469b3a"
+      "sha256": "d10dcd6defa8104741a8eb65036ddd5bd20b4652a8ff001e3648878b1f4175b6"
     },
     "policy": {
       "cost_metrics": [
@@ -261,11 +261,11 @@
     },
     "power_adapter": {
       "path": "/opt/chip/whole_pin_delay25/direct_power.py",
-      "sha256": "a453e5bf1d961d16225746d9218e90d26bfeff184e5301c8587e6410a1458cf8"
+      "sha256": "70e9449a524a693938114854c70e4b4c338cad3951ed027f8d06c9b1fd7c36ed"
     },
     "power_config": {
       "path": "/opt/chip/power-config.json",
-      "sha256": "2d00bcc383feadc8eca604020e22e5bfd5774a16138295511320fdeee7f1f3c6"
+      "sha256": "3e79fe2638a3d5dd3e1e405ea91876b36677a4e6f40563ecbd5406f098a36b27"
     },
     "power_core": {
       "path": "/opt/chip/power_core/power_core.py",
@@ -278,6 +278,6 @@
   },
   "source_power_plan": {
     "path": "/opt/chip/source-plan.json",
-    "sha256": "3e1365c5dba689a05cb267c9340570ceeafefc44eefde7a61ce014613b9de144"
+    "sha256": "02a4a8dcc6c57c8e2d5f6cabe82a67130017b47b06606371b43e32ff1147b36e"
   }
 }

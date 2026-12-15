@@ -13,19 +13,19 @@
     },
     "guard_module": {
       "path": "/opt/chip/power-warm/warm_guard.py",
-      "sha256": "9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931"
+      "sha256": "2b6e83e4005f0162c2578c25816706f871d1a973cb6a13be0f413a4b16a29f21"
     },
     "original_F_registry": {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661"
+      "sha256": "165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2"
     },
     "target_manifest": {
       "path": "/opt/chip/power-warm/targets.json",
-      "sha256": "3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914"
+      "sha256": "46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2"
     },
     "validation_registry": {
       "path": "/opt/chip/power-warm/validation-registry.json",
-      "sha256": "8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb"
+      "sha256": "2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b"
     }
   },
   "producer_guard": {
@@ -205,7 +205,7 @@
       "interface_sha256": "8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952",
       "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
       "qualification_engine_sha256": "61714e486c8c40b812c00ccff65d1625be6734fe0edd3799c66d47fe2ae9b90f",
-      "qualification_spec_sha256": "cba50f38ae38513dac01cea0e29081d5e6cd98eab5060d575ef2454957d8f514"
+      "qualification_spec_sha256": "ff747a72fda4c6c98bc77e4b8b0d78afe7745de74e1fdf682cdb18e03b5552bf"
     },
     "gold_root": "/opt/grader",
     "historical_registry_path": "/opt/chip/functional_registry/historical-source-evidence.json",

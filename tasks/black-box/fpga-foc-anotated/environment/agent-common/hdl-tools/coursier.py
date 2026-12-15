@@ -1,10 +1,4 @@
-"""Rebuild the warmed coursier cache of agent-common 20261107-r1 (/opt/hdl-tools/coursier).
-Every artifact, .sha1 and .md5 file comes from Maven Central and is checked against the sha256 in maven.tsv
-(cache path X <- URL; cache path .X__sha1 <- URL.sha1; .X__md5 <- URL.md5). The only exception is
-chisel_2.13/maven-metadata.xml and its two checksum files: that metadata is mutable on Maven Central, so the copy
-cached on 2026-11-07 is shipped in maven-snapshot/. Coursier's own bookkeeping is regenerated: an empty .X.checked
-and .X__sha1.computed (the raw 20-byte SHA-1 of X) for every artifact X, plus the empty directory left by the
-failed repo.scala-lang.org nightly lookup.  usage: coursier.py maven.tsv maven-snapshot/ DEST"""
+"""Populate the Coursier cache from the Maven manifest and pinned metadata."""
 import hashlib, os, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 inv, snap, dest = sys.argv[1:4]

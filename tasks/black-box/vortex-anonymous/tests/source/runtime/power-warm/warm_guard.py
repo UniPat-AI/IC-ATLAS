@@ -32,7 +32,7 @@ FCOMPILE='b0a4d9c98d6a4aac8f8cbe3bf00492bb6bd3daaa0a41dd72a4d168ad7a6e4d01'
 FUNCTIONAL='df719a5dcd353271c8ff148182b72cc88c3fc90cb85d5c1a49c668501dea6714'
 GRAPH='802abbb8782810f04007b72a3765ffff7c1d7a2566655bf3b50215b6a1c42496'
 ENGINE='61714e486c8c40b812c00ccff65d1625be6734fe0edd3799c66d47fe2ae9b90f'
-SPEC='cba50f38ae38513dac01cea0e29081d5e6cd98eab5060d575ef2454957d8f514'
+SPEC='ff747a72fda4c6c98bc77e4b8b0d78afe7745de74e1fdf682cdb18e03b5552bf'
 ARRAY_INPUTS={'sram0_rdata','sram1_rdata','sram2_rdata','sram3_rdata','sram4_rdata','sram5_rdata','sram6_rdata','sram7_rdata','sram8_rdata','sram9_rdata','sram10_rdata','sram11_rdata','sram12_rdata','sram13_rdata','sram14_rdata','sram15_rdata','sram16_rdata','sram17_rdata','sram18_rdata','sram19_rdata'}
 INPUTS=[('clk', 1), ('rst', 1), ('input0', 1), ('input1', 1024), ('input2', 2), ('input3', 106), ('input4', 2), ('input5', 1), ('input6', 32), ('input7', 12), ('input8', 1), ('sram0_rdata', 32), ('sram1_rdata', 32), ('sram2_rdata', 32), ('sram3_rdata', 32), ('sram4_rdata', 32), ('sram5_rdata', 32), ('sram6_rdata', 32), ('sram7_rdata', 32), ('sram8_rdata', 32), ('sram9_rdata', 32), ('sram10_rdata', 32), ('sram11_rdata', 32), ('sram12_rdata', 32), ('sram13_rdata', 32), ('sram14_rdata', 32), ('sram15_rdata', 32), ('sram16_rdata', 32), ('sram17_rdata', 32), ('sram18_rdata', 32), ('sram19_rdata', 32)]
 

@@ -1787,5 +1787,5 @@
       32
     ]
   ],
-  "scope": "133 v1 functional-output groups renamed to v2 port names; SRAM request groups: addr by we||re, wdata by we (SRAM 0..15) or we&&wmask[j] per 8-bit lane (SRAM 16..19), wmask by we; probe transport layout (SRAM read data shown unmasked)"
+  "scope": "133 functional-output groups; SRAM request groups: addr by we||re, wdata by we (SRAM 0..15) or we&&wmask[j] per 8-bit lane (SRAM 16..19), wmask by we; probe transport layout (SRAM read data shown unmasked)"
 }

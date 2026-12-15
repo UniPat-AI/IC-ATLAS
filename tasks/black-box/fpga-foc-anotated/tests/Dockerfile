@@ -91,7 +91,7 @@ RUN --mount=type=bind,from=cpb-ac-sources,source=/dl,target=/pool/dl \
     python3 /in/assemble.py /in/plan.tsv /out /pool/sta /pool/dl /in/files /pool/debian
 
 FROM ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 AS cpb-agent-common
-LABEL org.ic-atlas.black-box.role="agent-common" org.ic-atlas.black-box.version="20261107-r1"
+LABEL org.ic-atlas.black-box.role="agent-common"
 RUN mkdir -p /scratch && chmod 1777 /scratch
 ENV TMPDIR=/scratch TMP=/scratch TEMP=/scratch DEBIAN_FRONTEND=noninteractive PYTHONDONTWRITEBYTECODE=1
 RUN apt-get -o Acquire::https::Verify-Peer=false -o APT::Snapshot=20261107T050000Z update && nice -n 19 apt-get -o Acquire::https::Verify-Peer=false -o APT::Snapshot=20261107T050000Z install -y --no-install-recommends python3 make util-linux ca-certificates perl git binutils libc6-dev gcc-13 g++-13 gcc g++ build-essential libstdc++-13-dev cmake less curl vim vim-tiny bash coreutils iverilog yosys python3-numpy python3-pil zlib1g-dev && rm -rf /var/lib/apt/lists/*
@@ -153,7 +153,6 @@ RUN --mount=type=bind,source=source,target=/cpb-mnt/ctx \
     nice -n 19 python3 -I -B /cpb-mnt/ctx/verifier-common/assemble.py /cpb-mnt/ctx/verifier-build/plan.tsv / \
       /cpb-mnt/ctx /cpb-mnt/ppa /cpb-mnt/chip /cpb-mnt/r1 /cpb-mnt/residue
 ENV PATH=/opt/ppa-cad/bin:/opt/chip/technology-power-v34/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
-LABEL chip.runtime_base=task-free-native-v58
 ENV TMPDIR=/logs/verifier/tmp TMP=/logs/verifier/tmp TEMP=/logs/verifier/tmp
 ENV HOME=/logs/verifier/home XDG_CACHE_HOME=/logs/verifier/cache
 WORKDIR /scratch

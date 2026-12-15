@@ -19,7 +19,7 @@ PINS = {
     'startup_transform': 'd26383d80539258268e80a6084d521a4e8d1b76603e76d10d3c46473ff33223d',
     'startup_inventory': '602f1e6e3bfba0040e82e88fc8b192f208398d08129df0eaf5cb11b919f5bc42',
     'startup_policy': '5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa',
-'official_helper': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8', 'private_catalog': '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe', 'functional_profile': 'e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15', 'driver': 'b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159', 'interface': '8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952', 'original_comparer': 'e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf', 'fixed_cells': '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363', 'functional_registry': 'f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661', 'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd', 'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1', 'fixed_plan': '3e1365c5dba689a05cb267c9340570ceeafefc44eefde7a61ce014613b9de144', 'storage_responses': '93bbd04f5a74d81a3151cbcd79bab8f1207e6995696c14f5e732312158fa547d', 'power_init': '1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3'}
+'official_helper': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8', 'private_catalog': '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe', 'functional_profile': 'e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15', 'driver': 'b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159', 'interface': '8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952', 'original_comparer': 'e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf', 'fixed_cells': '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363', 'functional_registry': '165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2', 'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd', 'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1', 'fixed_plan': '02a4a8dcc6c57c8e2d5f6cabe82a67130017b47b06606371b43e32ff1147b36e', 'storage_responses': '93bbd04f5a74d81a3151cbcd79bab8f1207e6995696c14f5e732312158fa547d', 'power_init': '1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3'}
 
 
 def need(value, reason):
@@ -311,7 +311,7 @@ def _power_stimulus(r, provenance):
     return stimulus, summary
 
 
-PINS.update({'fixed_plan': '3e1365c5dba689a05cb267c9340570ceeafefc44eefde7a61ce014613b9de144', 'power_warm_guard': '9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931', 'power_warm_target_manifest': '3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914', 'power_validation_registry': '8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb'})
+PINS.update({'fixed_plan': '02a4a8dcc6c57c8e2d5f6cabe82a67130017b47b06606371b43e32ff1147b36e', 'power_warm_guard': '2b6e83e4005f0162c2578c25816706f871d1a973cb6a13be0f413a4b16a29f21', 'power_warm_target_manifest': '46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2', 'power_validation_registry': '2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b'})
 
 def verify_native_case(execution_ref, provenance):
     """Read one complete actual same-model own-wave case; run no HDL/STA."""

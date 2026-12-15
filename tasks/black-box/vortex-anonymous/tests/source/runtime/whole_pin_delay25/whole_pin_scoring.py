@@ -19,7 +19,7 @@ PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'
-POWER_SHA = 'a453e5bf1d961d16225746d9218e90d26bfeff184e5301c8587e6410a1458cf8'
+POWER_SHA = '70e9449a524a693938114854c70e4b4c338cad3951ed027f8d06c9b1fd7c36ed'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,8 +75,8 @@ class Reader:
 
 
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
-INPUT_SHA = '54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605'
-REGISTRY_SHA = 'f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661'
+INPUT_SHA = '56b57bf0b02abd7b42d83d83a2fd38d7d27ff5cfc0995fc41afe5b58803ba030'
+REGISTRY_SHA = '165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2'
 
 
 def _full_functional(helpers, reader, manifest, binding, binding_ref, score, *, reference=False):

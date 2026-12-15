@@ -72,9 +72,9 @@
       "current_gold_guard": "c26df03e07467602575aa600235d0375e57385128e39a6ad7e2139ef292a0793",
       "direct_ad": "219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "54c695eed1f2f0d9fcd23154699538c0fac8e6928463805f3dea18e61b8f3605",
-      "original_F_registry": "f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661",
-      "power_capture_producer": "21191b889ce87f33582ba28a49c6598723e5c6ea01f05f731fddf004e15e29e5",
+      "native_case_validator": "56b57bf0b02abd7b42d83d83a2fd38d7d27ff5cfc0995fc41afe5b58803ba030",
+      "original_F_registry": "165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2",
+      "power_capture_producer": "6bcee9de1d42c8420126957fb038db1d4021caec90b1469408e86d45f8391312",
       "power_compile_producer": "cb60b099def88f89c94ec357ef8473178107b626ff19ba838f8ae7d745d7a09a",
       "power_core": "f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54",
       "power_init": "1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3",
@@ -82,9 +82,9 @@
       "power_startup_policy": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa",
       "power_startup_source_driver": "b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159",
       "power_startup_transform": "d26383d80539258268e80a6084d521a4e8d1b76603e76d10d3c46473ff33223d",
-      "power_validation_registry": "8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb",
-      "power_warm_guard": "9168d617799987bd9f29ed6c3bb7c4a542dd6bf8158325c08aa546b56f202931",
-      "power_warm_target_manifest": "3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914",
+      "power_validation_registry": "2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b",
+      "power_warm_guard": "2b6e83e4005f0162c2578c25816706f871d1a973cb6a13be0f413a4b16a29f21",
+      "power_warm_target_manifest": "46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2",
       "scorer": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
       "warm_entry_api": "e04e41cf97cd0423eecb90649debd9a65ce88b30c805d79344e4375d9ed710f5"
     },
@@ -92,7 +92,7 @@
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "2d00bcc383feadc8eca604020e22e5bfd5774a16138295511320fdeee7f1f3c6",
+    "power_config_sha256": "3e79fe2638a3d5dd3e1e405ea91876b36677a4e6f40563ecbd5406f098a36b27",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -104,12 +104,12 @@
     "power-real-warm-integrated-simt-control-4-threads-seed-3"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "ce91f9b98fdd2075c89247a8c7c36a1d8d6520e71a5b8bed4dfa60847b9c1bec",
+  "functional_workload_sha256": "4f79d78013bbf385ff8412a2e9fc395d93fbcf849a9ef28ab7d0348313e4ba14",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "ae7fa4fce1854763f4c7f2ea202d577278234b2106329f36355d18aa4bde9cb2",
+  "power_context_id": "3efc9b75d739651cbb945ab1a4931c3397b620c02a161bbfa13211aadd44db99",
   "source_context": {
-    "F_scoring_registry_file_sha256": "f2a8a91da89459e1f447dfb466964a151d9a763d2c2806013f2c47bbee75a661",
-    "P_validation_registry_sha256": "8e7b1a0433e4102355e4232e29eb0da200472cea33030d355c69777fbc55fcfb",
+    "F_scoring_registry_file_sha256": "165b378a2d651648b847628b5d27e1cc61c69ce6f6b72cdbce78dd96342313e2",
+    "P_validation_registry_sha256": "2e9619c7cfb30bf08d84209e2f0bc241f44c5bf1070c05c25aa27fbc6cc7fc1b",
     "cases": [
       {
         "canonical_stimulus_sha256": "f1c0f2173b2209f39c50b57d7fb0ef7438e08595f26eab297d43e5e9f644e96b",
@@ -175,16 +175,16 @@
     "constraints_sha256": "1bbc6c1dd1748b97132c624277ff4636e67ee4db32502843a3ae8a847f50cde0",
     "driver_sha256": "b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159",
     "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
-    "functional_workload_sha256": "ce91f9b98fdd2075c89247a8c7c36a1d8d6520e71a5b8bed4dfa60847b9c1bec",
+    "functional_workload_sha256": "4f79d78013bbf385ff8412a2e9fc395d93fbcf849a9ef28ab7d0348313e4ba14",
     "interface_sha256": "8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "output_qualification_engine_sha256": "61714e486c8c40b812c00ccff65d1625be6734fe0edd3799c66d47fe2ae9b90f",
-    "output_qualification_spec_sha256": "cba50f38ae38513dac01cea0e29081d5e6cd98eab5060d575ef2454957d8f514",
-    "warm_targets_sha256": "3be7b1a2fd63b55b628a3da0eb1e7a9ee80322aa5aeda3bc130884225c315914"
+    "output_qualification_spec_sha256": "ff747a72fda4c6c98bc77e4b8b0d78afe7745de74e1fdf682cdb18e03b5552bf",
+    "warm_targets_sha256": "46fdc29f1f6f887e72b56b64bcc5ed32c5b7f2654d4235997cf0946eed8c0fc2"
   },
   "source_plan": {
     "path": "/opt/chip/source-plan.json",
-    "sha256": "3e1365c5dba689a05cb267c9340570ceeafefc44eefde7a61ce014613b9de144"
+    "sha256": "02a4a8dcc6c57c8e2d5f6cabe82a67130017b47b06606371b43e32ff1147b36e"
   },
-  "status": "v2 closed-loop SRAM black box; the same five fixed 20 us real-pin warm windows; reference PPA re-measured in the v2 verifier"
+  "status": "Closed-loop SRAM reference with five fixed 20 us windows of pin activity."
 }
