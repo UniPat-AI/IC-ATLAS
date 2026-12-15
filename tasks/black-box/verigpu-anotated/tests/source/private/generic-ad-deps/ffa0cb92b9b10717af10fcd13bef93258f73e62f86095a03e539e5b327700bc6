@@ -2,7 +2,6 @@
   "format": "ppa-opensta-ng45-download-lock-v1",
   "package_index": {
     "url": "https://deb.debian.org/debian/dists/trixie/main/binary-amd64/Packages.xz",
-    "path": "external-evidence/6a29a6d2b354667207215f87",
     "sha256": "7778d3e3f303b7ddb8ce0fe7c8d57473a076c6bf2e8f241f75421d2396352498",
     "bytes": 9678380
   },
@@ -15,7 +14,6 @@
       "depends": null,
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/b/base-files/base-files_13.8+deb13u7_amd64.deb",
-        "path": "external-evidence/2f13febd1ce6560ca2c4fbf2",
         "sha256": "fcd42bb5cb63f7bfc4326a92541247872206d60a192fdff65ca14eb83ed408b9",
         "bytes": 88296
       }
@@ -28,7 +26,6 @@
       "depends": null,
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/gcc-14-base_14.2.0-19_amd64.deb",
-        "path": "external-evidence/b5d8a2ae84343358637ef60e",
         "sha256": "5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6",
         "bytes": 49432
       }
@@ -41,7 +38,6 @@
       "depends": "gcc-14-base (= 14.2.0-19), libc6 (>= 2.35)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_amd64.deb",
-        "path": "external-evidence/f810303135a90db04be555fa",
         "sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150",
         "bytes": 72772
       }
@@ -54,7 +50,6 @@
       "depends": "gcc-14-base (= 14.2.0-19), libc6 (>= 2.38), libgcc-s1 (>= 4.3)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/g/gcc-14/libstdc++6_14.2.0-19_amd64.deb",
-        "path": "external-evidence/64d5d0c3f67f505a1ec126e6",
         "sha256": "ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0",
         "bytes": 713628
       }
@@ -67,7 +62,6 @@
       "depends": "libgcc-s1",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/g/glibc/libc6_2.41-12+deb13u4_amd64.deb",
-        "path": "external-evidence/963a0a09fa1f989a0bb0481a",
         "sha256": "967aa62605721081c3eb2a17650611a792aa802d76a6511d1840242623d204c9",
         "bytes": 2846580
       }
@@ -80,7 +74,6 @@
       "depends": "libc6 (>= 2.34)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/n/ncurses/libtinfo6_6.5+20250216-2_amd64.deb",
-        "path": "external-evidence/76e760cab8f186ddd7785d83",
         "sha256": "8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10",
         "bytes": 348380
       }
@@ -93,7 +86,6 @@
       "depends": "libc6 (>= 2.38), libgcc-s1 (>= 3.0), libreadline8t64 (>= 6.0), libstdc++6 (>= 13.1), libtcl8.6 (>= 8.6.0), zlib1g (>= 1:1.1.4)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/o/opensta/opensta_0~20191111gitc018cb2+dfsg-1.1_amd64.deb",
-        "path": "external-evidence/59c6fe1452b8a80c5d3b2e6e",
         "sha256": "070f1da9b307cc9273453ea50e7dffbadf1b95ee8712f2430f518bc7008e4e10",
         "bytes": 903560
       }
@@ -106,7 +98,6 @@
       "depends": "readline-common, libc6 (>= 2.38), libtinfo6 (>= 6)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/r/readline/libreadline8t64_8.2-6_amd64.deb",
-        "path": "external-evidence/d699988ebdf8bcdba187d3bb",
         "sha256": "eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967",
         "bytes": 168832
       }
@@ -119,7 +110,6 @@
       "depends": null,
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/r/readline/readline-common_8.2-6_all.deb",
-        "path": "external-evidence/4c6eee6dbfef214ccfe6576b",
         "sha256": "f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9",
         "bytes": 69360
       }
@@ -132,7 +122,6 @@
       "depends": "tzdata, libc6 (>= 2.38), zlib1g (>= 1:1.2.2)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/t/tcl8.6/libtcl8.6_8.6.16+dfsg-1_amd64.deb",
-        "path": "external-evidence/e5fc4c2209b45cad5ac7e78b",
         "sha256": "7cfa070ca822e572a91bf1719f6ac7d9b464dc8da4142ea68cbd31aeac2fc52a",
         "bytes": 1041872
       }
@@ -145,7 +134,6 @@
       "depends": "libc6 (>= 2.14)",
       "artifact": {
         "url": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.1-1+b1_amd64.deb",
-        "path": "external-evidence/2464b9dbc789216263cec958",
         "sha256": "015be740d6236ad114582dea500c1d907f29e16d6db00566ca32fb68d71ac90d",
         "bytes": 88892
       }
@@ -154,24 +142,20 @@
   "opensta_corresponding_source": [
     {
       "url": "https://deb.debian.org/debian/pool/main/o/opensta/opensta_0~20191111gitc018cb2+dfsg-1.1.dsc",
-      "path": "external-evidence/38a584723963caf5250e7931",
       "sha256": "8816e6452d4700aa89409a916ddff62775f73f77afabef9b65361325c289d1bf",
       "bytes": 2376
     },
     {
       "url": "https://deb.debian.org/debian/pool/main/o/opensta/opensta_0~20191111gitc018cb2+dfsg.orig.tar.xz",
-      "path": "external-evidence/c0eb2d73fbc4706e2b1ee863",
       "sha256": "0018afff74fb12f963d8a95227552f9b391d4f281f39b68186dff91244c0d701",
       "bytes": 720276
     },
     {
       "url": "https://deb.debian.org/debian/pool/main/o/opensta/opensta_0~20191111gitc018cb2+dfsg-1.1.debian.tar.xz",
-      "path": "external-evidence/74de784df024cc1b255f1055",
       "sha256": "51ff67999989460acbd7bedbf5d25757332ebad7550e0c4bde3a808d8d598a70",
       "bytes": 5968
     }
   ],
-  "opensta_binary_selection": "Exact already fixture-tested Debian revision -1.1, fixed URL+SHA; dependency packages from pinned trixie index. PGP/index signatures not verified by this offline-style extraction.",
   "opensta_dsc_checksums_verified": true,
   "opensta_dsc_pgp_signature_verified": false,
   "nangate_repository": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts",
@@ -179,29 +163,22 @@
   "nangate_artifacts": [
     {
       "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/202c7fccbce32e86db899c54b0a0f0484f869cc3/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
-      "path": "external-evidence/6ff3072c7f4a26e2de886d12",
       "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
       "bytes": 6692032
     },
     {
       "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/202c7fccbce32e86db899c54b0a0f0484f869cc3/flow/platforms/nangate45/LICENSE",
-      "path": "external-evidence/2077ed6877db8c86e2f23b5e",
       "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
       "bytes": 10174
     },
     {
       "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/202c7fccbce32e86db899c54b0a0f0484f869cc3/flow/platforms/nangate45/README.md",
-      "path": "external-evidence/f7b5e25468d55cfa7efad5c5",
       "sha256": "0e3c8a8cbe5429552764c6531dc454d64f6aa7c1f7128175b5f06070a3de578d",
       "bytes": 613
     }
   ],
   "nangate_manufacturable": false,
   "nangate_pvt": "typical TypTyp 25C1.1V; time ns; capacitance fF",
-  "source_files_retained_unchanged": true,
-  "host_system_or_sdk_modified": false,
-  "container_started": false,
-  "staged_absolute_symlinks": "Converted to equivalent relative links inside staged rootfs; original downloaded deb archives unchanged.",
   "limitations": [
     "OpenSTA2.0.17 has set_power_activity/report_power but no read_vcd/read_saif; activity import requires separately validated handling.",
     "Nangate is generic research-only/non-manufacturable per upstream README. Legacy proprietary header remains unchanged; full upstream platform LICENSE and README retained."

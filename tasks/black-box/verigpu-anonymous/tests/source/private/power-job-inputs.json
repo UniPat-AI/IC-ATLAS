@@ -2,42 +2,42 @@
   "case_provenance": {
     "alu-add-carry-chain": {
       "path": "/opt/circuit_private/power-provenance/alu-add-carry-chain.json",
-      "sha256": "361da75cd5a97bca9aa1152055dd001657f7632f5dfff76fa8b41e54bdd9758a"
+      "sha256": "748552e2f470e1fb5b2a7e91598c1a7b4c93d89440860a935544c0e92938209b"
     },
     "divu-remu-dependent": {
       "path": "/opt/circuit_private/power-provenance/divu-remu-dependent.json",
-      "sha256": "676eadbad24fcfc4ea2fe786e763497d81dfcc2314a96525a746cf6c799a72b2"
+      "sha256": "a8e7f2883ccfcaea91e6ce77be7bcbc297050a2633d6eb3ba2dd1618900fb9d6"
     },
     "float-add-mul-dependency": {
       "path": "/opt/circuit_private/power-provenance/float-add-mul-dependency.json",
-      "sha256": "18ac3f4966d8445f09ccf49b6c7f06dc0257c59bde806994731bae063963402d"
+      "sha256": "3133c03cb8d75e8ddb8bba007625f0bbdaceac8b639e920f7b9ef59da18f0afa"
     },
     "host-copy-last-word": {
       "path": "/opt/circuit_private/power-provenance/host-copy-last-word.json",
-      "sha256": "7f74795b349a33c0cd234e8d9455304e55f12378336a1a5d6cd6e229433d6235"
+      "sha256": "3d20f8011753c99f8477c86b9b2488e3362ec155ae6fc4319f8833dc559b8882"
     },
     "launch-reset-abort-restart": {
       "path": "/opt/circuit_private/power-provenance/launch-reset-abort-restart.json",
-      "sha256": "4745c2a297d05b8fa67b24e6f70cd6453e1f31b7e053660183c643fdaad7a828"
+      "sha256": "dd8a0f95bd679e99f399bfcb2f9b5a2c81d62d1a08752589125589c0183ed098"
     },
     "memory-highest-word": {
       "path": "/opt/circuit_private/power-provenance/memory-highest-word.json",
-      "sha256": "175423358b068b6eba5587dc92d08a82fbc7330f52ec3727856aa0218f97931b"
+      "sha256": "d08215aef8d5a1386f7c69b674d2a40dc323a074ce0437bc83036ed943052c05"
     },
     "mul-dependent-reissue": {
       "path": "/opt/circuit_private/power-provenance/mul-dependent-reissue.json",
-      "sha256": "cef4b4f462bbc621e8b93e100da1ebd05066c472c82683b716df716ce478a53e"
+      "sha256": "63172459157ccecdadfeba339149f6383c101e6b78a7f87213c0005dc2b0778c"
     }
   },
   "format": "chip-verigpu-private-power-job-inputs-v1",
   "functional_workload_evidence": {
     "path": "/opt/circuit_private/functional-workload-evidence.json",
-    "sha256": "ed5b0dc5f9a9a29906af9d6ec3cc513398499044065c71c4782165ca77880403"
+    "sha256": "f6ad63e12b169da11c4d73d40a6bd516bc78484b665438afec69b49c1eca1462"
   },
   "job_template": {
     "ad_config": {
       "path": "/opt/circuit_private/generic-ad-production.json",
-      "sha256": "9854a9952b813c7b62279513e269ffd84902529ae402f2d7befc6a4c9df01b6b"
+      "sha256": "819cea0d821c357edc4529b2279a370bb7e986d169b90886efe548f5c85f5300"
     },
     "ad_engine": {
       "path": "/opt/circuit_verifier/generic_timing/direct_engine/direct_ad.py",
@@ -73,7 +73,7 @@
     },
     "power_config": {
       "path": "/opt/circuit_private/power-production.json",
-      "sha256": "f03f6d578deee624fae5976c76f15c3068c29c3d7546447275c4f05e638c5443"
+      "sha256": "2cbaa63d9b0afbbd08470639e84fb83189a177ba0e68bee4f6ba629833d059dd"
     },
     "power_core": {
       "path": "/opt/circuit_verifier/power_core/power_core.py",
@@ -99,11 +99,11 @@
     },
     "verifier_config": {
       "path": "/opt/circuit_private/verifier.json",
-      "sha256": "30f47ca06bc1251ba4ada9c500a5814433bf3d6c55f254562e2000394ee3f19b"
+      "sha256": "7c3df370e432a0c1d26b7199347667a481c6636b755eb8777ac2377d56747ea5"
     }
   },
   "power_plan": {
     "path": "/opt/circuit_private/power-plan.sealed.json",
-    "sha256": "8f8f1f8e3516127d8a53997802bd09e05d88ebefaaff0d0f050e9b2ee8c0b43d"
+    "sha256": "3904b2a5dc8ec05ee530f92aa678a5481b95ede48f2c39161ec914b8646c3886"
   }
 }

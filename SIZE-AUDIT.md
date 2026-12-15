@@ -1,6 +1,6 @@
 # Black-box task sizes
 
-The 36 black-box tasks contain 18,206 files totaling 8.13 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
+The 36 black-box tasks contain 18,204 files totaling 8.13 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
 
 The largest file is the 91.16 MiB OpenSTA source archive used by VeriGPU. [Archive](tasks/black-box/verigpu-anonymous/tests/source/private/generic-ad-deps/c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0)
 

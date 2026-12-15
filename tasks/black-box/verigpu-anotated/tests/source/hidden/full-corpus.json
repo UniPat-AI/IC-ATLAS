@@ -2483,10 +2483,6 @@
       "samples": 588
     },
     {
-      "author_receipt": {
-        "path": "external-evidence/b8eeae873ef7be69163ac965",
-        "sha256": "2f1251df072fcaadf307bcc99c9c391d75ec07a207b42c8efe67c3ee20434a8a"
-      },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
       "cycles": 465,
       "expected": "traces/native-int-output-word-stream.samples",
@@ -2496,16 +2492,12 @@
       "input_sha256": "49216838c25df2ad5dc0e058b7b1e4ed2441ef5ed335d507fe01740f97426fc6",
       "kind": "program",
       "name": "native-int-output-word-stream",
-      "provenance": "Actual closed-loop oracle pin capture, independently identical to original source-derived gate model.",
+      "provenance": "Reference output from closed-loop pin simulation.",
       "real_initialization_prefix_cycles": 245,
       "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
       "samples": 930
     },
     {
-      "author_receipt": {
-        "path": "external-evidence/ee1d7c350498f583ae12232b",
-        "sha256": "385f411b1fa55fd376b7a3cc2ce58f3a13cb78258eec051a5fe51722d7457dee"
-      },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
       "cycles": 465,
       "expected": "traces/native-float-output-bit-patterns.samples",
@@ -2515,16 +2507,12 @@
       "input_sha256": "f409fd5086f7fada1f9fcc92fb3ce659c4f3f8f9c6bf7a4787ffe6d404e44873",
       "kind": "program",
       "name": "native-float-output-bit-patterns",
-      "provenance": "Actual closed-loop oracle pin capture, independently identical to original source-derived gate model.",
+      "provenance": "Reference output from closed-loop pin simulation.",
       "real_initialization_prefix_cycles": 245,
       "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
       "samples": 930
     },
     {
-      "author_receipt": {
-        "path": "external-evidence/c946a124c440394349bf37c2",
-        "sha256": "5f894b044f2202139992d2cec98b7f6c3180d514d3ad7141be577fdeb97c01dd"
-      },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
       "cycles": 465,
       "expected": "traces/native-output-kind-switch.samples",
@@ -2534,16 +2522,12 @@
       "input_sha256": "f198752cb3ac16b7dd9edea333d0326f891692aeb04cb08c0915f89ba2381deb",
       "kind": "program",
       "name": "native-output-kind-switch",
-      "provenance": "Actual closed-loop oracle pin capture, independently identical to original source-derived gate model.",
+      "provenance": "Reference output from closed-loop pin simulation.",
       "real_initialization_prefix_cycles": 245,
       "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
       "samples": 930
     },
     {
-      "author_receipt": {
-        "path": "external-evidence/80b7570d0a3c1d0b1f6a1f5c",
-        "sha256": "c32287703f5fe016336b229c535d3cb51d6cd150dac9e531cc74dea33c1da085"
-      },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
       "cycles": 465,
       "expected": "traces/native-halt-store-stops-following-write.samples",
@@ -2553,16 +2537,12 @@
       "input_sha256": "8e50b0e4757ac9ec36c3622f79f52fbcfeeb63ad0b240c134217cd929509e85f",
       "kind": "program",
       "name": "native-halt-store-stops-following-write",
-      "provenance": "Actual closed-loop oracle pin capture, independently identical to original source-derived gate model.",
+      "provenance": "Reference output from closed-loop pin simulation.",
       "real_initialization_prefix_cycles": 245,
       "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
       "samples": 930
     },
     {
-      "author_receipt": {
-        "path": "external-evidence/4e927fb2d9cef665ec5b4e57",
-        "sha256": "13eda74e2729e701a2542154edc8fc4ebbd99bc5d68fd898f2778da2b07d3388"
-      },
       "behavior": "Existing output or halt store semantics and exact-address decoding; no private state writes.",
       "cycles": 465,
       "expected": "traces/nearby-address-remains-normal-memory.samples",
@@ -2572,7 +2552,7 @@
       "input_sha256": "9986a4ec7dfe24f133ba4eb2f9c9bfeb150ba1d76a0b5f0be37ad32e12895f99",
       "kind": "program",
       "name": "nearby-address-remains-normal-memory",
-      "provenance": "Actual closed-loop oracle pin capture, independently identical to original source-derived gate model.",
+      "provenance": "Reference output from closed-loop pin simulation.",
       "real_initialization_prefix_cycles": 245,
       "real_initialization_prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b",
       "samples": 930

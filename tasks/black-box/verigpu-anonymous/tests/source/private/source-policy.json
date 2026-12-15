@@ -1,132 +1,109 @@
 {
-  "actual_source_qualification": {
-    "path": "external-evidence/7a11d0ca9f859c0382fe0577",
-    "sha256": "ba5e0ead379d61a624ab1365cd9cad50b0ee9176ceea1545b541726d47a177ec"
-  },
-  "configuration": {
-    "path": "external-evidence/4cebf0e243a2b3cff0229214",
-    "sha256": "8328af29ef7193ddea46a9cc4ccd630cc4619dc70491c050ec0b3d2b77debea8"
-  },
   "format": "chip-external-memory-reference-source-policy-v1",
-  "independently_decoded_full_input_facts": {
-    "path": "external-evidence/bfc71bd3b0dd722a780144d4",
-    "sha256": "def4311d1a5046f32ff5bdb0e47e0a2c66536a688cbf538815c4fa5d866d5557"
-  },
-  "parent_registry": {
-    "path": "external-evidence/867e9c273260b5b1e1588bac",
-    "sha256": "c6f7c326d4383143f353c15b684ad34baf8f89648ae172ae27adc045f2bd9c1f"
-  },
   "production_comparison_source": {
     "dependencies": [
       {
-        "path": "tests/runtime/trace_codec.py",
-        "sha256": "dae911d67e3b9242ca44a495aa75806cfaf8ee66c05c980f22ee78b25d6a6e2e"
+        "path": "/opt/circuit_verifier/trace_codec.py",
+        "sha256": "3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542"
       },
       {
-        "path": "tests/runtime/chipprobe.py",
-        "sha256": "b567b4010c2df35ea5a2afd4c2edb37221ef1d94a21d97571e3cce38244393d6"
+        "path": "/opt/circuit_verifier/chipprobe.py",
+        "sha256": "e16ae779f98b63e9723e0de5b876023be7baaca0be593fc2bea2b707351374ba"
       }
     ],
-    "function_source_sha256": "1ded0eefbfac97ed4bdb7dab11afdb3e225eb66f693a9be386989cc0dcfdb041",
+    "function_source_sha256": "cff949b347c15301c36b9ea65c40eca8204850a505b39d67685f361e1aa43eb7",
     "locator": "compare_event_samples",
-    "mapped_fullF_execution_claimed": false,
     "module": {
-      "path": "tests/runtime/case_comparison.py",
-      "sha256": "a6d540d41495ea859257b631fddc1244255ce182ffbc64498a77cef6ecfec291"
-    },
-    "static_validation": [
-      "exact 4sample all262field rendered fixture passes",
-      "known bit mismatch rejects",
-      "candidate X on defined gold rejects",
-      "wrong absolute sample time infra rejects"
-    ]
+      "path": "/opt/circuit_verifier/case_comparison.py",
+      "sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78"
+    }
   },
   "protocol_files": [
     {
-      "path": "environment/reference/runtime/pin_driver.cpp",
-      "sha256": "dd33bc97c2c030c2cc4cf5d090b5f76d22f043a1223fd99b79006b32252fdda4"
+      "sha256": "dd33bc97c2c030c2cc4cf5d090b5f76d22f043a1223fd99b79006b32252fdda4",
+      "upstream_source_member": "runtime/pin_driver.cpp"
     }
   ],
   "reference_files": [
     {
-      "path": "environment/reference/hardware/sources.f",
-      "sha256": "ef449ea5ca3d60cf5006fd8f736c22b45d8613610ac5740c7071f2ea9395dd7b"
+      "sha256": "ef449ea5ca3d60cf5006fd8f736c22b45d8613610ac5740c7071f2ea9395dd7b",
+      "upstream_source_member": "hardware/sources.f"
     },
     {
-      "path": "environment/reference/hardware/submit.sv",
-      "sha256": "60529b8b0f318866f075937fef2b4ad6e8d4e8c60d15c75fd73ab73a01e61fee"
+      "sha256": "60529b8b0f318866f075937fef2b4ad6e8d4e8c60d15c75fd73ab73a01e61fee",
+      "upstream_source_member": "hardware/submit.sv"
     },
     {
-      "path": "environment/reference/hardware/src/mem_16mb.sv",
-      "sha256": "86dc0c81200df5af612b4e85d62702fa6b6b2ac308b9098e31ceeaa496bf3db6"
+      "sha256": "86dc0c81200df5af612b4e85d62702fa6b6b2ac308b9098e31ceeaa496bf3db6",
+      "upstream_source_member": "hardware/src/mem_16mb.sv"
     },
     {
-      "path": "environment/reference/hardware/src/assert.sv",
-      "sha256": "d8dac8c98df71c538aa64ea0283c753215d4cbfbb261e0f6cc2fd69269acc726"
+      "sha256": "d8dac8c98df71c538aa64ea0283c753215d4cbfbb261e0f6cc2fd69269acc726",
+      "upstream_source_member": "hardware/src/assert.sv"
     },
     {
-      "path": "environment/reference/hardware/src/gpu_controller.sv",
-      "sha256": "1980f30db6e194400192c4c0143954218e14d8680745fd40195632337f718961"
+      "sha256": "1980f30db6e194400192c4c0143954218e14d8680745fd40195632337f718961",
+      "upstream_source_member": "hardware/src/gpu_controller.sv"
     },
     {
-      "path": "environment/reference/hardware/src/op_const.sv",
-      "sha256": "7fa0a60f6be749d02a29f2892e02e91e342bc6d1f2209ae73af8e20ca3948b00"
+      "sha256": "7fa0a60f6be749d02a29f2892e02e91e342bc6d1f2209ae73af8e20ca3948b00",
+      "upstream_source_member": "hardware/src/op_const.sv"
     },
     {
-      "path": "environment/reference/hardware/src/const.sv",
-      "sha256": "14a203285da6181c51aeb7fbd799ccb5704eaea5d48d4dbb663356d5dc361144"
+      "sha256": "14a203285da6181c51aeb7fbd799ccb5704eaea5d48d4dbb663356d5dc361144",
+      "upstream_source_member": "hardware/src/const.sv"
     },
     {
-      "path": "environment/reference/hardware/src/core.sv",
-      "sha256": "9f60d430a8d16d130b4d235c5e3813924d1ed4075363c8149823331e5a720101"
+      "sha256": "9f60d430a8d16d130b4d235c5e3813924d1ed4075363c8149823331e5a720101",
+      "upstream_source_member": "hardware/src/core.sv"
     },
     {
-      "path": "environment/reference/hardware/src/gpu_die.sv",
-      "sha256": "fb29298aa1033f006a494db16e136681031ec96b171970ef573b549218e443dc"
+      "sha256": "fb29298aa1033f006a494db16e136681031ec96b171970ef573b549218e443dc",
+      "upstream_source_member": "hardware/src/gpu_die.sv"
     },
     {
-      "path": "environment/reference/hardware/src/global_mem_controller.sv",
-      "sha256": "5e088da7b7a6cdcffa1a96e6172462b569119e4bd5db7bbfd28380158f089360"
+      "sha256": "5e088da7b7a6cdcffa1a96e6172462b569119e4bd5db7bbfd28380158f089360",
+      "upstream_source_member": "hardware/src/global_mem_controller.sv"
     },
     {
-      "path": "environment/reference/hardware/src/gpu_card.sv",
-      "sha256": "576eb3d13695a01bdbf996ac2d3aeefc8c20bca6fd0905b4f97645572f16c201"
+      "sha256": "576eb3d13695a01bdbf996ac2d3aeefc8c20bca6fd0905b4f97645572f16c201",
+      "upstream_source_member": "hardware/src/gpu_card.sv"
     },
     {
-      "path": "environment/reference/hardware/src/int/int_div_regfile.sv",
-      "sha256": "4ea41cdd39c1850921c757cb83492c4ed59694eff75e7cab82bb65a4b966747b"
+      "sha256": "4ea41cdd39c1850921c757cb83492c4ed59694eff75e7cab82bb65a4b966747b",
+      "upstream_source_member": "hardware/src/int/int_div_regfile.sv"
     },
     {
-      "path": "environment/reference/hardware/src/int/mul_pipeline_32bit.sv",
-      "sha256": "2da6fa83329bd6abab82e4e81abc06c7d82f8b4e7dafcd9c935d16c7412c68aa"
+      "sha256": "2da6fa83329bd6abab82e4e81abc06c7d82f8b4e7dafcd9c935d16c7412c68aa",
+      "upstream_source_member": "hardware/src/int/mul_pipeline_32bit.sv"
     },
     {
-      "path": "environment/reference/hardware/src/int/chunked_sub_task.sv",
-      "sha256": "557513e64ef920f9c152dad03885bbaa2973eee804373767060644ff8aba39c2"
+      "sha256": "557513e64ef920f9c152dad03885bbaa2973eee804373767060644ff8aba39c2",
+      "upstream_source_member": "hardware/src/int/chunked_sub_task.sv"
     },
     {
-      "path": "environment/reference/hardware/src/int/chunked_add_task.sv",
-      "sha256": "c37c88a2a2c6ecd2d4649164720f109b1dfe685014485fe84bc9a9bd2415c449"
+      "sha256": "c37c88a2a2c6ecd2d4649164720f109b1dfe685014485fe84bc9a9bd2415c449",
+      "upstream_source_member": "hardware/src/int/chunked_add_task.sv"
     },
     {
-      "path": "environment/reference/hardware/src/generated/mul_pipeline_cycle_32bit_2bpc.sv",
-      "sha256": "0e3bed2238914f13ee33586367e66815f160ba3be48a7ca24d0c8bb8b9f866a9"
+      "sha256": "0e3bed2238914f13ee33586367e66815f160ba3be48a7ca24d0c8bb8b9f866a9",
+      "upstream_source_member": "hardware/src/generated/mul_pipeline_cycle_32bit_2bpc.sv"
     },
     {
-      "path": "environment/reference/hardware/src/generated/mul_pipeline_cycle_24bit_2bpc.sv",
-      "sha256": "71a83bd8af33421b534d7f301d95844ce0cf03857e46bb7bc5265f8427292519"
+      "sha256": "71a83bd8af33421b534d7f301d95844ce0cf03857e46bb7bc5265f8427292519",
+      "upstream_source_member": "hardware/src/generated/mul_pipeline_cycle_24bit_2bpc.sv"
     },
     {
-      "path": "environment/reference/hardware/src/float/float_mul_pipeline.sv",
-      "sha256": "9c04f3fac9c71a3ccf22fe3e5c6db0d7656edb1f76f2aac6cc4be34ebe51e940"
+      "sha256": "9c04f3fac9c71a3ccf22fe3e5c6db0d7656edb1f76f2aac6cc4be34ebe51e940",
+      "upstream_source_member": "hardware/src/float/float_mul_pipeline.sv"
     },
     {
-      "path": "environment/reference/hardware/src/float/float_params.sv",
-      "sha256": "98cf4a0cbb07a074e461b20f2a896b9cb3dd98f3fb24a2fdf7a3f32d877c55f3"
+      "sha256": "98cf4a0cbb07a074e461b20f2a896b9cb3dd98f3fb24a2fdf7a3f32d877c55f3",
+      "upstream_source_member": "hardware/src/float/float_params.sv"
     },
     {
-      "path": "environment/reference/hardware/src/float/float_add_pipeline.sv",
-      "sha256": "e97cae2d34ce429ce7515762f9a39406730b708c18320bfdcd274628193b1718"
+      "sha256": "e97cae2d34ce429ce7515762f9a39406730b708c18320bfdcd274628193b1718",
+      "upstream_source_member": "hardware/src/float/float_add_pipeline.sv"
     }
   ],
   "task_kind": "verigpu"
