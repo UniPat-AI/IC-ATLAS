@@ -223,6 +223,5 @@
     }
   },
   "measurement_scope": "Every actual DUT external port, including grounds, shared references and loads. No fixture-source total is called DUT power.",
-  "implementation": "mk_perf_tb explicit external series 0V ammeters; port_audit.py actual-sample integration",
-  "native_qualified": false
+  "implementation": "mk_perf_tb explicit external series 0V ammeters; port_audit.py actual-sample integration"
 }

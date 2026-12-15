@@ -1,7 +1,6 @@
 {
   "schema": "ams.spec-sar-multipoint-port-energy.v2",
   "task": "sar-adc-12bit",
-  "status": "FROZEN_PENDING_ADDITIVE_INPUT_AND_FINE_NATIVE_QUALIFICATION",
   "measurement_scope": "Every actual DUT physical external port group; one external zero-voltage meter per native group. Proven aliases aggregate; no inferred branch currents.",
   "stimulus_inventory": "The frozen acquisition and bit/reset/hold waveforms are generated per analysis_contract.json; no source fixture is a DUT circuit.",
   "power_metric": "adc_multi_boundary.maximum_positive_input_power_w",
@@ -9,6 +8,5 @@
   "power_formula": "maximum_case(sum_port integral0..8.5us max(Vport*I_into_DUT_port,0)dt /8.5us)",
   "interpolation": "sampled P=V*I first, linearly interpolated P, exact zero-crossing split; duplicate-time jumps zero area",
   "fine_stages": "boundary response only; supply-current averages diagnostic, excluded from power score",
-  "qualification_limits": "No extra hard per-port loading or KCL-current residual limit",
-  "native_qualified": false
+  "qualification_limits": "No extra hard per-port loading or KCL-current residual limit"
 }

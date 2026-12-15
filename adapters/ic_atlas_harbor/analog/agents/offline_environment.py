@@ -42,7 +42,7 @@ class OfflineDockerEnvironment(DockerEnvironment):
                  build_network=None, **kwargs):
         verify_harbor()
         if mounts_json is not None:
-            raise ValueError('legacy mounts_json is not supported; Harbor supplies typed mounts')
+            raise ValueError('Use the typed mounts supplied by Harbor.')
         config = kwargs['task_env_config']
         if build_network is not None and build_network not in ('default', 'host', 'none'):
             raise ValueError('build_network must be default, host, none, or omitted')

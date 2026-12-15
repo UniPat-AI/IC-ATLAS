@@ -1,14 +1,9 @@
-"""Wire-load PPA measurement and hold checks. Runs inside the verifier
-container after the original grader has written /logs/verifier, using the grader's own artifacts and OpenSTA.
+"""Measure wire-load PPA and check hold timing on the submitted gate graph.
 
-Timing and power use the Liberty wire-load model (set_wire_load_model) on top of the original
-constraints; the hold check uses ideal clocks with the same wire load and constraints; any endpoint with negative hold
-slack sets the PPA score to 0, so a fully functional design gets 0.5. Otherwise reward = 0.5 + 0.5 / prod(c/r) over
-power, area and delay, against the wire-load metrics of the (hold-clean) oracle in /tests/wlm-stage.json.
-
-F < 1: the original reward (0.5 F, PPA skipped) is kept. F = 1: before any new number is used, the stage checks that the
-original reward follows from the original metrics, that the unchanged timing script reproduces the stored setup result
-and that every unchanged power script reproduces its stored window power. A failed check removes reward.txt and exits 1.
+For F below one, the functional reward is 0.5 * F. For F equal to one, the
+control runs must reproduce the recorded setup and window-power measurements.
+The wire-load runs then give candidate power, area and delay for comparison
+with the reference. A negative hold slack gives a zero PPA contribution.
 """
 import argparse, gzip, json, math, os, re, shutil, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
@@ -72,7 +67,7 @@ def report_total(text):
 
 
 def original(logs, family, tests):
-    """(F, candidate metrics, reference metrics, original reward) as consumed by the original scorer."""
+    """Read the functional score and the measurements made before applying the wire-load model."""
     reward = float((logs / 'reward.txt').read_text())
     if family == 'harbor_entry':
         h = json.loads((logs / 'harbor-entry.json').read_text())

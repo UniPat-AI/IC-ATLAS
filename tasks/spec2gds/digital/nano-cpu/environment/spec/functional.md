@@ -40,7 +40,7 @@ Both functional suites use the workload-related watchdog
 from the accepting run/interrupt edge through completion. `instruction_budget`
 is an upper bound on the dynamic number of executed instructions along the
 tested path, including service routines, calls, returns and STOP;
-`interrupt_budget` counts serviced requests. The four original benchmark
+`interrupt_budget` counts serviced requests. The four benchmark
 programs and the smoke program each execute six instructions and no interrupts,
 so each uses 6400 clocks. Additional tests declare their own path budget.
 The 1024-clock allowance covers serialized arithmetic (including 63-bit shifts)

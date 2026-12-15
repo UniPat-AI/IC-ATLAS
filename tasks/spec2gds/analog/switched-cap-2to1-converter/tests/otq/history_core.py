@@ -378,8 +378,6 @@ def aggregate_history(otq_cfg, check_policy, history, final, **kwargs):
         raise ValueError("unsupported trajectory axis")
     if otq_cfg.get("work_budget_enabled") is not False or otq_cfg.get("work_slot_cpu_s") != 0:
         raise ValueError("CPU-end scoring requires disabled CPU admission")
-    # Keep the full existing report/identity/check-group validator and failure
-    # factors. Only replace its old slot placement and integral.
     result = _aggregate_slot_history(otq_cfg, check_policy, history, final, **kwargs)
     total = kwargs.get("total_cpu_ns")
     errors = result["grading_errors"]

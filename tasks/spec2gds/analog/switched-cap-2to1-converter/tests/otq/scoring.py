@@ -66,8 +66,6 @@ def aggregate(config, policy, history, final, interval, admitted_count, duplicat
         check_policy_sha256=digest_json(policy), total_cpu_ns=interval['total_cpu_ns'],
         task_passed_threshold=1.01,
         admitted_history_count=admitted_count, duplicate_count=duplicates)
-    # Reuse authenticated evidence validation and the CPU integral, but replace
-    # the digital core's final-dependent scoring with whole-checkpoint counts.
     complete = result['score_available']
     count = result['unique_history_count']
     qualified = sum(point['qualified'] for point in result['checkpoint_checks']) if complete else None

@@ -14,7 +14,6 @@
     "mode": "native full C-only, coupling enabled, cthresh=0, extresist off",
     "capacitance_incidence_audited": true,
     "physical_support": "../physical_checks",
-    "fixed_target_lvs": "external R4 input conformance only",
     "target_netlist_used_for_pex_or_wrapper": false
   },
   "binding": {
@@ -95,6 +94,5 @@
   "functional_contract": "functional_contract.json",
   "measurement_completeness": "The common required_measurements list is checked for presence and finiteness in the public runner before publishing and in measurement.run before either score adapter. The same full required set applies to candidate/oracle and both score policies, including unscored power. Finite values outside gate bounds remain functional failures; conditional diagnostics are explicitly separate.",
   "analysis_completion_contract": "analysis_contract.json",
-  "retention": {"runner_mib": 60, "outer_harness_mib": 4, "ac_response_and_stability_each_max_mib": 1, "scope": "automatically retained persistent audit, excluding running workspace and user-selected output", "required_evidence_missing": "execution error"},
-  "native_qualification_status": "STAGING_ONLY; previous native results retain their original exact-input scope"
+  "retention": {"runner_mib": 60, "outer_harness_mib": 4, "ac_response_and_stability_each_max_mib": 1, "scope": "automatically retained persistent audit, excluding running workspace and user-selected output", "required_evidence_missing": "execution error"}
 }

@@ -659,11 +659,11 @@ class WorkAxis:
 def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
                  final_full_pass: bool, measure_fn=None, select_fn=None,
                  work: WorkAxis | None = None) -> OtqSummary:
-    """Numerical compatibility helper for the original envelope proof suite.
+    """Compute the envelope for the slot-based scoring API.
 
     This helper measures every supplied stamped in-budget record by default.
     Tests may supply select_fn or advisory measurements. Its record-SHA join
-    and optional archive checks preserve the original numerical API; production
+    and optional archive checks preserve the slot-based API; production
     main() uses evaluate_history for root-inventory admission, complete input
     identity, unique checkpoint groups, missing-archive denominators and q.
     Only fully qualified measured points contribute to this clean envelope.

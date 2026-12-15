@@ -13,7 +13,17 @@ from pathlib import PurePosixPath
 import re
 
 
-# Task-specific grading values are part of this scoring-policy fingerprint.
+CAM_BASELINE = {
+    'source': 'Packaged routed reference design',
+    'perf_ns': 2.350666061669116,
+    'die_area_um2': 94590.72,
+    'area_um2': 68096.56,
+    'core_area_um2': 88084.48,
+    'power_mw': 3.475525649264,
+    'benchmark_energy_nj': 2.7804205194112,
+}
+
+
 TASK_SCORING_CONFIG = {'budget_n': 12,
  'work_budget_enabled': False,
  'work_slot_cpu_s': 0,
@@ -27,22 +37,7 @@ TASK_SCORING_CONFIG = {'budget_n': 12,
                'performance_basis': 'operation_latency',
                'sum_abs_exponents': 3.0,
                'exponents': {'perf_ns': -1.0, 'die_area_um2': -1.0, 'benchmark_energy_nj': -1.0}},
- 'anchors': {'oracle': {'source': 'audited selected routed ODB; qualification recorded in private '
-                                  'admission records',
-                        'perf_ns': 2.350666061669116,
-                        'die_area_um2': 94590.72,
-                        'area_um2': 68096.56,
-                        'core_area_um2': 88084.48,
-                        'power_mw': 3.475525649264,
-                        'benchmark_energy_nj': 2.7804205194112},
-             'baseline': {'source': 'audited selected routed ODB; qualification recorded in '
-                                    'private admission records',
-                          'perf_ns': 2.350666061669116,
-                          'die_area_um2': 94590.72,
-                          'area_um2': 68096.56,
-                          'core_area_um2': 88084.48,
-                          'power_mw': 3.475525649264,
-                          'benchmark_energy_nj': 2.7804205194112}}}
+ 'anchors': {'baseline': CAM_BASELINE, 'oracle': CAM_BASELINE}}
 
 
 SCORING_POLICY_VERSION = "history-qualification-cpu-end-v4"
@@ -191,6 +186,12 @@ def metric(metrics, key):
     return None
 
 
+def scoring_reference(anchors):
+    if "baseline" in anchors:
+        return anchors["baseline"]
+    return anchors.get("optimum") or anchors.get("oracle")
+
+
 def objective(otq_cfg):
     obj = otq_cfg["objective"]
     exponents = obj["exponents"]
@@ -218,8 +219,7 @@ def objective(otq_cfg):
         }.get(obj.get("performance_basis"))
         if timing is None or exponents != dict(timing, die_area_um2=-1.0, benchmark_energy_nj=-1.0):
             raise ValueError("quality policy requires die area, useful performance and workload energy")
-    anchors = otq_cfg["anchors"]
-    reference = anchors.get("optimum") or anchors.get("oracle")
+    reference = scoring_reference(otq_cfg["anchors"])
     if not isinstance(reference, dict):
         raise ValueError("sealed reference missing")
     if any(metric(reference, key) is None or metric(reference, key) <= 0

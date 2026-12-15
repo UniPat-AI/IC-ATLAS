@@ -138,8 +138,6 @@ def evaluate(config, frozen):
     if binding.exists() and read_json(binding) != fixed:
         raise ValueError('evaluation context changed')
     write_json(binding, fixed)
-    # Every unique historical point and the exact final get the original native
-    # grade. No old baseline scalar or previous job observation is reused.
     for point in [*history, final]:
         if not point.get('frozen_path'):
             continue

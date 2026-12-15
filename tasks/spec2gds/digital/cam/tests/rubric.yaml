@@ -2,8 +2,7 @@
 # The read-only /tests/measure/backend_verifier bundle performs all physical
 # checks and the hidden GL simulation once per final or every admitted checkpoint.
 # Subsequent final gates and metrics only consume that run's saved results.
-# Scratch is recreated root-owned by test.sh; /tests/task.toml remains the
-# authority for objective, reference values, work accounting and budget_n.
+# history_scoring.TASK_SCORING_CONFIG defines the objective, reference values and checkpoint budget.
 schema_version: ic_atlas-rubric/0.4
 task_id: ic-atlas/cam-sky130hd
 
@@ -50,7 +49,7 @@ functional:
 
 otq:
   source: /logs/agent/checkpoints.jsonl
-  config_from: task_toml
+  config_from: history_scoring.TASK_SCORING_CONFIG
   final_metrics:
     verifier_command: |
       cat "${IC_ATLAS_GRADE_TMP:?}/backend_final/metrics.log"

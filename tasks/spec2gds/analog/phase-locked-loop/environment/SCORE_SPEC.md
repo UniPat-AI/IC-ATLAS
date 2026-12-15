@@ -41,5 +41,4 @@ reward. Finite-ratio/product overflow is a grading exception.
 
 The live oracle must pass the shared function and reference-domain checks.
 Strict same-GDS reuse requires one actual complete qualified live-oracle
-measurement after physical checks. This specification-to-GDS task uses only the
-score contract above; historical fixed-netlist score mappings do not apply.
+measurement after physical checks.

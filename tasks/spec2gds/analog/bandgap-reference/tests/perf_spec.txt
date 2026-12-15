@@ -6,7 +6,7 @@
 # Qualified designs score the product of the electrical and area ratios raised to their respective exponents.
 bench_gds reference_layout.gds
 
-# Common BG science gates; axes/formula below remain branch-specific.
+# Bandgap functional requirements.
 gate dc_bandgap_simple.vecmin(vbg) range 1.15 1.25
 gate dc_bandgap_simple.vecmax(vbg) range 1.15 1.25
 gate line_supply_162.v(vbg) range 1.15 1.25

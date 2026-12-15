@@ -76,7 +76,15 @@ def test_die_area_controls_history_and_final_cell_area_is_diagnostic():
     assert changed['final_quality_score'] == pytest.approx(2)
 
 
-def test_current_baseline_matches_reference_and_weaker_design_still_qualifies():
+def test_baseline_is_the_reference_for_energy_scoring():
+    exponents, reference = scoring.objective(CONFIG)
+    assert reference == CONFIG['anchors']['baseline'] == CONFIG['anchors']['oracle']
+    assert reference['benchmark_energy_nj'] == pytest.approx(reference['power_mw'] * 800 / 1000)
+    assert scoring.point_quality(reference, exponents, reference) == 1
+    assert scoring.scoring_reference({'baseline': reference, 'oracle': {}}) is reference
+
+
+def test_baseline_matches_reference_and_weaker_design_still_qualifies():
     baseline = grade([point(1, 0, 1)], point(99, 100, 1))
     assert baseline['total_score'] == baseline['final_quality_score'] == 1
     weaker = grade([point(1, 20, .5)])

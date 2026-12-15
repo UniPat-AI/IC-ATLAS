@@ -29,7 +29,7 @@ except ImportError:
     print("ERROR: pyyaml required", file=sys.stderr)
     sys.exit(2)
 
-from history_scoring import SCORING_POLICY_VERSION, TASK_SCORING_CONFIG, history_boundary_error
+from history_scoring import SCORING_POLICY_VERSION, TASK_SCORING_CONFIG, history_boundary_error, scoring_reference
 from history_runtime import prepare_inputs, evaluate_history, read_json as read_check_json
 from history_runtime import write_json as write_history_json
 from history_runtime import parse_json as parse_check_json
@@ -244,14 +244,10 @@ def objective_from_cfg(otq_cfg: dict) -> Objective:
 
 
 def reference_anchor(anchors: dict, scored_keys: tuple[str, ...] = ()) -> dict:
-    """Read the configured single reference for compatibility helper calculations.
-
-    The oracle key is canonical; optimum is accepted as an alias. Every
-    scored metric must have a finite positive reference value.
-    """
-    ref = anchors.get("optimum") or anchors.get("oracle")
+    """Read the reference and validate the metrics used in scoring."""
+    ref = scoring_reference(anchors)
     if ref is None:
-        raise KeyError("anchors.optimum / anchors.oracle (single reference) missing")
+        raise KeyError("scoring reference missing")
     missing = [m for m in scored_keys if read_metric(ref, m) is None]
     invalid = [m for m in scored_keys if m not in missing
                and (not math.isfinite(read_metric(ref, m)) or read_metric(ref, m) <= 0)]
@@ -657,12 +653,11 @@ class WorkAxis:
 def evaluate_otq(otq_cfg: dict, source: Path, final_metrics: dict[str, float],
                  final_full_pass: bool, measure_fn=None, select_fn=None,
                  work: WorkAxis | None = None) -> OtqSummary:
-    """Numerical compatibility helper for the original envelope proof suite.
+    """Compute the quality envelope from stamped checkpoint records.
 
     This helper measures every supplied stamped in-budget record by default.
-    Tests may supply select_fn or advisory measurements. Its record-SHA join
-    and optional archive checks preserve the original numerical API; production
-    main() uses evaluate_history for root-inventory admission, complete input
+    Tests may supply select_fn or advisory measurements. The task entry point
+    uses evaluate_history for root-inventory admission, complete input
     identity, unique checkpoint groups, missing-archive denominators and q.
     Only fully qualified measured points contribute to this clean envelope.
     """

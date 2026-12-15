@@ -11,7 +11,7 @@ Design the sky130 GPIO output-predriver macro described in TESTING.md (all DM_H 
 ## Files
 
 - [instruction.md](instruction.md): agent task statement; it points at TESTING.md for the specification and the reward formula.
-- [TESTING.md](environment/TESTING.md): common physical/electrical test specification, shared with the netlist-to-GDS variant and installed in the agent image as `/app/TESTING.md`.
+- [TESTING.md](environment/TESTING.md): physical and electrical test specification installed in the agent image as `/app/TESTING.md`.
 - `environment/`: agent image (Dockerfile, TESTING.md and the extracted-netlist ordering script `canonical_flat_pex.py`); no task-specific checker, target circuit or oracle is included.
 - `tests/`: private verifier, scoring declaration (`perf_spec.txt`) and oracle layout.
 - `solution/`: oracle layout and `solve.sh`, which installs it as `/app/layout.gds`.
@@ -29,7 +29,7 @@ Physical or functional failure: 0. Passing physical qualification and all 1249 f
 
 Turn-on delay and drive droop trade off: a stronger PD_H[4] hold-down that lowers droop loads the driven node and slows its turn-on.
 
-Both variants run the same simulations and score the same metrics; the netlist variant additionally requires strict LVS against the given netlist and an exact device inventory, and the reward formula differs. The oracle is measured live during grading.
+The verifier measures the reference layout during grading.
 
 Source and license notices: [NOTICE](environment/licenses/NOTICE) and
 [SOURCE_ATTRIBUTION.txt](environment/licenses/SOURCE_ATTRIBUTION.txt).

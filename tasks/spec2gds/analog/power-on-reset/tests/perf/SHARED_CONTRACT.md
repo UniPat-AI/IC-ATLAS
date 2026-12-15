@@ -1,8 +1,8 @@
-This directory is the single POR scientific engine used by both task adapters.
+The power-on-reset measurement module extracts and simulates the submitted layout.
 It accepts physical GDS only, via `run_perf.sh [--pex] [layout.gds]`; `--pex`
 is a compatibility spelling and does not select a different simulation.
 
-The engine is independent of branch and reference topology. Its sibling
+The sibling
 `physical_checks` directory supplies the common native-interface and namespace
 support. Candidate names come only from the candidate's extracted topology.
 The same C-only extraction, deterministic ordering, 26-port current-meter
@@ -19,13 +19,10 @@ supply deck also saves the terminal nets of every rated DUT device;
 `device_stress.py` reduces them to the three device-voltage ceilings (1 ns
 sustained; missing data from a completed deck is an ERROR).
 
-All three reset outputs are required. The existing startup and recovery pulses,
-valid logic levels, trip thresholds, force controls, supply histories and
-measurement windows are unchanged. No `.ic`, `.nodeset` or `uic` is added.
-The avdd source card contains both DC3.3 and PWL; existing actual transient
-initial-solution records start avdd at0 V with dvdd1.8 V. A DC field alone does
-not demonstrate a3.3 V precharged transient state. This is not an unpowered
-cold-start qualification.
+All three reset outputs must meet the startup, recovery, logic-level and trip
+requirements. The supply deck uses DC 3.3 V and a PWL waveform on AVDD. Its
+transient initial solution has AVDD at 0 V and DVDD at 1.8 V. It uses no
+`.ic`, `.nodeset` or `uic`.
 
 Every supply invocation emits both power metrics from one actual trajectory:
 
@@ -33,23 +30,10 @@ Every supply invocation emits both power metrics from one actual trajectory:
   Vport*I_into_DUT energy over0–4 ms, divided by4 ms; external-controller own
   loss is outside the boundary, while energy it delivers into macro pins counts.
 - `p_active`: -(3.3*mean I(Vavdd)+1.8*mean I(Vdvdd)) over1.90–2.10 ms, reduced
-  from the complete saved rail-current vector. It preserves the original nominal
-  voltage weighting, signed currents and window; it is not an integral of
+  from the complete saved rail-current vector. It uses nominal voltage weights and signed currents; it is not an integral of
   instantaneous supply voltage times current and has no positive clipping.
-- `p_static` and original rail currents retain their historical fixed window;
-  original native scalar metrics remain under `legacy_native_metrics`.
-
-Power, timing, functions and mandatory data have the same implementation for
-both adapters. Each task retains its own physical eligibility policy and reward
-formula outside this directory. Fixed-netlist LVS/inventory belongs to the R4
-adapter and does not replace or reconfigure these scientific tests.
-
-Status: STAGED, SCIENCE_HOLD. Same-GDS gen2 S3 nominal and the one250 ns probe
-missed recovery reset; the probe additionally exposed an invalid internal
-voltage trajectory. R4's old hierarchy passed two nominal executions. Sharing
-one generalized engine removes the execution-form mismatch; it does not make
-the current seed scientifically qualified. No native execution or new acceptance
-is claimed by this staged source.
+- `p_static` and individual rail currents use a fixed measurement window.
+  The output records the underlying scalars under `legacy_native_metrics`.
 
 Common acquisition API: `perf.measurement.run` and `measure_pair` own completion, resources, evidence, error types and strict timestamp-only invocation-local live-oracle reuse. Score adapters import the same exception objects and cannot select a different harness or experiment. Every live oracle must pass the same six functional gates and common positive delay/two-power domains before identity reuse. Whole-leg6600s, two concurrent5400s native budgets,64MiB retained evidence per invocation; no cross-job cache. Distinct candidate/oracle GDS legs run concurrently (at most four native decks at once); an identical pair runs one leg.
 

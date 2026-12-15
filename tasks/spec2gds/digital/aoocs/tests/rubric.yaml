@@ -3,7 +3,7 @@
 # checks and the hidden GL simulation once per final or every admitted checkpoint.
 # Subsequent final gates and metrics only consume that run's saved results.
 # Official power uses aoocs_four_channel_dma_v1: 9 ns zero-delay gate activity
-# from the fixed four-channel DMA workload, after the complete original suite
+# from the fixed four-channel DMA workload, after the complete functional suite
 # passes. The measurement window excludes reset and initialization. Required
 # activity annotation and complete power reports must pass; no vectorless
 # fallback is permitted. Reference and candidate use the same workload.

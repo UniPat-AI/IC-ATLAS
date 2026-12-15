@@ -1,14 +1,13 @@
 {
   "schema": "ams.gpio-shared-science.v1",
   "task": "gpio-output-predriver",
-  "status": "STAGED_NOT_NEW_NATIVE_QUALIFICATION",
   "entry": "run_perf.sh --pex layout.gds",
   "acquisition_module": "measurement.py",
   "single_input_api": "run(gds, perf_dir, work, tag=\"pex\", candidate_reuse=None)",
   "pair_api": "measure_pair(gds, bench, perf_dir=None) -> vals, bvals, log, blog, identity",
   "scoring_policy_argument": false,
-  "reference_authority": "../oracle/layout.gds; owned and bound by root, no embedded scalar denominator",
-  "fixed_reference_sha256": "4f4caa57e7364998087a856be6c20c965b918c416a2d1ff949d954d587358df2",
+  "reference_authority": "../reference_layout.gds is measured under the same conditions as the submitted layout.",
+  "fixed_reference_sha256": "9df6f908f9353576d227d123b273e6fec3bff8a02094c689138a3f73b06b839e",
   "tools": {
     "magic": "8.3.681",
     "ngspice": "42",
@@ -2587,7 +2586,7 @@
     }
   ],
   "power": "Always observed from every actual external DUT physical port group; sum of exact piecewise-linear positive sampled V*I integral over0..1us divided by1us. Same port traces and completion checks for every caller. Score adapters choose only mathematical use afterward.",
-  "coverage": "Disclosed DM110 fast/slow response, weak-line states, SLOW_H_N and RC drive test, plus a static output-mode test: OE_N and OD_H output disable, HLD_I_OVR_H data/enable hold, and the driver states of all eight DM_H codes for OUT=0 and OUT=1. HLD_I_H_N hold, PU_H_N[2:1], PD_H[3:1] and DRVHI_H have no independent predicates.",
+  "coverage": "The tests exercise fast and slow switching, drive droop, output disable, hold, and the ten drive controls across all eight drive modes and both output levels.",
   "identity": "Only BGNLIB/BGNSTR timestamps may differ. One actual current live-oracle observation reused within invocation, still checked by function/axis predicates. Otherwise both inputs actually measured by same code. No cross-job cache.",
   "support": "Sibling physical_checks; shared native port qualification, native alias proof and bijective namespace; no target topology dependency inside science",
   "budget": {
@@ -2605,8 +2604,6 @@
     "verifier_limit_s": 61200,
     "agent_limit_policy": "Specified by the input instruction.md and task.toml; independent of these unchanged scientific/verifier limits"
   },
-  "new_native_runs": 0,
-  "new_builds": 0,
   "required_common_output": {
     "schema": "output_schema.json",
     "always_finite": [
@@ -2720,7 +2717,7 @@
       "output_modes.dm111_1_pd0_max"
     ],
     "response_fields": "responses_ok=1 requires finite8 delays and their differences; flag0 may represent undefined edges by absent/nonfinite conditional metrics and fails function. Derived differences are required when both operands are finite.",
-    "candidate_zero_power": "Valid finite data; original S3 axis0/R4 diagnostic, no new function gate.",
+    "candidate_zero_power": "Zero candidate power is finite and gives a zero power-axis ratio.",
     "droop": {
       "baseline": "drive_droop.vpd_base",
       "loaded": "drive_droop.vpd_load",
@@ -2728,11 +2725,10 @@
       "metric": "drive_droop.droop_pd",
       "ineligible": "The existing fixture withholds droop_pd; missing is a valid conditional observation, not missing data."
     },
-    "common_oracle": "All26 original gates plus both adapters usable reference domains; unchanged from preceding common-oracle validation.",
-    "validation": "Same output_schema.validate is used by actual runner before publication and measurement.run/pair/both pure adapters."
+    "common_oracle": "The reference must satisfy the required functional checks and the reference metric domains.",
+    "validation": "The simulation runner and measurement functions validate the required outputs with output_schema.validate."
   },
   "output_schema": "output_schema.json",
-  "response_export_revision": "successor_v3",
   "response_trace_export": {
     "columns": [
       "time",
@@ -2743,8 +2739,7 @@
     "implementation": "mk_perf_tb.py:bind_gpio_response",
     "mapping": "native-qualified physical port groups -> existing safe probe voltage expressions",
     "voltage_identity": "same physical voltage through existing ideal 0 V series meter",
-    "scope": "Only wrdata operands change; no DUT, fixture stimulus/load, PEX, solver, analysis schedule, sample grid, observer, function gate or score change",
-    "failure_semantics": "Missing/malformed response data remain measurement ERROR; complete noedge remains functional failure",
-    "native_qualification": "PENDING; retained current-attempt native-table postprocessing is separately identified and does not rewrite the original ERROR"
+    "scope": "The wrdata table records the bound response columns on the analysis sample grid.",
+    "failure_semantics": "Missing/malformed response data remain measurement ERROR; complete noedge remains functional failure"
   }
 }

@@ -14,7 +14,7 @@ its upstream copyright and license notices.
 `../install_pdk.py` retrieves the fixed sky130 release directly and verifies
 each archive against its published SHA256 before unpacking. It does not query
 the GitHub API or require a GitHub token. Volare 0.20.6 then enables the local
-version. The retained libraries and subsequent pruning are unchanged.
+version.
 
 - Release: https://github.com/chipfoundry/volare/releases/tag/sky130-c6d73a35f524070e85faff4a6a9eef49553ebc2b
 - Assets: `common.tar.zst`, `sky130_fd_pr.tar.zst`, `sky130_fd_sc_hd.tar.zst`,
