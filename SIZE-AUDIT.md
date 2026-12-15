@@ -10,7 +10,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | --- | ---: | ---: | ---: | ---: |
 | camellia | 28.43 | 28.43 | 3.62 | 17.51 |
 | cv32e40p | 28.99 | 28.99 | 5.30 | 14.43 |
-| ddr3-axi | 19.47 | 19.48 | 0.85 | 14.49 |
+| ddr3-axi | 19.35 | 19.35 | 0.85 | 14.36 |
 | ethernet | 103.29 | 103.30 | 1.52 | 97.32 |
 | fft | 297.09 | 297.09 | 2.22 | 288.94 |
 | fpga-foc | 903.85 | 903.85 | 5.02 | 893.15 |
