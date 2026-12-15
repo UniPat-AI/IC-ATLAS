@@ -314,7 +314,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate all fixed cases."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()

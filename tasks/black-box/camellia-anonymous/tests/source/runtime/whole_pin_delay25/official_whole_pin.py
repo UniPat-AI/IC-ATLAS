@@ -4,7 +4,7 @@ The trusted F grader writes the job after writing its immutable full result.
 This whole-pin delay25 stage never reads an agent-provided measurement, synthesizes a circuit,
 compiles a simulator, or replays a case. Fixed power cases must already retain
 same-model whole-pin waveforms with independent source/role proof. Numeric work is direct AD and the
-qualified native power core; the unchanged product-v5 composer validates it.
+qualified native power core; the pinned measurement composer validates it.
 """
 import argparse
 import hashlib
@@ -15,10 +15,10 @@ from contextlib import contextmanager
 import signal
 import threading
 
-COMPOSER_SHA = '424421e20a760108c775e12a8551f9e93c755d3ddfdc61a852b7eb40914bb975'
+COMPOSER_SHA = '5cd34b34632df85323700dae42f740ed6d95e5f5c9db2d8cc0f033c647df603b'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
-PLAN_SHA = '43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f'
-POWER_SHA = 'cf8bcc7a946997992fd53f03d19004411d5bca34c29c6358224307614b339301'
+PLAN_SHA = '8155a02f512fa9a939a823989a0eb7462c155b0a6ea58efde50e2302182376d3'
+POWER_SHA = '320669a1e18d3e911fcc9759e69fa7b6e3475a81a537b19ef1a18c52b4498dc8'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 
 

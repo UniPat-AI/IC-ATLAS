@@ -35,7 +35,6 @@ PINS = {
     'startup_policy': '5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa',
     'power_driver': 'b766c2d451a9c2b712cfdf044dcfb40e19526074c0952edca0a5b6a610fc6ce7',
 }
-# clx-tpl2-B-v1: case and window per record from the pinned fixed source plan
 
 
 def need(value, reason):
@@ -317,7 +316,7 @@ def _power_model(r, provenance, b):
 
 
 def _power_stimulus(r, provenance):
-    """Power capture only (clx-tpl2-B-v1): the public storage-response x->0 view of the fixed case stimulus."""
+    """Power capture only: the public storage-response x->0 view of the fixed case stimulus."""
     ps = provenance.get('power_stimulus')
     need(type(ps) is dict, 'power-only stimulus provenance required')
     spec = importlib.util.spec_from_file_location('_whole_pin_power_stimulus_rule',
@@ -359,7 +358,6 @@ def verify_native_case(execution_ref, provenance):
     plan = r.doc(provenance['fixed_plan'], PINS['fixed_plan'])
     case_id = provenance.get('selected_case_id')
     planned_ids = plan.get('expected_case_ids')
-    # clx-tpl2-B-v1: the case and its window come from the pinned fixed source plan (one record per window)
     need(plan.get('format') == 'chip-ppa-power-plan-v1' and type(planned_ids) is list and planned_ids
          and len(planned_ids) == len(set(planned_ids))
          and [c.get('id') for c in plan.get('cases', [])] == planned_ids and case_id in planned_ids,

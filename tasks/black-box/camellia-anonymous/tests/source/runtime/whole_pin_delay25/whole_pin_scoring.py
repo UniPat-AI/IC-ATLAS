@@ -11,15 +11,15 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '0725917d1511f51d02f822b9ac16ec94a24271dbf3c9c81927eff85271583108'
+BASELINE_SHA = '3741f61be15b7324311e17f588af942a9c19181d6e6c581611df891c3bc26709'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'  # clx-tpl2-B-v1
-POWER_SHA = 'cf8bcc7a946997992fd53f03d19004411d5bca34c29c6358224307614b339301'
+POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'
+POWER_SHA = '320669a1e18d3e911fcc9759e69fa7b6e3475a81a537b19ef1a18c52b4498dc8'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,7 +75,7 @@ class Reader:
 
 
 DIRECT_AD_SHA = '94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd'
-INPUT_SHA = '952a55aa5b62d3029aa82e36903dd07041cb2e12ca7b2efebf9fb2904ba644ab'
+INPUT_SHA = '4cce877353e2e2e0122300ccb8f1f9677c4c661dbf377f7e4b86c5571219d747'
 REGISTRY_SHA = '9ab9d25f45886c93be70566d288a314bd3588880d6b4de9cd019d73368b45c94'
 REFERENCE_QUALIFICATION_SHA = '8b927bdbed23decf5ed7622d10f7fe9ce5ba32ae1fdf679d24c3dc0606ae2bc2'
 
@@ -312,7 +312,7 @@ def _power_case(reader, item, planned, fcase, registry, binding, manifest,
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate all fixed cases."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
