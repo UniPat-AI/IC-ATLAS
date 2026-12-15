@@ -9,7 +9,7 @@ import inspect
 import json
 from pathlib import Path
 
-CYCLE_SHA='73c72de95b61e5e49dae796bb04d2383b48e2fd0cb1c39fa159ad4f05d058f41'
+CYCLE_SHA='2ee65059404406d228c565d58cf6a6dfbc313b03b2963e8a4b8de3a1174d20f4'
 
 
 def sha(path):

@@ -18,7 +18,7 @@ CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 INPUT_SHA = 'fd4ba37486a92ee17baafe279dcdda569091aeac8cf0edf52833140bad6f9674'
 CYCLE_SHA = '7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce'
-POWER_SHA = 'c7c578978c8a8ffc4d98c5eec3ee2d7a2d40492d6cb1a68a68e6286443b886de'
+POWER_SHA = '91c83bf3e36fb562bae752bc3f673c43ece51ab562b74cc59815cc8b34baa4c4'
 POWER_INIT_SHA = '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_SHA = '686e88150d95288707b51a39728b59cf3c5d91f8d3fa841aee62bb9c7068f58b'
@@ -545,7 +545,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the fixed cases."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -624,9 +624,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=measured_plan_ref,
-        context_only_migration=measured_plan_ref['sha256'] != manifest['power_plan']['sha256'],
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only original typed-cycle receipts; unchanged product-v5 reducer.')
+        mapping_executed=False, composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,

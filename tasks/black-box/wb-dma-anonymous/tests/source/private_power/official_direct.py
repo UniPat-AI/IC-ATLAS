@@ -4,7 +4,7 @@ The trusted F grader writes the job after writing its immutable full result.
 This stage never reads an agent-provided measurement, synthesizes a circuit,
 compiles a simulator, or replays a case. Fixed power cases must already retain
 their own waveforms from the exact F model. Numeric work is direct AD and the
-qualified native power core; the unchanged product-v5 composer validates it.
+qualified native power core; the pinned composer validates the measurements.
 """
 import argparse
 import hashlib
@@ -12,9 +12,9 @@ import importlib.util
 import json
 from pathlib import Path
 
-COMPOSER_SHA = 'e9a0f2fa46b014aa8da02416633a515150e4a611d21341dfcbd76aaa6cd54986'
-PLAN_SHA = '43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f'
-POWER_SHA = '8b7f1f90eececdc0d5418d1264c62a5d9d20b8393cec0fdb6771bfa987c635e8'
+COMPOSER_SHA = '4a234ca5ab80897c3cb9460ee7b1d9b41fc07ef6fd58f77ffb61f1b577ba4b60'
+PLAN_SHA = '044c4777f2e72865d0c0cad8834f9e0e28dacaf613af3e8f4a89068953f689f6'
+POWER_SHA = 'd02d6499cdd87fc1b51d1753b5b058d571a5a092024bc837f8eb68f0c3f62a6b'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 
 

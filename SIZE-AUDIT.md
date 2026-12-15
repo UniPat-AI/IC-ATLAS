@@ -1,6 +1,6 @@
 # Black-box task sizes
 
-The 36 black-box tasks contain 18,294 files totaling 8.14 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
+The 36 black-box tasks contain 18,294 files totaling 8.13 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
 
 The largest file is the 91.16 MiB OpenSTA source archive used by VeriGPU. [Archive](tasks/black-box/verigpu-anonymous/tests/source/private/generic-ad-deps/c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0)
 
@@ -13,11 +13,11 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | ddr3-axi | 19.48 | 19.48 | 0.85 | 14.49 |
 | ethernet | 103.51 | 103.52 | 1.52 | 97.54 |
 | fft | 297.22 | 297.23 | 2.22 | 289.07 |
-| fpga-foc | 904.69 | 904.70 | 5.02 | 894.00 |
+| fpga-foc | 902.92 | 902.92 | 5.02 | 892.22 |
 | gzip-compressor | 426.92 | 426.93 | 5.98 | 412.59 |
 | ita | 193.79 | 193.80 | 33.53 | 152.08 |
 | jpeg-decoder | 268.86 | 268.87 | 5.49 | 253.08 |
-| jpegls-encoder | 142.00 | 142.01 | 3.90 | 132.79 |
+| jpegls-encoder | 142.00 | 142.00 | 3.90 | 132.79 |
 | nvdla | 95.38 | 95.39 | 5.93 | 83.80 |
 | opentpu16 | 325.15 | 325.16 | 9.16 | 308.11 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |

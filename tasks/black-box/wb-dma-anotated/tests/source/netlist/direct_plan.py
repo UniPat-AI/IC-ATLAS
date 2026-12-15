@@ -18,7 +18,7 @@ def sha(path):
 
 def scorer(path):
     if sha(path) != SCORER_SHA:
-        raise ValueError('only the unchanged product-v5 scorer is supported')
+        raise ValueError('unsupported power scorer')
     spec = importlib.util.spec_from_file_location('_direct_plan_v5', path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

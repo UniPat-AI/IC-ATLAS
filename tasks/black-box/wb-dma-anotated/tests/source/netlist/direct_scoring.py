@@ -15,7 +15,7 @@ SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = '1b407f0b0c9d3930bf88c59af2d62868e3e54b328f87f0b033111ac8b524f8f8'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
-INPUT_SHA = 'e20412d1fb46916f0ce20cae9fe54bbd0585559fe2e55bb27b683497dd0e7755'
+INPUT_SHA = '1e66eda3f1530ba75f93955bdfb72ea93d426e5aee4409fd86dc75cc54b6e2b6'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 
 
@@ -368,7 +368,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
