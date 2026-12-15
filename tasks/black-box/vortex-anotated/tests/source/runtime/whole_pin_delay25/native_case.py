@@ -17,8 +17,8 @@ from decimal import Decimal
 
 PINS = {
     'startup_transform': 'd26383d80539258268e80a6084d521a4e8d1b76603e76d10d3c46473ff33223d',
-    'startup_inventory': 'b1a8b015d1175c58f37c8b11ec3a03eb1e3119bd9d79a6640cd7de3e35eb92b2',
-    'startup_policy': '50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8',
+    'startup_inventory': '602f1e6e3bfba0040e82e88fc8b192f208398d08129df0eaf5cb11b919f5bc42',
+    'startup_policy': '5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa',
 'official_helper': '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8', 'private_catalog': '280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe', 'functional_profile': 'e92debf6b756b21e14f93445a86672124202349f2a377538982abd10ae656b15', 'driver': 'b79054f14cd53bec265be9c48b4dff22f3a8e2ace6e35eb113d35b5c39933159', 'interface': '8042b20313e55b51532bc932a29017358bbcfc3d80bf547179f81410adba4952', 'original_comparer': 'e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf', 'fixed_cells': '7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363', 'functional_registry': '308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc', 'runtime': 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd', 'library': '8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1', 'fixed_plan': '1b0bf5a610836720205c5ece024aef06c1f59a98be05ad4afaf72fefbeece276', 'storage_responses': '93bbd04f5a74d81a3151cbcd79bab8f1207e6995696c14f5e732312158fa547d', 'power_init': '1035f054b6a3e4c743881a4cfc34c2abcf2154d62695bdd2c798ef36de3ce2e3'}
 # clx-tpl2-B-v1: case and window per record from the pinned fixed source plan
 

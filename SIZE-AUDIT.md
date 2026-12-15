@@ -24,7 +24,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | rs-decoder | 274.11 | 274.11 | 0.53 | 269.80 |
 | veer-eh1 | 430.80 | 430.81 | 20.02 | 389.36 |
 | verigpu | 380.71 | 380.71 | 1.08 | 375.55 |
-| vortex | 130.32 | 130.32 | 50.48 | 16.21 |
+| vortex | 130.31 | 130.32 | 50.48 | 16.21 |
 | wb-dma | 37.25 | 37.25 | 4.69 | 23.95 |
 
 For NVDLA, 109 distinct input files contain 264,156 stimulus rows and occupy 72.55 MiB. The two probe drivers compile separate models for batch replay and interactive experiments.

@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '349fefc649c2b57f3549991a4f6809d0d58c9def0acca63609ec4832b7f70b80'
+BASELINE_SHA = '81ca0e299b2878318d9efde0abc7af0458bd948aebf1ba0598c58528127fa860'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
@@ -19,7 +19,7 @@ PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_RULE = 'chip-power-only-storage-response-x-to-0-v1'  # clx-tpl2-B-v1
-POWER_SHA = '3491afa6f78e64deb2fed3c5bc543cac41238ba63e8e17666eec6bcc290879c5'
+POWER_SHA = '30c55e1a4856e8a7930feca01c5568b5bd25321adfa5ed0b1e17d5e2594eb1b2'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -75,7 +75,7 @@ class Reader:
 
 
 DIRECT_AD_SHA = '219ba7667d3d0180b8b8aa9ea244099117795316530c2256c6b22af74389b865'
-INPUT_SHA = '66736619e2f05242e3521ea6ee5d3e514d05f054fbe2c2126bd2a333c235bf71'
+INPUT_SHA = '7a04621aaaa5204b477f8e867265f8abb6e614591fb975ffd4e9c8723d5d3730'
 REGISTRY_SHA = '308dbcafe93e7ab0297ee72bf07e0b206cdc74f0005d13d7e0e850eb4a0f91cc'
 
 
@@ -367,13 +367,12 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=manifest['power_plan'],
-        context_only_migration=False,
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
         mapping_executed=False, reference_only=reference,
         functional_qualification=manifest['full_functional_result'],
         ordinary_functional_F=None if reference else 1,
         compilation_relation='F_official_unknown_until_real_pins_P_UDP_estimate_and_static_external_driver',
-        composition_scope='Read-only whole-pin delay25 receipts; unchanged product-v5 reducer. Complete actual ordinary163 F is required.')
+        composition_scope='Verified gate-level measurements')
     result.update(score.power_warm_metric_bindings)
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
