@@ -22,7 +22,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | opentpu16 | 325.14 | 325.15 | 9.16 | 308.11 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |
 | rs-decoder | 274.11 | 274.11 | 0.53 | 269.80 |
-| veer-eh1 | 430.79 | 430.81 | 20.02 | 389.36 |
+| veer-eh1 | 430.79 | 430.81 | 20.02 | 389.35 |
 | verigpu | 380.70 | 380.71 | 1.08 | 375.55 |
 | vortex | 130.31 | 130.32 | 50.48 | 16.20 |
 | wb-dma | 37.25 | 37.25 | 4.69 | 23.95 |

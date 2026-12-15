@@ -18,7 +18,7 @@ CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-POWER_SHA = 'df1f060f2718c6de142597f6cd248ca1997ad617d92873fbc5231366ebeb5ad8'
+POWER_SHA = '1f27338e02780ca242791d5c25d1301551c02505840455da8060c9827129f9c9'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 

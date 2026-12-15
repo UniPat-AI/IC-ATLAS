@@ -1,10 +1,4 @@
-"""Reference-only producer/context rebind with unchanged original PPA math.
-
-The source metric remains its original object and context. Current registry
-objects honestly identify verified_oracle_netlist. A private API instance uses
-the original 1fc function bodies with only its provenance admission changed;
-no shared module/file, numerical function, old flag or old raw result is patched.
-"""
+"""Bind reference measurements to a verified output corpus."""
 import ast
 from copy import deepcopy
 import hashlib
@@ -33,7 +27,7 @@ def _doc(ref):
 
 def _core(scorer_ref, *, current_check=None):
     path = _path(scorer_ref)
-    gold.require(scorer_ref['sha256'] == CORE_SHA256, 'original 1fc numerical source required')
+    gold.require(scorer_ref['sha256'] == CORE_SHA256, 'unexpected numerical scorer identity')
     tree = ast.parse(path.read_text(), filename=str(path))
     original_math = {node.name: ast.dump(node, include_attributes=False) for node in tree.body
                      if isinstance(node, ast.FunctionDef)}
@@ -100,17 +94,12 @@ def _current_registry(registry, ids, check):
 
 
 def scoring_api(scorer_ref, current_gold_check):
-    """1fc numerical API plus honest guarded verified-netlist provenance.
-
-    Only the existing provenance validator's two literals and one guard call
-    differ. All other complete original function ASTs remain byte-equivalent.
-    The original 1fc module and serialized registry are never modified.
-    """
+    """Build the scoring API for the verified reference netlist."""
     return _core(scorer_ref, current_check=current_gold_check)
 
 
 def current_registry(historical_registry, current_gold_check):
-    """Build a new honest registry; keep the original object as provenance."""
+    """Bind each functional case to its verified reference output."""
     gold.require(type(historical_registry) is dict, 'historical registry required')
     check = current_gold_check
     gold.require(historical_registry['expected_case_ids'] == check['case_ids'],
@@ -179,15 +168,7 @@ def rebind_baseline(*, scorer_ref, source_metrics, source_binding, source_plan,
                     current_gold_check, window_witnesses, output,
                     source_power_config=None, target_power_config=None,
                     allowed_config_changes=None):
-    """Bind an original baseline to equivalent current producer metadata.
-
-    Same graph/library/constraints, exact fixed windows, actual whole input,
-    gold and observed output payloads are mandatory. Raw source measurements
-    and contexts are retained literally. Metadata config changes are recorded
-    by exact JSON pointer/value pairs; numerical/runtime changes are rejected.
-    This initial route covers actual-same-gold migrations such as iDMA. Real
-    changed knownness needs its explicit actual-output revalidation route.
-    """
+    """Validate the same circuit, library, constraints and complete measurement windows."""
     refs = (source_metrics, source_binding, source_plan, source_registry, target_plan, target_registry)
     before = [(item, gold.sha(_path(item))) for item in refs]
     metric, binding, old_plan, old_registry, new_plan, new_registry = map(_doc, refs)
@@ -276,7 +257,7 @@ def validate_rebound_reference(packet):
 
 def combine_score(*, functional_score, policy, scorer_ref, candidate_metrics=None,
                   expected_functional_binding=None, reference_packet=None):
-    """Original numerical product after both original/current evidence validates."""
+    """Score PPA after validating the reference and candidate evidence."""
     core = _core(scorer_ref)
     if functional_score != 1:
         return core.combine_score(functional_score=functional_score, policy=policy)
