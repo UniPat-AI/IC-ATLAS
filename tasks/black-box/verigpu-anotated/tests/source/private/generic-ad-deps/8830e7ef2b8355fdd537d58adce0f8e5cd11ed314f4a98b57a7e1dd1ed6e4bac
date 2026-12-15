@@ -1,0 +1,35 @@
+{
+  "format": "modern-opensta3-native-vcd-toolchain-pins-v1",
+  "version": "3.1.0",
+  "source_repository": "https://github.com/The-OpenROAD-Project/OpenSTA",
+  "source_commit": "f2f431abf02a409f3e46aa8d95557353ef6f6a3a",
+  "cudd_commit": "f54f533303640afd5dbe47a05ebeabb3066f2a25",
+  "liberty_original_commit": "202c7fccbce32e86db899c54b0a0f0484f869cc3",
+  "sta_wrapper": {
+    "path": "/opt/chip/technology-power/bin/sta",
+    "sha256": "58f22e82f35940d11fec8ff60130ce182408ca7fafa6c19715fe0e875fa6ca50",
+    "bytes": 286
+  },
+  "sta_payload": {
+    "path": "/opt/chip/technology-power/install/bin/sta",
+    "sha256": "58cff002f62b9d2444e01e75f4929b9fbe6e55718681cbd0f7978cd10559e61c",
+    "bytes": 11327640
+  },
+  "liberty": {
+    "path": "/opt/chip/technology/cells.lib",
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "bytes": 6692032
+  },
+  "original_source_archives": [
+    {
+      "path": "/opt/chip/technology-power-v34/sources/OpenSTA-f2f431abf02a409f3e46aa8d95557353ef6f6a3a.tar.gz",
+      "sha256": "c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0",
+      "bytes": 95589663
+    },
+    {
+      "path": "/opt/chip/technology-power-v34/sources/CUDD-f54f533303640afd5dbe47a05ebeabb3066f2a25.tar.gz",
+      "sha256": "dbe6b90f8745bf1f755953b76f1c639e07f7ee079f4abf18c871ae878f47431d",
+      "bytes": 1172209
+    }
+  ]
+}

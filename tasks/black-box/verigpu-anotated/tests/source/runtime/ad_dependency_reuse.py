@@ -1,12 +1,4 @@
-"""Exact physical A/D cache with explicit retained original measurement identity.
-
-Only functional model/catalog metadata and three rejection-message strings are
-nonconsumers here. Every numerical timing producer, asset, constraint, cell,
-connection and physical byte must equal the original accepted measurement.
-The portable headroom successor admits one exact reviewed context pair. Its
-complete context digests include every numerical dependency; this is not a
-general exclusion of execution policy or resource fields.
-"""
+"""Validate a cached area and timing measurement against the submitted physical graph."""
 import copy,hashlib,json
 from pathlib import Path
 from netlist_verify import checked,load
@@ -18,8 +10,6 @@ PORTABLE_HEADROOM_BRIDGE = {
     'source_guard_delta_receipt_sha256': '327e81c1c4c142136e5570b1b5c931ffb53f1228e42fa815bac33d215769df93',
     'scope': 'Exact reviewed guard/profile/allocation metadata only; numeric STA sources, tools, Liberty, constraints and physical graph remain identical.'
 }
-# Exact reviewed external-pin/state-catalog validation deltas. Numerical STA
-# and every actual physical dependency remain unchanged. Any other hash misses.
 VERIFICATION_BRIDGES = {'netlist_intake.py': {'original_sha256': 'ba1abe618a378115bc6f55632532abffab1cd830eb75c15c82234b5d5f830efe', 'current_sha256': 'c5995440ca4bc9a0613046626bfe6c4966c4c99c56bd47347e54c29a867dd03d'}, 'structural_verilog.py': {'original_sha256': 'b31b3d39c5932ced64e5182ef88068721ae443154f512b958b55c923d454f7e0', 'current_sha256': '5fa4af41f94fc341b48a6625937221176c96fc5c4a32a24138c650234ab230b5'}, 'dag_intake.py': {'original_sha256': 'b5fe1bbefb33a9ed2c04c594509482b4de5176a7e4b2a6e415e047fa32c6e18b', 'current_sha256': '1d75f67257a67839aab99f476a23dba723dc9bc85a5a0fa136d48b0bdfc08d96'}}
 MESSAGES={
  'module init attribute is not an instance INIT_Q declaration':'initial-state attributes are not accepted',
@@ -65,7 +55,6 @@ def _eligibility(config,intake,cache,timing,engine_path):
     for name,module in current['modules'].items():
         old=prior['modules'][name]
         if module['cells']!=old['cells']or module['ports']!=old['ports']:return None,'physical cells/ports/connections differ'
-    # Verify actual current consumed tool/library bytes, not just metadata labels.
     for item in _refs(config):checked(item)
     context=timing.context_document(config)
     for name in ['netlist_intake.py','structural_verilog.py','dag_intake.py']:
@@ -101,8 +90,6 @@ def construct(config_path,intake_path,cache_ref,*,timing,engine_path):
     if match['guard_bridge'] is not None:
         row['dependency_reuse']['portable_headroom_bridge']=match['guard_bridge']
         row['dependency_reuse']['allowed_nonconsumer_changes'].append('one exact reviewed portable-headroom/profile/allocation context pair')
-    # Keep the actual original measurement ID; this is a dependency bridge, not
-    # a new numerical measurement, and its format/status make that explicit.
     require(row['measurement_id']==source['measurement_id'],'source AD identity changed')
     return row,reason
 def materialize(config_path,intake_path,cache_ref,output,*,timing,engine_path):

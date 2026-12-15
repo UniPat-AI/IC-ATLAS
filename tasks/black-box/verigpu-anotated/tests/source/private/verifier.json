@@ -1,10 +1,4 @@
 {
-  "author_stage_resources": {
-    "Task_deadline_seconds": 16384,
-    "cpus": 32,
-    "memory_mib": 102400,
-    "scope": "Production headroom reservation, independent author bounded envelope not reused"
-  },
   "canonical_configuration": {
     "path": "/opt/circuit_private/canonical/configuration.json",
     "sha256": "e08f47d1ccfe3129d505f0ca9e1bebc81d97d25970e4a94bf1324c5665b6eee3"
@@ -48,7 +42,7 @@
   },
   "intake_config": {
     "path": "/opt/circuit_private/intake-production.json",
-    "sha256": "90cbb9af46a4239414779e1d55890ced16ede98108d7cb6428d8f7e89f293013"
+    "sha256": "0e523326ea695a450bc9cb546f0f11d61354294aeb2fa0f08ff2c23d40dbc133"
   },
   "interface": {
     "path": "/opt/circuit_verifier/interface.json",

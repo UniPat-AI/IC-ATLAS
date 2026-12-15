@@ -37,7 +37,7 @@
   "job_template": {
     "ad_config": {
       "path": "/opt/circuit_private/generic-ad-production.json",
-      "sha256": "3cec231d27c9468a611fc280a91c0a7688f1eb3127e1e1e4a0896e10654ace45"
+      "sha256": "9854a9952b813c7b62279513e269ffd84902529ae402f2d7befc6a4c9df01b6b"
     },
     "ad_engine": {
       "path": "/opt/circuit_verifier/generic_timing/direct_engine/direct_ad.py",
@@ -45,11 +45,11 @@
     },
     "ad_reuse_cache": {
       "path": "/opt/circuit_private/ad-cache.json",
-      "sha256": "2a10dcd69f9e74bcec2d4299e8416f28e4801db506142ec254a6db32a8d7e5e8"
+      "sha256": "93feaecb85980de6143131dac5cef540ec2e4807ef4b7662c52e1e65f41af3e8"
     },
     "ad_reuse_validator": {
       "path": "/opt/circuit_verifier/ad_dependency_reuse.py",
-      "sha256": "0ab0076928ff855aa75f831a398f48c4b2dec11a0bc34397e81845dac2ec0156"
+      "sha256": "8092f579cdaf4a956cea9c6b5dff2a6e3a8d0c3e1e7d0e884daf2a4f1a1b64b1"
     },
     "binding_validator": {
       "path": "/opt/circuit_verifier/functional_binding.py",
@@ -61,7 +61,7 @@
     },
     "composer": {
       "path": "/opt/circuit_verifier/static_power_transport/event_scoring.py",
-      "sha256": "faaf7e9e40e7b0d65354e45be16e58e00def0c596b5905bc686cb0580e5252e9"
+      "sha256": "27c1079391b76a0c93c4e1a571cab4a4ecf78b80ee0cabc2879ddd14f43082e8"
     },
     "input_validator": {
       "path": "/opt/circuit_verifier/static_power/event_input_binding.py",
@@ -99,7 +99,7 @@
     },
     "verifier_config": {
       "path": "/opt/circuit_private/verifier.json",
-      "sha256": "b3c5873034c717607c2eac770d787ecf35231a3743376efec244ad9d61f17e80"
+      "sha256": "30f47ca06bc1251ba4ada9c500a5814433bf3d6c55f254562e2000394ee3f19b"
     }
   },
   "power_plan": {
