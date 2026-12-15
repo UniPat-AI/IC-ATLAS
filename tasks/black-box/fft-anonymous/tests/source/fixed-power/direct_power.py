@@ -216,7 +216,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
             'bfa5ecbbe62f6a4a7bb0c2089a66660af5d3b61609d4b89dc6b70ea9b4477986',
             '785582377ad7fb9613ba8882d12b440191914d8b0b3ab0db5189a49773530148',
             '33cb717aa8669eec1078b30f0e2dcf5f9a10ae0d919d02ce5370378341d08cd8',
-            'd22679901b9d93c4b1f0dd280cc369073248cf826da53d8f85a15de888775669'}:
+            '291fad669dc320488c0dfb158b24b50208884801ff12168e041b34e518cefb3e'}:
         raise ValueError('native original-case source profile is not independently admitted')
     input_checker = load(support['native_case_validator'], '_chip_native_original_case_checker')
     input_proof = input_checker.verify_native_case(source_case['execution'], source_case['input_provenance'])

@@ -1828,44 +1828,11 @@
     "n1024_b0_d16_c18_h64"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "historical_source_qualification": {
-    "corpus_check": {
-      "path": "external-evidence/fc908526f32a0678213e6781",
-      "sha256": "c1182b2186bbab8157c06636cd395703355dd6c6f848218b7d2b8f1e08e43be0"
-    },
-    "round2_gold_change": {
-      "path": "external-evidence/5eb57f2179fc9ecaa75a85f6",
-      "sha256": "4b8bbc1e34562e609ab4d4d525ff71176337bebc4f5e965aa30d97c0a019e7a9",
-      "summary": "functional fields = v1 gold fields (v1 valid rule restored): 8301323 defined bits became x; no value changed"
-    },
-    "scheme": "v2 pilot upstream-SRAM: the reference core with its SRAM interface as ports; hidden traces are its open-loop replay",
-    "v1_projection": "functional outputs equal the v1 gold on every v1-defined bit (9123456 bits; 0 differences)",
-    "v1_registry": {
-      "path": "tests/canonical-input/functional-workload-evidence.json",
-      "sha256": "a0fa1ecae31b51606138b26663c61eea02c41c5257d19907b0a1dc9d2b6f9ad8"
-    }
-  },
-  "metadata_qualification": {
-    "authoring_functional_report": {
-      "path": "external-evidence/61c4a37d9ba234bfbf60fe0a",
-      "sha256": "ebddeed2b79b38494e3b78ac4ee5d6fa23e75c40517332f815b58fe1d95c33e9"
-    },
-    "authoring_proof": {
-      "path": "external-evidence/220438118706c12caf560f84",
-      "sha256": "8990a940a19e006778d829a3044beb8dd297e0bdd862c469300a92f606078553"
-    },
-    "generator_testbench": {
-      "path": "external-evidence/1755767b6741d51cdad2f3e3",
-      "sha256": "9651805f9304fd3368803e4ef57e43c24b52a289fb98c137c3807c7214777f9f"
-    },
-    "sourcegold_not_relabelled_as_gate": true
-  },
   "oracle_comparator_locator": "comparator.compare_rows",
   "oracle_comparator_sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a",
   "oracle_netlist_sha256": "811deb7e2d0b4d05db10b52a5af630842570b39378bc4b30449bb739ba33f0cb",
   "oracle_origin": "verified_oracle_netlist",
   "output_qualification": {
-    "change_evidence": "gold = qualify(raw reference trace) with the v1 valid rule (output0=0 masks output1/3/4) and the SRAM request-enable rule; round 2 restored the v1 rule (evidence/round2-gold-change.json)",
     "rule": {
       "fields": 36,
       "groups": [

@@ -47,7 +47,7 @@
       "direct_ad": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
       "external_storage_policy": "0bd19949c504ffa2822f1c316265e6ef4b9e2bd7132a0feb5323e6470d2a98e3",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "d22679901b9d93c4b1f0dd280cc369073248cf826da53d8f85a15de888775669",
+      "native_case_validator": "291fad669dc320488c0dfb158b24b50208884801ff12168e041b34e518cefb3e",
       "native_power_initialization": "31e551db39594cc96bd469f41f39a50b52c6164e917db6b9253bb6c882f2daf6",
       "native_power_preparation": "793d9e5c7eff556d0977987a6a27d10c0501eb31a02c2b9a04202a28cd58029b",
       "observer_projection": "887f2514bbc94dc9d41a73b9327cf3cca5a6923a40ce70fb4c687a51319d36cd",
@@ -64,7 +64,7 @@
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "39bb4f66568fa2815e257c6f3382d6ffcabf840a82a69f61c10d304a8463418b",
+    "power_config_sha256": "4fa6f0812de464ef091cef453882172be2e9efd1ccf54e3eceb5d033e97f659e",
     "scorer_sha256": "97af5589b5eb6dc994219ef02a73158e2cead4d9c3a2a2f716d9fc2246e04f0d",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -74,11 +74,11 @@
     "max_reset_receive_half"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "c599d94be83339d2cf05bb253b5f2ad683686d73f0902caa879e414d29860caf",
+  "functional_workload_sha256": "8604350082fbdc2f37112930305b124710fb1c5e5f6b5e07f3ca62d06e38ba02",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "1311cc3eeef0bebb4eb1d7d95173d0335682e34afae61d2b484af6bb85489383",
+  "power_context_id": "1984093091437fe64b4ed72f4e619f47b9a5f42e393b57bf732eaf9d16fa3e6d",
   "source_plan": {
     "path": "/p3/source-power-plan.json",
-    "sha256": "d0962734bea31290f3b292e842c027f9b87b2f9d46b7fc0f1f9a0aa4e486ba80"
+    "sha256": "4aff3ee187b696c1155bc5f3c007713f551b8d81290a130a1180cd7cca7531aa"
   }
 }
