@@ -76,7 +76,7 @@
     }
   ],
   "when": {
-    "known_zero": "qualifier is known 0; unknown/high-impedance qualifiers preserve payload (the v1 functional rule)",
+    "known_zero": "qualifier is known 0; unknown/high-impedance qualifiers preserve payload",
     "enable_one_only": "data fields are x unless the qualifier is exactly 1 (an SRAM ignores write address/data unless we = 1)"
   },
   "unmasked": "every other field, including all SRAM read addresses (each SRAM reads at every rising edge) and every sram<k>_rdata",

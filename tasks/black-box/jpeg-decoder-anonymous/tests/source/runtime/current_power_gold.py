@@ -5,7 +5,7 @@ import importlib.util
 import json
 
 HERE=Path(__file__).resolve().parent
-CODEC_SHA256='bb1549dee9563fbc15fef8b2dc1cabfc9e7bb78569c37b072724fd4296c9bf2e'
+CODEC_SHA256='ab87b704bc3061b4816e1343ee4d19b93872680daaf0d6d5feec98bdf0614967'
 
 
 def sha(path):

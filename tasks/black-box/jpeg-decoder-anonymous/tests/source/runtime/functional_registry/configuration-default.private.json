@@ -1,9 +1,9 @@
 {
   "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
-  "configuration_context_sha256": "cef793ee7700e05a1cbee59ce6c44ea3f732340686219dcd16a85eab106ec95f",
+  "configuration_context_sha256": "59073676383ccc0ec37ae7c1bd92537f703f85f25fc0e5b7ae49437c7dbb7016",
   "configuration_id": "default",
   "context": {
-    "boundary": "v2: the core without its 4 SRAMs; every SRAM interface pin is a core port; hidden replay drives the recorded sram<k>_rdata at 6 ns of each row",
+    "boundary": "The core exposes its four SRAM interfaces; every SRAM interface pin is a core port; hidden replay drives the recorded sram<k>_rdata at 6 ns of each row",
     "columns": [
       {
         "encoding": "hexadecimal",
@@ -235,7 +235,7 @@
         "width": 32
       }
     ],
-    "gold_projection_policy": "reference 0/1 defined; x/z undefined; gold = closed-loop black-box trace masked by the output qualification (SRAM write fields unless we = 1; v1 functional rule); compare every field at both L/H samples",
+    "gold_projection_policy": "reference 0/1 defined; x/z undefined; gold = closed-loop black-box trace masked by the output qualification (SRAM write fields unless we = 1; functional output validity masks); compare every field at both L/H samples",
     "initial_events": [
       {
         "assignments": [
@@ -449,7 +449,7 @@
       },
       {
         "path": "tests/runtime/output-qualification.json",
-        "sha256": "fb10c97dc5141c75e9943a0ea0f8d9bf52e1b5414a394350427e50e7302b6ef6"
+        "sha256": "950683ebdac211bfe71884a23e74f0774bc6fd509ff5d0eefcc287814df86604"
       }
     ],
     "reference_files": [

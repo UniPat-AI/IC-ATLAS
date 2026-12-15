@@ -1,4 +1,4 @@
-"""Strict runtime final-gold release checks; authoring proofs remain private."""
+"""Strict runtime final-gold release checks."""
 from pathlib import Path
 import gzip
 import hashlib
@@ -73,8 +73,8 @@ def load(source):
     require(registry['qualified_gold_producer'] == {
         'path': '/opt/grader/boundary/' + MANIFEST, 'sha256': sha(manifest_path)},
         'final registry/release binding changed')
-    require(registry['source_qualification'] == {'sha256': manifest['authoring_proof_sha256']},
-            'final authoring-seal identity differs')
+    require(registry['source_qualification'] == {'sha256': manifest['source_qualification_sha256']},
+            'reference qualification identity differs')
     ids = registry['expected_case_ids']
     require(type(ids) is list and len(ids) == len(set(ids)) == registry['case_count'] == manifest['total']
             and all(type(value) is str and value for value in ids) and manifest['case_ids'] == ids,

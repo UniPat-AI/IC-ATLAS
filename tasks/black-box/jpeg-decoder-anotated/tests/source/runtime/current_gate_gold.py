@@ -172,7 +172,6 @@ def validate(private, grader, runtime, *, binding=None, output=None):
         'producer': ledger['producer'], 'binding_sha256': sha(binding), 'binding': artifact(binding),
         'case_count': len(cases), 'case_ids': expected, 'cases': checked_rows,
         'all_complete_gate_payloads_checked': True,
-        'legacy_source_qualification_registry_preserved': True,
         'historical_registry': artifact(registry_path), 'hardware_graph_sha256': ledger['producer_binding']['hardware_graph_sha256'],
         'producer_binding': ledger['producer_binding'],
         'source_correctness_scope': 'Existing independent source/gate qualification; this guard verifies current gold selection only.'}

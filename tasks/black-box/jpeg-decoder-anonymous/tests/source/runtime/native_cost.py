@@ -59,7 +59,7 @@ def measure_complete_submission(intake_path, binding_path, full_f_path, manager,
     cases = capture.capture(power_config, intake_path, binding_path, full_f_path,
                             source_plan, root/'native-capture', manager)
     current_validator = load({'path':str(HERE/'current_power_gold.py'),
-                              'sha256':'9846a33b083f8354ce83e904a634ece74a12984ff1f9642b316e1c6e19fb5724'},
+                              'sha256':'4ff993a486162cc2f40775e655933eefebd1fe6edb223af069d4b93e87dad7b9'},
                              'same_actual_P_current_gate_gold')
     current_proof = current_validator.validate(cases,Path('/opt/grader/boundary'),full,
                                                 root/'current-power-gold-validation')

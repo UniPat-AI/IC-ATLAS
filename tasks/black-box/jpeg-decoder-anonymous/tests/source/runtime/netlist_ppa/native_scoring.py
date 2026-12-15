@@ -16,7 +16,7 @@ BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
-POWER_SHA = '7a6c409d878e590dc1bc4c9c734883c3a014729d465b4313e54ff0963f33edf5'
+POWER_SHA = '4bc89fbfca7d0121cc8bf724ff1ab518ae2226f38afa4d1eff442bfbe2a0f565'
 RUNTIME_SHAS = {'bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638',
                 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'}
 
