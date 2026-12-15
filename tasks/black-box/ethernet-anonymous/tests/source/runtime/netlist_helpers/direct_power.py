@@ -300,7 +300,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
     plan = json.loads(Path(power_plan_path).read_text())
     scoring = load(support['scorer'], '_chip_direct_power_fixed_scorer')
     if support['scorer']['sha256'] != '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529':
-        raise ValueError('direct P requires unchanged product-v5 scorer')
+        raise ValueError('power measurement requires the pinned scorer')
     planned_cases, plan_sha = scoring.validate_power_plan(plan)
     if plan['library_sha256'] != cfg['liberty']['sha256'] or plan['constraints_sha256'] != scoring.canonical_sha256(cfg['constraints']):
         raise ValueError('fixed power plan library/constraints differ from this analysis')

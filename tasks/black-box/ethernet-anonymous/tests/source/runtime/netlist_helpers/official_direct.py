@@ -4,7 +4,7 @@ The trusted F grader writes the job after writing its immutable full result.
 This stage never reads an agent-provided measurement, synthesizes a circuit,
 compiles a simulator, or replays a case. Fixed power cases must already retain
 their own waveforms from the exact typed F compilation. Numeric work is direct AD and the
-qualified native power core; the unchanged product-v5 composer validates it.
+qualified native power core; the pinned composer validates the measurements.
 """
 import argparse
 import hashlib
@@ -15,10 +15,10 @@ from contextlib import contextmanager
 import signal
 import threading
 
-COMPOSER_SHA = 'e07bcfbd82e1eee207d23b70e3326aa046bc0f27a60d8ca95929e69de6f9fcb1'
+COMPOSER_SHA = '382202837d1ce82b20247e4c58829bf0e52174229364edd11ba85bf384f09082'
 RUNTIME_SHA = 'bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
-PLAN_SHA = '43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f'
-POWER_SHA = 'a79d90e207008b3a1926c8d1ba781e19822a0cfdf1786badbeb2bed738c81a68'
+PLAN_SHA = 'd7ddc55e7ce3204a6152553cc27f2814989ab6d72f253c2ec15ab35da8bba4f8'
+POWER_SHA = '7bf461439bdf6093ef3022fa8459a25661b77ee3db7fead638e5c2b8e4b02c2a'
 INPUT_SHA = '8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 

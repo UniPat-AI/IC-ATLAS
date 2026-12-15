@@ -1,4 +1,4 @@
-"""Read-only typed receipt composer for the unchanged product-v5 formula.
+"""Validate the typed measurement receipts.
 
 Native F model, P-only scalar-state estimate, declared storage-X transformation,
 actual compiler closure, full-case comparisons and activity are independently
@@ -17,7 +17,7 @@ CORE_SHA = '90d18e4b9fc1b439dd850d31f15cac477da111cb891a63a33f0852a076c88821'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 INPUT_SHA = '8db716b3d90f5e597300f3bd3cc2031e71f671e2b24f31524583ed1458482bce'
 CYCLE_SHA = '21a1fe0b7cc37ff005f2cfea815b0dc16fbf93996df813c5a433a72376f6efea'
-POWER_SHA = 'a79d90e207008b3a1926c8d1ba781e19822a0cfdf1786badbeb2bed738c81a68'
+POWER_SHA = '7bf461439bdf6093ef3022fa8459a25661b77ee3db7fead638e5c2b8e4b02c2a'
 POWER_INIT_SHA = '0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
 POWER_STIMULUS_SHA = 'cd66bb442b09f04258c740af50418d2d450d779eb028e3519f4644256793ea6e'
@@ -545,7 +545,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the fixed cases."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -624,9 +624,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=measured_plan_ref,
-        context_only_migration=measured_plan_ref['sha256'] != manifest['power_plan']['sha256'],
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only original typed-cycle receipts; unchanged product-v5 reducer.')
+        mapping_executed=False, composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,

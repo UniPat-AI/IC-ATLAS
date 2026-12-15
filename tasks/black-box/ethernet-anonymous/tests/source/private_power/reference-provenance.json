@@ -1,13 +1,11 @@
 {
-  "actual_measurement": {
-    "path": "external-evidence/be0f7c137281f89fc84953d3",
-    "sha256": "e199d463db96ae57c0686cb22dd1dd4500396c546429af7c2e39b46638028d36"
-  },
-  "canonical_core_sha256": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
-  "format": "chip-reviewed-rollout-reference-provenance-v1",
-  "review": {
-    "path": "external-evidence/b1b56345e7ee27712ef346e8",
-    "sha256": "66b8cb07937dbb87f4820d795a1dc7d5c3c8b0f37e9db3ea809f3824e63e3c5c"
-  },
-  "rules_changed": false
+  "format": "chip-measured-reference-provenance-v1",
+  "structural_core_file_sha256": "929dc5d948aa148fcfdc851b87cec68f25602e583ad5367f17fb4a812878365c",
+  "raw_measurement_sha256": "f29694552b35d11524a0a88a86c85bf29cab5fa4fd3206b845c4b76cf0c96c71",
+  "functional_result_sha256": "8fbcfe6aa79d582d803ee6d8d13ee3bb06b8088de6520ea83a4281cd8e692011",
+  "submitted_netlist_sha256": "02add42d20b44352f6a249f5a44fea862a7a816ad7960a6026b816cb3dab709b",
+  "hardware_graph_sha256": "c070f5439f25b51e72e975c42ef0c13793ce6d2970498e3afc8ded9c936fc9df",
+  "functional_netlist_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
+  "mapped_netlist_sha256": "928b67ff7be91cfe5d54588cce3ceb94ffe8f41cebfd0f61864bc9265f079cb2",
+  "initial_state_sha256": "b1b1cb94ffd1e1a630aff9cdc1dbb82d5139a0ab00b4f9657cddca1a1eaae8b4"
 }
