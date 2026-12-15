@@ -2,7 +2,7 @@
   "ad_context_id": "7b62f41336753ae0d1c2b65056a97ed0c8f31c48b763e1958cd4d8f9084e022e",
   "ad_sha256": "b394857dbd7b1fa70114e858b25ea60a2735f57fd31c9314b72a3e4cbdb0fc46",
   "area": 51905.112,
-  "configuration_sha256": "5e93d1d459c6ab3371c0991da35bd35e06e0cf81adbd933e4f3fde76f2b9c1a3",
+  "configuration_sha256": "c8679120aef37c525cd0b408a0e1980d17fb8a06463fdd577f030905fceaa93f",
   "delay": 25.477797000000002,
   "delay_definition": "reference_period_ns * max_over_capture_domains(max(0, 1-worst_setup_slack/capture_period_ns)); explicit waveforms/generated clocks/async groups, characterized clock-cell propagation, fixed zero wire parasitics",
   "delay_metric": "normalized_required_period_proxy",
@@ -26,12 +26,12 @@
         "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
         "compiler_uid": 1002,
         "cwd": "/logs/verifier/power/long_8x8x32_k3x3",
-        "elapsed_seconds": 8.379112310009077,
+        "elapsed_seconds": 15.072864909889176,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
           "path": "/logs/verifier/power/long_8x8x32_k3x3/capture.stdout.runtime.json",
-          "sha256": "ae28025b6b4c6488214bbc620269e34cb237cc91735d44d7a9d4715db95a3f07"
+          "sha256": "752b038031b4309f551fb530037e7812c7540718f7213de21275b6d5efb88333"
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -42,7 +42,7 @@
       "duration_ns": 20000,
       "energy_j": 2.8448589146140004e-08,
       "id": "long_8x8x32_k3x3",
-      "metric_sha256": "c4ec35c32bd3dbe0cf1c5bc01ab75263056f54190186c531febe3f0d4ce2aa3b",
+      "metric_sha256": "9564244ed737ae56da42648fdf0ea33fe3d45f7b2cce9c88580553c7a1b9f3bf",
       "power_w": 0.001422429457307
     },
     {
@@ -61,12 +61,12 @@
         "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
         "compiler_uid": 1002,
         "cwd": "/logs/verifier/power/multi_1",
-        "elapsed_seconds": 4.924073711968958,
+        "elapsed_seconds": 10.42750222608447,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
           "path": "/logs/verifier/power/multi_1/capture.stdout.runtime.json",
-          "sha256": "585e06074d5a2d024b91024ee8b809cc01753f369e7711c86a25ee2c9d11b828"
+          "sha256": "bd31c965609995b3fa5295cbbc101dde9c1a2a551169f357fc796d2ac079f43d"
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -77,7 +77,7 @@
       "duration_ns": 20000,
       "energy_j": 2.6234714314340003e-08,
       "id": "multi_1",
-      "metric_sha256": "24fdc9edc762fe962ae4d14a7e3c33d50f6e8efe4ff71cbc3f98038f178d0ee8",
+      "metric_sha256": "c21f3200b3b9295b3a68010cdf4abf95715159543de40dcd97c0b1a09a1da822",
       "power_w": 0.001311735715717
     },
     {
@@ -96,12 +96,12 @@
         "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
         "compiler_uid": 1002,
         "cwd": "/logs/verifier/power/act_switch_1",
-        "elapsed_seconds": 5.377785925986245,
+        "elapsed_seconds": 7.633469511056319,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
           "path": "/logs/verifier/power/act_switch_1/capture.stdout.runtime.json",
-          "sha256": "5793d6b83a1384eb248e811f87406ce273b30b9bcbea40ce53dd6f4d95808a93"
+          "sha256": "a04d0e529fca03832d4e0041b8e73055e9b40072c0e6f587b58465b265c8ef30"
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -112,7 +112,7 @@
       "duration_ns": 20000,
       "energy_j": 2.6336978189640002e-08,
       "id": "act_switch_1",
-      "metric_sha256": "9bc4301363f86c312f329c9209b391d02eee23e62428a6c8d6e2b5ab797d35c5",
+      "metric_sha256": "cb42a63a002eb470acf7f8edf12fa51cd17c981458a1c0c1a30a97b5753fd49b",
       "power_w": 0.001316848909482
     },
     {
@@ -131,12 +131,12 @@
         "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
         "compiler_uid": 1002,
         "cwd": "/logs/verifier/power/long_9x7x64_k1x1",
-        "elapsed_seconds": 8.50501606008038,
+        "elapsed_seconds": 12.324116297997534,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
           "path": "/logs/verifier/power/long_9x7x64_k1x1/capture.stdout.runtime.json",
-          "sha256": "ccbb51c424de2ff7778c0e8a0e00ea30cae2ced6e6766d8bd32e2bddb2a35ff1"
+          "sha256": "866d339382272d61dcac521ab277bcdcb8cf1f478364e6726bbec19e1475b49c"
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -147,7 +147,7 @@
       "duration_ns": 20000,
       "energy_j": 2.9229230713100002e-08,
       "id": "long_9x7x64_k1x1",
-      "metric_sha256": "3eff3ac0fd3b4762728dd96ef0ca3f8fd4d8801aed114a5d24cf71168e75f5d0",
+      "metric_sha256": "fd9286479002d80aa111cb2b948b144746345b3727ed6fffa4820457975fbbfd",
       "power_w": 0.001461461535655
     },
     {
@@ -166,12 +166,12 @@
         "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
         "compiler_uid": 1002,
         "cwd": "/logs/verifier/power/act_prelu_channel_6x6x16_k3x3",
-        "elapsed_seconds": 6.64064832800068,
+        "elapsed_seconds": 9.95761840697378,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
           "path": "/logs/verifier/power/act_prelu_channel_6x6x16_k3x3/capture.stdout.runtime.json",
-          "sha256": "dfc72cec24cccfc1f7c25f0cdb0d77a8b5c65d0359ccd211be660ce1f3900e8e"
+          "sha256": "f914e7014e654bbe936a5c8b13746ae5ecdab5de9362a726eae74c22397ee261"
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -182,9 +182,9 @@
       "duration_ns": 20000,
       "energy_j": 2.8889742679900002e-08,
       "id": "act_prelu_channel_6x6x16_k3x3",
-      "metric_sha256": "10caf1f291089db63247a12a8be05b89d4272abff338393e5d27314891fb689d",
+      "metric_sha256": "37293c4fb790f7db642fea98f4efdb6adbbf1a2a0d09aa3869f01135c030a4d0",
       "power_w": 0.001444487133995
     }
   ],
-  "power_context_sha256": "0923ca6c1ee434ef52ca8740a1548880062bc02d00fcacce7b36878ba9161c18"
+  "power_context_sha256": "312597b9ce5b3a183bdefc40fc7e7e78475aa9d0d60534e2e77ab80689d13a4c"
 }
