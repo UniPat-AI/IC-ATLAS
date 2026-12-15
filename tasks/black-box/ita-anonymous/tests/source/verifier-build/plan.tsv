@@ -8,12 +8,12 @@ opt/chip/compute/ad-config.json	f	0o644	0	0	300428	9ddf8b3089adad788059e70bb2cb1
 opt/chip/compute/compute_verify.py	f	0o644	0	0	15272	d5f910d473186449c909e0178a9c8dc8359f84628b840a2f56f667b7db1c4581
 opt/chip/compute/interface.json	f	0o644	0	0	2476	beb411d4b0f9e49431a0758db1d9dcfdcf4fdaae256ce3358da9f13e3ba081b9
 opt/chip/compute/pin_replay.v	f	0o644	0	0	2131	952c27a159528af321b13ab72d2f0ce31072109759975abb53c944b939d2ff5f
-opt/chip/compute/plan.json	f	0o644	0	0	68583	8146a3ecc860ed4a9fc26a0e588e250a599bcc48f5afd3147310c7b668dc925f
+opt/chip/compute/plan.json	f	0o644	0	0	68583	6ad5e9b81f4d312ffd95f8ea884e0fb2a008249f54fbb96df2c9d6ad95b6dd8c
 opt/chip/compute/power-config.json	f	0o644	0	0	301052	19b9e4fdc7cc6b70c4676ef70151c9fc8d7822417b3bdd228a61b3c1275e87c1
 opt/chip/compute/power-startup-inputs.json	f	0o644	0	0	1684	57f05dce9cb66838582d78e1ddb954b54f1aec3fe69a12d135b97ebba00ba6fe
 opt/chip/compute/power-startup-policy.json	f	0o644	0	0	942	5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa
 opt/chip/compute/power_startup.py	f	0o644	0	0	3252	24b02619eff5333431a28e88ebf635a393dbdfce408f7d0d92084c85c9375cad
-opt/chip/compute/reference-metrics.json	f	0o644	0	0	9370	e39f2e2fe562d59a3105455677cbb689a193db3141630bd3caf64ada4f87421d
+opt/chip/compute/reference-metrics.json	f	0o644	0	0	2312	7a737eddb4842cbcb4212849fda959326e70dd5450d63ce61d2b8d04dc245dff
 opt/chip/fixed-cells	d	0o750	0	1002	0	-
 opt/chip/fixed-cells/LICENSE	f	0o644	0	1002	2213	361e9d7d8c20713015e441b6d22193b134e06cdc7f407be9625d243f68d5ae8e
 opt/chip/fixed-cells/NangateOpenCellLibrary.v	f	0o644	0	1002	220307	7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363
@@ -3828,7 +3828,7 @@ opt/ppa-cad/share/yosys/xilinx/xcu_dsp_map.v	f	0o644	0	0	881	13b2916d655a8256b9e
 scratch	d	0o1777	0	0	0	-
 tests	d	0o755	0	0	0	-
 tests/compute	d	0o755	0	0	0	-
-tests/compute/reference-metrics.json	f	0o644	0	0	9370	e39f2e2fe562d59a3105455677cbb689a193db3141630bd3caf64ada4f87421d
+tests/compute/reference-metrics.json	f	0o644	0	0	2312	7a737eddb4842cbcb4212849fda959326e70dd5450d63ce61d2b8d04dc245dff
 tests/test.sh	f	0o755	0	0	194	a04181b92e1464894cb6f2e797659f87afef750a83bae5feb535603acdcad8ce
 tests/wlm-stage.json	f	0o644	0	0	604	bb1b2a1910764386edf1caed5891822b9dc03e33e46c53ec041181049d08239d
 tests/wlm_stage.py	f	0o644	0	0	10402	0c44a6738cd852e358a7d8bf9f237782a8a2707203021fd6963efeea91006902

@@ -8,9 +8,9 @@ opt/chip/compute/ad-config.json	f	0o644	0	0	302771	0e00e72ddb54f0eddfba23367db84
 opt/chip/compute/compute_verify.py	f	0o644	0	0	13460	fe896c3a71ae414a62e90748a92d2d0c3e7155f057e3f06129ed94a6447b4db9
 opt/chip/compute/interface.json	f	0o644	0	0	4688	46f2e6db223864bd7729fb668ca8b4dcd81713a2efac7a72c8386fce62bb508b
 opt/chip/compute/pin_replay.v	f	0o644	0	0	3045	3f0aa4b41443b2782fbda13b8aab52fdb3fff533d15457af102f05eda602a570
-opt/chip/compute/plan.json	f	0o644	0	0	52245	68bd4186ffcdcb614da0ecd2c202931da264251aa55758a1b44ee7b423dde626
+opt/chip/compute/plan.json	f	0o644	0	0	52245	67483cf1ff4c0fe517fe85313d4c085d641a05af3160c0254bbeab0a289b46f9
 opt/chip/compute/power-config.json	f	0o644	0	0	305279	287c5aa46062560c2aaaf4e7478302d6fea2004a16cc0b07618b7378abc8eb57
-opt/chip/compute/reference-metrics.json	f	0o644	0	0	9008	d8cccad130b071f70d18cb5ad7594483e2ef2fb956a29397af79d510c7d19ca9
+opt/chip/compute/reference-metrics.json	f	0o644	0	0	2139	ce1de6de83b6e12029534254c2fe7bb87a7a2e62a1271832911b97a690329744
 opt/chip/event-order-profile.json	f	0o644	0	1002	845	047e66d29a1392b14980492dae79807a88530493fa4bc1d64f5aac39c99d0238
 opt/chip/fixed-cells	d	0o750	0	1002	0	-
 opt/chip/fixed-cells/LICENSE	f	0o640	0	1002	2213	361e9d7d8c20713015e441b6d22193b134e06cdc7f407be9625d243f68d5ae8e
@@ -4328,7 +4328,7 @@ opt/ppa-cad/share/yosys/xilinx/xcu_dsp_map.v	f	0o644	0	0	881	13b2916d655a8256b9e
 scratch	d	0o1777	0	0	0	-
 tests	d	0o755	0	0	0	-
 tests/compute	d	0o755	0	0	0	-
-tests/compute/reference-metrics.json	f	0o644	0	0	9008	d8cccad130b071f70d18cb5ad7594483e2ef2fb956a29397af79d510c7d19ca9
+tests/compute/reference-metrics.json	f	0o644	0	0	2139	ce1de6de83b6e12029534254c2fe7bb87a7a2e62a1271832911b97a690329744
 tests/test.sh	f	0o755	0	0	194	a04181b92e1464894cb6f2e797659f87afef750a83bae5feb535603acdcad8ce
 tests/wlm-stage.json	f	0o644	0	0	589	ad4683ed47240ffd2582db4b650e3544cf30cbeeb8be880ea7c0d075f2f4f492
 tests/wlm_stage.py	f	0o644	0	0	10402	0c44a6738cd852e358a7d8bf9f237782a8a2707203021fd6963efeea91006902

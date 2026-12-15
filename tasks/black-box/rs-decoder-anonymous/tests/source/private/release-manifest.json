@@ -11,11 +11,11 @@
     },
     {
       "path": "/metadata/functional-workload-evidence.json",
-      "sha256": "b58c41b532067336b328a8526ec4689f8db37752819d823ef7e24ed8870a9cc9"
+      "sha256": "b0dd545bd1a301fa9ffa75c1f397e287bfe7ca2e0d514197a88346637a864f62"
     },
     {
       "path": "/metadata/canonical-configuration.json",
-      "sha256": "92197caf4476ddbf007822feabc34877646a2be658bf49d1bf3b5bd5cf73ded6"
+      "sha256": "1651f5a01b45459735c869629503a969ae67a7ab66b67c257c55c29935ca9635"
     },
     {
       "path": "/metadata/canonical-policy.json",
@@ -27,7 +27,7 @@
     },
     {
       "path": "/direct-engine/boundary-map.json",
-      "sha256": "ef0cf7a47207520458aac52304d9ba93f468d94234f098e3868edb3a7df77c72"
+      "sha256": "aebb68d0203d4b51efecc05a2935235aabc8b234c2ec92f0791864e8c4d571fb"
     },
     {
       "path": "/opt/grader/configs/direct-config.json",
@@ -92,44 +92,6 @@
     {
       "path": "/opt/grader/rs_auxiliary.py",
       "sha256": "affbf313d3f1f17dedeac4d1a0b86511ef3bb5ef022cba17b9ad8f0a0e1b588d"
-    }
-  ],
-  "author_production_proof": [
-    {
-      "path": "external-evidence/39ad87a65a4dc7a81bba5ab8",
-      "sha256": "1b29425764e29b3e742cca8aebf9acfe59dbb150be0bfa38767abe6619922bbe"
-    },
-    {
-      "path": "external-evidence/002fe7a91e0ebc55624ef4a4",
-      "sha256": "61265e7f699301d7152bb8f0a6ae236f03d9efacd29cba9f05250b2e1c43390c"
-    },
-    {
-      "path": "external-evidence/3daf9c54d48062fb70731ac3",
-      "sha256": "2115113ca51bbe20384c5ca4c2c51a82a3f6a1c4ee58642492a6b648e4adfc62"
-    },
-    {
-      "path": "external-evidence/1a36646959c5ac08da42ad58",
-      "sha256": "7931cf1d6fb4520c8b76df03f063a3d35ad94405202bc866ff3b390671ba0d19"
-    },
-    {
-      "path": "external-evidence/b7099c5acb8f281093f099ea",
-      "sha256": "5a8da4ee0e651901bfb576813f5aafa6304409d513d0cb99eecc673aed40b379"
-    },
-    {
-      "path": "external-evidence/00e7c54a069307d5fecd212c",
-      "sha256": "0a4f229f69f2aeee0c1bf088bf6c17cc27139e04bc96e1841f62261147488b6d"
-    },
-    {
-      "path": "external-evidence/37dcc70e34ca68497d9ff367",
-      "sha256": "c5731e662df0b7d566324f05ff08fe52fd50c8df81244f7fa321c03957e3499f"
-    },
-    {
-      "path": "external-evidence/c26e9ae15ff574b3e1cefa36",
-      "sha256": "12bb29c5a2168371db0eab9bffba14512016511c2ca0313f222c9b0fc982fffe"
-    },
-    {
-      "path": "external-evidence/ae9bf94c8b05231b46e4f4d7",
-      "sha256": "2e29d3325ca7b9b69da9aec7a41541d3b9172631a839ff00c744bc49e30d2275"
     }
   ],
   "case_ids": [
@@ -1139,7 +1101,7 @@
   "gold_symbols": "01x",
   "known_bits": 75228978,
   "mask_rule": "output2_known_zero_masks_output0_and_sram_request_enable_one_only",
-  "mask_rule_text": "output0 is x in every row whose output2 is a known 0 (v1 rule); waddr and wdata are x unless we = 1 in the same sample; raddr is x unless re = 1 in the same sample; output1, output2, we and re are never masked",
+  "mask_rule_text": "output0 is x in every row whose output2 is a known 0; waddr and wdata are x unless we = 1 in the same sample; raddr is x unless re = 1 in the same sample; output1, output2, we and re are never masked",
   "output_widths": [
     8,
     1,

@@ -222,5 +222,5 @@
       "public": "sram3_we"
     }
   ],
-  "policy": "v2 upstream-SRAM core: the private runtime uses the public port labels (identity map). Direction, width, declaration indexing and bit IDs are preserved."
+  "policy": "The private runtime uses the public port labels (identity map). Direction, width, declaration indexing and bit IDs are preserved."
 }

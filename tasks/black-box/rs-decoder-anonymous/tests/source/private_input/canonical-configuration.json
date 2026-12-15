@@ -3,12 +3,12 @@
   "task_kind": "rs_decoder",
   "configuration_id": "default",
   "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
-  "configuration_context_sha256": "65e14405f3cc6c45912422cbfea0437a5c0affc66bd841132a7345ce8137c197",
+  "configuration_context_sha256": "597b564776c22820fd9660c7b0cf014586ccd010ad12957a751bc1c1da4cc0fc",
   "context": {
     "task_kind": "rs_decoder",
     "configuration_id": "default",
     "parameters": {},
-    "boundary": "v2 upstream-SRAM core: the four SRAMs stay outside the submitted core; their read data are replayed as explicit input events 1 ns after each rising edge; no implicit memory in scored replay",
+    "boundary": "The four SRAMs stay outside the submitted core; their read data are replayed as explicit input events 1 ns after each rising edge; no implicit memory in scored replay",
     "input_format": "rs-sram-core-seven-fields-v2",
     "inputs": [
       [

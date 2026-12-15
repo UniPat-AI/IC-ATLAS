@@ -85,8 +85,7 @@ def validate_release(settings, root=Path('/')):
         raise RuntimeError('auxiliary case differs from final functional registry')
     return {'auxiliary': auxiliary, 'format': 'chip-native-corpus-release-check-v1', 'passed': True,
             'manifest_sha256': settings['manifest_sha256'], 'case_ids': ids,
-            'rows': rows_total, 'known_bits': known_total, 'sample_events': sample_events,
-            'author_production_proof': manifest['author_production_proof']}
+            'rows': rows_total, 'known_bits': known_total, 'sample_events': sample_events}
 
 
 def main():
