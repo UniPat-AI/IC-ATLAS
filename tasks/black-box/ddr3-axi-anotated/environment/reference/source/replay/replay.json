@@ -10,7 +10,6 @@
     "timeout_sec": null
   },
   "native_backend_config_sha256": "421b7decf9284451e9398a267821b6a211c814c8c9b4aadb13f1202eab02422c",
-  "note": "v2: the reference core (all storage arrays inside, no SRAM) with the unchanged row driver layout; exact original official Nangate model with TETRAMAX/no-NTC/no-RECREM/no-specify/no-SDF profile.",
   "run_time_tools": [
     "bin/vvp",
     "libexec/vvp",
