@@ -8,7 +8,6 @@
   "qualification_evidence": {
     "reason": "The handed-over runtime uses different real ivl/vvp ELF and vvp.tgt despite identical wrapper hashes. R2 correctly refused mismatch before HDL compile. Current closure is independently pinned and will be tested."
   },
-  "qualification_scope": "Current actual tool family, exact no-nodangle configuration deletion; task native source/outputs and P event/pin validation pending. No transfer of old ELF qualification.",
   "qualified_runtime_relative_files": {
     "bin/iverilog": "6d84be4052a92cf7184c7149506f5db6ac251f99e438a96ae3ce33f326e2ff9d",
     "bin/vvp": "9f6d770762b5e77d81216e5f21a634028a9ee062a724eeb116980bdb6cb110cc",

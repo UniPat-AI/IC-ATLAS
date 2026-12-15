@@ -2,7 +2,7 @@
 import hashlib,json
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-PROFILE_SHA256='5eb3f69b07112c490a03129cfecfcf07f45c0124775109466022c7054e532ac0'
+PROFILE_SHA256='6ce1c47d5883643998f3bacacfb150fb973785f9ef4339deeb34c1e46da79d15'
 def sha(p):
  h=hashlib.sha256()
  with Path(p).open('rb')as f:
