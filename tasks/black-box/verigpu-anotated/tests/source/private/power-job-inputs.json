@@ -32,7 +32,7 @@
   "format": "chip-verigpu-private-power-job-inputs-v1",
   "functional_workload_evidence": {
     "path": "/opt/circuit_private/functional-workload-evidence.json",
-    "sha256": "b2fa9526cbfe39ce52a523e6236bca9dba1fa3945c0310e1035f2e95ae978f1e"
+    "sha256": "ed5b0dc5f9a9a29906af9d6ec3cc513398499044065c71c4782165ca77880403"
   },
   "job_template": {
     "ad_config": {
@@ -99,11 +99,11 @@
     },
     "verifier_config": {
       "path": "/opt/circuit_private/verifier.json",
-      "sha256": "0bdcc74f54b879173e358c9744e90f06b36c311853f6d4020e7b4ff941fc974b"
+      "sha256": "b3c5873034c717607c2eac770d787ecf35231a3743376efec244ad9d61f17e80"
     }
   },
   "power_plan": {
     "path": "/opt/circuit_private/power-plan.sealed.json",
-    "sha256": "0478611a6674852e5e099fd03ed0a029d1eb4f5df4dfedc2ed18e1811af2a14c"
+    "sha256": "8f8f1f8e3516127d8a53997802bd09e05d88ebefaaff0d0f050e9b2ee8c0b43d"
   }
 }

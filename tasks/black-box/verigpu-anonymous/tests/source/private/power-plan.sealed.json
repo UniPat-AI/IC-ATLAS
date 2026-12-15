@@ -141,12 +141,11 @@
     "launch-reset-abort-restart"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "13dd9c4c91f98b18e74403526970b12ca9f1c46e82bade562503eb7725d9b68f",
+  "functional_workload_sha256": "9a985a1ac143b582dd357019064206378efb0824221c4b965619105727d5624b",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "power_context_id": "81260b24acec4687e4b60f6fe4802cbe48411d9ad4b4e2e08a12cb1de1716006",
-  "qualification_scope": "Seven existing activity domains, current normal-memory program stimuli; post-real-initialization active body through final visible operation plus20 cycles, bounded by case end. New P baseline required.",
   "source_plan": {
     "path": "/opt/circuit_private/power-plan.inputs.json",
-    "sha256": "df96c13aa3a7f53b8e01c88df2d38c2c9277550ef6b48345a6720bbf28aabf70"
+    "sha256": "60fbe54ddf2120c024015f22a9527d68f2f6e10dc165cfd9eab02040574394d4"
   }
 }
