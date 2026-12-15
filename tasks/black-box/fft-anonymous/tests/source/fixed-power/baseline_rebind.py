@@ -1,4 +1,4 @@
-"""Runtime original numerical API plus an explicit sealed-reader baseline relation."""
+"""Read the sealed baseline and verify its measurement context."""
 import ast
 from copy import deepcopy
 import hashlib

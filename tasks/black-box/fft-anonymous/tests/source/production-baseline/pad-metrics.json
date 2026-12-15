@@ -1,15 +1,15 @@
 {
   "actual_measurement_power_plan": {
     "path": "/p3/power-plan.sealed.json",
-    "sha256": "09cd253a710fcf3197295a741cd7803615a6f1986f8ec9738a0f6144d2cf8776"
+    "sha256": "9ca4a1b19cb9e3a4e60ed8c99f12b7eb349f49ff59707ee5e000eb9711149428"
   },
   "ad_config_sha256": "7488f12f3102eaaf52f0542fddf95aacf25a317f65b162a8239f6e5fa668ceb9",
   "ad_constraints_sha256": "5747ff655b50f4ef2018fa22fc7ad8aa4eb8a22515b883616636d30b7f1d92b3",
   "ad_context_id": "390a9b114db42d060c342bca7d53b9ebd25f9c0676e492783d5be85c82e2bde2",
   "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "ad_measurement_id": "e823cbca7d13f77ea80e4086afd8c24ec63edc4599cc02aa7265ba870cf53e14",
-  "ad_metric_sha256": "abe6aab0128265d840bebd54f31ada5a1362caf716b35192215be5261b24819f",
+  "ad_measurement_id": "39f88c0e28c490ef4e0e36fa9254ea147d866441fa61f4d0e325571a7449a07f",
+  "ad_metric_sha256": "2efdd76423ec7e39f1a0da493e81e76cad11c2e7fb6010bddf10f02a97858e11",
   "area": 51329.754,
   "area_unit": "um^2",
   "configuration_id": "n1024_b0_d16_c18_h64",
@@ -34,10 +34,10 @@
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "mapped_json_sha256": "6fe5a6f985ea41223b0f0adae6e1f3a22b4f1a7e7f0f147c17c8e4d9c8fc193c",
   "mapped_netlist_sha256": "4b98801232a637bb39fb3516e7eb392d6d60d70ed9c02ad68617d90fce296ed8",
-  "measurement_id": "925d6a33727e67fc86893d8223e02141dbbb51bef61d32189702fd21cb482a5d",
+  "measurement_id": "6a10761913d69443e45aa024979f3baddd3aad27cda2a761ce3634a1086484c6",
   "power": 0.005397523038063068,
   "power_case_count": 3,
-  "power_context_id": "018b4132411ed37a03679563903c29a65071139f5bc0fed378e889532f5f5a77",
+  "power_context_id": "160c1d0edef84c648d5fd37c46c3f87b5226cdb8370ecf4221c32b126c47f363",
   "power_duration_s": 5.1170000000000006e-05,
   "power_energy_j": 2.761912538576872e-07,
   "power_evidence": {
@@ -46,23 +46,23 @@
     "ad_context_id": "390a9b114db42d060c342bca7d53b9ebd25f9c0676e492783d5be85c82e2bde2",
     "ad_engine_sha256": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-    "ad_measurement_id": "e823cbca7d13f77ea80e4086afd8c24ec63edc4599cc02aa7265ba870cf53e14",
-    "ad_metric_sha256": "abe6aab0128265d840bebd54f31ada5a1362caf716b35192215be5261b24819f",
+    "ad_measurement_id": "39f88c0e28c490ef4e0e36fa9254ea147d866441fa61f4d0e325571a7449a07f",
+    "ad_metric_sha256": "2efdd76423ec7e39f1a0da493e81e76cad11c2e7fb6010bddf10f02a97858e11",
     "cases": [
       {
-        "ad_metric_sha256": "abe6aab0128265d840bebd54f31ada5a1362caf716b35192215be5261b24819f",
+        "ad_metric_sha256": "2efdd76423ec7e39f1a0da493e81e76cad11c2e7fb6010bddf10f02a97858e11",
         "duration_s": 2.0470000000000002e-05,
         "energy_j": 1.3540089690591482e-07,
         "id": "long_natural_n1024",
         "mapped_netlist_sha256": "4b98801232a637bb39fb3516e7eb392d6d60d70ed9c02ad68617d90fce296ed8",
-        "measurement_id": "5cd2d428c5ef68afb4a732c466fd66d6532e7c195bb5efbeef6b5fb04c75f5b8",
-        "native_metric_sha256": "faf5c17de047c001a04c74489c497bd617109d5839e8ecabf8f2237ebcaddee4",
+        "measurement_id": "150be97a60441fa5d9a4c7352b752ddf747d11396a9865b52a619be594ea882e",
+        "native_metric_sha256": "feba6e52b9b3857f94a620703d0ac6016137388ce5d8b00f2376f9790b76c5e5",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
           "canonical_stimulus_sha256": "1a66df8063f689f482d690ba12a28b79a70fd5e459e09273c577632987dc471e",
           "comparator_sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a",
           "cycle_exact": true,
-          "driver_request_sha256": "cc932ecbe577194c2c3d7a3a040a6118b7c86c2e603160ea619c02540c5ba6e1",
+          "driver_request_sha256": "00dbfb8f21976186f226bd087bd0b376054a454406c5f7227432a98b94c55682",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "long_natural_n1024",
@@ -72,28 +72,28 @@
           "output_trace_sha256": "56f6d83a9824727c43f255efc76ffe9108b75bf6224d055bead4df6a1c1d96be",
           "passed": true,
           "reference_sha256": "3528143de164ece9b419b92788e071da78069f190ab96c844f7f9ce128f705c5",
-          "replay_sha256": "6b985eba435fcf1bd817d9840b0288bc421c81a36d2fe3387e3eefe9eb8f2bd7",
+          "replay_sha256": "9515b885035284aa4b687a74a4ffcbc803eb7a781ae0e384a644c100abc26d50",
           "samples": 4203,
-          "vcd_sha256": "2a80aa7a3ff61085028666adbd2e167bfd595544406ff3c7fb57b8b789c9eed0"
+          "vcd_sha256": "054b043773e3f6c7b50788ae60b6d2a0c6b6adfad1133e54fc1d0530971bcec8"
         },
         "stimulus_sha256": "6694abf4acb5b65226fd9c9ce8993c7cbae32ef99b35840ef87bbcc46fecb0e0",
-        "vcd_sha256": "2a80aa7a3ff61085028666adbd2e167bfd595544406ff3c7fb57b8b789c9eed0",
+        "vcd_sha256": "054b043773e3f6c7b50788ae60b6d2a0c6b6adfad1133e54fc1d0530971bcec8",
         "window_sha256": "1682406b72a379ce2dc6b07af64d1d307e8290306cbe44249ba0af377366cea3"
       },
       {
-        "ad_metric_sha256": "abe6aab0128265d840bebd54f31ada5a1362caf716b35192215be5261b24819f",
+        "ad_metric_sha256": "2efdd76423ec7e39f1a0da493e81e76cad11c2e7fb6010bddf10f02a97858e11",
         "duration_s": 1.023e-05,
         "energy_j": 5.8343718177641827e-08,
         "id": "max_inverse_numeric",
         "mapped_netlist_sha256": "4b98801232a637bb39fb3516e7eb392d6d60d70ed9c02ad68617d90fce296ed8",
-        "measurement_id": "fc031d7dff3d8ac176e2b71f222435b2fc59b3c7f71c20ab8e98e1fddcf09381",
-        "native_metric_sha256": "9bd1a258b5137ed1658aeef236bb5eacdb2cdf6306aa63520935eea7ff411dde",
+        "measurement_id": "cfce3c31b88ce3456798ca2635eaaed9aa74d0a1a392b7ae1a876752d0c995cf",
+        "native_metric_sha256": "e72fc171992476f22b796008bc4411e05eb0ee712ff3520f081bf68fbba184e2",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
           "canonical_stimulus_sha256": "9def5c932a647244bb998549bef572b8f993ed1255ce1c295c845ef32f248837",
           "comparator_sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a",
           "cycle_exact": true,
-          "driver_request_sha256": "6d59a15f629c36a7cb56be478f372356dbcc45a99b4b530e4f77edf2c436acf7",
+          "driver_request_sha256": "720a8f53ee088c3de929832cc72b2457750485da30e5ccecdc56287e240bcd30",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "max_inverse_numeric",
@@ -103,28 +103,28 @@
           "output_trace_sha256": "4edcb91d13e6dab447264b7a44bad175bdd27010d3ba28f280c870d7ebf784a8",
           "passed": true,
           "reference_sha256": "5334342d3ec89c449c95c0e0cf0ebba0c2a233659833695eca7f2af997e4421f",
-          "replay_sha256": "7755884058ba089cf656eb3a1499123b65da362a42701c5f47385dc09c253ef2",
+          "replay_sha256": "569f9915051c870c3a627bd6fa6b33bb7570e714f3e9033fc87c078a119e42b0",
           "samples": 3189,
-          "vcd_sha256": "36f29cbd494b5323ebc61a519e61f6ab21987c53d0ee73e62964ccb92be862ce"
+          "vcd_sha256": "78d1292d69178f74ea3b99a4ec338d53628c46f24dd7f8873713afe4a368aa65"
         },
         "stimulus_sha256": "9b91c2446ac936a69dc467793e988e4d1690f427fdef6d77fa663510df76ec79",
-        "vcd_sha256": "36f29cbd494b5323ebc61a519e61f6ab21987c53d0ee73e62964ccb92be862ce",
+        "vcd_sha256": "78d1292d69178f74ea3b99a4ec338d53628c46f24dd7f8873713afe4a368aa65",
         "window_sha256": "6a358b175ce33e9a23aec7a8f354bd3e7b1d9c86086fe95bb7d96e9a5bfcaa6d"
       },
       {
-        "ad_metric_sha256": "abe6aab0128265d840bebd54f31ada5a1362caf716b35192215be5261b24819f",
+        "ad_metric_sha256": "2efdd76423ec7e39f1a0da493e81e76cad11c2e7fb6010bddf10f02a97858e11",
         "duration_s": 2.0470000000000002e-05,
         "energy_j": 8.244663877413059e-08,
         "id": "max_reset_receive_half",
         "mapped_netlist_sha256": "4b98801232a637bb39fb3516e7eb392d6d60d70ed9c02ad68617d90fce296ed8",
-        "measurement_id": "562ecc22f71fd6e12beb7063acdd2f4d0ad8321c8f37804b1a452f49a7416f09",
-        "native_metric_sha256": "4dd110c305cd8723a1ac3fbced279e8b082db6dbe05b2f6d94255a31d5ed913b",
+        "measurement_id": "a01e5e28a186d1a9cf557fc05ec7948459b856fcf2ac09b1a37d42a838ae3dca",
+        "native_metric_sha256": "49358300b71546c5d926d1d14a0933ee1058b742e45f0c7ed6c2f878605ae40e",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
           "canonical_stimulus_sha256": "8dbe2bb04fc5ebcbe96926fadea69f9a2a70762acefb2c1ecbe093a5204043bf",
           "comparator_sha256": "79487999ab2b729768ebf44cdcb8051fe65aa775baddd52302b1519ed1f4111a",
           "cycle_exact": true,
-          "driver_request_sha256": "7d92a1e052afb95f995add6af393f6995ee1b4c6813ecebf8c5319ef4cffb223",
+          "driver_request_sha256": "5abb48f2060c65c460298b1dd46d76c91f6b125cd1171559c5ffb03de00aebb6",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "max_reset_receive_half",
@@ -134,12 +134,12 @@
           "output_trace_sha256": "e9fef44b0186f1fcb66a76cb3dc08a63fdfd06b00d241301e37c8ead48a8ea51",
           "passed": true,
           "reference_sha256": "2f7b9efefb27db47f4a4140951e39bc38126d7c9d12846fe2421f01f078aa811",
-          "replay_sha256": "fe5e49360df85bb71b9b86b1e5709aba371199bd0b4233e8e3ba767ddc982bf6",
+          "replay_sha256": "d980344010fca72c2ef6984499a1d0039c52324c4fe83d8409b589cc93b6823b",
           "samples": 8801,
-          "vcd_sha256": "51115123a1fe749637dbaab80113e03a1d19e9830733fa59d32c56d9c1adbc4e"
+          "vcd_sha256": "2c47a29554073d92809e721cfc13e997a4d8c0473cd7587b1ad23e06d2f367e1"
         },
         "stimulus_sha256": "62faac1f1e17c8ae334f343391192c099356ba4858550c7192c1809d2b991c9d",
-        "vcd_sha256": "51115123a1fe749637dbaab80113e03a1d19e9830733fa59d32c56d9c1adbc4e",
+        "vcd_sha256": "2c47a29554073d92809e721cfc13e997a4d8c0473cd7587b1ad23e06d2f367e1",
         "window_sha256": "8a640d749ea53a1f2f94aeb3c401af47ac38a6d680c8753111b9b2e2c7c276d8"
       }
     ],
@@ -156,9 +156,9 @@
     "mapped_netlist_sha256": "4b98801232a637bb39fb3516e7eb392d6d60d70ed9c02ad68617d90fce296ed8"
   },
   "power_measurement_ids": [
-    "5cd2d428c5ef68afb4a732c466fd66d6532e7c195bb5efbeef6b5fb04c75f5b8",
-    "fc031d7dff3d8ac176e2b71f222435b2fc59b3c7f71c20ab8e98e1fddcf09381",
-    "562ecc22f71fd6e12beb7063acdd2f4d0ad8321c8f37804b1a452f49a7416f09"
+    "150be97a60441fa5d9a4c7352b752ddf747d11396a9865b52a619be594ea882e",
+    "cfce3c31b88ce3456798ca2635eaaed9aa74d0a1a392b7ae1a876752d0c995cf",
+    "a01e5e28a186d1a9cf557fc05ec7948459b856fcf2ac09b1a37d42a838ae3dca"
   ],
   "power_quality": "actual_mapped_gate_vcd",
   "power_status": "measured",
@@ -166,5 +166,5 @@
   "stage": "post_synthesis",
   "status": "measured",
   "submitted_netlist_sha256": "7d65f9259b0291573d6b8037fbfd75ecfc252df1827ae64dbd1e40f9c6f3b395",
-  "workload_sha256": "a10576b643f9b8f86c216f585e9e2120250f8b5121c6b194b56ac0da4fefa0db"
+  "workload_sha256": "1934d44808cc9bf980c030beb168feeb3ee268bc1e202f3081e91fa3c2785fb0"
 }

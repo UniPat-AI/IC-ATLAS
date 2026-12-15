@@ -4,7 +4,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-SCORER_SHA = '97af5589b5eb6dc994219ef02a73158e2cead4d9c3a2a2f716d9fc2246e04f0d'
+SCORER_SHA = 'b800975e07781032a2f3996519e58c6477f6679ec87056e83a81d18c219c0887'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 
 
@@ -18,7 +18,7 @@ def sha(path):
 
 def scorer(path):
     if sha(path) != SCORER_SHA:
-        raise ValueError('only the unchanged product-v5 scorer is supported')
+        raise ValueError('unsupported power scorer')
     spec = importlib.util.spec_from_file_location('_direct_plan_v5', path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

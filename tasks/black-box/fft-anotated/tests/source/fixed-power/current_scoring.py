@@ -4,7 +4,7 @@ import hashlib as _hashlib
 _HERE = Path(__file__).resolve().parent
 if _hashlib.sha256((_HERE / 'gold_production.py').read_bytes()).hexdigest() != 'aa4efb9064b60b4b70f9c64ae24032f2d021f91dd5759997c6e347b3d4e9a89e':
     raise RuntimeError('frozen current-gold API dependency changed')
-if _hashlib.sha256((_HERE / 'baseline_rebind.py').read_bytes()).hexdigest() != '61dbe0d704e565af44ca73675f2abb531c5b491474c42bf84a0cd7a57cca6974':
+if _hashlib.sha256((_HERE / 'baseline_rebind.py').read_bytes()).hexdigest() != 'f52d287cb7b089c7b7a9a1a02aafa939e49326e17f36b3000c7e91326ea7a96d':
     raise RuntimeError('frozen current-gold API dependency changed')
 import gold_production as _gold
 import baseline_rebind as _rebind

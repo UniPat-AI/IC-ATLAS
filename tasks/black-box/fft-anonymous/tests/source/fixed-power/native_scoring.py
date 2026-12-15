@@ -10,13 +10,13 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = 'fa670c6a427bd360271e19a9c060ea4b0b5354bf53698959aed04fd7045334ec'
-SCORER_SHA = '97af5589b5eb6dc994219ef02a73158e2cead4d9c3a2a2f716d9fc2246e04f0d'
+BASELINE_SHA = 'a701dc71a2b1fda35c62dc9efca49820f5f7fdd9b0b237b4828b6a12c8949cd1'
+SCORER_SHA = 'b800975e07781032a2f3996519e58c6477f6679ec87056e83a81d18c219c0887'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
-POWER_SHA = '01652964df4f718c1b83c921041cea44641fbb44bcb19128f1466013c6c80008'
+POWER_SHA = '546aa8bbdc1b53665d59f71727f1cfb58508bfd88436efa886f087af27cbf5bb'
 RUNTIME_SHA = 'a8b2ffc134d04db97428f42933adb7795054e7ff0b61ab1a1823905ba20fd34f'
 
 
@@ -222,7 +222,7 @@ def _power_case(reader, item, planned, fcase, registry, binding, manifest,
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -298,9 +298,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=manifest['power_plan'],
-        context_only_migration=False,
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only dual-compile native TB receipts; unchanged product-v5 reducer.')
+        mapping_executed=False, composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,
