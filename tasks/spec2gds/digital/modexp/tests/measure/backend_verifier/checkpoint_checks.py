@@ -1208,6 +1208,8 @@ def build_checkpoint_checks(report_path, policy_path, *, expected_result_sha256,
         for key in ("schema_version", "complete", "passed", "checks", "metrics", "input_sha256", "source_mapping", "rejection"):
             if replayed.get(key) != cached.get(key):
                 raise EvidenceError("static IR native replay differs from cached stage: " + key)
+        if json.dumps(replayed.get("power_balance"), sort_keys=True) != json.dumps(cached.get("power_balance"), sort_keys=True):
+            raise EvidenceError("static IR native replay differs from cached stage: power_balance")
         if replayed.get("complete") is not True:
             raise EvidenceError("static IR native execution incomplete")
         result["metrics"].update(replayed["metrics"])

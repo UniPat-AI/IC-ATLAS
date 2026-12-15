@@ -343,6 +343,35 @@ def analyze_contact_rejection(read, policy):
                          'not_run':['source_mapping','load_current','voltage_coverage','paired_supply_loss']}}
 
 
+# Agreement of two measurements and the deliberate change of load for
+# PDNSim are separate budgets. The latter gets one tenth of the native
+# current tolerance. It never changes the workload energy used for Q.
+SIGNED_POWER_PPM = 10
+CLAMP_BUDGET_PPM = 100
+
+
+def power_balance(total, signed, negative, injected):
+    """Account for negative STA totals clipped to zero on the IR rails."""
+    for value in (total, signed, negative, injected):
+        number(value)
+    if total <= 0 or negative < 0 or injected < 0:
+        raise ValueError('invalid IR workload or load correction')
+    disagreement = abs(signed - total)
+    if disagreement > total * (SIGNED_POWER_PPM / 1e6):
+        raise ValueError(f'IR signed power disagreement {disagreement/total*1e6:.6g} ppm exceeds {SIGNED_POWER_PPM} ppm')
+    if negative > total * (CLAMP_BUDGET_PPM / 1e6):
+        raise ValueError(f'IR negative load correction {negative/total*1e6:.6g} ppm exceeds {CLAMP_BUDGET_PPM} ppm')
+    if not math.isclose(injected, signed + negative, rel_tol=1e-10, abs_tol=1e-18):
+        raise ValueError('IR corrected load differs from signed power plus correction')
+    return {
+        'workload_w': total, 'signed_w': signed, 'injected_w': injected,
+        'negative_correction_w': negative,
+        'signed_error_ppm': disagreement / total * 1e6,
+        'negative_correction_ppm': negative / total * 1e6,
+        'signed_limit_ppm': SIGNED_POWER_PPM, 'correction_limit_ppm': CLAMP_BUDGET_PPM,
+    }
+
+
 def analyze_raw(read, policy, load_scale=1.0):
     policy_valid(policy)
     if number(load_scale)!=1.0: raise ValueError('production IR requires unit load scale')
@@ -387,8 +416,8 @@ def analyze_raw(read, policy, load_scale=1.0):
     total=number(measured['Total']['total'])
     signed=math.fsum(float(r['total_w']) for r in power_rows)
     negative=-math.fsum(min(0,float(r['total_w'])) for r in power_rows)
-    if total<=0 or abs(signed-total)>1e-5*total or negative>1e-5*total:
-        raise ValueError('instance power disagrees with workload')
+    balance = power_balance(total, signed, negative, math.fsum(power.values()))
+    balance['negative_instances'] = sum(float(r['total_w']) < 0 for r in power_rows)
     annotation=read('activity_annotation.txt').decode()
     if annotation.splitlines().count('IC_ATLAS_ACTIVITY_ANNOTATION_DONE=1')!=1:
         raise ValueError('activity annotation incomplete')
@@ -459,7 +488,7 @@ def analyze_raw(read, policy, load_scale=1.0):
         'threshold_mv':54.0,'nominal_voltage_v':1.8,'activity_power_mw':total*1000,
         'paired_instances':len(pairs),'vdd_terminals':len(endpoints['VDD']),
         'vss_terminals':len(endpoints['VSS'])}, 'worst_instance':worst,
-        'native_current_checks':currents_summary, 'paired_voltages':pairs}
+        'native_current_checks':currents_summary, 'power_balance':balance, 'paired_voltages':pairs}
 
 
 def replay(read_artifact, policy, expected_inputs):
@@ -476,6 +505,10 @@ def replay(read_artifact, policy, expected_inputs):
     execution_valid(execution,sources)
     if (report.get('complete') is not True or type(report.get('errors')) is not list
             or report['errors']):
+        # Keep a failed run unresolved and retain the specific diagnostic.
+        errors = report.get('errors')
+        if isinstance(errors, list) and errors and isinstance(errors[0], str):
+            raise ValueError('IR native process incomplete: ' + errors[0][:180])
         raise ValueError('IR native process incomplete')
     cache={}
     for name,identity in report.get('artifacts',{}).items():
@@ -491,7 +524,7 @@ def replay(read_artifact, policy, expected_inputs):
     if parse_json(cache['ir_policy.json'])!=policy: raise ValueError('IR policy differs')
     result=(analyze_raw(cache.__getitem__,policy) if execution['returncode']==0
             else analyze_contact_rejection(cache.__getitem__,policy))
-    for key in ('checks','metrics','worst_instance','native_current_checks','rejection','source_mapping'):
+    for key in ('checks','metrics','worst_instance','native_current_checks','power_balance','rejection','source_mapping'):
         if json.dumps(report.get(key),sort_keys=True)!=json.dumps(result.get(key),sort_keys=True):
             raise ValueError('cached IR result differs: '+key)
     passed=all(result['checks'].values())
