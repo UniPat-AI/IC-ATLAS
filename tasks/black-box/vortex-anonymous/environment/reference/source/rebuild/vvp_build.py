@@ -1,15 +1,5 @@
 #!/usr/bin/env python3
-"""vvp_build.py SPEC.json -- regenerate Icarus .vvp models byte-identically (public build).
-
-SPEC.json: {"models": [{"argv": [...], "cwd": "/", "output": "/x/model.vvp", "inputs": {"/path": "sha256", ...},
-                        "label_base": {"heap": "55558fe43c20", "mmap": "7f3c43e13018"}, "sha256": "<expected>"}]}
-
-The .vvp text Icarus writes is deterministic except for its object labels (S_0x..., v0x..._0, L_0x..., LS_0x...),
-which are addresses of compiler objects: most live on the brk heap, a few (constant functors) in an mmap'd block. With
-ASLR each of the two bases differs per run; inside a region every label of one compile shifts by the same constant,
-provided argv (including the output path) is identical. label_base holds the smallest label of each region in the
-original compile; the regenerated file is shifted region by region so its smallest labels equal those (same width). The result must then hash
-to the recorded sha256 (the compile receipt's model hash), otherwise the build fails."""
+"""Build the pinned Icarus models and verify their SHA-256 digests."""
 import hashlib, json, os, re, subprocess, sys
 
 PAT = re.compile(rb'(?<![0-9A-Za-z])([A-Za-z_]*0x)([0-9a-f]{12})(?![0-9a-f])')

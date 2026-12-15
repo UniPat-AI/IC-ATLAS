@@ -199,7 +199,7 @@ COPY --from=compile --chown=0:0 --chmod=0755 /output/model.vvp /opt/chip/private
 COPY --from=compile --chown=0:0 --chmod=0755 /output/session.vvp /opt/chip/private/probe/session.vvp
 COPY --from=nangate --chown=1001:1001 --chmod=0600 /dl/NangateOpenCellLibrary.v /opt/oracle/NangateOpenCellLibrary.v
 COPY --chown=1001:1001 --chmod=0600 source/runtime/chip_replay.v source/runtime/chip_session.v source/runtime/output-qualify.json source/runtime/output_qualify.py source/runtime/ports.json source/runtime/ports.py source/runtime/probe.py source/runtime/replay_runtime.py source/runtime/replay_service.py /opt/chip/private/probe/
-COPY --chown=0:0 --chmod=0644 source/runtime/model-receipt.json source/runtime/service-config.json /opt/chip/private/probe/
+COPY --chown=0:0 --chmod=0644 source/runtime/service-config.json /opt/chip/private/probe/
 COPY --chown=0:0 --chmod=0644 source/hardware/chip_model.v /opt/oracle/
 USER 1001:1001
 RUN python3 -I -B -c "import os,sys,pathlib; assert os.geteuid()==1001; assert all(os.access(p,os.X_OK) for p in ['/opt','/opt/chip','/opt/chip/private','/opt/chip/private/probe']); sys.path.insert(0,'/opt/chip/private/probe'); import replay_service; from replay_runtime import Settings; s=Settings.read('/opt/chip/private/probe/service-config.json'); assert os.access(s.config['vvp_path'],os.X_OK); p=pathlib.Path(s.config['work_root'])/'.permission-preflight'; p.write_bytes(b''); p.unlink(); print('reference UID1001 installation preflight passed')"

@@ -1,6 +1,6 @@
 # Black-box task sizes
 
-The 36 black-box tasks contain 18,208 files totaling 8.13 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
+The 36 black-box tasks contain 18,206 files totaling 8.13 GiB in a checkout. Counting identical contents once gives 3.87 GiB before Git compression.
 
 The largest file is the 91.16 MiB OpenSTA source archive used by VeriGPU. [Archive](tasks/black-box/verigpu-anonymous/tests/source/private/generic-ad-deps/c5635af68eabff46ea532c117c6cea7f736af99b1d57ad3c0860e411bce6aef0)
 
@@ -24,7 +24,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | rs-decoder | 273.93 | 273.93 | 0.53 | 269.62 |
 | veer-eh1 | 430.66 | 430.68 | 20.02 | 389.23 |
 | verigpu | 379.29 | 379.29 | 1.08 | 374.13 |
-| vortex | 130.06 | 130.07 | 50.35 | 16.08 |
+| vortex | 130.05 | 130.06 | 50.35 | 16.08 |
 | wb-dma | 37.12 | 37.12 | 4.69 | 23.83 |
 
 For NVDLA, 109 distinct input files contain 264,156 stimulus rows and occupy 72.55 MiB. The two probe drivers compile separate models for batch replay and interactive experiments.
