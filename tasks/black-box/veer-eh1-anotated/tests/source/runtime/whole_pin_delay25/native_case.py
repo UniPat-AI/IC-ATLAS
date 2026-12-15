@@ -15,7 +15,7 @@ import re
 from decimal import Decimal
 
 PINS = {
-    'startup_policy': '828b0e5d695c7fc39d9bb408be97f5a1c3bfcd021d1300f3e571e2a7c28f77da',
+    'startup_policy': '05cb20b646748ff3b0f0c7eceb45a84c119aff755e20c37b50d8d214ab76b3cc',
     'startup_transform': '30c230bae42a4887f2dfce79291ed08779301f918c3a2b297302f11b7ff27a04',
     'driver': '38c638db1bb4ace0b6cfb2b168658cfa7b36f54f3201ac07dd96f086ded373f0',
     'interface': '3aaf2857b3b2cc509ded36ee82f915fdcdb5a4961489697e9b8f5f6368a908d7',

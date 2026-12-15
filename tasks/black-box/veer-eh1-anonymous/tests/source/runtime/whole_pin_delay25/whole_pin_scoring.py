@@ -11,14 +11,14 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = 'fa670c6a427bd360271e19a9c060ea4b0b5354bf53698959aed04fd7045334ec'
+BASELINE_SHA = '266d7c09b7914cb1602ef7403d155909a0408f218913c24c32acf7719bc349ab'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 POWER_INIT_RULE = 'chip-power-only-official-udp-initial-state-estimate-v1'
-POWER_SHA = 'bda77e76bc56d80dd54f7ba05f7c08e366e49e2ea5702bdb76fe9a278edac727'
+POWER_SHA = '4cd4cbb4a0a6d793c0a0e4d5b3cfedcac771551c4ea0f39854997bcb63b5249a'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 
@@ -74,7 +74,7 @@ class Reader:
 
 
 DIRECT_AD_SHA = '94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd'
-INPUT_SHA = '41519dff0d267e6dd89558c7ba4d6dc7e90c2727f0ff249ad4447ec514914092'
+INPUT_SHA = '4dc28aebb78c2cdc7b09ee345e760d7bfe323e101e1c4cde84bdba916ea5f6db'
 REGISTRY_SHA = 'db1c25b9d7310ff78b81dd957933713873df9cd34b45db43d07148f26b94fc2c'
 REFERENCE_QUALIFICATION_SHA = '33321469c21c274f8c8660263d02dd6dd8149c62cd24d9eaaa5ae88cc5bb2fc4'
 
@@ -389,13 +389,12 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=manifest['power_plan'],
-        context_only_migration=False,
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
         mapping_executed=False, reference_only=reference,
         functional_qualification=manifest['full_functional_result'],
         ordinary_functional_F=None if reference else 1,
         compilation_relation='F_original_official_unknown_state_P_separate_official_UDP_initial_estimate',
-        composition_scope='Read-only whole-pin delay25 receipts; unchanged product-v5 reducer. Controlled portfolio retains F/P null.')
+        composition_scope='Power uses complete pin-replay windows. The reference portfolio retains its functional qualification separately.')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,
