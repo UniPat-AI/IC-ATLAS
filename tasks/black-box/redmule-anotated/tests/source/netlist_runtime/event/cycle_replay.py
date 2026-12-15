@@ -1,7 +1,7 @@
 """Private native fixed-cell cycle transport; no synthesis or initialization.
 
 One compiled submitted netlist serves F and optional own-waveform capture.
-This first pilot implements the existing 0/4/5/10 ns single-clock protocol.
+The single-clock protocol samples at 4 ns, rises at 5 ns and falls at 10 ns.
 The original task comparator remains responsible for whole-case verdicts.
 """
 import hashlib
@@ -28,7 +28,7 @@ def dump(path,value):
 
 
 def interface_schema(interface,clock_port):
-    if set(interface)!={'inputs','outputs'}:raise ValueError('pilot requires explicit input/output maps; inout needs its own resolver profile')
+    if set(interface)!={'inputs','outputs'}:raise ValueError('explicit input and output maps are required for this replay')
     seen=set()
     for group in ('inputs','outputs'):
         if not isinstance(interface[group],dict) or not interface[group]:raise ValueError('nonempty ordered public port maps required')
@@ -81,7 +81,7 @@ def run_process(argv,cwd,timeout,*,uid=None,stem='process'):
         process=subprocess.Popen(argv,cwd=cwd,stdout=out,stderr=err,stdin=subprocess.DEVNULL,start_new_session=True,env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1'),**options)
         try:process.wait(timeout=timeout)
         except subprocess.TimeoutExpired:
-            timed=True;cleanup.append('isolated descendant cleanup not verified after timeout; group-only runner is not production timeout-qualified')
+            timed=True;cleanup.append('descendant cleanup could not be confirmed after the process group timed out')
             try:os.killpg(process.pid,signal.SIGTERM)
             except ProcessLookupError:pass
             try:process.wait(timeout=2)

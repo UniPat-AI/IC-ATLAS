@@ -22,7 +22,7 @@ def sha(path):
 core = sys.modules.get('ppa_scoring')
 _path = Path(core.__file__) if core is not None else Path(__file__).with_name('ppa_scoring.py')
 if sha(_path) != SCORER_SHA:
-    raise ValueError('unchanged product-v5 core required')
+    raise ValueError('scoring implementation checksum mismatch')
 if core is None:
     _spec = importlib.util.spec_from_file_location('_manifest_context_product_v5', _path)
     core = importlib.util.module_from_spec(_spec)

@@ -6,7 +6,7 @@ compiles a simulator, or replays a case. Fixed power cases must already retain
 their own waveforms: from the exact F model when the public power-only INIT x->0
 rule changes nothing, otherwise from the F grader's separate power-only
 compilation of the same accepted netlist. Numeric work is direct AD and the
-qualified native power core; the unchanged product-v5 composer validates it.
+qualified native power core; the pinned scorer validates each result.
 Power unavailable (power-only replay differs from gold, or X/Z inside a window)
 keeps F and emits no PPA metric; it is not an infrastructure error.
 """
@@ -16,10 +16,10 @@ import importlib.util
 import json
 from pathlib import Path
 
-COMPOSER_SHA = 'afb7fab35a2e42d3fb369ec821bffb111325d8b06100af9cf597b7eb65207e9c'
-INPUT_SHA = '8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7'
-PLAN_SHA = '43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f'
-POWER_SHA = 'af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0'
+COMPOSER_SHA = '2f46e01ce60b7ca3d24b8d8d266edfe7cdc8ae7c6cdd0dfcbb1d601825887cf4'
+INPUT_SHA = '2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529'
+PLAN_SHA = '945864aea7726f3ece26226d96c8805c6c4af020ff4befc17fd0d6d9f76539af'
+POWER_SHA = '2b767054eda3e22742c4e01b752337a83e0579a64ed661035ec9242805110d22'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 CASE_METADATA_SHA = '3b5ca345a3cda89056b8d1f3875cbefc2fe01394aea7401f052b7b3cc9a4c262'
 

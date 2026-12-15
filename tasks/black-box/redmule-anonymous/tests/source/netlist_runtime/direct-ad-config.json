@@ -299,7 +299,7 @@
     },
     "cycle_runtime": {
       "path": "/run/pilot/event/cycle_replay.py",
-      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+      "sha256": "ef4077d47eeae2354b4c0c19411b00600cd9a95785a7f4c4a8ab3b1495dabf05"
     },
     "direct_ad": {
       "path": "/run/pilot/engine/direct_ad.py",
@@ -307,7 +307,7 @@
     },
     "direct_power": {
       "path": "/run/pilot/event-power/direct_power.py",
-      "sha256": "7a79aecc69f22cccb47965986fbd7860dba5c03095a1ef2e05d1b44953411f6d"
+      "sha256": "48f4a2a83cfc151859c1f667dc42cb976a641c3e33e0fc7ee470e4e1e3196a03"
     },
     "event_alignment": {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -315,11 +315,11 @@
     },
     "event_input_validator": {
       "path": "/run/pilot/event-power/event_input_binding.py",
-      "sha256": "b64227f9df9390b988f9d97f403369adfc0185e5b6f8546b21574be90aefeeb8"
+      "sha256": "ab30bdcd244d8960ee3efcf00193c008882d28244dfd24b0734051fa885209a0"
     },
     "event_runtime": {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
+      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
     },
     "functional_binding": {
       "path": "/run/pilot/binding/functional_binding.py",
@@ -7279,19 +7279,19 @@
     },
     {
       "path": "/run/pilot/event-power/direct_power.py",
-      "sha256": "7a79aecc69f22cccb47965986fbd7860dba5c03095a1ef2e05d1b44953411f6d"
+      "sha256": "48f4a2a83cfc151859c1f667dc42cb976a641c3e33e0fc7ee470e4e1e3196a03"
     },
     {
       "path": "/run/pilot/event-power/event_input_binding.py",
-      "sha256": "b64227f9df9390b988f9d97f403369adfc0185e5b6f8546b21574be90aefeeb8"
+      "sha256": "ab30bdcd244d8960ee3efcf00193c008882d28244dfd24b0734051fa885209a0"
     },
     {
       "path": "/run/pilot/event/cycle_replay.py",
-      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+      "sha256": "ef4077d47eeae2354b4c0c19411b00600cd9a95785a7f4c4a8ab3b1495dabf05"
     },
     {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
+      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
     },
     {
       "path": "/run/pilot/event/recorded_event_alignment.py",

@@ -3012,8 +3012,8 @@
     "ram-read-x-m0-five-cycles"
   ],
   "retired_case_reason": {
-    "ram-read-x-m4-five-cycles": "v2 stimulus byte-identical to ram-read-x-all-five-cycles (sha256 b24bf365e9794e1d9a313e7ce1e9d2869d3fb9eac7630d5966361fe7c92f8732); the v1 cases differed only in injected memory read data",
-    "ram-read-x-m0-five-cycles": "v2 stimulus byte-identical to ram-read-x-all-five-cycles (sha256 b24bf365e9794e1d9a313e7ce1e9d2869d3fb9eac7630d5966361fe7c92f8732); the v1 cases differed only in injected memory read data"
+    "ram-read-x-m4-five-cycles": "Duplicate of ram-read-x-all-five-cycles (stimulus SHA-256 b24bf365e9794e1d9a313e7ce1e9d2869d3fb9eac7630d5966361fe7c92f8732).",
+    "ram-read-x-m0-five-cycles": "Duplicate of ram-read-x-all-five-cycles (stimulus SHA-256 b24bf365e9794e1d9a313e7ce1e9d2869d3fb9eac7630d5966361fe7c92f8732)."
   },
   "source_policy_sha256": "e7a416994fd0d8d31034768896fd1183b2013a0a43bc0e77ee4be5cfb193dedc"
 }

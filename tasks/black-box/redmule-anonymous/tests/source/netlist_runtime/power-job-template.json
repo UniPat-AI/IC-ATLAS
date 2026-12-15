@@ -1,7 +1,7 @@
 {
   "ad_config": {
     "path": "/run/pilot/direct-ad-config.json",
-    "sha256": "a52ed40f5af03304183f680fcca84655132f154be2cba1e06ee3e9fc1a5c1099"
+    "sha256": "9221049557d1725a5c485841a6627ad139915c183429e1aed2b28defb18d1a2f"
   },
   "ad_engine": {
     "path": "/run/pilot/engine/direct_ad.py",
@@ -13,16 +13,16 @@
   },
   "composer": {
     "path": "/run/pilot/scoring/event_scoring.py",
-    "sha256": "afb7fab35a2e42d3fb369ec821bffb111325d8b06100af9cf597b7eb65207e9c"
+    "sha256": "2f46e01ce60b7ca3d24b8d8d266edfe7cdc8ae7c6cdd0dfcbb1d601825887cf4"
   },
   "format": "chip-direct-netlist-event-production-ppa-job-v1",
   "input_validator": {
     "path": "/run/pilot/power-startup/event_input_binding.py",
-    "sha256": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7"
+    "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
   },
   "plan_sealer": {
     "path": "/run/pilot/direct_plan.py",
-    "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
+    "sha256": "945864aea7726f3ece26226d96c8805c6c4af020ff4befc17fd0d6d9f76539af"
   },
   "policy": {
     "cost_metrics": [
@@ -38,11 +38,11 @@
   },
   "power_adapter": {
     "path": "/run/pilot/power-startup/direct_power.py",
-    "sha256": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0"
+    "sha256": "2b767054eda3e22742c4e01b752337a83e0579a64ed661035ec9242805110d22"
   },
   "power_config": {
     "path": "/run/pilot/power-config.json",
-    "sha256": "3c27ec9dd0831c6c18a94d3fbad1b3af84ddb0dbfd2859c68aca08669e7239d1"
+    "sha256": "e5970105f9d7a23af1d60be8c69ffadee1934aa4030edadd81fe795f517556c3"
   },
   "power_core": {
     "path": "/run/pilot/power-core/power_core.py",
@@ -50,7 +50,7 @@
   },
   "power_plan": {
     "path": "/run/pilot/direct-fixed-plan.json",
-    "sha256": "1f4e6ed5020422dedcd785d0210d12df8a8f3f273a65ecfc1936bfeac1063c9c"
+    "sha256": "c83d0b19ef0173e3d7de13ed40922df9ea08b8b84b6a5e2adac23cb70bd62c62"
   },
   "scorer": {
     "path": "/tests/ppa_scoring.py",

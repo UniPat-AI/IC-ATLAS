@@ -299,7 +299,7 @@
     },
     "cycle_runtime": {
       "path": "/run/pilot/event/cycle_replay.py",
-      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+      "sha256": "ef4077d47eeae2354b4c0c19411b00600cd9a95785a7f4c4a8ab3b1495dabf05"
     },
     "direct_ad": {
       "path": "/run/pilot/engine/direct_ad.py",
@@ -307,7 +307,7 @@
     },
     "direct_power": {
       "path": "/run/pilot/power-startup/direct_power.py",
-      "sha256": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0"
+      "sha256": "2b767054eda3e22742c4e01b752337a83e0579a64ed661035ec9242805110d22"
     },
     "event_alignment": {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -315,11 +315,11 @@
     },
     "event_input_validator": {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7"
+      "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
     },
     "event_runtime": {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
+      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
     },
     "functional_binding": {
       "path": "/run/pilot/binding/functional_binding.py",
@@ -343,11 +343,11 @@
     },
     "power_startup_inventory": {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
+      "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
     },
     "power_startup_policy": {
       "path": "/run/pilot/power-init/power-startup-policy.json",
-      "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+      "sha256": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa"
     },
     "scorer": {
       "path": "/tests/ppa_scoring.py",
@@ -7291,19 +7291,19 @@
     },
     {
       "path": "/run/pilot/power-startup/direct_power.py",
-      "sha256": "af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0"
+      "sha256": "2b767054eda3e22742c4e01b752337a83e0579a64ed661035ec9242805110d22"
     },
     {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7"
+      "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
     },
     {
       "path": "/run/pilot/event/cycle_replay.py",
-      "sha256": "f289cd798bcefdbf2ab9fb964306954032da7d50a336379eada66a6fd5a5bde7"
+      "sha256": "ef4077d47eeae2354b4c0c19411b00600cd9a95785a7f4c4a8ab3b1495dabf05"
     },
     {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "24431af70980902ab1fa73f2be497454eab6dabff8d23fef0b2a4df274e9e31c"
+      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
     },
     {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -7343,11 +7343,11 @@
     },
     {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
+      "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
     },
     {
       "path": "/run/pilot/power-init/power-startup-policy.json",
-      "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+      "sha256": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa"
     }
   ],
   "ports": {
@@ -7572,11 +7572,11 @@
   "power_initial_state_rule": "chip-power-only-official-udp-initial-state-estimate-v1",
   "power_startup_inventory": {
     "path": "/run/pilot/power-init/power-startup-inputs.json",
-    "sha256": "6cfbbba257898c001e28ad37eaa18a777a9b8888443714f58bab28b7cf59fd87"
+    "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
   },
   "power_startup_policy": {
     "path": "/run/pilot/power-init/power-startup-policy.json",
-    "sha256": "50a7974ca40ffb6b909f1403da6a9b62828776dd3ab0e9761a91091ffe231bd8"
+    "sha256": "5d854d9b116ed7336657ca73fd469c22ffafd4e33a83f50cce0f1bd4692ffefa"
   },
   "simulation_model": {
     "path": "/run/pilot/model/cells.v",

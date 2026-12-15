@@ -1,4 +1,4 @@
-"""Private, read-only adapter from actual original-event receipts to product v5.
+"""Validate functional, timing and power evidence for the submitted netlist.
 
 The manifest is written by the trusted verifier, never read from submission.
 No synthesis, mapping, compilation, simulation, STA, or scoring formula lives
@@ -17,8 +17,8 @@ SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
-INPUT_SHA = '8d2d87fffdd0ebc50b512c9e64364155fa1f5456659a3c55a2fbdf7164f08bc7'
-EVENT_POWER_SHA = 'af4ce6a8f9e52fa9d6ccb20ba829eea190e77c6722c7fad4cd2f6283481849d0'
+INPUT_SHA = '2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529'
+EVENT_POWER_SHA = '2b767054eda3e22742c4e01b752337a83e0579a64ed661035ec9242805110d22'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 
 
@@ -327,7 +327,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose all fixed cases, then validate with the pinned scorer."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -412,9 +412,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=measured_plan_ref,
-        context_only_migration=measured_plan_ref['sha256'] != manifest['power_plan']['sha256'],
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only original measurements; unchanged product-v5 reducer.')
+        mapping_executed=False, composition_scope='Power, area and delay are computed from the submitted netlist and its measured activity.')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,
