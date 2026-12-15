@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 import tempfile
 
-BASELINE_SHA = '266d7c09b7914cb1602ef7403d155909a0408f218913c24c32acf7719bc349ab'
+BASELINE_SHA = '35e484da59565c7d8eb6ca9d014fe9d61cce68a18036dff292ddc4d907eb1634'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
@@ -309,7 +309,7 @@ def _power_case(reader, item, planned, fcase, registry, binding, manifest,
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
