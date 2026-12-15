@@ -5082,7 +5082,7 @@
   "format": "chip-verified-oracle-netlist-gold-attachment-v1",
   "historical_registry": {
     "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-    "sha256": "0df38993dc8881bd4a1611a88313c56169d0bf5aaa44bac021e91a4736321e92"
+    "sha256": "e246fea82c1f29e150c2634270ed8676159aba2eca5b2cd7fb1a6ad78c2f1d18"
   },
   "producer": "verified_oracle_netlist",
   "producer_binding": {
@@ -5096,5 +5096,5 @@
     "interface_sha256": "47a66ef7700bd37cad7e639560962fbe7e43603e7211f631b4720d00c5dad8e6",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
   },
-  "qualification_scope": "Actual replays of the reference core (v2 boundary) in the v2 verifier image under the fixed official profile, uid 1002; outputs equal the closed-loop chip trace byte for byte; gold = that trace masked."
+  "qualification_scope": "Complete verified gate replays bind the fixed input streams and the masked closed-loop gold for every case."
 }
