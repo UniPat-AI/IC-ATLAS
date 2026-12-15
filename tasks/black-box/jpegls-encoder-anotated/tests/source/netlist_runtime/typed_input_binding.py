@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import re
 
-CYCLE_SHA = '7e10fc921c31341140ae2318c7574e6c23d1ad5c4b1b7311dddf7ce1d14310ce'
+CYCLE_SHA = 'de81556e07c31d2ec5d2f5e27c5b3437fa287a7956d63217b86d0c337cffd840'
 RUNTIME_SHA='bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 STARTUP_SHA='914682a55962016b6eddb77eb98b528b4e68467fd0c6c95ed90752448bd14699'
 
@@ -71,7 +71,7 @@ def verify_typed_input(execution_ref,binding_ref,interface_ref,original_stimulus
         raise ValueError('trusted typed original clock/input/order protocol differs')
     formats={pin:profile['input_formats'][pin]for pin in pins}
     cycle.format_schema(interface,clock,formats)
-    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'c1c9b211a23c682005a68322c3f15f16c5a0ae2df52dd76e0e8eb5d3c5d3f449'}
+    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'fbe97f16876553240ca2bfd6e7b3012c9db89b2d71a823cd4907402d5ab36c10'}
     release=document(release_ref)
     if release.get('format')!='chip-official-nangate-scoring-release-v1' or release['transport_profile']['sha256']!=transport_profile_ref['sha256']:
         raise ValueError('released transport identity differs')

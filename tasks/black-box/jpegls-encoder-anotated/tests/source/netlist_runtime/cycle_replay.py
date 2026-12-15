@@ -29,7 +29,7 @@ def dump(path,value):
 
 
 def interface_schema(interface,clock_port):
-    if set(interface)!={'inputs','outputs'}:raise ValueError('pilot requires explicit input/output maps; inout needs its own resolver profile')
+    if set(interface)!={'inputs','outputs'}:raise ValueError('replay requires explicit input/output maps; inout needs its own resolver profile')
     seen=set()
     for group in ('inputs','outputs'):
         if not isinstance(interface[group],dict) or not interface[group]:raise ValueError('nonempty ordered public port maps required')

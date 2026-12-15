@@ -5,7 +5,7 @@ import json
 from pathlib import Path, PurePosixPath
 import re
 
-RELEASE_SHA = 'c1c9b211a23c682005a68322c3f15f16c5a0ae2df52dd76e0e8eb5d3c5d3f449'
+RELEASE_SHA = 'fbe97f16876553240ca2bfd6e7b3012c9db89b2d71a823cd4907402d5ab36c10'
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()

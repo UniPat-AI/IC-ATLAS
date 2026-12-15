@@ -1,6 +1,6 @@
 {
   "actual_oracle_producer": {
-    "gold_producer": "stage A closed-loop black box (tb_gen.v on chip.v = core.v + 2 x sram_1r1w.v), official Nangate cells, -g2012 -gno-specify -DTETRAMAX",
+    "gold_producer": "Closed-loop gate-level simulation with the reference core, two SRAM models and Nangate cells.",
     "core_sha256": "b6484a998293f17f704e4d0c25264beb299bf48ae2e51b38054ca93a4cf580ae",
     "chip_sha256": "e22b01cb63df4a1c6daf17ea71c5353512d48c39e58f37dd29ab4530e1426493",
     "sram_model_sha256": "89f7c81b576573783c6e32a0b0d36d3a7a0d51f41e8e24294c44721e5cc6d1d4",
@@ -12,7 +12,6 @@
       "-DTETRAMAX"
     ],
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-    "stage_a_check_sha256": "e915bf938c5e12e99593e40bc38889d0c7c10c7ca8db8f8a0af2052627d895db",
     "initialization": "Complete real public input traces, static-zero functional input declarations, SRAM read data unknown until replayed, no free stored state"
   },
   "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
@@ -2995,8 +2994,7 @@
     "default"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "legacy_schema_origin_token_scope": "oracle_origin/reference_rtl and oracle_rtl_sha256 retain original RTL provenance; actual gold producer is the mapped oracle identified below",
-  "metadata_qualification": "v2 closed-loop gold: SRAM request masks, v1 functional qualification, v1 x copied on the same signal (stage A qualify.py)",
+  "metadata_qualification": "Expected outputs apply the SRAM request and functional masks and preserve unknown values on the corresponding signals.",
   "oracle_comparator_locator": "compare_native_outputs",
   "oracle_comparator_sha256": "32a782a978c8cbda18e512a2a09e21b5a899a1b61bbd913dffdc492f5a0c07b8",
   "oracle_execution_backend": "verified_oracle_mapped_netlist_immutable_official_nangate_four_state_TETRAMAX_no_specify",
