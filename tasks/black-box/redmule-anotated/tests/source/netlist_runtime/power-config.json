@@ -315,11 +315,11 @@
     },
     "event_input_validator": {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
+      "sha256": "bae0e0ecfa63e8bcb10226b0195b772fc8c72a46b0ff66e949dd7c3abeaf9406"
     },
     "event_runtime": {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
+      "sha256": "f584dc6b7b4cb2b78d7e1052fa8a2de8b14fb36f5bca8aef129d67ab06c3eb0a"
     },
     "functional_binding": {
       "path": "/run/pilot/binding/functional_binding.py",
@@ -335,15 +335,15 @@
     },
     "power_init": {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
+      "sha256": "a28434c41135643db6efb5765547df74112031d08ab0efb6f53942a209f60858"
     },
     "power_startup": {
       "path": "/run/pilot/power-init/power_startup.py",
-      "sha256": "e1863f400df1708d179cdf59d174d564c9bda5f8680c8e6b5447fc961a8b411a"
+      "sha256": "1887567e712fd46c3f58c35061f65676cdd0007d706b30b9c5ebe55e17afb7f8"
     },
     "power_startup_inventory": {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
+      "sha256": "f3fd0d6814a3b4db325fd16d8d4c95974b90e6b98fc3d6d37aa72252b63aeab1"
     },
     "power_startup_policy": {
       "path": "/run/pilot/power-init/power-startup-policy.json",
@@ -374,7 +374,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/run/pilot/model/model-contract.json",
-    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+    "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
   },
   "pinned_files": [
     {
@@ -7295,7 +7295,7 @@
     },
     {
       "path": "/run/pilot/power-startup/event_input_binding.py",
-      "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
+      "sha256": "bae0e0ecfa63e8bcb10226b0195b772fc8c72a46b0ff66e949dd7c3abeaf9406"
     },
     {
       "path": "/run/pilot/event/cycle_replay.py",
@@ -7303,7 +7303,7 @@
     },
     {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
+      "sha256": "f584dc6b7b4cb2b78d7e1052fa8a2de8b14fb36f5bca8aef129d67ab06c3eb0a"
     },
     {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -7315,7 +7315,7 @@
     },
     {
       "path": "/run/pilot/model/model-contract.json",
-      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+      "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
     },
     {
       "path": "/run/pilot/power-core/common.py",
@@ -7331,7 +7331,7 @@
     },
     {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
+      "sha256": "a28434c41135643db6efb5765547df74112031d08ab0efb6f53942a209f60858"
     },
     {
       "path": "/run/pilot/power-init/startup_compile_relation.py",
@@ -7339,11 +7339,11 @@
     },
     {
       "path": "/run/pilot/power-init/power_startup.py",
-      "sha256": "e1863f400df1708d179cdf59d174d564c9bda5f8680c8e6b5447fc961a8b411a"
+      "sha256": "1887567e712fd46c3f58c35061f65676cdd0007d706b30b9c5ebe55e17afb7f8"
     },
     {
       "path": "/run/pilot/power-init/power-startup-inputs.json",
-      "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
+      "sha256": "f3fd0d6814a3b4db325fd16d8d4c95974b90e6b98fc3d6d37aa72252b63aeab1"
     },
     {
       "path": "/run/pilot/power-init/power-startup-policy.json",
@@ -7566,13 +7566,13 @@
   },
   "power_catalog": {
     "path": "/run/pilot/model/model-contract.json",
-    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+    "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
   },
   "power_initial_state_estimate_fill": "0",
   "power_initial_state_rule": "chip-power-only-official-udp-initial-state-estimate-v1",
   "power_startup_inventory": {
     "path": "/run/pilot/power-init/power-startup-inputs.json",
-    "sha256": "0899c2091e13c930a54b7102f9f2bb894a7cc9bf66429c9ea2a990daa62d326d"
+    "sha256": "f3fd0d6814a3b4db325fd16d8d4c95974b90e6b98fc3d6d37aa72252b63aeab1"
   },
   "power_startup_policy": {
     "path": "/run/pilot/power-init/power-startup-policy.json",

@@ -315,11 +315,11 @@
     },
     "event_input_validator": {
       "path": "/run/pilot/event-power/event_input_binding.py",
-      "sha256": "ab30bdcd244d8960ee3efcf00193c008882d28244dfd24b0734051fa885209a0"
+      "sha256": "8c2890c7503d3b5e5c3ed93d26e8e9cf2441a9f4d72640c2a22d8d9faa9058fa"
     },
     "event_runtime": {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
+      "sha256": "f584dc6b7b4cb2b78d7e1052fa8a2de8b14fb36f5bca8aef129d67ab06c3eb0a"
     },
     "functional_binding": {
       "path": "/run/pilot/binding/functional_binding.py",
@@ -335,7 +335,7 @@
     },
     "power_init": {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
+      "sha256": "a28434c41135643db6efb5765547df74112031d08ab0efb6f53942a209f60858"
     },
     "scorer": {
       "path": "/tests/ppa_scoring.py",
@@ -362,7 +362,7 @@
   "memory_policy": "map_to_ff",
   "model_contract": {
     "path": "/run/pilot/model/model-contract.json",
-    "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+    "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
   },
   "pinned_files": [
     {
@@ -7283,7 +7283,7 @@
     },
     {
       "path": "/run/pilot/event-power/event_input_binding.py",
-      "sha256": "ab30bdcd244d8960ee3efcf00193c008882d28244dfd24b0734051fa885209a0"
+      "sha256": "8c2890c7503d3b5e5c3ed93d26e8e9cf2441a9f4d72640c2a22d8d9faa9058fa"
     },
     {
       "path": "/run/pilot/event/cycle_replay.py",
@@ -7291,7 +7291,7 @@
     },
     {
       "path": "/run/pilot/event/event_replay.py",
-      "sha256": "973b9e030d04c7935595e382bf422eee5b9560349eb491a57f7564373c9e51ad"
+      "sha256": "f584dc6b7b4cb2b78d7e1052fa8a2de8b14fb36f5bca8aef129d67ab06c3eb0a"
     },
     {
       "path": "/run/pilot/event/recorded_event_alignment.py",
@@ -7303,7 +7303,7 @@
     },
     {
       "path": "/run/pilot/model/model-contract.json",
-      "sha256": "280397568aff554bda74050d920d7621347bfb5b5b3056d0910d67bce00cfdfe"
+      "sha256": "3b8add2b24e195dc6f09939dfafa790185eedd10b8c81d84cb4de463f46603a5"
     },
     {
       "path": "/run/pilot/power-core/common.py",
@@ -7319,7 +7319,7 @@
     },
     {
       "path": "/run/pilot/power-init/power_init.py",
-      "sha256": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8"
+      "sha256": "a28434c41135643db6efb5765547df74112031d08ab0efb6f53942a209f60858"
     },
     {
       "path": "/run/pilot/power-init/native_compile_relation.py",

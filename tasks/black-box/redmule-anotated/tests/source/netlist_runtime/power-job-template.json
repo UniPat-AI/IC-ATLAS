@@ -1,7 +1,7 @@
 {
   "ad_config": {
     "path": "/run/pilot/direct-ad-config.json",
-    "sha256": "56fa5c529228260c6af8cde8c2bbe43f1c7bd66f1263abdb9ccc7bbcbb8b9b26"
+    "sha256": "b63a6a181ac8b179e928ebee98760c9bb6ffecf8964cd5a01f374097319b8468"
   },
   "ad_engine": {
     "path": "/run/pilot/engine/direct_ad.py",
@@ -13,12 +13,12 @@
   },
   "composer": {
     "path": "/run/pilot/scoring/event_scoring.py",
-    "sha256": "2f46e01ce60b7ca3d24b8d8d266edfe7cdc8ae7c6cdd0dfcbb1d601825887cf4"
+    "sha256": "64381d0c8fff3fe783096ab8b3f75963556a42a9aeb185305ce4702b4a139125"
   },
   "format": "chip-direct-netlist-event-production-ppa-job-v1",
   "input_validator": {
     "path": "/run/pilot/power-startup/event_input_binding.py",
-    "sha256": "2bf19f8c017926dbf8f7b9aaa4db61585fd9227876b38edd35597104268b2529"
+    "sha256": "bae0e0ecfa63e8bcb10226b0195b772fc8c72a46b0ff66e949dd7c3abeaf9406"
   },
   "plan_sealer": {
     "path": "/run/pilot/direct_plan.py",
@@ -42,7 +42,7 @@
   },
   "power_config": {
     "path": "/run/pilot/power-config.json",
-    "sha256": "f98b5a4434f64b1cdc902a27957c5593032739296de33d54a7dc1cd6f553a192"
+    "sha256": "e29cb35943ed0e533345ccb8a25344cdd8db7b74d4b18e6dfac578089583976a"
   },
   "power_core": {
     "path": "/run/pilot/power-core/power_core.py",
@@ -50,7 +50,7 @@
   },
   "power_plan": {
     "path": "/run/pilot/direct-fixed-plan.json",
-    "sha256": "2037697dec27fb67f04aea12495e0801cd9c523f95eb54f0a2d305c50eb2cc32"
+    "sha256": "e3afccc040b3566bbe9a56df8e0de6f4a639a61ce2c93d57ea70e5d481aaf0ee"
   },
   "scorer": {
     "path": "/tests/ppa_scoring.py",
