@@ -8,7 +8,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 
 | Circuit | Anonymous task | Annotated task | Reference | Verifier |
 | --- | ---: | ---: | ---: | ---: |
-| camellia | 28.60 | 28.60 | 3.62 | 17.68 |
+| camellia | 28.56 | 28.56 | 3.62 | 17.64 |
 | cv32e40p | 29.11 | 29.12 | 5.30 | 14.56 |
 | ddr3-axi | 19.47 | 19.48 | 0.85 | 14.49 |
 | ethernet | 103.42 | 103.43 | 1.52 | 97.45 |
@@ -19,7 +19,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | jpeg-decoder | 268.86 | 268.86 | 5.49 | 253.08 |
 | jpegls-encoder | 142.00 | 142.00 | 3.90 | 132.79 |
 | nvdla | 95.38 | 95.38 | 5.93 | 83.79 |
-| opentpu16 | 325.14 | 325.15 | 9.16 | 308.11 |
+| opentpu16 | 325.09 | 325.10 | 9.16 | 308.05 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |
 | rs-decoder | 274.06 | 274.06 | 0.53 | 269.75 |
 | veer-eh1 | 430.79 | 430.81 | 20.02 | 389.35 |

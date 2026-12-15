@@ -4,10 +4,10 @@
     "path": "/opt/chip/ppa_private/boundary-contract/canonical_input.py",
     "sha256": "82fe034d02e001734eaf4c015600d7302d0d7617c2ab5b31a3abcc73b4db045f"
   },
-  "canonical_context_sha256": "7b14ed4fa0aa2233c8bbb8447dd7e0cea2c414a5e7d029156c4e3c70a65cace3",
+  "canonical_context_sha256": "f49bf7827321bbb4503029f05770303482cc78dab0cfd10618d9e5395bf8835c",
   "canonical_descriptor": {
     "path": "/opt/chip/ppa_private/boundary-contract/configuration.private.json",
-    "sha256": "a73c1f7eb3eafd7acb3fd41fc9e33e93f0fa6a91c584dc42d4e272f3fa4347b3"
+    "sha256": "b930d05e814fb6eb8bb023a2f76efc362703ff411447f59aff8ddc71f22a446c"
   },
   "canonical_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
   "case_ids": [
@@ -410,7 +410,7 @@
   ],
   "cases": [
     {
-      "canonical_stimulus_sha256": "c2ddba5afad138fdfe6c94ebfe387a7a78b2d23b29ba5bbe96797174d03bdcd0",
+      "canonical_stimulus_sha256": "390a3f15e7791ba0d30adeca3e5cb404bd56790986d7925e87a5f02bd0a6fbf7",
       "case_id": "arithmetic_store_00",
       "defined_bits": 31624,
       "drives": 348,
@@ -423,7 +423,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "dd161ceec64ed7a7407ca94782f9301e75eddc96e6088f674edc602a7de995e4",
+      "canonical_stimulus_sha256": "399ecf3ff9cdab4cf9fe96648d3cd51cffb44f527d8bb109fb4554e3dfeca556",
       "case_id": "arithmetic_store_01",
       "defined_bits": 31141,
       "drives": 348,
@@ -436,7 +436,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "1ee7de74ba7fb72803e43972bf0a0e4e73cb96d2e3b4c9995067eafda3af8e33",
+      "canonical_stimulus_sha256": "1f68f6dba9c72f5b37dc9e38f7ccf8fc69b04a393aaa3c67da83d3df1508688b",
       "case_id": "arithmetic_store_02",
       "defined_bits": 31141,
       "drives": 348,
@@ -449,7 +449,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "45b450fb5a0825d3b5b62681db3955a288fff4551b4a5d658529c4379a9b09eb",
+      "canonical_stimulus_sha256": "8d4dffe0ec9d453b69c35095d6cd735d6870f12d44a96d5ca3dfe55b10c317c1",
       "case_id": "arithmetic_store_03",
       "defined_bits": 31141,
       "drives": 348,
@@ -462,7 +462,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "82ef30dd2494631fb495ad94a5b40b68c079bb2f78bc67a1012076639881b0b2",
+      "canonical_stimulus_sha256": "6bfae3d4a3f8c98963a97c2e51e70bc4e65d8a784abf7863e2a4364ba6cd081a",
       "case_id": "arithmetic_store_04",
       "defined_bits": 31141,
       "drives": 348,
@@ -475,7 +475,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "b773b09449bb66310881497029f27971c9e5cc025bb18b1c2934ddd8298b4d2d",
+      "canonical_stimulus_sha256": "c309413c78c1a07c76704a9dc7298eaa4d7113828f7763649c0ac187b7f9bfbf",
       "case_id": "arithmetic_store_05",
       "defined_bits": 31624,
       "drives": 348,
@@ -488,7 +488,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e62af18b2497586793265aceb9ce2e785eea854219b4e614c33f8e5c83cc5f3c",
+      "canonical_stimulus_sha256": "91e173f91f25e2772285b678f603242ee133d7d1f8fb25dbe13aa425e3565808",
       "case_id": "arithmetic_store_06",
       "defined_bits": 31141,
       "drives": 348,
@@ -501,7 +501,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "ac0292c7590cca5c58e31e111aa3b5a19240e172f5d96e756a69f0b266945f5f",
+      "canonical_stimulus_sha256": "bb00b63f409f3e3072af5bfe9b720d2f8aa8db81e5b4bba2071b439551f13c43",
       "case_id": "arithmetic_store_07",
       "defined_bits": 31141,
       "drives": 348,
@@ -514,7 +514,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "5333c26def892856cccc3dcdb1b78ec52487677bd4b756411d309d63d378ae5f",
+      "canonical_stimulus_sha256": "a10003e04b14381c259b33f6178c59c143a7e36132dbb94d3787e10faffab2e2",
       "case_id": "instruction_stall_00",
       "defined_bits": 31624,
       "drives": 348,
@@ -527,7 +527,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "5772c754edf2dec0d4932b63e0bdd7bdefd8de0c6f15ace870df4cedb0c034dc",
+      "canonical_stimulus_sha256": "5149a6b6395051dcf726d115868063fffe92e432e0b1b11dafce65263b45cbe2",
       "case_id": "instruction_stall_01",
       "defined_bits": 31141,
       "drives": 348,
@@ -540,7 +540,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "fd34a333eae5731fa9294749a1037949d0eb76aaa89462bf500ddb87d8ddeb25",
+      "canonical_stimulus_sha256": "45f07090a8e2a72f70aec3467bba0ffd3f2bbebf3fb893c0e6fbba8b1de0d5d8",
       "case_id": "instruction_stall_02",
       "defined_bits": 31141,
       "drives": 348,
@@ -553,7 +553,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "bf7fd112dcd71c6f416daaae885d776fd183822211c352789122727c79659695",
+      "canonical_stimulus_sha256": "55dd44b9cb292dbd629241ba173e69dae315ea399f2ebc917fa973345d0015e6",
       "case_id": "instruction_stall_03",
       "defined_bits": 31141,
       "drives": 348,
@@ -566,7 +566,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e772b75522d92c6c60d1e05d6f139c915bc57dd13c25143b2605044cc8db22ab",
+      "canonical_stimulus_sha256": "21cc9812ea34aaf3a7144e022a4d359d06f0b8f0c6a58485c6a10ba04afe5612",
       "case_id": "instruction_stall_04",
       "defined_bits": 31141,
       "drives": 348,
@@ -579,7 +579,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "35fd34ea5b4998a8dcba1bb4ffceba509e2cd084e26c39a1742d528889fcd7a4",
+      "canonical_stimulus_sha256": "6333ade0243b14eed51e481073011328d98a52671200e38e8e111aa18a514255",
       "case_id": "instruction_stall_05",
       "defined_bits": 31624,
       "drives": 348,
@@ -592,7 +592,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e03ab9a2f5fdd249ca4cf5816274da27c62451e077eaddd2f57c258f754bb59f",
+      "canonical_stimulus_sha256": "d05c1b33782660c0525a0471ceeced1c626fdaed3396acec71fc52184bcaea4e",
       "case_id": "instruction_stall_06",
       "defined_bits": 31141,
       "drives": 348,
@@ -605,7 +605,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "852e73958208e62629d43b5ec19265dcd96630b96374f3ca7bf514302fe8075e",
+      "canonical_stimulus_sha256": "26951fd7e368c7c1806627e53abf61570b67baa4cf638535df7d4260ca7db7ba",
       "case_id": "instruction_stall_07",
       "defined_bits": 31141,
       "drives": 348,
@@ -618,7 +618,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "32a3a903c76176827bcaaa300a0123f38b3b6dfb1e527a8ee11adfb8842389a6",
+      "canonical_stimulus_sha256": "6b15c3e6d27457b25f1e2b09939c47be64ef14a042e1b5122685ebda12cf60d2",
       "case_id": "data_stall_00",
       "defined_bits": 31659,
       "drives": 348,
@@ -631,7 +631,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "7c92c515ae696173865a8a9a7184dd63d1b8d4e085aee774087f992384caeac2",
+      "canonical_stimulus_sha256": "a8d0e5303821c7ade9b6a9c51099e30c2737eb69cba9520477c0bc671ea0f284",
       "case_id": "data_stall_01",
       "defined_bits": 31141,
       "drives": 348,
@@ -644,7 +644,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "78584450916d1fb7e022d0eeb9a0cdde3087692536709c97f6b1bde716ec7229",
+      "canonical_stimulus_sha256": "90b34731ba94df1a6bfccf58b52131cd6069c951e1aa9d9e9ff4cabb28275e04",
       "case_id": "data_stall_02",
       "defined_bits": 31141,
       "drives": 348,
@@ -657,7 +657,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "9b37c626867d014bfef1c94ed20b1eef382dcb837b36ceb7eee3d061b086c9b8",
+      "canonical_stimulus_sha256": "a4af929eff2ba2d27337688e535fb738e56a6c5c80ff64a2dc3cef58b22182e4",
       "case_id": "data_stall_03",
       "defined_bits": 33213,
       "drives": 350,
@@ -670,7 +670,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "15724f52ad6339aaf886a1377c1d6d5c779eda4ae5684e77df007bf7c526a4b4",
+      "canonical_stimulus_sha256": "f80080958592ecf4b8274cf9ef7f96406b53170c7fbf004091d18094ed46ac51",
       "case_id": "data_stall_04",
       "defined_bits": 31141,
       "drives": 348,
@@ -683,7 +683,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "05ac57f49700aeef8e1dfb5894b5a2e5df6428bd5787ade829653eb370235e01",
+      "canonical_stimulus_sha256": "31ee2f4b0593b174b52bf40f04377f25dfdc8e8b2f8e75f7a51451d16c802783",
       "case_id": "data_stall_05",
       "defined_bits": 31624,
       "drives": 348,
@@ -696,7 +696,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "cd798be547980932c2e7e5574abd245a99605118017ca678977c11743b69bbb1",
+      "canonical_stimulus_sha256": "b4d9c5c136e3f44d50afdd207e4606363c4920363c6697f8fbfc509d659d91a8",
       "case_id": "data_stall_06",
       "defined_bits": 31918,
       "drives": 350,
@@ -709,7 +709,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "6fe20e01075bfe1dd1656cc934d046fa1404f0cca50b7150f14434d3a9b9b461",
+      "canonical_stimulus_sha256": "1af0930c3785432fb036abe232a764652368c4817a03ea609226105ef5dc8f82",
       "case_id": "data_stall_07",
       "defined_bits": 31421,
       "drives": 348,
@@ -722,7 +722,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "3ddf65d914a8f9bb0164fe8d65cd2c598d9dcf6541547e7277b860085b483c55",
+      "canonical_stimulus_sha256": "87b069a56803292e6a16dc7e5be39017b5906127339ded262b8fc579a85c2dd1",
       "case_id": "response_delay_00",
       "defined_bits": 42544,
       "drives": 468,
@@ -735,7 +735,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "eafba6d087cb56607bde606e49e3a4562c67542fedf03c5c621612ec30b1d32c",
+      "canonical_stimulus_sha256": "313af70cd70c6ed493f5cd36e45c435f024e7d14cd1621c2a39e9c9291eb614d",
       "case_id": "response_delay_01",
       "defined_bits": 30861,
       "drives": 471,
@@ -748,7 +748,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "f452dd284716edb31b6ba46dc16b563fcaa187669c683860642d8ef4542082e6",
+      "canonical_stimulus_sha256": "a8bf0b5b38f1e26bac1463d11416b01f34e8a430be9319c5e897735b6fd694ea",
       "case_id": "response_delay_02",
       "defined_bits": 25389,
       "drives": 471,
@@ -761,7 +761,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "f51ac44993aee0e5b92ede79dbad195006e7be96f781e2f11e4d3e6e4dade275",
+      "canonical_stimulus_sha256": "d450ffc08da77ebc32e23eb3761571566e58e0f4737c2a57efc82a5d49b721ae",
       "case_id": "response_delay_03",
       "defined_bits": 22125,
       "drives": 471,
@@ -774,7 +774,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "672637180b3c581d38887f27c30f3eca3d098fb92f510900c6b907791d85a0e3",
+      "canonical_stimulus_sha256": "016cfc839fc55ec21c310e3351d003003381641b433017b9ff554318058805f8",
       "case_id": "response_delay_04",
       "defined_bits": 42061,
       "drives": 468,
@@ -787,7 +787,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "9b4fe5796ecf081883c7f105fc8a7dc0cefa39842d5a82d00843c21270735cf0",
+      "canonical_stimulus_sha256": "4c8c913081b89a5648d0fe56394af8bca66e17530aa4a189562405a69c2548f1",
       "case_id": "response_delay_05",
       "defined_bits": 31344,
       "drives": 471,
@@ -800,7 +800,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "897a87811584ed5ff2d1390d0dadf1de90a11c12a49a38fb68dc2e469b2bfd56",
+      "canonical_stimulus_sha256": "43ee8366a4538815c082d4a7a713328dd8349b3443b9086ff1211203e1ed9749",
       "case_id": "response_delay_06",
       "defined_bits": 25389,
       "drives": 471,
@@ -813,7 +813,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "a3ea4b88bbe012b28db2275b30fde117388d4f21f5fa1104976adbc63674bed6",
+      "canonical_stimulus_sha256": "6ded8b5338ca2083b6b5b9e7e7cd97ba69b279b5fda4413a81721b1c3748f5f3",
       "case_id": "response_delay_07",
       "defined_bits": 22125,
       "drives": 471,
@@ -826,7 +826,7 @@
       "samples": 1084
     },
     {
-      "canonical_stimulus_sha256": "2d4c0f4f88920951dad778f371b1b30c0063fa1ad73194af0585c8ba63383231",
+      "canonical_stimulus_sha256": "6824b61a0133bf125b6ad33481533d40f459798629adbc02e61318d9ddf518d9",
       "case_id": "branch_redirect_00",
       "defined_bits": 31624,
       "drives": 348,
@@ -839,7 +839,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "18ae9367d81a5779e8be5f99ca657e10499c9a8fd669bbbc02b482cf175b5122",
+      "canonical_stimulus_sha256": "3b4741149942dbf860af30dac6124d83e19f7d5ea73bbbabdd4947aa39ad3e33",
       "case_id": "branch_redirect_01",
       "defined_bits": 31624,
       "drives": 348,
@@ -852,7 +852,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "fe59125627db9480bbd45f6f645d2cd17975cebf0e85f8bf5c1eec1970d3cfe2",
+      "canonical_stimulus_sha256": "eb917b6278487f467ca827a82740777979a5a102df69ffc1513edbccc48794d6",
       "case_id": "branch_redirect_02",
       "defined_bits": 31624,
       "drives": 348,
@@ -865,7 +865,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "1e09ea8f73d420a47127d435e3b59dbe75a03484bade44e8e0c75a534f52eba5",
+      "canonical_stimulus_sha256": "549fbfac97028659516cb6839f15691bab04fa37465c4325a77a76e434b5f76e",
       "case_id": "branch_redirect_03",
       "defined_bits": 31624,
       "drives": 348,
@@ -878,7 +878,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "70713a591ed0b69fa5436d774fd64971eeb59ae532eb6ffc3c6966c6e2c318fe",
+      "canonical_stimulus_sha256": "bbf92e54629749396c76aa8b02217c1399aa1ea4dc8e546c6e1086708a9dc29f",
       "case_id": "branch_redirect_04",
       "defined_bits": 31624,
       "drives": 348,
@@ -891,7 +891,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "bfd8bf1d9366db67eff1560ff9e79ac0e66ece6e7810760eca7eb97d5eb78f79",
+      "canonical_stimulus_sha256": "bf5bb398e864b737e7ed4457371106b1b80febd0e5b6d0de5807b1885c26f6ee",
       "case_id": "branch_redirect_05",
       "defined_bits": 31624,
       "drives": 348,
@@ -904,7 +904,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "037d4c01303657d76e6d37c31e590cfcbde90fb54c44930cebdc579fda0bbe56",
+      "canonical_stimulus_sha256": "e8d873a7e62fe21865ccccb6ca3d04fd66c803d9e9edf7893abcbfd2264fcc8c",
       "case_id": "branch_redirect_06",
       "defined_bits": 31624,
       "drives": 348,
@@ -917,7 +917,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "1699629fbb3ab4ec8d37c2dd1868faaa0b5c140bacc3eee3d9bd088ea614cc51",
+      "canonical_stimulus_sha256": "31649edf6ab02b3eb0f20766d64e099da3993f13240396c1dcfc5e3bfc0cfd04",
       "case_id": "branch_redirect_07",
       "defined_bits": 31624,
       "drives": 348,
@@ -930,7 +930,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "4a91e5a728a3c03e551837622f29e39c2467263c8980fe4c2444a998d1082918",
+      "canonical_stimulus_sha256": "417a25b91b5d9c5de9ebb60ec14dcbef156eae00ddba4ae64403f5de44d110ec",
       "case_id": "midstream_reset_00",
       "defined_bits": 51002,
       "drives": 562,
@@ -943,7 +943,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "523a9806840d7e484a5039c055b8a5680bae5076596e2d1638371ae7b5879364",
+      "canonical_stimulus_sha256": "fc66d4afd185e65e5915d8bf39ce6586ff140215854bdaeb442a10630b714386",
       "case_id": "midstream_reset_01",
       "defined_bits": 50036,
       "drives": 562,
@@ -956,7 +956,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "f4be5c3c3156f7fb0825ffd6a4e5db848519b662a4f8ebd2e2e2fe520417f141",
+      "canonical_stimulus_sha256": "3d3fa85ba0fae30b173f6d710b47c39ac9a0f1053158687280ce480600e9093f",
       "case_id": "midstream_reset_02",
       "defined_bits": 50036,
       "drives": 562,
@@ -969,7 +969,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "f6d14b15f9a80573d2892b99ef54e33b755e423870cb3be2a62d120b79c58e32",
+      "canonical_stimulus_sha256": "7d787c8d19222fd74d223151dc6dc86d1deb507418c89ce3ed0981e80d760176",
       "case_id": "midstream_reset_03",
       "defined_bits": 50036,
       "drives": 562,
@@ -982,7 +982,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "380aa9cdc57fc80dd515b22ec1ea00a25298d71b08ece112f941f3453263a8cb",
+      "canonical_stimulus_sha256": "c564acd82f7fd8b7665fad318f097ec4619f6e2883ea5f51cfd2b842dd1195dd",
       "case_id": "midstream_reset_04",
       "defined_bits": 50036,
       "drives": 562,
@@ -995,7 +995,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "9f6d285c8c67f761024afb984f07704b0b1aa472887cbc4ece1bb606d96978a0",
+      "canonical_stimulus_sha256": "b325992cc3b1820afe5579c3d72ac2e58918b457e58d4bd17e4ea574511b57b4",
       "case_id": "midstream_reset_05",
       "defined_bits": 51002,
       "drives": 562,
@@ -1008,7 +1008,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "14eac0f71a98cedb8778cc70446508c61894e179a8642affafa2935fd566f896",
+      "canonical_stimulus_sha256": "5fc9398dc39787d031cd83209cf9c2c3dadab9b81fee2db57aec1e3476e599fb",
       "case_id": "midstream_reset_06",
       "defined_bits": 50036,
       "drives": 562,
@@ -1021,7 +1021,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "f9445147e165e96da17fc2c3a86e69a2cdbf80b355dd9d9317bdfda41f1d0953",
+      "canonical_stimulus_sha256": "5842f553be40aa998dfa6f8f5d1eee5ce82d8f6095edbb4326a3aadcecb93760",
       "case_id": "midstream_reset_07",
       "defined_bits": 50036,
       "drives": 562,
@@ -1034,7 +1034,7 @@
       "samples": 1294
     },
     {
-      "canonical_stimulus_sha256": "c4fab10c4107a0af20eccfc05ad926d69a1933c090099854d5b44dafcbad68b9",
+      "canonical_stimulus_sha256": "667502186bb9572047577b634df8e0ae8ad6b3c4efb2e880ea4c1915db334633",
       "case_id": "idle_inputs_00",
       "defined_bits": 31624,
       "drives": 348,
@@ -1047,7 +1047,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "46cc82965fd45623430cf94df6908f6fd19df7a2237eb81800878d2e8923efae",
+      "canonical_stimulus_sha256": "4ad47ef7d918d18266e910fcac486f2cb25e717c9d88a9bfded2220cc3beb93c",
       "case_id": "idle_inputs_01",
       "defined_bits": 31141,
       "drives": 348,
@@ -1060,7 +1060,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "2495b8e8eed479f8ff88f17dcd2397c13cec627a51c6643bb5c315168445dbda",
+      "canonical_stimulus_sha256": "7e2d4821d6d8d504d3e2d636ec6fb0bab5e7784066f8964130a30e6661946859",
       "case_id": "idle_inputs_02",
       "defined_bits": 31141,
       "drives": 348,
@@ -1073,7 +1073,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "6818d5073f47b39ac94d0d11e726b64d4afc6b4f7afceee85b7322678ca9dafa",
+      "canonical_stimulus_sha256": "4ba25dad98ae59f2263b9ed974575957b4f1a8bfa6155d2505b118ef1f4beb08",
       "case_id": "idle_inputs_03",
       "defined_bits": 31141,
       "drives": 348,
@@ -1086,7 +1086,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "88deb860f51ec5162728df83f8ffa2352274d5b8ddc1bbed9d660ecfee09d863",
+      "canonical_stimulus_sha256": "c094a30a40f19b4b075524e0609e040d5250c8ba84fa8fff62ad3b2c35f8dd37",
       "case_id": "idle_inputs_04",
       "defined_bits": 31141,
       "drives": 348,
@@ -1099,7 +1099,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "9b82fba4884ca5ce2aa00bd2166251f8dbd6511ce2a15f02a6d547bafda9fb7e",
+      "canonical_stimulus_sha256": "1baad8ec993ad21142934dacb5f8b2910bfbb2da27251c1e97f62fbaba6e6929",
       "case_id": "idle_inputs_05",
       "defined_bits": 31624,
       "drives": 348,
@@ -1112,7 +1112,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "464dbcb3cc714fe20d6aa5c8dd2ddfd191a3370dbe13bfc304c51760298bc8e3",
+      "canonical_stimulus_sha256": "4a1ac6d08fb5de396b4eb2e02b756e2a1ea04ea54649228506fc2f111db3f651",
       "case_id": "idle_inputs_06",
       "defined_bits": 31141,
       "drives": 348,
@@ -1125,7 +1125,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "4f3bbea33daa3bdf33f24ef95aabce5c92a4840e3b34f7ec27d5b3b310708d56",
+      "canonical_stimulus_sha256": "75ff50b9f355dfddde943f19ac85eae7a0e92c736742f2c86c071df1d70c7f0c",
       "case_id": "idle_inputs_07",
       "defined_bits": 31141,
       "drives": 348,
@@ -1138,7 +1138,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e7f572f1e76ee21bc9ab0a661f84c3189f2772463e06618c852534a9c16a5e02",
+      "canonical_stimulus_sha256": "82c2c58340747a941d50f31a857267685e04cd0d26400fbd1f086c19c1815d3b",
       "case_id": "compressed_fetch_00",
       "defined_bits": 31400,
       "drives": 351,
@@ -1151,7 +1151,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "6e1dbf9bd16d01b96e2dcba7232a6f1cb7982cb31dd468d8e057f9cf25a44516",
+      "canonical_stimulus_sha256": "194e5753461a27963d5dabfe03878b70a21cbbe8a3b8436942b1292a41c8829c",
       "case_id": "compressed_fetch_01",
       "defined_bits": 30917,
       "drives": 351,
@@ -1164,7 +1164,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "fa2f886288e9f4929b24237cda400e3b3a160098b7a56a6945d17df222ed5eef",
+      "canonical_stimulus_sha256": "f11f88b6bfdd7ad7626a9290a4c7904b380f8c2442236f8c4f1d4ced400bb515",
       "case_id": "compressed_fetch_02",
       "defined_bits": 30917,
       "drives": 351,
@@ -1177,7 +1177,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "f5cafafa50447d80be0bbb064513b0f35ca8e855c6599f99723862f30f7002b3",
+      "canonical_stimulus_sha256": "b1ce6f9b196202f6856856e64327ef51178b78f6512fca5bc3032d7fdf21a68f",
       "case_id": "compressed_fetch_03",
       "defined_bits": 30917,
       "drives": 351,
@@ -1190,7 +1190,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "4c0e1378b5755e27dc789a508e5416e8da63fa698e8cf5ffba6f9de78e1b2fc7",
+      "canonical_stimulus_sha256": "22d8f44ccc66dd5051a615165eec4393648d6d2c598799d3c9bd02b129790c92",
       "case_id": "compressed_fetch_04",
       "defined_bits": 30917,
       "drives": 351,
@@ -1203,7 +1203,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e7fa946bed6c338191ce83f8e090248ab04c11cdd1a934b886498f7183f6e512",
+      "canonical_stimulus_sha256": "03c4ad76e8a7cc5f8983953d846a50ee7edc38223735b3aa071073831cbe103c",
       "case_id": "compressed_fetch_05",
       "defined_bits": 31400,
       "drives": 351,
@@ -1216,7 +1216,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "55b8414457c446224b39f5b88ce8b22c199d5f699bc3687b2a275fdbde1a666b",
+      "canonical_stimulus_sha256": "9a35900e41ec212a4e7523531827b66040f139b329b5f2dfabec382da1cf8850",
       "case_id": "compressed_fetch_06",
       "defined_bits": 30917,
       "drives": 351,
@@ -1229,7 +1229,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "e8aab8fcd4c796c886f5a7d78c522ce5b10b03fbd0b82501bdce45e47c5642f5",
+      "canonical_stimulus_sha256": "ae362adeff53c7c5ea629ab863134492ffe68100cb8c0a5f442f2c3b995d42f8",
       "case_id": "compressed_fetch_07",
       "defined_bits": 30917,
       "drives": 351,
@@ -1242,7 +1242,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "283b2cd0ba6ced736a30a4f55465b933abb8453174f9fa9ea0be290b070d4b59",
+      "canonical_stimulus_sha256": "d80cb28b66a331be6b2222ff29e936489758cb6cf4c625864efd3f619a0745cd",
       "case_id": "multiply_00",
       "defined_bits": 39744,
       "drives": 501,
@@ -1255,7 +1255,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "b0de693535d08fc0269cea5b146908ba421992608d6b4e4d4915fc8a0141d2fc",
+      "canonical_stimulus_sha256": "991f213e71cc192157b9fbcf84bcd2eb7f547b62e1daf48c18c40987c29551e9",
       "case_id": "multiply_01",
       "defined_bits": 39261,
       "drives": 501,
@@ -1268,7 +1268,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "bd9323cc8b2a12977cb5fc2ac8f2b1287d158a4ae3d3e31a9e8bcd06d6b14fbd",
+      "canonical_stimulus_sha256": "fd08c4ab754e36679bdfa5565fe4bc66bd7ff8e5bac80473606bc7b270a61064",
       "case_id": "multiply_02",
       "defined_bits": 39485,
       "drives": 501,
@@ -1281,7 +1281,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "49792d7e29bdc8372d459f202fe08a998476c029524cda53900c04ab2fad2207",
+      "canonical_stimulus_sha256": "5711101203e97c1ac2f0d950d9a4fa236d152431f036f07aa3d7cb538d4ae8af",
       "case_id": "multiply_03",
       "defined_bits": 39485,
       "drives": 501,
@@ -1294,7 +1294,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "8c03c1e0763fa59aa65e47000fedf12046a3f319682f6f2b27192eca072af735",
+      "canonical_stimulus_sha256": "87636c98a99f677c548775078a41fa31c1fa5cc6efe0d816477f0ec781f1e08b",
       "case_id": "multiply_04",
       "defined_bits": 39485,
       "drives": 501,
@@ -1307,7 +1307,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "305e08635391e26d8d180fcab0b9701420aba9d3951d207fb93f14f397d2edf1",
+      "canonical_stimulus_sha256": "7ec2807f99e8c1f36ed4a368ac4c17b4470510afa0e55bec52fd7faec5e206dc",
       "case_id": "multiply_05",
       "defined_bits": 39968,
       "drives": 501,
@@ -1320,7 +1320,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "0fb525c79aead8f77cd4a9fb309eee7f30df953f224836ac8cc9c13c78a3d29b",
+      "canonical_stimulus_sha256": "f45c1c17693c7aad05a59a68e9fdbb76becb635ba4f08160f5570cd1f02c36c9",
       "case_id": "multiply_06",
       "defined_bits": 39485,
       "drives": 501,
@@ -1333,7 +1333,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "20ba3846db4e0c07b667b4762d51547b334c9ede5cc706702025a7ab795f813b",
+      "canonical_stimulus_sha256": "05ba6ca5d11794be404a42bd1054ae3f7c2c6942fc11391bd4d4051cbb6b3661",
       "case_id": "multiply_07",
       "defined_bits": 39709,
       "drives": 501,
@@ -1346,7 +1346,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "ce6fced70567d664a2502ce7820e1071333a3a967eff762b0cfd58c29f666778",
+      "canonical_stimulus_sha256": "c9201cbae72a9e6f77ce632ef5e5c9084a3393a85f6e7810ae15f120a9a5e2db",
       "case_id": "interrupt_trap_00",
       "defined_bits": 47367,
       "drives": 531,
@@ -1359,7 +1359,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "088543b8fa06c4441d1c84ebe52e8909d1f7954372725e97c12481074a6b4edb",
+      "canonical_stimulus_sha256": "5a095baa3dd7d063e0ef45182180e4752202b0a92b749be11c6ba76c724e5591",
       "case_id": "interrupt_trap_01",
       "defined_bits": 47612,
       "drives": 543,
@@ -1372,7 +1372,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "917a717cf2736104694725da0df3b91dbe965bcfed07f63aedca39f438767436",
+      "canonical_stimulus_sha256": "6bf8b7884e30df6a052a4b5eec19bdd45cb3d486d75415004f7327ddbb02ed8f",
       "case_id": "interrupt_trap_02",
       "defined_bits": 46884,
       "drives": 531,
@@ -1385,7 +1385,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "957138aeddbfbf5b8536a5457ae084ff4e82d8937b77c478ea7bd8f92a722212",
+      "canonical_stimulus_sha256": "9c33c70d618589b4b002df6ee8c5ef5bae0cf23e38f6a94ad64becb96dbc244d",
       "case_id": "interrupt_trap_03",
       "defined_bits": 46884,
       "drives": 531,
@@ -1398,7 +1398,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "ec5e3f8b520916816aaa2a14438f3f2aed92e154fd8f25172efe105b9cdbe184",
+      "canonical_stimulus_sha256": "4c23c2fd34befa8f7c4ec5f85481bbd3b440fc496524144dd70e226a4cd0a957",
       "case_id": "interrupt_trap_04",
       "defined_bits": 46884,
       "drives": 531,
@@ -1411,7 +1411,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "033a69879aa47e1a093fd58e22ec0b76aadb16e58804f2d2069e51c9e06be921",
+      "canonical_stimulus_sha256": "b78685f0920de6daf1271a0717a3c9633eeea4b92defb38cc3d63c78084e33fe",
       "case_id": "interrupt_trap_05",
       "defined_bits": 49061,
       "drives": 543,
@@ -1424,7 +1424,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "39eaf1fe72e13d60ccf729a2e5eaff129443d5d4fec99428d8fce18702d9372a",
+      "canonical_stimulus_sha256": "6cda0dde04d2c5a4060b6b8aee43b9407041107d5791406776d8e29a420c6df7",
       "case_id": "interrupt_trap_06",
       "defined_bits": 46884,
       "drives": 531,
@@ -1437,7 +1437,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "6405bdc0acbbeb334bdfad44faa8e15c1bbf1ec748e3325c9e7c783f64cd01d7",
+      "canonical_stimulus_sha256": "441f433fff6a043a3dd60f56f440cafe9bfbcfe3d2df668cceca3f2b568e0836",
       "case_id": "interrupt_trap_07",
       "defined_bits": 46884,
       "drives": 531,
@@ -1450,7 +1450,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "f6ebeb673db9070bd33b82f3145cf91e2e88ef216834c6e3d659833d07ecedca",
+      "canonical_stimulus_sha256": "362dc206df2ebfd9fa06faaf5fe1fbc23718bed72bc1ec12cc91a35c5db0ff55",
       "case_id": "debug_entry_00",
       "defined_bits": 47780,
       "drives": 529,
@@ -1463,7 +1463,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "d68c6097b9d97d0e7263561a730da44af4e67411b3d1760213b39f4024e5cc08",
+      "canonical_stimulus_sha256": "cc7b3509f157a8f49059329761bd6bbaa719d7bef813e80d0dfd1f29f637bcfe",
       "case_id": "debug_entry_01",
       "defined_bits": 47297,
       "drives": 529,
@@ -1476,7 +1476,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "9d9c7c45d9065fd033d79db76f46a640d0def125fcbe5a46f4bb390a2e47180f",
+      "canonical_stimulus_sha256": "be134b9b5235a760cacd027bcfe61bd6425a7ea23950987eb2efc8e0fe815a63",
       "case_id": "debug_entry_02",
       "defined_bits": 48298,
       "drives": 532,
@@ -1489,7 +1489,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "b4b5853861c207b535f38b3c5434a0533d7c5c500608768db18e907a6d3cfc74",
+      "canonical_stimulus_sha256": "4daeede702f8d93dce2fabad2c1a2e63408ac50d65a19e1c94032a768368c5c6",
       "case_id": "debug_entry_03",
       "defined_bits": 47297,
       "drives": 529,
@@ -1502,7 +1502,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "c0ea1a727d9559769c3946861bc3cc349a5a4b589bff7ddcb172a28de64764ad",
+      "canonical_stimulus_sha256": "f753b864d4156880ebe28fafff7405a23834b56dd4002cf7f48b93ebf6e8cd3f",
       "case_id": "debug_entry_04",
       "defined_bits": 47297,
       "drives": 529,
@@ -1515,7 +1515,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "7eab28687f23a04e725e8ca655af3a24c9d7cf74c50662f6b458158a2f322842",
+      "canonical_stimulus_sha256": "97f335199f804762c4cbbc3a7b55a1b594c5ed97f7136634df3a35d10a6680a6",
       "case_id": "debug_entry_05",
       "defined_bits": 47780,
       "drives": 529,
@@ -1528,7 +1528,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "6bdbd26ba8d6aae0abd0b7c2e6e52d6cae99d859f9d15143852f3930582174df",
+      "canonical_stimulus_sha256": "c43f07c17d843984ce54fdb4c413ba0ad8434d36ba9fc327e0e590eeba259547",
       "case_id": "debug_entry_06",
       "defined_bits": 48298,
       "drives": 532,
@@ -1541,7 +1541,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "2311b0ecfbb732ca5dc6185546f9c15b4b6e8783c49913604ee5b43dc2ace611",
+      "canonical_stimulus_sha256": "e1693a76a23a64a4e1368b8d957d00f92be30b54760fc4b93c029da456cd7fb8",
       "case_id": "debug_entry_07",
       "defined_bits": 47297,
       "drives": 529,
@@ -1554,7 +1554,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "dc59d9933cf98ceeaab5be98830fb1709c2ce011472ecde0d1c371bcdb0c588d",
+      "canonical_stimulus_sha256": "f6555d42577e14ac7e65cae05e683854f945d92a84c800a02502581bfe7d6bf8",
       "case_id": "wfi_wake_00",
       "defined_bits": 37959,
       "drives": 531,
@@ -1567,7 +1567,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "c38098840a5e00425bbee7676754e4ae535fdf100fa7eeda312e822d0e5ff2ed",
+      "canonical_stimulus_sha256": "c9175d9ca914e84544306cf029a48dc530f63593a3925d1b152ca6877d6be0a7",
       "case_id": "wfi_wake_01",
       "defined_bits": 37721,
       "drives": 540,
@@ -1580,7 +1580,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "6e45f8166ff524951fd31c21789f92d649a4cf962f650d9e6bc71d89a0779b7a",
+      "canonical_stimulus_sha256": "79df6c216ad707ae2ac8d383ea1c0b955076ec4f906de17249fea3e1c67476f6",
       "case_id": "wfi_wake_02",
       "defined_bits": 36356,
       "drives": 531,
@@ -1593,7 +1593,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "72371d03ceb36bc696757f256ebe814547c26c8d35a19cacf97a9a6c89a56381",
+      "canonical_stimulus_sha256": "21e4e2e1612a8f913db608ab89466a542261539badceede2bd03fe12f1177a34",
       "case_id": "wfi_wake_03",
       "defined_bits": 36356,
       "drives": 531,
@@ -1606,7 +1606,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "6dd67d6fc7636f723e41e572495b4471dadfd3ecd341e5ed0723a623f25af627",
+      "canonical_stimulus_sha256": "4a754593cd188bb7bcb8291d21070789fcfa511de2a3d16c5a887da9be7031ac",
       "case_id": "wfi_wake_04",
       "defined_bits": 36356,
       "drives": 531,
@@ -1619,7 +1619,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "f9286ad65c51d81b010bdff8eda385e187ab52ea19a9a1d47637210ce6d824d6",
+      "canonical_stimulus_sha256": "c296e618d4410a35e4782831b7a6d4906e5cbf800f6caf435ea6748236e6b7d1",
       "case_id": "wfi_wake_05",
       "defined_bits": 39807,
       "drives": 540,
@@ -1632,7 +1632,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "f38a2f6fe51353eb4ccaf4ed968729dbc4e187988bc498fc1750a39ee3c495fd",
+      "canonical_stimulus_sha256": "ffa23c763c1baf8e8cb7d18dc7bcd2603d61bffda853e7189c182490b1a5d740",
       "case_id": "wfi_wake_06",
       "defined_bits": 36356,
       "drives": 531,
@@ -1645,7 +1645,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "1c580ee25d4b988a7cc25e2dcb9786c516a9730b76b2a86a2a719fb3407f4d04",
+      "canonical_stimulus_sha256": "1db1bd3693d92ef6f7460f74df2f51be1fc40819e50f313e930c7730826e69ff",
       "case_id": "wfi_wake_07",
       "defined_bits": 36356,
       "drives": 531,
@@ -1658,7 +1658,7 @@
       "samples": 1224
     },
     {
-      "canonical_stimulus_sha256": "2f819591fb38659dbb4dd24cbcf7c9021017111d358e21a6d4194702101298ff",
+      "canonical_stimulus_sha256": "e4fbd3287240f93dbaec8c486621df8ad9588a5600fbced47cc6dd4b2eeeb8b6",
       "case_id": "byte_lanes_00",
       "defined_bits": 46275,
       "drives": 501,
@@ -1671,7 +1671,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "be34ba637d8aac50237f1187d82d515c8eba99249541f4c83a094a61fb55e549",
+      "canonical_stimulus_sha256": "e2070436a94c119c084174f56f9b620a76deda6e7cb5cace1e88c98ac83430c8",
       "case_id": "byte_lanes_01",
       "defined_bits": 45792,
       "drives": 501,
@@ -1684,7 +1684,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "58b3e7945bfcf0965c567b612829cd04b7354b53349bf34d9ee10954c1ece5f5",
+      "canonical_stimulus_sha256": "f9b36f6edec95e7baa85e271106cd63cbf8624d9a1f1fc1bffe8e6ee646320dd",
       "case_id": "byte_lanes_02",
       "defined_bits": 45792,
       "drives": 501,
@@ -1697,7 +1697,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "8da90acac509dee027d05b1c01ba2a5cffc59a19fe8bef429821785490fad9e1",
+      "canonical_stimulus_sha256": "ac4f8ab77d6126bcdc7c935263ee9bbd0de505e9bad321af0b51ecaeb194dc2a",
       "case_id": "byte_lanes_03",
       "defined_bits": 45792,
       "drives": 501,
@@ -1710,7 +1710,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "c76cc2383ea6d7443b760f840b9ddbda34d04a75ac21ba5298f9cc5a4a221edd",
+      "canonical_stimulus_sha256": "50b2fd093595f8119d02b1c19c121d13aa23082bcef0deef960ae955779b2dda",
       "case_id": "byte_lanes_04",
       "defined_bits": 45792,
       "drives": 501,
@@ -1723,7 +1723,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "715cc7ba919b58fb1a0fd6d8de676e6775db0d2ac351670a05e2e62074348607",
+      "canonical_stimulus_sha256": "80a8010c47a6a849693d4248878a515fd26f8d9d6f9b24900d4ce1d5ba28dc7f",
       "case_id": "byte_lanes_05",
       "defined_bits": 46275,
       "drives": 501,
@@ -1736,7 +1736,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "2104eab362dabcb931d92eaaf737612a94fd1a6c5ddea33881aa402705bd1a3f",
+      "canonical_stimulus_sha256": "5a1dc08fc03393fc90633495b15ba0507d76b383a73e5e24219a4f3f89b73d53",
       "case_id": "byte_lanes_06",
       "defined_bits": 45792,
       "drives": 501,
@@ -1749,7 +1749,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "3bc9843b196d30b705d0c57a33d2b2a4dde862f60574d4771853f5e03109b79b",
+      "canonical_stimulus_sha256": "5dd1918a3cb8966ac1c7c31f9bdaca3d5c137dac80370810d7092d6e24f82711",
       "case_id": "byte_lanes_07",
       "defined_bits": 45792,
       "drives": 501,
@@ -1762,7 +1762,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "8452dd146df175ddafbd88182fcf1bf4904e23093fb010f051cf80009aab3ed7",
+      "canonical_stimulus_sha256": "82bb1d8489e69f14ea038ca0fe1cea48093ae38f866ac1a9ad9bfb52939a940b",
       "case_id": "hart_id_csr_00",
       "defined_bits": 45757,
       "drives": 498,
@@ -1775,7 +1775,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "1bf40d36e61a0bd659b66fa545107f79e8eff33f5ad1c9f7ddb7b7d8337d8a97",
+      "canonical_stimulus_sha256": "34e119e67c9e2c77ace0b58f8597139a87b5057a4b62969a68aef980d8db7eb5",
       "case_id": "hart_id_csr_01",
       "defined_bits": 45274,
       "drives": 498,
@@ -1788,7 +1788,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "e081e779439d2ddb5403f4513f7841b3234a28b377f16224b7331c4382a2d07f",
+      "canonical_stimulus_sha256": "6a6b5cad4e78e259f9cb97280302d67d1ffb24cbaec1caf7190c3a5e57c638e2",
       "case_id": "hart_id_csr_02",
       "defined_bits": 45274,
       "drives": 498,
@@ -1801,7 +1801,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "f5cb53ea35746dd55be84fa29b8ccc6473ff8d5fd91c2081077424414a838f4d",
+      "canonical_stimulus_sha256": "9b6f2a049e7bca71be3cf69523df9d7c38ac900479c8bede3e4b01d1d3d61777",
       "case_id": "hart_id_csr_03",
       "defined_bits": 45274,
       "drives": 498,
@@ -1814,7 +1814,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "f3028393797dfe79290ba33ff7443f8822fd9325ac4961d82c5451952f83806e",
+      "canonical_stimulus_sha256": "4d5745b01d13f7ececd43d309da906e8b14d76615aba1be5dbc3c91b06b25b83",
       "case_id": "hart_id_csr_04",
       "defined_bits": 45274,
       "drives": 498,
@@ -1827,7 +1827,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "991050fa4f9d23607a5997f6af9f6d8173733bee3a7a0749485348e0125c469f",
+      "canonical_stimulus_sha256": "38abf01b7eb3463cb82b9952a1fc7fe35251d8b5794d9d240e69057a461b5da3",
       "case_id": "hart_id_csr_05",
       "defined_bits": 45757,
       "drives": 498,
@@ -1840,7 +1840,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "80d75f5fd5989e56a003b6aa4e02927ae15658514fda8c562acba51022d66ff6",
+      "canonical_stimulus_sha256": "0798cac3ffc2052d1d84b70124f6495e3400703b16814563e88b4bc79d561621",
       "case_id": "hart_id_csr_06",
       "defined_bits": 45274,
       "drives": 498,
@@ -1853,7 +1853,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "258a7f29ab542866aacccbb6aaff124e664170ba5421251c5f47c75cf140f67e",
+      "canonical_stimulus_sha256": "915cd5eec2e5eb5466aa590ad6feac70def29ea25c372fd3f0f68d134a607b68",
       "case_id": "hart_id_csr_07",
       "defined_bits": 45274,
       "drives": 498,
@@ -1866,7 +1866,7 @@
       "samples": 1154
     },
     {
-      "canonical_stimulus_sha256": "a0090bef4b71a02efc36c3e739b3e02daf3d3d4d5d8d059d0339071592e5f42a",
+      "canonical_stimulus_sha256": "3391e6858048ad5bec9be97208ed7b6ae490a78e7256f43f9315847dccea44c5",
       "case_id": "continuous_workloads_00",
       "defined_bits": 44630,
       "drives": 345,
@@ -1879,7 +1879,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "c7ddb1331f03990a60bbc5deb733f60c69be53f429670210c8bc4e919727ff97",
+      "canonical_stimulus_sha256": "a18cb753338b3633cb32f900be81b05150285b7e3a8b4c0fce4b252932f92180",
       "case_id": "continuous_workloads_01",
       "defined_bits": 44630,
       "drives": 345,
@@ -1892,7 +1892,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "5992fa7f65952c7a16d1c5bd1cc684a563857a9831452d97769e76ed181c9e53",
+      "canonical_stimulus_sha256": "d991c72669303ef1b913d993cefb5392b99c5e563994f0d4c7391c9b17a6c5e1",
       "case_id": "continuous_workloads_02",
       "defined_bits": 44630,
       "drives": 345,
@@ -1905,7 +1905,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "bbad33f3d989e3ff1cc4ac7b86f57b8100db2766e877b38606dfe9aefbf40813",
+      "canonical_stimulus_sha256": "4ff85b2433829de66b6b7d1f190d0d703bcd52e4f0c4a0954ff6b402b0d111c3",
       "case_id": "continuous_workloads_03",
       "defined_bits": 44630,
       "drives": 345,
@@ -1918,7 +1918,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "cc651ad51debb839b81a1917bee29b2cbd10be9b32c8fd1560245af8cca6a60c",
+      "canonical_stimulus_sha256": "5da0f7419b051b82de39622d9cca42d352eb68e3c0d3de90f10d8bb87765254c",
       "case_id": "continuous_workloads_04",
       "defined_bits": 44630,
       "drives": 345,
@@ -1931,7 +1931,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "1c82a98d9d3e2bf9c76255ae1a961e69a35ea9210b8bb383e46948ba8c93becf",
+      "canonical_stimulus_sha256": "ac3ed537eb829baf50fa50e8de62f8dccc42209de2cb79039097ee3b150d673b",
       "case_id": "continuous_workloads_05",
       "defined_bits": 44630,
       "drives": 345,
@@ -1944,7 +1944,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "36993c1c33f1f91869584a74fc6a4653e153d0537bc1a4be28c2e055c2c26f79",
+      "canonical_stimulus_sha256": "be837c07082fcb784fcfaa192b561bba3454fa48deb47ae6520aa961f2753827",
       "case_id": "continuous_workloads_06",
       "defined_bits": 44630,
       "drives": 345,
@@ -1957,7 +1957,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "710d5e6ad42cf00ac47758f65e4a561ce56652c768970d304e71614994c820e3",
+      "canonical_stimulus_sha256": "ed000433b244b99e12716bccd74cf34e6bd02051d89ebfc93ffbe986d7b56600",
       "case_id": "continuous_workloads_07",
       "defined_bits": 44630,
       "drives": 345,
@@ -1970,7 +1970,7 @@
       "samples": 804
     },
     {
-      "canonical_stimulus_sha256": "4cefb62a60c9160a205b40451df4955607590acd3da46bdb7d7240402544380b",
+      "canonical_stimulus_sha256": "474ea57c1c250a1d038bd455ae61e1605e33cea51bc7698fdca40827e535fc7d",
       "case_id": "pulp_postincrement_00",
       "defined_bits": 97263,
       "drives": 1056,
@@ -1983,7 +1983,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "06ece273d883cb2b3e51127dd6eab742f0ec4f2f2f94148d897ecfe95375b211",
+      "canonical_stimulus_sha256": "096ef49d16feecd80bb79b45a6b006c2a6ac24b93d3b75f76c03e032e791f97c",
       "case_id": "pulp_postincrement_01",
       "defined_bits": 97263,
       "drives": 1056,
@@ -1996,7 +1996,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "153a2d2f17265c79c28c79232ff3585c82a62b7124f9e9d9809c68105e2f7dc9",
+      "canonical_stimulus_sha256": "e17e7392104761d3e6f33bea037a4a7257938ade7a8a22861819214291c7b729",
       "case_id": "pulp_postincrement_02",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2009,7 +2009,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "fc76afc6c9ef0f9fbdcd9cc545377fca006f06362fc71656d3dbfbf79cc43802",
+      "canonical_stimulus_sha256": "685a81bbc63f92b6b4b6acc8b618f7cd914abd64cc72e4b5ff11c3db7a9a9efb",
       "case_id": "pulp_postincrement_03",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2022,7 +2022,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "05698540ad494ab1918a8194c55d5b4e462340b48fe86bf3ce551691e7b3b96d",
+      "canonical_stimulus_sha256": "c9cff111446fad5722d2a3d958d0b541134f2dbc0f79e7f124acc368f4284811",
       "case_id": "pulp_postincrement_04",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2035,7 +2035,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "a41179a2b6c2a36820ec63215c092cbd71ff38ac487411ec03c01a4c80fcca65",
+      "canonical_stimulus_sha256": "3b2df8ee30306a022f0482b98144b77aaf4208fbd1ac95a64b4e744653f9bde3",
       "case_id": "pulp_postincrement_05",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2048,7 +2048,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "8ceeaf7a1949754e2ac27db2193e642e491c5ffa88f66af858cc1ea64acd3d8a",
+      "canonical_stimulus_sha256": "473e16af3fee9362f1d8a8e0c099e52d16f7aab4f2904a8742eb8bc3e006aca1",
       "case_id": "pulp_postincrement_06",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2061,7 +2061,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "dc06238e1ef68498159b9a136920515c78bf18f72b3d2696f3d8c08ce36b79a1",
+      "canonical_stimulus_sha256": "7f383bcf8d227594833f2c95324309fed58b0b4cc6b6cdffa731566ee744b304",
       "case_id": "pulp_postincrement_07",
       "defined_bits": 97263,
       "drives": 1056,
@@ -2074,7 +2074,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "112e9264364cacd72ee73ad6b9e331f41f797d909fcd046603db23773e7fd558",
+      "canonical_stimulus_sha256": "fc05d1396cf0d49a1599dac666a7a4e502ff810a76763da78fa47ea1691efb3d",
       "case_id": "pulp_hwloop_00",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2087,7 +2087,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "101c238cc3252331cd5849656605f284d90ebbcea997fd65db9d4f5c76db0347",
+      "canonical_stimulus_sha256": "144cfb8adb41cd164927ac0a833e69d4374e41f3b94d6858701981544bfb7b48",
       "case_id": "pulp_hwloop_01",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2100,7 +2100,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "ab49f25b85bccedee3225f415ce57fb79d0f94806e3331d004b086fb34d3511c",
+      "canonical_stimulus_sha256": "0e4b7ea6db163a0c6d29380e39d2885b214ccf08882b4c9c02e91f271761c532",
       "case_id": "pulp_hwloop_02",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2113,7 +2113,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "08b4bea5a217d8456b60d9d67f5c4712b68c826f0220ecd456757cffea8cdce1",
+      "canonical_stimulus_sha256": "a5f781bfd834608e606223372e369dfe2a96861542d28244c28c4e7f4b33eecd",
       "case_id": "pulp_hwloop_03",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2126,7 +2126,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "ef4c03529bc1a201c00cd7ade41fe3180ecc441cfd90711aedaf0a07c00dc827",
+      "canonical_stimulus_sha256": "9cfba1aa0a1ac36ebe8637d48225ed747d716491509e5b562fe543a17f928ebd",
       "case_id": "pulp_hwloop_04",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2139,7 +2139,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "39178e0d8ab078b8c891c4e7cdeacc7dabebc1b47504d06511bf037457c80b38",
+      "canonical_stimulus_sha256": "1af5c621ce3b55cb8cc01c77a8a589367b75657527247b3b0a268407eb1e1631",
       "case_id": "pulp_hwloop_05",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2152,7 +2152,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "4f05ade80307e0d2a528a5d70ee492f26e876958e2890539931032a148034841",
+      "canonical_stimulus_sha256": "76dfe0fd6562ff04d6302c947bdb558b6bfdd6f4967b9449890991c5de6517cc",
       "case_id": "pulp_hwloop_06",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2165,7 +2165,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "3c4741e564b88b8af0d03b1f8539c08e0e36178b265a245af656da69e032fb16",
+      "canonical_stimulus_sha256": "c7ff35fb610b296c66ee4fa40664de349f4c8118cd0455c0898717ee09e535fc",
       "case_id": "pulp_hwloop_07",
       "defined_bits": 95744,
       "drives": 1050,
@@ -2178,7 +2178,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "bfd1afbcc9914345526eb938164b1bb6ca1f8244cbcca5e41b2e2a37bf3fec46",
+      "canonical_stimulus_sha256": "5c42b73ef9d3196972cbe9333740d1a694cc264b13001ca7514ab41694502783",
       "case_id": "fpu_arithmetic_00",
       "defined_bits": 118858,
       "drives": 1359,
@@ -2191,7 +2191,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "65751520cbcaddc8af5b894e3fe84a52bb015c491d93a5426e1004e13cc9e369",
+      "canonical_stimulus_sha256": "49736ab5a04fbb1495a8cd9172aacf915b293137289e9a0af9bb979a2d2f61bd",
       "case_id": "fpu_arithmetic_01",
       "defined_bits": 88170,
       "drives": 1362,
@@ -2204,7 +2204,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "2e969b02834f1a14e6a3d5548a120e4667f1e7c4850f2e79aa84ce6aae32368e",
+      "canonical_stimulus_sha256": "e6d268784071e814e52864679aedf4f24518cd42dc816713d5347b0099cdfcc7",
       "case_id": "fpu_arithmetic_02",
       "defined_bits": 78666,
       "drives": 1362,
@@ -2217,7 +2217,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "c7109d459a076e0a76595da6a03018c6f7be4fcba7abb3f55edfa8dee2518600",
+      "canonical_stimulus_sha256": "f7d626ad3eba777a93103c724a5f7b25ab13d980a4a844cd1342f3a25481fc6c",
       "case_id": "fpu_arithmetic_03",
       "defined_bits": 121770,
       "drives": 1359,
@@ -2230,7 +2230,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "5ed4551dc052465360841eabd4f023e4af54c5f7db7e2f4711811eb9812579ce",
+      "canonical_stimulus_sha256": "6d89644d4061c74b0dc4c201ba909c8dab56e73c99cf5c7f9a04b270c6373ae8",
       "case_id": "fpu_arithmetic_04",
       "defined_bits": 88618,
       "drives": 1362,
@@ -2243,7 +2243,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "31739f7e2b132ee51f8200fd6633d453e27c3e2171fd092a711750a1ac68575f",
+      "canonical_stimulus_sha256": "6a5887dd1a88c58e6b7ebdec9d840bbfac99930563e6512cd38fb3957e0583a9",
       "case_id": "fpu_arithmetic_05",
       "defined_bits": 78442,
       "drives": 1363,
@@ -2256,7 +2256,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "d024702d1f33ef7958915c83297a3cd1e4df2921cec0da512f4c57f30d62d9c9",
+      "canonical_stimulus_sha256": "0b40008d1722492c789b9cfe5da975dffd0e7a2a3ba55b51b79a647382c40fd4",
       "case_id": "hpm_review_counterexample",
       "defined_bits": 25184,
       "drives": 305,
@@ -2269,7 +2269,7 @@
       "samples": 699
     },
     {
-      "canonical_stimulus_sha256": "a38dfb3a2b1885b0d090a5d999848653bdac4ddb54f664d91b6d99d316237997",
+      "canonical_stimulus_sha256": "e568092b7ab61b9911617e108312e3b97f82edc77b2287882fe0d3f3282ee4d8",
       "case_id": "hpm_read_write_03",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2282,7 +2282,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "306360c61cab61c1b90150163437702fc5c6cf49828f53c25f1756ad297a2448",
+      "canonical_stimulus_sha256": "f0073f6a8c1932d609f3525b6ff9b8a1c812dd356eb0072466918dd5ea178a7c",
       "case_id": "hpm_event_resume_03",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2295,7 +2295,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "063774fe410a7855146fa77e7dfd3b3d81c0fb4ef2a0ef0b8e960089b7e4a0d4",
+      "canonical_stimulus_sha256": "b1e67ece6c604b8a1904119988cb6e780f1c25ec4eff0681f6fb681013b3d073",
       "case_id": "hpm_reset_03",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2308,7 +2308,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "b3132a32e3c4b13088f67a131f067d604b0e8628a1b6288c85622a2eb94094dc",
+      "canonical_stimulus_sha256": "4c68e32cb383859e5c53be2e85d1e9a3ae59ed4dd0cbd808cac87cdd131c2073",
       "case_id": "hpm_read_write_04",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2321,7 +2321,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "1627f8f040faae1faa39d01e1565423f978ec90d8d1e7210c52f91e5f0d31567",
+      "canonical_stimulus_sha256": "b35d7a6bcd9e9fd589bffb659530399ef1727e562dd08cc1c57c6926533fab11",
       "case_id": "hpm_event_resume_04",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2334,7 +2334,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "177902a88dcc3a6ee5391509574289e9692a8cd223301c32b5be251f5c63c6a6",
+      "canonical_stimulus_sha256": "a1105464bc5f49541dab69e06dcea77e7f323c9a31ee15f962284f88d147c225",
       "case_id": "hpm_reset_04",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2347,7 +2347,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "ec9eef8732e4aa6e1135e9c444a58614320e415e7b9d5b3177dcad7263df5947",
+      "canonical_stimulus_sha256": "9842f301d53352b85ecf8a9d97d3965654f078b52a11c30402171be32d447c9a",
       "case_id": "hpm_read_write_05",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2360,7 +2360,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "e927cc4feb78043e9543bb3c84c1aa3d7b5f6c288560f43971f7548e4d42d525",
+      "canonical_stimulus_sha256": "484d870a0f8de282dca13df8f3d15d4815ce3887d0eeeb71304a1a87557792c9",
       "case_id": "hpm_event_resume_05",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2373,7 +2373,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "857702c133eac7aa493d76df547c019037cf373062be54f7da2e5642e2c0bf4d",
+      "canonical_stimulus_sha256": "e59378a04c667016d3e8e73137f8cc4cbb74f1ad4272a546c4630a12c61bceb5",
       "case_id": "hpm_reset_05",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2386,7 +2386,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "9604bdd58739b7a1677e45ca244586bb68a01a4e83cdd6f4c15b034fc4832560",
+      "canonical_stimulus_sha256": "4ec678d4e36018a6b111e64b002a654e8204d323a487a616bf181835d76075e0",
       "case_id": "hpm_read_write_06",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2399,7 +2399,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "eef8908485fd1d913e922c8c5e75433f35c5ec54042cb0bcc7c5043a43173a26",
+      "canonical_stimulus_sha256": "f597072adb51a4cc8f06badcb0cd97a562634073f6dead6cf69f331a00655c7d",
       "case_id": "hpm_event_resume_06",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2412,7 +2412,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "f248710e008b865a73b7c07c79cd506255bdcc56eced694f8fa32baf2cefc5e6",
+      "canonical_stimulus_sha256": "c300585c2d21b084e65a4f4d5a2cad7cc9940b4493e833b1e279b1ae9728c5fa",
       "case_id": "hpm_reset_06",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2425,7 +2425,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "53dc63dbd693176057e67a5867cf3e3aea323899f0e3f69897887a42f5e92724",
+      "canonical_stimulus_sha256": "790989b9355a7888256b93205b2f75c8f2276b49c34292f2d25a3e2202bcfe86",
       "case_id": "hpm_read_write_07",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2438,7 +2438,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "89ea623a3b7f91848a11ed1e95e5ef5d65e46d54777d7f544b4bfe8450682fc9",
+      "canonical_stimulus_sha256": "59bb006cce8cd030ddae12f20d77f1ba97062daa7b6d625672a08d20110ba52f",
       "case_id": "hpm_event_resume_07",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2451,7 +2451,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "c4007e86963aaf303b6f802b239abb44b5391c8555e0a9ae2913cb545df0d926",
+      "canonical_stimulus_sha256": "e8530219928a0cc11435d80a0f97e492a10cc9c97451a8c3b30c1afa5942be1f",
       "case_id": "hpm_reset_07",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2464,7 +2464,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "b54d08a2f97d9aa926fedc9707a55eb0d79d8242c80b3a203ff877e9b091ccbd",
+      "canonical_stimulus_sha256": "7e53963a775ff38857b1da8f697cb20ada0ce1600bc40b4c444427eeefa06554",
       "case_id": "hpm_read_write_08",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2477,7 +2477,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "2b0cb214be20abb41d69e5f4899777bda9e338f25dc48f62952564b585c3d126",
+      "canonical_stimulus_sha256": "6635a1d8328f911549b0ac612ba26b8cd8e72ebafb21da2533e434d27367f6ee",
       "case_id": "hpm_event_resume_08",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2490,7 +2490,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "134bece0a0600886302e7ad294fd82497e51693df21aee3e821b41b93c31f31b",
+      "canonical_stimulus_sha256": "59aa99d63ad65d5a29cfad37d7de344e59a228c875ebac51bce818dcfc1509cb",
       "case_id": "hpm_reset_08",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2503,7 +2503,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "d2083172fc4f2ea49d274637338b047b44dc374de7dc6074fee72ad327fbc6c6",
+      "canonical_stimulus_sha256": "ea5a4301fe483f6d754b65f4b587709c55fffa53e7eba5c02733ac0449e65a88",
       "case_id": "hpm_read_write_09",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2516,7 +2516,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "41a6e78f16fef807e0f7a1b2bd262d2a981cf626d741c9876a931fee29a63d3e",
+      "canonical_stimulus_sha256": "937e9802967438cd0d97320c8fc6fc3440623f467306cfd843680b40df73a0e2",
       "case_id": "hpm_event_resume_09",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2529,7 +2529,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "58bbd00e327cf65297d19181d8f5c2c60f8373de26480da099bde6b0463d3347",
+      "canonical_stimulus_sha256": "18055062b1b91a6836df8e1c93f2882f2549c3533b6e1309f2a1a8c6d388f295",
       "case_id": "hpm_reset_09",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2542,7 +2542,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "42847fa56978b3025ede04a9c35beb9416f9bb76d28c6e68765cd99f1aae84f8",
+      "canonical_stimulus_sha256": "c29d5e7e5a25d8bea387db62b9f2538cf0d4db0c9a740f4366ec195825969dcb",
       "case_id": "hpm_read_write_10",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2555,7 +2555,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "e55ab73f4ae95a2ee972a069bba920a38717ab64da2361a2c5dfe8d6722be16c",
+      "canonical_stimulus_sha256": "f1b7439a20f11220c4a38ee9f974505520fc20783d30b52103b52b2d135c7f59",
       "case_id": "hpm_event_resume_10",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2568,7 +2568,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "2bde4dc4021f06fa74812c52c7ce0352cea0b5e7aac985d6310965b0722da348",
+      "canonical_stimulus_sha256": "535712c5b53e0059c5be12295f3b492cfb599f3ca179b5c876bafd1b55770a78",
       "case_id": "hpm_reset_10",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2581,7 +2581,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "1bda52bbcce76ebe3cb733222d7c1187fd83e8223206cd8b5d8d7f0217f8f0c9",
+      "canonical_stimulus_sha256": "a8c864ac40e6e3344525c9656fb0f1fbfa7630a2360783578cc77945589d3f44",
       "case_id": "hpm_read_write_11",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2594,7 +2594,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "bba1691b28255ff7fae5c8debe81a020d15647966146735d02647d0b6c00cfd1",
+      "canonical_stimulus_sha256": "8c69b0dfb4e5fd518e8b0e0e184a686eb3c825a718ab7ff327b1cab064f15fab",
       "case_id": "hpm_event_resume_11",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2607,7 +2607,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "2ab93635aa317712e34bd092cc7a6630fc3a5f604a1104bb239488ae26f32d1c",
+      "canonical_stimulus_sha256": "c4d7ef30a692f3b89268523ee014e24a98102834750c764cc02155a57c69ad25",
       "case_id": "hpm_reset_11",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2620,7 +2620,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "2b59aa3b308e8494224fda13ef01c672fd1674965147674c3e1c54cf383333c0",
+      "canonical_stimulus_sha256": "38ded4ba67688565f79a561263091dee79572b639cc698f77d9133d7f3d11c99",
       "case_id": "hpm_read_write_12",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2633,7 +2633,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "cea3059a996dcf7d122830784a0194883020d17ec04798bc35d33ccc53330d10",
+      "canonical_stimulus_sha256": "cd6a44f296c3959f8b3812a320ab2dd0444ea84c7bb32a4db2efff0e1bc16541",
       "case_id": "hpm_event_resume_12",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2646,7 +2646,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "d3b0b85d90e12ba21fbb4a61cba314d8bfda735caa5f9061048f3b645652daaa",
+      "canonical_stimulus_sha256": "95155ef463bb8fe3c695205e6de49dcb0883d158758311ce69e2f516347f2b7b",
       "case_id": "hpm_reset_12",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2659,7 +2659,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "933e8dbf7d320d63422f97c7158f91a5afea1eb0055e1770eacb8010078b2788",
+      "canonical_stimulus_sha256": "6c86800c029e5f5216b8acef7def5f32a8af63ddbfafd6a2dcc4fc1d7411ca65",
       "case_id": "hpm_read_write_13",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2672,7 +2672,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "30f8b7409f41f898b85ab14e0d421ccb91f9bbcd0e2094b33d4253d0f62e340f",
+      "canonical_stimulus_sha256": "afe19e3be01ad101344ffbd182169f796a05b16133f29300607693d4f93b555a",
       "case_id": "hpm_event_resume_13",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2685,7 +2685,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "d92d50330fed821d4ac0197a424d70598de3c93bd5304e3b92524a421f324a91",
+      "canonical_stimulus_sha256": "2a9037e3716945e1289ba0e5cb8b9a9db78336fc64791615a052a7dbdc512a39",
       "case_id": "hpm_reset_13",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2698,7 +2698,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "91c96d9d20b524484895d61a426fe84cdb34ff4d1dacb3107607d5efb6b83e22",
+      "canonical_stimulus_sha256": "1f16e157dd03ac7d9ff87530a8dab6f426438ec79dc3ce7b1e6646033f2d0ae9",
       "case_id": "hpm_read_write_14",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2711,7 +2711,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "e0d697bcb174f48edc71ed78f65f385bd1d42cbf80ae72cb3d4dddc780fb39f8",
+      "canonical_stimulus_sha256": "bc935ea167faed1ac096714d70e6757055bbd95afcaa094e43c79bb817b6de46",
       "case_id": "hpm_event_resume_14",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2724,7 +2724,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "079e32703faab473edaafbee921f2788905e26d9d4ce62882fde809cade5eca0",
+      "canonical_stimulus_sha256": "e06fa3436a9c5b4eaf5b4ae15e84eed1fdf318dddcd356990c7e76925b217d4d",
       "case_id": "hpm_reset_14",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2737,7 +2737,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "91261f61a9260c5bf374e28844454ad92fb01524b1dcf693dfc96766ad8f2431",
+      "canonical_stimulus_sha256": "ccb24df9d3294642045e2c8312bfb6da9f10ca1af0151a3136d767892b189bb3",
       "case_id": "hpm_read_write_15",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2750,7 +2750,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "8deb0473338c58892d0750cb59648d63ea29f3dc91e730fccff1e4ce359c4e82",
+      "canonical_stimulus_sha256": "d5b4fb3312e27909b3ca36f90c6b2ae49885690d1e73666b6d1ec655bda686f0",
       "case_id": "hpm_event_resume_15",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2763,7 +2763,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "c48919ffce515eecb801e93e55b2c1df27aadde0cea27404ab5493690cbc9d83",
+      "canonical_stimulus_sha256": "44711abccf3c5f4d8bc8a66f696653b9e040fbf85f6c414ff9d448d414fa72f6",
       "case_id": "hpm_reset_15",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2776,7 +2776,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "e2144c84d6bde225b67debba142f8d1a79920baac9b3f5319f2a5b5611c184f2",
+      "canonical_stimulus_sha256": "66d5d7ccbf0f05f01900d50555ef9044de500191655755d1679ef9a6343350d1",
       "case_id": "hpm_read_write_16",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2789,7 +2789,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "d821f6fb748c1897d179773790f1dc66ce832e56cf795fe1c7e263deb27b60c8",
+      "canonical_stimulus_sha256": "45c80df5695bfad709a9820a1008c914825f1fd3a5d693f32e84edeb6e7c4eff",
       "case_id": "hpm_event_resume_16",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2802,7 +2802,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "a41c33cd12b5c3cbfe8aeaa415ade9d136730d877f85221536d1b9f61f131e48",
+      "canonical_stimulus_sha256": "9865baac7de9b2f97e99c87bff2a9dd66fbf2ca2e10afabfdde203c6e134bc35",
       "case_id": "hpm_reset_16",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2815,7 +2815,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "43b0d0985ff4426eb9ecf88d3dba82c8fb4122b8d41db20a31cf53a82848b02a",
+      "canonical_stimulus_sha256": "fe9f5f753c79118322fddec85375e0a4b2acd16aa78fc86ebde1ed88c30a6495",
       "case_id": "hpm_read_write_17",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2828,7 +2828,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "7fa0a9cac4f344ee354b8f3ca106536a5edf291b4c6aeb945fa0ec6acac93bfc",
+      "canonical_stimulus_sha256": "ec987a4231e0ef8d7564754a911b83f0d8bc7cbd288cd5c9910c327ae123ff6c",
       "case_id": "hpm_event_resume_17",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2841,7 +2841,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "8d7a87fffd15cbdcd5838a0873f4fcf0056c212eceea3f3d030a38e75a469fe3",
+      "canonical_stimulus_sha256": "d10e13f464c8f5ae9287585a814f78d2c2e6d97c7bce8b0c31b39de4cb2b28e6",
       "case_id": "hpm_reset_17",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2854,7 +2854,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "5d28c3fb04ad145cdaa951c7cb3cc2a6dee2b96a49ed56dd5a3c5d9db193dad6",
+      "canonical_stimulus_sha256": "f6f8cf1c15450e7dcc5a270aa138229ec70c32f39c7296e3c3112c9cbb380d03",
       "case_id": "hpm_read_write_18",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2867,7 +2867,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "3c34aa9eccff00a802fb25b247565e51550747031618d6afaaf43d7f25450b50",
+      "canonical_stimulus_sha256": "f35cc86892bf45c52e4e9693be7fe9c8d32ca32128c7f02f1dac66dc4cd5997a",
       "case_id": "hpm_event_resume_18",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2880,7 +2880,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "104e964eee8a984f5ce8d035b0100c587c36082d25c29872b07809dbfa8e35ad",
+      "canonical_stimulus_sha256": "ac7a6de328025351bf7c987c9241677b78538cd2987b191a22d46a5ba773b40a",
       "case_id": "hpm_reset_18",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2893,7 +2893,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "5bf019b861e6c500ae5759307c572701c4f9f42056726ed3c110570623288371",
+      "canonical_stimulus_sha256": "bd491044c94ebc6d44140d907d2aec4ad8a87478ccffe714ffb6242801554c2d",
       "case_id": "hpm_read_write_19",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2906,7 +2906,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "22ae85449315305c02abe2a6c2e7e0619bb9d5fd6b97562edbeed1cc325e7598",
+      "canonical_stimulus_sha256": "a403e9ac763370c7383c7b253bd55f00b4711f0130cfb7fff1671af37ceb064d",
       "case_id": "hpm_event_resume_19",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2919,7 +2919,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "610a87b7d1008f9e5c6fba6657c310f71573e8f9866387595939ab8294d76bb0",
+      "canonical_stimulus_sha256": "a109dd87344528828adad32aa8177ade97271d0a8c432ae25de969af8e221e39",
       "case_id": "hpm_reset_19",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2932,7 +2932,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "b3c4313cd2c30657309f8a2056874219815f1962062acc9d58bd6ab2a9c5a556",
+      "canonical_stimulus_sha256": "7e065bf63a74e91cfbc0fc53bcab7a543a6764196b283a68ac6785044193b9bd",
       "case_id": "hpm_read_write_20",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2945,7 +2945,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "ae4a5b504df439f34b2e013c9aa60d2bd9d1598a56f06c8f6f5a5341694b97d6",
+      "canonical_stimulus_sha256": "5bfeb3bbfc7c896a76d0f626ca2ffa0dfed91a9f787172aeedebf5e94fea1f1c",
       "case_id": "hpm_event_resume_20",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2958,7 +2958,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "c0a605d6e666e7b8a37ca241e7182026914c960215c5f34f6279ddb009461f39",
+      "canonical_stimulus_sha256": "7a3fc255069b5fab98d00474e31bf96ffcba9094ed550bf7de4a156f974bdaa6",
       "case_id": "hpm_reset_20",
       "defined_bits": 306341,
       "drives": 3763,
@@ -2971,7 +2971,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "f8b7ad8eed21fb1f047d6ebb88361ece9b40ded949eec192561792be65611089",
+      "canonical_stimulus_sha256": "2f8254331007e0288f5006d585f3988d7df174a1afd0844be63d10bcc6613000",
       "case_id": "hpm_read_write_21",
       "defined_bits": 151373,
       "drives": 1873,
@@ -2984,7 +2984,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "812dfe898d1ae5ea2697d44032fd4cf5fb9c13b1a87f6e269a07cc70422fa41b",
+      "canonical_stimulus_sha256": "f772091e2c5c6fed97d58660ac0b2651a9bfaade994a1641496aac83376f033e",
       "case_id": "hpm_event_resume_21",
       "defined_bits": 153151,
       "drives": 1881,
@@ -2997,7 +2997,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "f9b5c46be72161735af02e143d8fa220af5019d09c9e5f3d7a749b5e6668f33f",
+      "canonical_stimulus_sha256": "f5eb30b41cc06cc9244096f24ba18d38255b47e5a5b9b89206c99d248831fa2b",
       "case_id": "hpm_reset_21",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3010,7 +3010,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "c4e8eddfe0d44b747dd34b63f6f79b6167deee9f3986bc7127f74ee2b5f1c2b8",
+      "canonical_stimulus_sha256": "8e7f73d27b3b86f05e403f1ce92393109bfa60d76df760a7f50a63df1630ba16",
       "case_id": "hpm_read_write_22",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3023,7 +3023,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "f49fff4f455b1a16257a19c8e44fb7116350e51a3bc6329ffdb11df0b38fd390",
+      "canonical_stimulus_sha256": "61438da4b2ebb3f4fcbcf05310b8156d868a76992ccaabc9228a70a15308cf40",
       "case_id": "hpm_event_resume_22",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3036,7 +3036,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "3872610fd70e531a850a74c93ec7df6f4ccc538a37fa1a1fe0512c4f5d1efe63",
+      "canonical_stimulus_sha256": "30f26522c8e72eb67d1d8fb71ee00151567163923d35acfe92da6584344f3114",
       "case_id": "hpm_reset_22",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3049,7 +3049,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "1246e18b4391fa041b31a55f034091131885fb672e66f89c483502b32ca91af5",
+      "canonical_stimulus_sha256": "b60ef351054b4349f8dbbdc9fdf83afc0020f1ae8ca3c97a7cee441ef1ae8e81",
       "case_id": "hpm_read_write_23",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3062,7 +3062,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "8fd2730848c16b429ba6d8777175be7e41377afb875d821fcf1748e933b651f2",
+      "canonical_stimulus_sha256": "b1e5376ad8d148b7b5c78c944692e39ee887199592d86048e7e70a729524610b",
       "case_id": "hpm_event_resume_23",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3075,7 +3075,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "61e41d1edfe3c291ab351c54e8959f8f50c31e62416c1b71ab7cfa0682a85fa2",
+      "canonical_stimulus_sha256": "440dbd70fbc3595b03d4d1ed6b18a4fea9eba4be6c35abeedb1c62b31826e5ba",
       "case_id": "hpm_reset_23",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3088,7 +3088,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "208a57d283ffb1558dca38c753b2d1b3ac80f0da867c5e955915b13e22e31f09",
+      "canonical_stimulus_sha256": "087b61ee512298cd9834cbad36c9e175cb2567186c0609568594dc0daeb261e2",
       "case_id": "hpm_read_write_24",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3101,7 +3101,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "a31d421eaefcee1da6ada70440e8dc507f92d39d492b669a81b5ab887424dc7e",
+      "canonical_stimulus_sha256": "91cd74d9b410a1a7d394c71473691bf8cedbe8ecf42c0eb13fb6b8d01e1186a2",
       "case_id": "hpm_event_resume_24",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3114,7 +3114,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "6e60d147307dc6885851d9046548a9ad5e8b9dd4fb86f4f3138aca10e81c5262",
+      "canonical_stimulus_sha256": "a836734d5f8e9f55d31c937180192ef48cc940d93e4c2ade8523dff6e9a94839",
       "case_id": "hpm_reset_24",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3127,7 +3127,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "e92833972e48cf4abac157ba5cf2e408b8a7924dc4bb9e1ef7dff447ec1b43c2",
+      "canonical_stimulus_sha256": "fb533da7cae7db72b69675f4c495fac230f382ce55e525354c7586d8b46d5c65",
       "case_id": "hpm_read_write_25",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3140,7 +3140,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "26b19ebeac595735ec6e1cd10704d1a9ab5420affd11bbee2ec11adbe131eb27",
+      "canonical_stimulus_sha256": "56b8af0c90213d0131213b062c37fe2108d9c2bac582e408d10be002e861ac6f",
       "case_id": "hpm_event_resume_25",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3153,7 +3153,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "12dccf29c5b93f7c0c81e458af10be837bb379737a3f0e61efe0a3a3c3e9305b",
+      "canonical_stimulus_sha256": "025025c7bfc657e2f799d8b69f370181d84c90990037bd0d386aff30fc1ffb49",
       "case_id": "hpm_reset_25",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3166,7 +3166,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "2498b1e9187b24a5a43e3f714437e3c2400b91b50c470ef7b799e8b251e1b410",
+      "canonical_stimulus_sha256": "feb2885bf45fe5ebc6b5307db3ce8bff4bb43738b58f7d8fabea7e002981e964",
       "case_id": "hpm_read_write_26",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3179,7 +3179,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "95b6f5efe92b13faae3d0bd1ea963c383d2f4d1a359a275c938246e31a846051",
+      "canonical_stimulus_sha256": "1d3189c56564e6a9b627a354fd3a4af1aeb5a52c38fa8465b5bc6ed79cd437eb",
       "case_id": "hpm_event_resume_26",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3192,7 +3192,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "f97a90fece590dc4d813f41a4d7e9e99027fad97f2bd7218af2d918819b962f5",
+      "canonical_stimulus_sha256": "6d744cd3dba12b9742a6e5cc9296da6780a92acd763dfd18f89412b90d4a6cd1",
       "case_id": "hpm_reset_26",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3205,7 +3205,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "e5bda0ae8c5ff5f5c0f206c18733025f690d5fa642a8d53538388f8d4e288073",
+      "canonical_stimulus_sha256": "f68b6a508b55afe34632dbd222e18667d894748c933cb4496081a85dbd4ff723",
       "case_id": "hpm_read_write_27",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3218,7 +3218,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "91b3aa3b70761b0eb3f412396dae7dccd6b54284f050fb9686df547328fd18ac",
+      "canonical_stimulus_sha256": "bebff003d9a63128e3483e9c808235deb53c209681da257d77a7945527cb5aa3",
       "case_id": "hpm_event_resume_27",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3231,7 +3231,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "65b864f36445eea6e5fe2d7af79c56c71d030ab19c23245e1f7fabfc5b30937a",
+      "canonical_stimulus_sha256": "13246c515a3dbdadabc9e66ca1f348d8150b503fd550d6a265ae4a8fe47638cd",
       "case_id": "hpm_reset_27",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3244,7 +3244,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "5196dc0d429b656476c1cbcfbb85b356747142f05cf564180b1933c937c0e470",
+      "canonical_stimulus_sha256": "9ba399683fa3226c7475939b0fdbf1225eb6246d606721be8852f2d0386e5240",
       "case_id": "hpm_read_write_28",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3257,7 +3257,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "c139107513c05ace5e00a591ea154fe251bc04369087fc0d6c955497be3f7c7a",
+      "canonical_stimulus_sha256": "aba4ac1f203979077a26ed1fc0203f76596189be035f72e5c2b7ebdeee3a0740",
       "case_id": "hpm_event_resume_28",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3270,7 +3270,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "e0e9acc265e92b173e82a351c8daf8a1dc88905515a8035c9b6e47266c447735",
+      "canonical_stimulus_sha256": "7fa0bf56dd6c55e71c1d3604ab70984869d2ef34b777260e91cb84917e7fe106",
       "case_id": "hpm_reset_28",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3283,7 +3283,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "0f3910ff96e9c719e5a065d611ad322d058e4cf5ddb95edd2a470198a33a6281",
+      "canonical_stimulus_sha256": "cc72a648b591291f518e207cf8e22d5055238f141ec128e9d1fb92a5a9f61aef",
       "case_id": "hpm_read_write_29",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3296,7 +3296,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "87856d21d12753fc01f25041830083e71d897266d1acca330caceec6845fbbf2",
+      "canonical_stimulus_sha256": "97b7b7906fac901fb33025b814cead2d986e78d995d9418fbbf357dbcf470627",
       "case_id": "hpm_event_resume_29",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3309,7 +3309,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "e0344708e33f3a31770954a38ee240cd9a8f44141031b34a8a1a723a0c6f06fc",
+      "canonical_stimulus_sha256": "77846a0ae3f30083013c29608461faa7609c5ba4b6ce983a7483252f9b91f31a",
       "case_id": "hpm_reset_29",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3322,7 +3322,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "f1ecc87529a64eaf3eabc4ef2227901926316c254fff48b302e8b6cdb41b422f",
+      "canonical_stimulus_sha256": "94ef6e79b64776f741f8190d8d8272229f9dfdccec9f43679736635a5c61066b",
       "case_id": "hpm_read_write_30",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3335,7 +3335,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "81642e0ef910741f407b4c2628a5dd9edeed9eedf08fc17f94a97ff366d5fe46",
+      "canonical_stimulus_sha256": "9c3fcd6a9c6e795be306b225cabc181c0f4084fd8071238ef148055147f6a766",
       "case_id": "hpm_event_resume_30",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3348,7 +3348,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "24fcced7eb8c290e3e7829dd4b08abe13819d569705384b109c2b9a5c7f9e229",
+      "canonical_stimulus_sha256": "05de8e70f03607356ffc8dd335dd9133a82e7cc4162e5f85d5cd1423c339074a",
       "case_id": "hpm_reset_30",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3361,7 +3361,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "543ab82653f4c2e8c5812d87ddbf84d10e7647930cbdd22792c622479c76e20d",
+      "canonical_stimulus_sha256": "8d246a14991cb49d860085af9f73225bc270507647089f9ab457e1bcbdcfe8e2",
       "case_id": "hpm_read_write_31",
       "defined_bits": 151373,
       "drives": 1873,
@@ -3374,7 +3374,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "f7b438107d90c33748d5655b78109d2bc10edb0f5c4505ca2335128e4c3e1389",
+      "canonical_stimulus_sha256": "674bc09655b9422e3225c72c215618502cf65a856494d71dc0787378915040f1",
       "case_id": "hpm_event_resume_31",
       "defined_bits": 153151,
       "drives": 1881,
@@ -3387,7 +3387,7 @@
       "samples": 4199
     },
     {
-      "canonical_stimulus_sha256": "587dc3d7125ef3e009ce2bf1cc7503efe8d9dd0e4e5c67561490927479cabdb0",
+      "canonical_stimulus_sha256": "4a6badb40d7920493e19fc560bebb9a2e8d2d0159c7d238cae71b97991a1f0fd",
       "case_id": "hpm_reset_31",
       "defined_bits": 306341,
       "drives": 3763,
@@ -3400,7 +3400,7 @@
       "samples": 8399
     },
     {
-      "canonical_stimulus_sha256": "3a993aa0c804379a07eb8edd3bd9235132e0afbcc8620643bf8d4dc7e9e18710",
+      "canonical_stimulus_sha256": "51dce5050b26f6ee1559e80c77355df6862676e91931b3fb2893165d9af85e15",
       "case_id": "hpm_active_cycles_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3413,7 +3413,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "fbff0ca0ee84027a846f7725784bdc334c921b5e0c188ce3fc9317a542ba114d",
+      "canonical_stimulus_sha256": "8bb6255f687d21e3b0847105dd3a2aac419e66c70854c7e3a5d8e8894005f89d",
       "case_id": "hpm_active_cycles_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3426,7 +3426,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "bbc0ab6414a3730be39fd33ae802fe768e7e23605d57942bfcbf784609fbde55",
+      "canonical_stimulus_sha256": "b8ea0c3d16ddc7dca20bdbe8f34957d7fd094e2018112defefd5f93dd5551df3",
       "case_id": "hpm_active_retired_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3439,7 +3439,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "943e3aba920ca7acf8de7cce6409ac4ce7ea5c3d84c2a52647b46702cb025689",
+      "canonical_stimulus_sha256": "365cb8c0805bf3814ed0a476880c8ccba4c5e5d9d25d83951cf501060109d28f",
       "case_id": "hpm_active_retired_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3452,7 +3452,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "e9d84ef9f4717d4cbc0b75011b614a81ef02a13a54616a14b76bfcde3d06aab0",
+      "canonical_stimulus_sha256": "41ca34fc163732935b2e496bed07b03bf7bc983799066f2676ebe8710be57541",
       "case_id": "hpm_active_load_hazard_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3465,7 +3465,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "2503674cb28fe1cd36cf6961c61c61e56962cb0708d830d21e927a868be39d94",
+      "canonical_stimulus_sha256": "73f6342cd1a713967990ee9b0f8914b28b0363da8e1aecfe9b6b939d1d76346e",
       "case_id": "hpm_active_load_hazard_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3478,7 +3478,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "0092d6db56f9a821529a468eddd857654f37fa6d8e9fd413a25974f4f0b3f68e",
+      "canonical_stimulus_sha256": "5b9df62d1572128729743ff81d13795b068018110a01803090cc8f8f963c1042",
       "case_id": "hpm_active_jump_hazard_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3491,7 +3491,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "00bee9be2163d6ce3ec8c4f0fedd285ac6dc4471a24aa8f82c871d075e0e7f86",
+      "canonical_stimulus_sha256": "42421b159c339884057b15d0ce1b76d9b62e9024d962932a0db595dfc5defdd2",
       "case_id": "hpm_active_jump_hazard_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3504,7 +3504,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "b47c3139c0c533652aaa627da5d5beb75d93700997a2f5714231e92422f6efda",
+      "canonical_stimulus_sha256": "a992b4f6499bbd4868213d5e55ce48f136354ca2be63967c6cb6e0b0772118c6",
       "case_id": "hpm_active_instruction_miss_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3517,7 +3517,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "d4b9b5d40fa03d95aa5d2fec8693406788c9ee85ab5f079c2aa2b61dc79e30ab",
+      "canonical_stimulus_sha256": "b1402f61ad6e4a98f94ede919b38d07cc6b31ed3b87d347eacd646440753da49",
       "case_id": "hpm_active_instruction_miss_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3530,7 +3530,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "4bff5344ce5e320655d731d74ad281478fe56034903a8466445c76cebd7e346c",
+      "canonical_stimulus_sha256": "832315d9554814c91952733b2291884b08166863f3b4dbb5372ea6e2792d1e97",
       "case_id": "hpm_active_load_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3543,7 +3543,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "0a9259bf80afa4830145f2e8dacdfd4a80459c02c9cf6ade33088f866ec1bf36",
+      "canonical_stimulus_sha256": "9856a56c65cb955d47ab101f4ad83a057db67e0861c8fa7b5889259965337f55",
       "case_id": "hpm_active_load_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3556,7 +3556,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "7130c064d31cc26729806b7c16fc8c638c3293b853c88965b7dc95d15301601e",
+      "canonical_stimulus_sha256": "e3b8b9089853fdee362b83de49cb142cd22967e789bae8850a209ec699cd52fe",
       "case_id": "hpm_active_store_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3569,7 +3569,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "cb7310e6669e96274a5835a88188f2a44f32b65afa890dc54a7314a8e9feaf69",
+      "canonical_stimulus_sha256": "154f861933e0781dea9162361c6faeaa391757b9ea5b986373b716b82c60903c",
       "case_id": "hpm_active_store_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3582,7 +3582,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "d3c37d924f3dc1408c7da4b996004ccc4cc7737be2a68e0df4825fc2248c13a2",
+      "canonical_stimulus_sha256": "30c792f1fd54d6084be93c643a1c5d16d9e74a847378fb639d568cfd71b41836",
       "case_id": "hpm_active_jump_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3595,7 +3595,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "9fb7db59e4cbde9f9741a4baddc584ead21b65cc6d98aa28bfba254c6f29b5fe",
+      "canonical_stimulus_sha256": "2b4094cc9975388c15b8a56dfeb4914995b17efb04bd31cc6fa70e51e904480b",
       "case_id": "hpm_active_jump_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3608,7 +3608,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "94a8a4707722f3295ba657f2b4b66b3aa2dbab2cfce1cfa290257fc83a941343",
+      "canonical_stimulus_sha256": "dea689d4147d6c4c11f49057de702c05236de50170c71e146e7730bf60ed7f3b",
       "case_id": "hpm_active_branch_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3621,7 +3621,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "6ca0d42cd23d6ddd601a4675885ae0d67f7db10b24dc74df23562615493580a1",
+      "canonical_stimulus_sha256": "f8844c949e7c329cb3a5d9b0a62301db88e022f62c783659c0834285788f2bf9",
       "case_id": "hpm_active_branch_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3634,7 +3634,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "86b0413ee869c547207ecf85be126d54b583f5825aa04269e6a1de72f43c3260",
+      "canonical_stimulus_sha256": "55af4d30047515e35fd8e31474fc47831e4730d0c60e01b0acd15921e0fa4157",
       "case_id": "hpm_active_taken_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3647,7 +3647,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "ce84c58f4d524ebf66e658e99e0b1676a334c1a7c5b1e8086fb00afebdec5015",
+      "canonical_stimulus_sha256": "9836cab11e275a432fc21f8e7b33c279ebbd565339d2033b8ec9de0b019b206a",
       "case_id": "hpm_active_taken_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3660,7 +3660,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "5559d6c94d67008132e298628cf020e33c9dcbdf05f7b4eb836f66f0c929625e",
+      "canonical_stimulus_sha256": "622a2f0713ec448c6535bfe74ac2f5ff4e561345502a738bd59ee2950fddd027",
       "case_id": "hpm_active_compressed_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3673,7 +3673,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "bdaea53990ce309e0a4a377a449dfe60d8e9570d7ce5aa81be00a5830aa6327b",
+      "canonical_stimulus_sha256": "a38141e1c2209e3af014caf4376dd28c7aa3517b63cbf0a72cf94cb0c07679cf",
       "case_id": "hpm_active_compressed_04",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3686,7 +3686,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "f022d4a47baf3a9d33e193aeab0402d9fad2aadfebe002ff815d1c194ff3b019",
+      "canonical_stimulus_sha256": "078a6231e99618c85e64ceab0a984b077ff847683553c74aa77955360cea80d1",
       "case_id": "hpm_active_compressed_05",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3699,7 +3699,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "0518e37046c58127afcf718aaf74155ce4aaf75679bd82c081a2b1902f7320da",
+      "canonical_stimulus_sha256": "7641ed81f67dcb524ccd42f57d58b8c3965314ba0fa59dfc7c55926f200d8fef",
       "case_id": "hpm_active_compressed_06",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3712,7 +3712,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "042f2039e613f0caa9d4424afba8a70236af84d4216dd8211dd3aae5f8e033a4",
+      "canonical_stimulus_sha256": "d1b13a7978b18f5c1cf5b7a878f84ec9052ac2e4606906adc22d3023a704fe3f",
       "case_id": "hpm_active_compressed_07",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3725,7 +3725,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "156bca70f1625b837f9c1d9002c090d661c694fe4ad259e47a8d86da977d4bea",
+      "canonical_stimulus_sha256": "b1223c2376c5bb3146b4667a975005b7a8be493e42e34c1c9b0f7fad7d0ac823",
       "case_id": "hpm_active_compressed_08",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3738,7 +3738,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "5f810ca87932c5e611ca075a20f3cbb8ccf7ecfae619680573737b1434f78033",
+      "canonical_stimulus_sha256": "4bafe8f0f5c81be05795d6b403e8320a20e126795229cd6d57675cac1ef22a92",
       "case_id": "hpm_active_compressed_09",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3751,7 +3751,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "61462741278e572f643e0eeeacc60a4ee0ccfb5d5940ebde738b0c2d58571b7e",
+      "canonical_stimulus_sha256": "ec185078b34e9ac2be4e7c68d06db6d3643e5a6c3b3b0bd8c73cf60c56b37739",
       "case_id": "hpm_active_compressed_10",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3764,7 +3764,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "41bc920178d1440c062769d891fdde23e22acc8a48b3d380c025d5b2fe677cf5",
+      "canonical_stimulus_sha256": "7242231976694d65c32621f35be1ad5aeabbcde52cf4b0d288d80ae38f27360d",
       "case_id": "hpm_active_compressed_11",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3777,7 +3777,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "131bcba19dcdc26aad13111069cd31bc2fddc83c45d3a297800f57fe3f1b78f2",
+      "canonical_stimulus_sha256": "dff124657c27085d4cea8c71dae9c9ef0f11b4a4d711f565f1830bf53c23c76c",
       "case_id": "hpm_active_compressed_12",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3790,7 +3790,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "f5059853d3f8936662b73ceb8b2b3acb3e0cc5c24131e897e6173d7e1a3a8193",
+      "canonical_stimulus_sha256": "877287c17c5920c371f44aad7bd649ee41284c75fe098a027a0aaf82a8039870",
       "case_id": "hpm_active_compressed_13",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3803,7 +3803,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "4419b98a94b6655a84d26c0e14547d745f72f92547be32f925bf8a087d7b5e25",
+      "canonical_stimulus_sha256": "29e3216849e9874bafa5972886d6e4c4f41e63bd4898d12c86801050e1969960",
       "case_id": "hpm_active_compressed_14",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3816,7 +3816,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "9afdf15cc48fbfe633b5b758f806f27e997c463bc4aeefd06042b24ae8db9491",
+      "canonical_stimulus_sha256": "0cc61a109efa7b4d4ffcc0628377441ce597e49a8c43fef9cdb34c0dccfe407a",
       "case_id": "hpm_active_compressed_15",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3829,7 +3829,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "f2086f7d9db6999624cb7d8a6672a63fef85d5fc813616d4d8a3c73fa2731979",
+      "canonical_stimulus_sha256": "7bb5396794ff3d86b8ac28e14d28334f07abb681d3d74435a9841927978cb9e4",
       "case_id": "hpm_active_compressed_16",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3842,7 +3842,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "d6e6b1a64dc793698614c5a9af5e955e31c93bf231ad2434fdc1ca44f4376b48",
+      "canonical_stimulus_sha256": "82a40b658c7d82aa5f160baa5947e25509ab4aab1d59b76fee41e2edc7617be1",
       "case_id": "hpm_active_compressed_17",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3855,7 +3855,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "261eecb7ed8c74125c1bc92a808bc068a87e1bc590f2eb0bfc22c7e7e79f4958",
+      "canonical_stimulus_sha256": "a64268b30e61dddb1c78421bdfbef3c8c4531ba558fd86e02a430c22151ae6f2",
       "case_id": "hpm_active_compressed_18",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3868,7 +3868,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "7b1065e16b3f2a1a5730698e5a943b1e33077c35b2a3eec60b33e05006da3770",
+      "canonical_stimulus_sha256": "a2a0e8ea927b4beb0203dd8d77e265dd47f5c34c578459e71d8b69e830a63123",
       "case_id": "hpm_active_compressed_19",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3881,7 +3881,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "5a5674d64cc43bba1e7cfea1ae972f82bb8ffb8b11589608c9b1bf8c2ab71bd4",
+      "canonical_stimulus_sha256": "6ce420652c7260c89ca3d40daf3c9978b9847cef769e7e20acd9a16b85282ac1",
       "case_id": "hpm_active_compressed_20",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3894,7 +3894,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "259a2b34fc6cfb2d700ccab199a28528957e95721b2edd8dc37ab0432f15f6c6",
+      "canonical_stimulus_sha256": "f5bf3f97d26479da16747939925a5c0e629bf24c742205bc9bd81f0b855cdad7",
       "case_id": "hpm_active_compressed_21",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3907,7 +3907,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "072e39891eebac8c8515d46036680e96a4aad95c3cf7331fef7c68ccf22e2ccb",
+      "canonical_stimulus_sha256": "644fcddae926923868a86943f13a015ab5037ed01927052d3bdb21002876d2dc",
       "case_id": "hpm_active_compressed_22",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3920,7 +3920,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "8286c9629b2738c01aa7602dc99ae42744bde84a10623df7448fbae696c9dfbc",
+      "canonical_stimulus_sha256": "3fd4dd9e72c22268606554db81124103f8a596e4941288c71974cd2f3b13edfb",
       "case_id": "hpm_active_compressed_23",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3933,7 +3933,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "b91c4595d2171fe21f9268d7854b4367338e481f1f7d450df4b6d1225a9dc952",
+      "canonical_stimulus_sha256": "e7c8ba533b6900de7deb58bfafa46a1f37f1b902f147e499f755ffd47d6652b7",
       "case_id": "hpm_active_compressed_24",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3946,7 +3946,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "8dd3eb6521366ad066c5586bc0afb8897263601835467c22354739e60ed62451",
+      "canonical_stimulus_sha256": "1dd8905348f0b3cb7973b3085baf75c85afd75fa45731a82a9864cb05c34fef3",
       "case_id": "hpm_active_compressed_25",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3959,7 +3959,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "45c5a55d8952e8b800560e70c80bbc175dd79e4f97934818ee2e1e6f57926bf5",
+      "canonical_stimulus_sha256": "b143508fb2103f7e6969b1ef13392539e72c9c4bcdc45519b00f96f2e3c196ee",
       "case_id": "hpm_active_compressed_26",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3972,7 +3972,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "c869ca6cc112c36ced6a9737b77c37e266516106a947570840cacd5055b85c5c",
+      "canonical_stimulus_sha256": "9564d5753b533423eeeef41d2747897221f83b2ac13cd01396b635a287f19922",
       "case_id": "hpm_active_compressed_27",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3985,7 +3985,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "82e41d7a73a84ec81b8e9bf35d7e9eb6c967a3bcbe7fb6b6ffcf0f9b811d6953",
+      "canonical_stimulus_sha256": "2f05d9b015d2d1157810a2cf63a8b97cce633a1d0a9131ec9e4c1a31eed88b68",
       "case_id": "hpm_active_compressed_28",
       "defined_bits": 93903,
       "drives": 1686,
@@ -3998,7 +3998,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "1948cb55bac0e8e0a02bb82d0cb24acf3c5b2a7d6a705433a2768d969136989f",
+      "canonical_stimulus_sha256": "d6e385771c18c7d6ba527bd9f5cc21bb9f813bcb3126117db40430a3dc537581",
       "case_id": "hpm_active_compressed_29",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4011,7 +4011,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "74de567d8642ea8bc09270e16219548f0e9b35e73fbf30d7d4f27393860a0f43",
+      "canonical_stimulus_sha256": "8cb9706cefbab411204b89eaf9d01495b8be551861cd711208cc5c6d29bb3fd3",
       "case_id": "hpm_active_compressed_30",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4024,7 +4024,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "6e4092a6f5d75f0746e17ba12bc8244c25f309ece5e5a898f69913aba97e074a",
+      "canonical_stimulus_sha256": "cb5dc17f5fdf28a3f5c106aa64ebb814364773131489e27bdb5c4b5e8fbcd65a",
       "case_id": "hpm_active_compressed_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4037,7 +4037,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "e4a076cf4554218fea857ac5f414f6716f107839828271316b8c7b56d28c5020",
+      "canonical_stimulus_sha256": "90753b91c3e403258069100d0d7050372fcfda894e8a32b68e0b1ac47fbc9de5",
       "case_id": "hpm_active_pipeline_stall_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4050,7 +4050,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "875dbf8900e9cf6738374874114d90ee2d3c9657d661e0fb69912956b4947def",
+      "canonical_stimulus_sha256": "0accc3cdce8e564992e3e41c15e12e772197f8e8f2b7bc8da2a8e8a52d5275c0",
       "case_id": "hpm_active_pipeline_stall_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4063,7 +4063,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "9e35ca1ad37228f48a9155bc4423323fa2f1bfc3e0fe44fd448c0d4ef80cc583",
+      "canonical_stimulus_sha256": "b56942bae456891476e337397d37c9d679ce367ab341499f118659fc0897b0af",
       "case_id": "hpm_active_apu_type_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4076,7 +4076,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "a9c4b2940a6c44f6b42230e7eab7599c69278582c7849b3d9cac1cfd19e213e2",
+      "canonical_stimulus_sha256": "c5ccc23a629fadabde149434a4411c301cc3b88fcb9f9fdd5a145b604cd8e815",
       "case_id": "hpm_active_apu_type_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4089,7 +4089,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "b18962932f1e6c13a70e0c05769fd1788d7c190b38b516ecfc5d9fa9f6027dec",
+      "canonical_stimulus_sha256": "20f81cd003a680f5cac61b0c5d0643d07313f89fb4c54e5612f92b0c37d37cef",
       "case_id": "hpm_active_apu_contention_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4102,7 +4102,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "38b91e03fee788793b58b67b33ebe537885c08bf97d7b56ee1fcde4a29e0b20a",
+      "canonical_stimulus_sha256": "38016171c89904668fedcf9394d7ca5273af7a743f3a84a2acfc5c0b6ab87180",
       "case_id": "hpm_active_apu_contention_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4115,7 +4115,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "1267a91b8317d09666db25dffbf0b86b3b0b742e35d7492a2396370c96f44369",
+      "canonical_stimulus_sha256": "d6218f5757d35de814a87909eedd8179233ff7f0f69840653de00e1293c167ad",
       "case_id": "hpm_active_apu_dependency_03",
       "defined_bits": 93420,
       "drives": 1684,
@@ -4128,7 +4128,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "e8e48105954c1c9a84e42ae4ab0073fc3949588177157c8b77bb8b4c91b9f3a2",
+      "canonical_stimulus_sha256": "fa72254f64fdf6f6687d27f9e85a7644ca1bdcb88f803ea20fb39923b642d594",
       "case_id": "hpm_active_apu_dependency_31",
       "defined_bits": 93420,
       "drives": 1684,
@@ -4141,7 +4141,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "bc0ee637bea69a3be621a4d46cb7b5bf6634a7b30198e031c10a1d446702b8aa",
+      "canonical_stimulus_sha256": "3fa7629d4eee1a11958eac2997ff0bd8c5bade5186fd0c5c483668af804bb227",
       "case_id": "hpm_active_apu_writeback_03",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4154,7 +4154,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "b47534e31bf0b7de1d16912bdb2ba995c2110b3049207d9a47f2f56d76ac68cb",
+      "canonical_stimulus_sha256": "278e68dc4079c0aeb9026e7743b4de8de07136e982bcc0a304f4e1c31541782a",
       "case_id": "hpm_active_apu_writeback_31",
       "defined_bits": 93903,
       "drives": 1686,
@@ -4167,7 +4167,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "9e0b066ff08538434097a28812666d33e388759525261ba6e172251aa3121ec3",
+      "canonical_stimulus_sha256": "11b578aeff0799ae9bcebd25beb36932c2a8ba910ed44ae9c4b0702f749be21d",
       "case_id": "hpm_comp_exact_review_witness",
       "defined_bits": 50916,
       "drives": 610,
@@ -4180,7 +4180,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "f5e3bd8fcc8864af8a903255a3cb0fd4955a5ae557f0c8f9b3d7fead16707caa",
+      "canonical_stimulus_sha256": "20dcab40d98bdbcef683e53f587f2d7f12b4800410e57931b04cc9a9e3945e60",
       "case_id": "rtype_alu_00",
       "defined_bits": 63005,
       "drives": 600,
@@ -4193,7 +4193,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "2f26605d57319dee5170b38e7f53d1f9473a8739262f7b74d92b3985614c0c62",
+      "canonical_stimulus_sha256": "b531a1811d5c6b7f3465714f89e86a7f013c42f34c81202c4d2b90312a56fe0d",
       "case_id": "rtype_alu_01",
       "defined_bits": 63005,
       "drives": 600,
@@ -4206,7 +4206,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "a85ce7033e4169ef9c1d1eecf941d6c7db044b577dc2f52ea30595433d29a9af",
+      "canonical_stimulus_sha256": "82d67456508042b5453941fd722fa96aadfe6b67faaeb71bf74fa2c9c7dd30ec",
       "case_id": "rtype_alu_02",
       "defined_bits": 63005,
       "drives": 600,
@@ -4219,7 +4219,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "8a787fcb9b36a80bc60f9e45eabe644fc9e4b6cef9afcb467d9114404fe73e98",
+      "canonical_stimulus_sha256": "3f750ff6c095aaa0566dae5726d6f585dbb436d09f29337667d7e210e69bceee",
       "case_id": "rtype_alu_03",
       "defined_bits": 63005,
       "drives": 600,
@@ -4232,7 +4232,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "2bf8460c2a69b7f8ec5da1ee15dd1c0ab3a7d29af7f6fa8741dd98dcb48946f6",
+      "canonical_stimulus_sha256": "924fde4f13f8c4c2515549512995792af70b6aa86816ede7f8c51cc0d5a282d5",
       "case_id": "auipc_00",
       "defined_bits": 32954,
       "drives": 360,
@@ -4245,7 +4245,7 @@
       "samples": 839
     },
     {
-      "canonical_stimulus_sha256": "9f12871592ddcae5f7492881d1dc8261d8f12987fe2e89a80a949fea94ea28dc",
+      "canonical_stimulus_sha256": "45e338d4676f5a88a39223007748efaf73f5b56a0d7e0927f66ed0ec079d3311",
       "case_id": "auipc_01",
       "defined_bits": 32954,
       "drives": 360,
@@ -4258,7 +4258,7 @@
       "samples": 839
     },
     {
-      "canonical_stimulus_sha256": "36b07906927dafb21e06edce82ee8b7c1eba0e81ecf76898b48b04a3b01deb40",
+      "canonical_stimulus_sha256": "b022c5c5d50ff3ae2f98f1600460ac14d30e247502c1fc243cfe0b735781cc2f",
       "case_id": "mul_high_00",
       "defined_bits": 38183,
       "drives": 468,
@@ -4271,7 +4271,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "c14e3d9cd207eeb0d6527bda525fd8901cc39623b590b01210845a0283328d8a",
+      "canonical_stimulus_sha256": "ad5b995bf45cb58932ab2e26647295cf597ede622910dc02d412dbd273fa0944",
       "case_id": "mul_high_01",
       "defined_bits": 38183,
       "drives": 468,
@@ -4284,7 +4284,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "53b33cfa47b27e834ffdbde3e1f6664943b5dd12449208b2dfa17e0980d1f9df",
+      "canonical_stimulus_sha256": "d6cd20216d50394bb59a69880f54bb01210d782ede3e4ca546c243befe0904b3",
       "case_id": "mul_high_02",
       "defined_bits": 38183,
       "drives": 468,
@@ -4297,7 +4297,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "3a8f609add8bf1a7cef48f8f17f184dc82e0eca83e0ad1f53337db9d06f495e5",
+      "canonical_stimulus_sha256": "1bf00924bbb0a089a3c37ad10ddbf33b267af1bfb97c37e6f543965c6efaed71",
       "case_id": "div_rem_00",
       "defined_bits": 82101,
       "drives": 1212,
@@ -4310,7 +4310,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "bcebb59f95586a9116ace0af6e1008719421696e6f67cab9d615ddc244b2bc44",
+      "canonical_stimulus_sha256": "20fe735ee9b3a6cbe3369eb208268d20196073113d6573011f02edc554377bdc",
       "case_id": "div_rem_01",
       "defined_bits": 82101,
       "drives": 1212,
@@ -4323,7 +4323,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "8dd695608f70902453a956d396b229eac4269c709bfde7de96fd04debc91e3bb",
+      "canonical_stimulus_sha256": "42c57dd185cd2dcaa560c88ff98e25677d4de7162e2d354d741ed4b47c07cc20",
       "case_id": "div_rem_02",
       "defined_bits": 79413,
       "drives": 1212,
@@ -4336,7 +4336,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "87e8737812c5971ee737bc0243b6460982c2a9c1dbcd2528a60cf2432c97c834",
+      "canonical_stimulus_sha256": "55668e04ec2dc8020e5fe4b2abeaa777d1f916cb84359b39458a548f97117240",
       "case_id": "div_rem_03",
       "defined_bits": 94197,
       "drives": 1212,
@@ -4349,7 +4349,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "169aeed62f41c0893de8818a6b2d03e63a51d9842afecff313eca7c4dfb7cc3f",
+      "canonical_stimulus_sha256": "f22e8e61332256d51b0d3c3c36f850d469d960993fd13848539bf9c632ce5908",
       "case_id": "div_rem_04",
       "defined_bits": 81205,
       "drives": 1212,
@@ -4362,7 +4362,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "510ab8e52bef80511dbf3010bbc3d5db23be0b67861a113935a06e6b979d07af",
+      "canonical_stimulus_sha256": "729260ab04d1ac4b2e888f48aae0c366444756feddced7e66f01cc97e78a9921",
       "case_id": "fp_sqrt_00",
       "defined_bits": 103332,
       "drives": 1210,
@@ -4375,7 +4375,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "141dc5bc3cd25205d09b96957d638403f5264b413adcd68bb88eb452bd0dca50",
+      "canonical_stimulus_sha256": "2bd027f98554ade72bee5f64b9f28a5702117b8cd7b8e80f3046b3e78416ea32",
       "case_id": "fp_sqrt_01",
       "defined_bits": 106020,
       "drives": 1210,
@@ -4388,7 +4388,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "bc238a2a99f48eff13162ccc5287c80ad4ffe24fcc8e63cae7bf66704f029983",
+      "canonical_stimulus_sha256": "fe34888aeb88a64ed3a5705d9a24595d2cc372d04fa675f893e4ad9293661d5c",
       "case_id": "fp_sqrt_02",
       "defined_bits": 106020,
       "drives": 1210,
@@ -4401,7 +4401,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "d507e84ea02d867cd5ad767cb244082d95bee75f45c8eb2e1b81e3fe98b6b151",
+      "canonical_stimulus_sha256": "6c3a378245c5b664be446ee1439f9c094da207cc7546de017247964116dd0335",
       "case_id": "fp_fused_00",
       "defined_bits": 70740,
       "drives": 756,
@@ -4414,7 +4414,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "19a30894c438d4d0eeaf5128ec85f3daf3af15a34984a22b268a71049f1caff5",
+      "canonical_stimulus_sha256": "10932b0888362a3f44eec10f88dbe94d40f0e7d21fa22515fff24278f570e0b1",
       "case_id": "fp_fused_01",
       "defined_bits": 70740,
       "drives": 756,
@@ -4427,7 +4427,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "ed5ff9f5215c7531bfb135da3f2775edaa00bd4c46b00c1bfb3231c1e25240f8",
+      "canonical_stimulus_sha256": "8b90e0efdededbf9ef685c9b13c9572d044621cb93cad844dbf509022cf13fb9",
       "case_id": "fp_fused_02",
       "defined_bits": 70740,
       "drives": 756,
@@ -4440,7 +4440,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "8e894210792f42e4aa7934a1c40986350c655f629790dc80eef1497db5495766",
+      "canonical_stimulus_sha256": "d8dbfdea3dd499e785f77df389cfc0c262da41862d991566e1f0d4378f81c163",
       "case_id": "fp_cvt_to_int_00",
       "defined_bits": 96465,
       "drives": 903,
@@ -4453,7 +4453,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "afd40fdcab305f1f7b257121e2319630e150a046e6eaee8c2bfd274491386423",
+      "canonical_stimulus_sha256": "90039522b657ea3d69942a9e9bfdda9032174afa03c882f7409b723cf885527c",
       "case_id": "fp_cvt_to_int_01",
       "defined_bits": 96465,
       "drives": 903,
@@ -4466,7 +4466,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "ac9ec63561d137c9b83886c7d2c840422ee875f2878f26dd6a10eb1640a07fb8",
+      "canonical_stimulus_sha256": "023b2d6720874db2efa10e7d9eea01b2e6e5b6f89389d1af98c010dbd5e78c67",
       "case_id": "fp_cvt_to_int_02",
       "defined_bits": 96465,
       "drives": 903,
@@ -4479,7 +4479,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "e513de45e0cd28bd466e850976d6dffeb426cb3ef94a8c08d31979be27dfa19e",
+      "canonical_stimulus_sha256": "6a1fa108e48e3c4da6b53c5579e3acfb3e9e053d472ab32a655e845c14e610a5",
       "case_id": "fp_cvt_from_int_00",
       "defined_bits": 91565,
       "drives": 903,
@@ -4492,7 +4492,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "631a356c6f03f01aa3aa2a38c5317dbb373d3183f4bde2befb3de92d642f851d",
+      "canonical_stimulus_sha256": "2a0035ab2ff8407e6b135100b7ea1df247b92932e361db0f86c8daf000e42db4",
       "case_id": "fp_cvt_from_int_01",
       "defined_bits": 91565,
       "drives": 903,
@@ -4505,7 +4505,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "41e669f5b563a53b4207d8f38cfd8ed1f3ebee93c8d4db735dc8e4007564baa7",
+      "canonical_stimulus_sha256": "7de36ee5f36c101a7c13e503ffd18249ef4fe7d1ea79a59e0fc09c0da3958253",
       "case_id": "fp_compare_00",
       "defined_bits": 119775,
       "drives": 1053,
@@ -4518,7 +4518,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "aeb28537486366ccd39d2b977cee7fbe19b73439d2f28c6d3632553b6b975378",
+      "canonical_stimulus_sha256": "0d024018c524ab0e3510ad978695b69c517388c8b43a850d6edc60be09192419",
       "case_id": "fp_compare_01",
       "defined_bits": 119775,
       "drives": 1053,
@@ -4531,7 +4531,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "d1c75d1385c923c33959660e66bf79146c75757e438b40cabf8b607e1867e52c",
+      "canonical_stimulus_sha256": "cf4019e2c0ba3f5da7198f2aeac54cfebbedd22b555943ca1539a0e031c2e97d",
       "case_id": "fp_sign_inject_00",
       "defined_bits": 80141,
       "drives": 753,
@@ -4544,7 +4544,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "b49c3e3d9a9df2e1b9f919757309e0d13a062f88a0d689146dc7ccffd3ba9e12",
+      "canonical_stimulus_sha256": "0eaa2fcbc171280ca6a048301ca498a561a6e89610964f665b045c0d767457ff",
       "case_id": "fp_sign_inject_01",
       "defined_bits": 80141,
       "drives": 753,
@@ -4557,7 +4557,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "089fc3f4bf350ab5ddbd6152521f19a3342bbd6096319b79d03d8129d269391e",
+      "canonical_stimulus_sha256": "2db61b0f29e0326bb546b080933fa9376fdef9f5b5de2ab59989b904730b58e2",
       "case_id": "fp_min_max_00",
       "defined_bits": 112047,
       "drives": 1053,
@@ -4570,7 +4570,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "0eb7fb6ba3e2919e131254c276dbf99504d19e98141affe3dfb5404e3d11e40a",
+      "canonical_stimulus_sha256": "c79a50928f0400ba69adf66571aec6577cd8c1ae571cb760d8a9bb8c1f5771e2",
       "case_id": "fp_min_max_01",
       "defined_bits": 112047,
       "drives": 1053,
@@ -4583,7 +4583,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "89502f40cc3f1ea8ea956ac8fd926a153966d6011dd05b00dff6b299af6f925d",
+      "canonical_stimulus_sha256": "21abe57df89b1e484e7552c45ac3258a2bff128c07d5fd375cf0ffff708dcb32",
       "case_id": "fp_classify_00",
       "defined_bits": 42733,
       "drives": 453,
@@ -4596,7 +4596,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "6443b02ea36d818546516d01f531d50b59a42ab283515126442a3bfcd8346079",
+      "canonical_stimulus_sha256": "e9da9ee62ceda55906a480bc03bf909066be72351cb76678d736eb8fd3a0bd7f",
       "case_id": "fp_classify_01",
       "defined_bits": 42733,
       "drives": 453,
@@ -4609,7 +4609,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "3138e3246b0523d9e55bc925ad4318f1e73c8a91178207f962d46c965e1bdfde",
+      "canonical_stimulus_sha256": "9c9dd5afb22372f05ed60dd06c402014df25cd8186bbc7fd83e03b9491a641be",
       "case_id": "fp_move_00",
       "defined_bits": 55571,
       "drives": 603,
@@ -4622,7 +4622,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "932acff7a5bae23bef938aed6ec90135b815615940fc9b1b303cccc80dafc107",
+      "canonical_stimulus_sha256": "6fbfa325dff28762d0c75970343afdc2e6550f2a784109b7e5a9f24050fe9e57",
       "case_id": "fp_move_01",
       "defined_bits": 55571,
       "drives": 603,
@@ -4635,7 +4635,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "6dd8f94b8ab4eb4dead82a9ec286d6537d6caa2fd8735533eda5e6434e0ebea1",
+      "canonical_stimulus_sha256": "c093250780d1587b42d844adcad50c950812bd0ce43c47f0a6c954b483685ee9",
       "case_id": "fp_round_static_00",
       "defined_bits": 115750,
       "drives": 1362,
@@ -4648,7 +4648,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "dc441a82068139525ff87c7737770bcfb921cfc7b23341b5e0be84e34e6887ef",
+      "canonical_stimulus_sha256": "d61d848fc9ba5ebfe8551a4d4a4906697beb16e29d4b6000673023469e14e688",
       "case_id": "fp_round_static_01",
       "defined_bits": 115750,
       "drives": 1362,
@@ -4661,7 +4661,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "654c29bba08e744faa0e1c76c51d88a6f399be17e1ca6c184f1d8cc67765c8ee",
+      "canonical_stimulus_sha256": "32aace0645ae028291f29eae10fa2c4a2c4a460e2dea8eb35fb79b08cbde3180",
       "case_id": "fp_round_static_02",
       "defined_bits": 115750,
       "drives": 1362,
@@ -4674,7 +4674,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "77d50cc976d5a54570c97ad09babb9a422a0a5b7455734694440d72eb4aea784",
+      "canonical_stimulus_sha256": "7b0aafe23a0b699910c4be87f410bbb9e9dad1b111dfa5b52cc1edba40c7b741",
       "case_id": "fp_round_static_03",
       "defined_bits": 115750,
       "drives": 1362,
@@ -4687,7 +4687,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "fb6995df521ebe5eded2b6a0f5519ebedaddc7e779c7585660a71a5e8310432a",
+      "canonical_stimulus_sha256": "b8d6f0ddc0aa4b3c82261428f1786edb4c2613dc2b7662c97aecf378117dc546",
       "case_id": "fp_round_dynamic_00",
       "defined_bits": 98915,
       "drives": 1548,
@@ -4700,7 +4700,7 @@
       "samples": 3499
     },
     {
-      "canonical_stimulus_sha256": "533951b4f5f90cbc80b5e5fa9688e12d9f87f2cf409604c0254cbeed019d623d",
+      "canonical_stimulus_sha256": "401f5ce661e871e239fa81446cb48e131a81c4ea607bd33eddf622650738e8e3",
       "case_id": "trap_ecall_00",
       "defined_bits": 38183,
       "drives": 468,
@@ -4713,7 +4713,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "d3ccddc223c130315edfd36bb6a5bd0017adff9aeb4d93311c4c558f3620cece",
+      "canonical_stimulus_sha256": "6394249a3699f690b99ac99994cdd6dc6d68679a485ee1f794db66fa25f26443",
       "case_id": "trap_ebreak_00",
       "defined_bits": 38183,
       "drives": 468,
@@ -4726,7 +4726,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "7cfc6d31932310f6bfae2957ae98cb09e668d3de79b97cc2ef16375a4955abc6",
+      "canonical_stimulus_sha256": "69e137183e52a260c18620268a4ff9880cddd17b6dc4135a22ffb08a82e923d8",
       "case_id": "trap_illegal_00",
       "defined_bits": 47703,
       "drives": 645,
@@ -4739,7 +4739,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "298a7beb8aee3ee2904ecd131f57534bb9d8ed9c38d44358ccb58b1e9b0aeb25",
+      "canonical_stimulus_sha256": "2a2bd1f54b249d180dcbc81b5c78582298fa0aa2159418d4b0f2b2b568042cfa",
       "case_id": "trap_mret_00",
       "defined_bits": 48886,
       "drives": 628,
@@ -4752,7 +4752,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "9ae7ce3b58d5e515c495ef319e5db15652c98fd7f8dc478e36818fea403c26ad",
+      "canonical_stimulus_sha256": "f8067ac14dbbb661d80b89836ae31c31755760059989de19d9b1c7c560ed0259",
       "case_id": "fence_00",
       "defined_bits": 40507,
       "drives": 454,
@@ -4765,7 +4765,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "18a44381468cddeb0a2821f1633e9dcb688b583935cc456a5b5ca545867e3cbf",
+      "canonical_stimulus_sha256": "0f64fbd84f2e1be481b6e87a6054d979d91f656e07baa01e5b7ffa320d356a63",
       "case_id": "fence_i_00",
       "defined_bits": 54829,
       "drives": 602,
@@ -4778,7 +4778,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "fa044f9ef19041efac9aade620e473d6d45bc162783042366ac50a7c5e0f1ac4",
+      "canonical_stimulus_sha256": "42719ab4be11afcfceff5138357d048758be347ff5d5657397e0c4a031ae5396",
       "case_id": "fast_irq_00",
       "defined_bits": 79665,
       "drives": 793,
@@ -4791,7 +4791,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "cdf2d1bed7dcf26ab6350d7540316413b9c0b91dce17b7050557304f6f1014ba",
+      "canonical_stimulus_sha256": "d77d7fbc1fabe7ae062d5bad3d97a0a4badd203a19acc8c8f00bae83dabbca01",
       "case_id": "fast_irq_01",
       "defined_bits": 79665,
       "drives": 793,
@@ -4804,7 +4804,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "5ea91b782ce152be490a519362d2704f77788a873bdb03150012dbd73a71f223",
+      "canonical_stimulus_sha256": "907410d4f4900c1e641be7439157116dfb7e9ec8d43c0d3cbf77d7816189f846",
       "case_id": "fast_irq_02",
       "defined_bits": 79665,
       "drives": 793,
@@ -4817,7 +4817,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "f4abadccb3a9a64d84c712d246863228862e90b80661ed1c24e3a6ba3a014688",
+      "canonical_stimulus_sha256": "02f8b7f70756ae5b268410a2e452aa5da665ade3126f7c3018c2e664b2244943",
       "case_id": "fast_irq_03",
       "defined_bits": 79665,
       "drives": 793,
@@ -4830,7 +4830,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "97a73d3ac78e72ada025f059f8140355ed804cec515dd9b37cee182a318db90d",
+      "canonical_stimulus_sha256": "f0f410cab9f0c63af5ade68da95083382a131de45c4420f8ff8c49cb262976ce",
       "case_id": "fast_irq_priority_00",
       "defined_bits": 138185,
       "drives": 1488,
@@ -4843,7 +4843,7 @@
       "samples": 3359
     },
     {
-      "canonical_stimulus_sha256": "6e5ad0f17e289083355a956593f4f307b18379f6e777b67fe3520d15b2ee9f10",
+      "canonical_stimulus_sha256": "442d1b2f443c98d2e8f8f39fcffea536208d6d1d8d0ca509b1cc0925add15f04",
       "case_id": "fast_irq_masked_00",
       "defined_bits": 79665,
       "drives": 793,
@@ -4856,7 +4856,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "3bf1efb571e0a67953c9fcdd1c567fec345e8f39c42ff2fcd7061ea784a3e15b",
+      "canonical_stimulus_sha256": "c904ed6b3be10c84a2db17ea23dbce4318b92d9693f331d00a184ccbb000019e",
       "case_id": "debug_halt_resume_00",
       "defined_bits": 87911,
       "drives": 911,
@@ -4869,7 +4869,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "cb30f5c37553570194908be01e5857b1e058b71f4f128ca7c82b30f2956b3937",
+      "canonical_stimulus_sha256": "0f17239509f833c088e1f4c0bcecdfe1150ad5cb014dde1817e3d23514d89588",
       "case_id": "debug_step_00",
       "defined_bits": 101477,
       "drives": 1254,
@@ -4882,7 +4882,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "5162b8f3049ce8efe8793bdc234ef5bbbe8324797ed80ee61eda84adc1f76d65",
+      "canonical_stimulus_sha256": "4777546649c61077651d40ea5b186886f8ecdeb399d4b6edfd605f3bdf4b9c16",
       "case_id": "debug_ebreak_00",
       "defined_bits": 115442,
       "drives": 1229,
@@ -4895,7 +4895,7 @@
       "samples": 2799
     },
     {
-      "canonical_stimulus_sha256": "81421437145acfef594d5dc5faf5f8bfcefe3d1ac37acd2476dcfc2fcf2deb30",
+      "canonical_stimulus_sha256": "548daa8db4da618e9c9869a7929bd67e0c8d6f129f867bfbac65df3bf72b199a",
       "case_id": "debug_exception_00",
       "defined_bits": 85755,
       "drives": 912,
@@ -4908,7 +4908,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "0aa819e1191c32eba1bd843851244f9be8bed260793b724e3ac1ebb7ee63f8fe",
+      "canonical_stimulus_sha256": "b1976df1c22f80ded29a08eb6d41cbe6c730b7d1a906d29feae13f0c60c29f11",
       "case_id": "custom_postinc_load_00",
       "defined_bits": 77075,
       "drives": 780,
@@ -4921,7 +4921,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "4acd8835d2d5ce734f15cfec67b20a7dce9ec3245b40071f3464a7b31c59af80",
+      "canonical_stimulus_sha256": "150743ca023d17fcc93721642785cf49271c54ee801ea05e045bb91065af2111",
       "case_id": "custom_postinc_load_01",
       "defined_bits": 77075,
       "drives": 780,
@@ -4934,7 +4934,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "1e1dd64f8659b615f6f21d54e246ced3e0557ba5d13d9f9b74899a5d649285a6",
+      "canonical_stimulus_sha256": "9e0dff187a9ba962c2d945e82eba53996f418b600f55051f483fdbf0029d8496",
       "case_id": "custom_postinc_store_00",
       "defined_bits": 57762,
       "drives": 609,
@@ -4947,7 +4947,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "deaed1d317840db3334e31e448a77100f1d42fdbb79ad79f1cf9a5564ab8039d",
+      "canonical_stimulus_sha256": "ff80520d77215884c43381bc95e7dd7174881f67c8e5a12837714ffc142a3662",
       "case_id": "custom_postinc_store_01",
       "defined_bits": 57244,
       "drives": 603,
@@ -4960,7 +4960,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "34c103af7e3c0e886342b77db93df3394e52b129e53e15956dbe509f22d25f75",
+      "canonical_stimulus_sha256": "862eb45c671fff3413d70333e19b8898c1d18831daef273bbb9564f3bf34e5af",
       "case_id": "custom_reg_offset_00",
       "defined_bits": 94330,
       "drives": 933,
@@ -4973,7 +4973,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "4991e61ff6fdd081fb3c50443f81b727aafb0fb0ad9d7646deb4831350059842",
+      "canonical_stimulus_sha256": "0a99c54628601e606484589c6eaedfeea6fe7a57d9fe8ec0a4f2716f53542fa4",
       "case_id": "custom_reg_offset_01",
       "defined_bits": 94400,
       "drives": 933,
@@ -4986,7 +4986,7 @@
       "samples": 2099
     },
     {
-      "canonical_stimulus_sha256": "beb4a80f2cab5c978c7d846473b65e76ecca0ba05b8d20c35bd6b6e13f294a1b",
+      "canonical_stimulus_sha256": "b2c99792b7cf5e6a5c21e1cbcaace66617793537f0e1fa6d192d8e11aa8c45b6",
       "case_id": "custom_imm_branch_00",
       "defined_bits": 41144,
       "drives": 450,
@@ -4999,7 +4999,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "be2806c029c7ac210896fe929593723627e4c175dca6fe1feae72700934f81fa",
+      "canonical_stimulus_sha256": "72947953c3755d0103c11c25fdaa5448abb34d30b4ce3f55809bfd68ceeee832",
       "case_id": "custom_imm_branch_01",
       "defined_bits": 41144,
       "drives": 450,
@@ -5012,7 +5012,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "73ecffcb4e166480f1bdad7fae25be42f37318508324037b61f038f439451307",
+      "canonical_stimulus_sha256": "a42319183377e66a729c57ffdac12bf0b1e92a2d2679fe9f9e09b24f55921d49",
       "case_id": "custom_imm_branch_02",
       "defined_bits": 41144,
       "drives": 450,
@@ -5025,7 +5025,7 @@
       "samples": 1049
     },
     {
-      "canonical_stimulus_sha256": "d9b45b0619e9a351c14372892145f1de3ba7bb442bff20b8e426771748ffc557",
+      "canonical_stimulus_sha256": "b08def6f36f5c6ae04492039e6f3bb17bbe9db8307993e32dc16adec7bbe1570",
       "case_id": "custom_hwloop_imm_00",
       "defined_bits": 72308,
       "drives": 750,
@@ -5038,7 +5038,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "a90fec40cfd8de2f597fe97f6025a61864d27aa1a94337e68b8a22e9fd95c2f7",
+      "canonical_stimulus_sha256": "49aca9796ac54cf487eee9941a60f165a0406c71f942cdd554707b2e889b8f50",
       "case_id": "custom_hwloop_reg_00",
       "defined_bits": 71825,
       "drives": 750,
@@ -5051,7 +5051,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "09d2241dec9b58f845c18ecb784c41e34daff4c98b13863af17797e04b97f5ed",
+      "canonical_stimulus_sha256": "10b21a7e808f426a1898046d4d91a50a4bf323389609e6e3ac727ef6f1245781",
       "case_id": "custom_hwloop_nested_00",
       "defined_bits": 99125,
       "drives": 1050,
@@ -5064,7 +5064,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "80e85bcaa5df463e79d8bf4f758b3be02a92ecab0635e5d88e9192aa3fde5114",
+      "canonical_stimulus_sha256": "f6d577d135c2fec962547881193ae771f74c1e377b0e1956c0ac8c2abe450cf7",
       "case_id": "custom_csr_illegal_00",
       "defined_bits": 60856,
       "drives": 807,
@@ -5077,7 +5077,7 @@
       "samples": 1749
     },
     {
-      "canonical_stimulus_sha256": "7476b26a8c90800ea59e4fd2640b650167ad3d1c800e538d4d29b9bfe0565915",
+      "canonical_stimulus_sha256": "2f1e77d345d7af704a1f88e89e189d727ba9577113a556790507278edc675026",
       "case_id": "n3_imm_alu_00",
       "defined_bits": 63005,
       "drives": 600,
@@ -5090,7 +5090,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "0366d6607d25b5b086812a88afa81e3b7fb0c684a4df22e2b5cf2e3a1923d5b2",
+      "canonical_stimulus_sha256": "126ce2ad2683ddda3d0e0d80554283bdc40e1240912b17bd79418f371eb0fa92",
       "case_id": "n3_imm_alu_01",
       "defined_bits": 63005,
       "drives": 600,
@@ -5103,7 +5103,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "0f1cc52955f2d93a3ae108b4780b5e0fa89a807f8523b1995a9580a3cdc3c167",
+      "canonical_stimulus_sha256": "b0f60d9dd4c7e63f2bde7f2659014d6fba62bf24c0012260e1c51437c6ee4462",
       "case_id": "n3_imm_alu_02",
       "defined_bits": 63005,
       "drives": 600,
@@ -5116,7 +5116,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "745d61805d082a676c90fa4eb825e2fd9136b7c11ebd8b33b8d5134767bbebef",
+      "canonical_stimulus_sha256": "e630d5b09c6a1123fb3c0fb145bb551d790de7aba2fc4e9ee8350c793cffffb8",
       "case_id": "n3_branch_unsigned_00",
       "defined_bits": 61220,
       "drives": 660,
@@ -5129,7 +5129,7 @@
       "samples": 1539
     },
     {
-      "canonical_stimulus_sha256": "97ff749032bc949e288f1c504fb8f2e893c4870baa98ad40dea1d77181832238",
+      "canonical_stimulus_sha256": "fa14b20997aa7ccfc9eb9aa4a0577010ea3eb8cfb92f45467a50078aa0773926",
       "case_id": "n3_branch_unsigned_01",
       "defined_bits": 61220,
       "drives": 660,
@@ -5142,7 +5142,7 @@
       "samples": 1539
     },
     {
-      "canonical_stimulus_sha256": "d2f2b6eac2f3808cfec6f953b349835446aab51bd589d7cb1fa7b7b8a73e35a5",
+      "canonical_stimulus_sha256": "5584c9d410fb84099dd88e6e0c37e1a03e53f6cbc8ef6520c3cc2b5bc9cc1367",
       "case_id": "n3_load_subword_00",
       "defined_bits": 78013,
       "drives": 828,
@@ -5155,7 +5155,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "1b8460676b6a6726d09cb7e73940af19cc1af39f569ac37d4e16293087b59db3",
+      "canonical_stimulus_sha256": "6f60a125a6948343fc62e7168fb0993460f5aa3ace793768f6043642df171f1e",
       "case_id": "n3_store_subword_00",
       "defined_bits": 58798,
       "drives": 612,
@@ -5168,7 +5168,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "1b75840e612f8e3482091ee3522e12b467d0dcbbfd4eccb4aca2d00faa5f2335",
+      "canonical_stimulus_sha256": "df42422d3c35de1ee77a389df43ef86abe6d66fba42867e4c5aa25ad913ce34c",
       "case_id": "n3_load_misaligned_00",
       "defined_bits": 73526,
       "drives": 801,
@@ -5181,7 +5181,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "3de21d9e5d984b31e290021f69578d2a80b64646e9e7bf1380e57f2a8aa2c56e",
+      "canonical_stimulus_sha256": "87ebb4afd2a8a82df3563171f2cba7ee18429d60a6b15ee32a64ddec5055c335",
       "case_id": "n3_csr_scratch_misa_00",
       "defined_bits": 57209,
       "drives": 600,
@@ -5194,7 +5194,7 @@
       "samples": 1399
     },
     {
-      "canonical_stimulus_sha256": "d253e13e20071b228cd1cc431089cbd1c0a5682d5df56fced32bd15840a91921",
+      "canonical_stimulus_sha256": "17a0f6c7f14faf4e1d2f167ea0e4e701ac845fb1decf23d20ff78f8af308cb32",
       "case_id": "n3_csr_counters_00",
       "defined_bits": 63635,
       "drives": 838,
@@ -5207,7 +5207,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "ad9b336b07542722c8285b2e268d9619adc1150f9d247916a116b4b120b892d0",
+      "canonical_stimulus_sha256": "487c93bf5469edb36513e904afdde9f3fd92325d535643102a8fea6c419e54f3",
       "case_id": "n3_csr_mip_00",
       "defined_bits": 75521,
       "drives": 780,
@@ -5220,7 +5220,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "608c6caf5f4e9f421a0c72b58a95da3af26545de3b38e48377aa89cd235f027d",
+      "canonical_stimulus_sha256": "0b9abb5e9d21a528a959c67fcd57a6d9cabaf57a193c1c2ca970a070d9f1ad20",
       "case_id": "n3_dscratch1_debug_00",
       "defined_bits": 66302,
       "drives": 811,
@@ -5233,7 +5233,7 @@
       "samples": 1819
     },
     {
-      "canonical_stimulus_sha256": "f6754ae60496fa211645cc5cbd914c735e747ca0947bf321ea4e5924fd97161a",
+      "canonical_stimulus_sha256": "ebcacb7a98de9c549799d206bcd8aabc69370aea96dfc4fa971c1a0ada872a81",
       "case_id": "n3_rvc_00",
       "defined_bits": 93168,
       "drives": 996,
@@ -5246,7 +5246,7 @@
       "samples": 2239
     },
     {
-      "canonical_stimulus_sha256": "ba3718ad772e166b792dcd7a6638b813230ae945f4573fd179797f9fd06f62d2",
+      "canonical_stimulus_sha256": "d309319d4efc836f01b37be0c2788627355e6afa5cc0b6c2d190a04a5a570449",
       "case_id": "identity_csrs_00",
       "defined_bits": 27977,
       "drives": 300,
@@ -5259,7 +5259,7 @@
       "samples": 699
     },
     {
-      "canonical_stimulus_sha256": "b8421a2837f921e85cf3abf51b395bcbbefacd99dcb3fb4089aab0e4383ed093",
+      "canonical_stimulus_sha256": "75f700e08f64d1d765a02244589218898db6fb5ecbc629e3d47e7662497ebe48",
       "case_id": "extension_loop_single_halt",
       "defined_bits": 146900,
       "drives": 2122,
@@ -5272,7 +5272,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "db5ca832166d36cea9dcfa4dc732ac18056c73da589431b645cebf8edfeb8c76",
+      "canonical_stimulus_sha256": "958e92726e96e6a65f9bbf64631dde704f2bc60bc3f1ba0c8d01ccbcede0a74e",
       "case_id": "extension_loop_single_step",
       "defined_bits": 145775,
       "drives": 2164,
@@ -5285,7 +5285,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "ba621e06d44215f7609990b8f633244625820f5aeeba68eb3147ea06ecc055d2",
+      "canonical_stimulus_sha256": "5fbf83a2d850015b0bace77fc5da1ac36b11484a4c04efe3ef3308634ca23459",
       "case_id": "extension_loop_single_irq",
       "defined_bits": 145509,
       "drives": 2122,
@@ -5298,7 +5298,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "f073a2b5c63c27d42cd97c2632f4abbcd2735bf8023b62c8381ecd4a8872a257",
+      "canonical_stimulus_sha256": "13417448d600d418e48b13e1d689096fa8fb106f4757af48dca2f0b49b5fec59",
       "case_id": "extension_loop_nested_halt",
       "defined_bits": 150211,
       "drives": 2139,
@@ -5311,7 +5311,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "64973ed2d80cf4c8c417299e1aa7608f01a718d517507cf642d0aed57e445d77",
+      "canonical_stimulus_sha256": "f121cf927b04beec8ea4342257beb039734ca69ea937ce5a9b98c0de6dd46669",
       "case_id": "extension_loop_nested_step",
       "defined_bits": 150561,
       "drives": 2160,
@@ -5324,7 +5324,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "1da666c91e6974f3bd813fff050d864dd5da182809553bac01e48aa163f123fa",
+      "canonical_stimulus_sha256": "b49339e6d5c78b1e685661140fc0af1d83bf132bd89ee4ba100052647ce80d3b",
       "case_id": "extension_loop_nested_irq",
       "defined_bits": 150554,
       "drives": 2123,
@@ -5337,7 +5337,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "eff8664db681ab6421ee5032fc68102cdfa2becd02b963ab5bfc0bbc942ecab3",
+      "canonical_stimulus_sha256": "b65791e405b12bbcad176c28cc770c0c17a53bd22b490d3146234d568dfe8ae1",
       "case_id": "extension_loop_tail_mstatus_count0",
       "defined_bits": 82124,
       "drives": 1081,
@@ -5350,7 +5350,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "34ff19eefebd28a73784cf7458c00e34d7e1f97834a6b118606d93e5b916c2e8",
+      "canonical_stimulus_sha256": "9916bc3de4e725f26e395c6e476ce6d4085200d8203f9e94680f69be585ed0d2",
       "case_id": "extension_loop_tail_mstatus_count3",
       "defined_bits": 76795,
       "drives": 1061,
@@ -5363,7 +5363,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "6e267ce87138e3e73dc1a8e36bda0d9cfdcb99da75f373279d0bc79d8b0f508a",
+      "canonical_stimulus_sha256": "833774c7d127163ad8536e4cb839ea2e8b26f9960baeef9abf4b5314748cfe79",
       "case_id": "extension_loop_tail_frm_count0",
       "defined_bits": 82124,
       "drives": 1081,
@@ -5376,7 +5376,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "a6b03a3a0997174ba8da37c6a12fb33a88c1937dfbe35baadb73006ac953577f",
+      "canonical_stimulus_sha256": "417e05144c84458e973221829f4ab5bbbfd1a40ae01c4db9eff572db8c389bf1",
       "case_id": "extension_loop_tail_frm_count3",
       "defined_bits": 76795,
       "drives": 1061,
@@ -5389,7 +5389,7 @@
       "samples": 2449
     },
     {
-      "canonical_stimulus_sha256": "1d6df4a1a8d8ad5dfccf7301d6019a0b99426d0a59fb24b933d1cfc478447530",
+      "canonical_stimulus_sha256": "135f994ea4ebe2b47e91608883dc404fb7172e209f758ff0190b1d09b42c234f",
       "case_id": "extension_loop_load_use_boundary",
       "defined_bits": 98257,
       "drives": 1368,
@@ -5402,7 +5402,7 @@
       "samples": 3149
     },
     {
-      "canonical_stimulus_sha256": "bbc9aadb88b3d4f3d01f50d01d87a1b4689928278ed214b71a6dcac67bd61065",
+      "canonical_stimulus_sha256": "87543535db0174f1c41303297dac7a1efd6d699367399e66987afdd581ef59ad",
       "case_id": "extension_fp_boundary_rm0",
       "defined_bits": 138082,
       "drives": 1982,
@@ -5415,7 +5415,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "db0008228a124521c838725d33b5cf6361d7794e53ef2c7d9a4a7743e8270e4c",
+      "canonical_stimulus_sha256": "561e038263705492d46d9d24ec1adc12bb93f04f5b9882d1548af38bfca3fa18",
       "case_id": "extension_fp_boundary_rm1",
       "defined_bits": 138082,
       "drives": 1982,
@@ -5428,7 +5428,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "2559a3a2b89a2efd7b454c962f2aacbd190e0d43535ba4c6b918ace3175f606c",
+      "canonical_stimulus_sha256": "a2ff2acc5b8e0115107918f5cc36bf2f505ad7983b4e872e37e99bb95c404b81",
       "case_id": "extension_fp_boundary_rm2",
       "defined_bits": 138082,
       "drives": 1982,
@@ -5441,7 +5441,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "47c15faed68ed323f3c338f6d54e91bb54087a6511ec3483989bd1adcc8a603e",
+      "canonical_stimulus_sha256": "203148947683b67c8c615496e32a50bffdad989a6547d145f88de0a18ce161da",
       "case_id": "extension_fp_boundary_rm3",
       "defined_bits": 138082,
       "drives": 1982,
@@ -5454,7 +5454,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "f37ddae7aaa9232c28916b7afdf98ee1a089a1a354be0376b9eac801d1825bb4",
+      "canonical_stimulus_sha256": "6aa59356c52206d92c3b6e1a8c4b09a13970fe840337e11e1af73ed635f839f8",
       "case_id": "extension_fp_boundary_rm4",
       "defined_bits": 138082,
       "drives": 1982,
@@ -5467,7 +5467,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "20c5cae6bc07e029db6c3da2286c594d626a50049e2fb8d6ff2f1196ccf68fec",
+      "canonical_stimulus_sha256": "baa260d6c4841cc0851e092c5f62f0778d0066729fd5150a24beea9c35b050bd",
       "case_id": "extension_fp_dynamic_frm_dependency",
       "defined_bits": 126593,
       "drives": 2144,
@@ -5480,7 +5480,7 @@
       "samples": 4899
     },
     {
-      "canonical_stimulus_sha256": "22f5068622bb1c78c5eaf905d5d1e83b2de435205cc2e4c6d1c6f2925c875bd3",
+      "canonical_stimulus_sha256": "8de54383f0a2e468efaa37227ce0ca59b3478ff7819ebdbabdaeda147011b302",
       "case_id": "extension_fp_div_jalr_gap0",
       "defined_bits": 127806,
       "drives": 1973,
@@ -5493,7 +5493,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "6dc08bd8564c056a7cdf2d0cec0e3754bcfd5ff902d32ad339177b665583c327",
+      "canonical_stimulus_sha256": "e021c5d9495b8ff181a43cf21de2435ab1328fa472484660367d25b665648db6",
       "case_id": "extension_fp_div_jalr_gap4",
       "defined_bits": 132545,
       "drives": 1970,
@@ -5506,7 +5506,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "5515b87d24ede6cca908698fd25de8ac6cce92ec60f6c53bb0e1208c649083ba",
+      "canonical_stimulus_sha256": "902c2218e9ea4912b9c9098c9dd811bee038647d8c7aa60e99777326023f55ff",
       "case_id": "extension_fp_div_jalr_gap12",
       "defined_bits": 131073,
       "drives": 1963,
@@ -5519,7 +5519,7 @@
       "samples": 4549
     },
     {
-      "canonical_stimulus_sha256": "2271f0b67836e8fd0d03e3be7ca98f8ae4b04c66ca51b2def4d40c9ec2dd34b3",
+      "canonical_stimulus_sha256": "c6ea06ae3bd2ccd25f36a109f95a3a76f28be5878e3e768828250d0e468815c3",
       "case_id": "extension_fp_div_debug",
       "defined_bits": 115372,
       "drives": 1671,
@@ -5532,7 +5532,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "84f14d64516517f1e55434e0e2db3174172dad5ba20cb8fdf68afb5ab609f748",
+      "canonical_stimulus_sha256": "f597bcb21f7334dba2246c126086daaf3e044a21618637bc48d89072504730e4",
       "case_id": "extension_wfi_irq_load_dependency",
       "defined_bits": 115948,
       "drives": 1661,
@@ -5545,7 +5545,7 @@
       "samples": 3849
     },
     {
-      "canonical_stimulus_sha256": "1dbebc956fdbc30969f79ee724236e363957b81a0d7e0be9f27f72c03fb5c75f",
+      "canonical_stimulus_sha256": "0f864c94e1d34f62850c9365fc588c1a57d16a83e9678e01f9df7c09abe78206",
       "case_id": "extension_wfi_halt_load_dependency",
       "defined_bits": 116940,
       "drives": 1667,
@@ -5560,7 +5560,7 @@
   ],
   "corpus": {
     "path": "/opt/circuit_cases/corpus.json",
-    "sha256": "4ad7b8137bf30786ac95d97fc12c5b5ea94f1502bfbe51ed24c7b24ef7882e6f"
+    "sha256": "5bc6756359f9a5575e5efb24e0e76c43e11d15f9fd59407ab16a28bc4e4e2ec5"
   },
   "format": "chip-native-final-gold-release-v5",
   "interface": {
@@ -5569,7 +5569,7 @@
   },
   "port_bijection": {
     "path": "/opt/chip/netlist_private/port-bijection.json",
-    "sha256": "ed0e73aa5dd68b7eb491a738eb83ce3ce0e6f3531aff6aaf7cae06c4c4946eed"
+    "sha256": "718f364440879aa71b487e6159868fd9cd46c7fdadda7238f0df3cb5a5f1a5ed"
   },
   "producer": "verified_oracle_netlist_then_output_qualification",
   "producer_binding": {
@@ -5599,7 +5599,7 @@
   "qualification_semantics": "mask_only_definite_zero_scalar_or_conjunction",
   "registry": {
     "path": "/opt/chip/netlist_private/current_gold/registry.json",
-    "sha256": "a8ffc9b266e6adc64a470696c3eb8a89b31033aad95ed86dec6ed30ea142be23"
+    "sha256": "ed898669b36874d181e319e5221bba369eb819609f66023139f75319e966d88e"
   },
   "totals": {
     "defined_bits": 39141935,

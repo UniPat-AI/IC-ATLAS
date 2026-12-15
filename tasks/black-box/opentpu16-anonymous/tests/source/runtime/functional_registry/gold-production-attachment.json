@@ -195,10 +195,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k2_n1_ext/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k2_n1_ext",
-        "elapsed_seconds": 4.18505103001371,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -207,7 +203,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ca497e8cf5d4be9e2a6ad92e19f06e8dbe5d7c99174772571e223e091863b200",
         "timed_out": false
       },
@@ -252,10 +247,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k2_n64_rand/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k2_n64_rand",
-        "elapsed_seconds": 8.978231113869697,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -264,7 +255,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "330e070124d0cc5970e3dded81ba4d674c7f145217269cdbcf75cdeff8cb6de2",
         "timed_out": false
       },
@@ -309,10 +299,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k2_n8_rand/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k2_n8_rand",
-        "elapsed_seconds": 4.640928767854348,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -321,7 +307,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b5c267275eca9ce4881604c2d04d954e9627cf66457884003bd5e0f4ec40da5a",
         "timed_out": false
       },
@@ -366,10 +351,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k3_n30_ext/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k3_n30_ext",
-        "elapsed_seconds": 6.429424841888249,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -378,7 +359,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f9626e262eb0b3f9e8a8118aa76b9f2a933c9ecf000498e3a54e0e86ca7b16c6",
         "timed_out": false
       },
@@ -423,10 +403,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k3_n8_rand/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k3_n8_rand",
-        "elapsed_seconds": 5.025337537983432,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -435,7 +411,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "aa0fffdcc1e083bcdee25433bebddfce634cc77a4a4b651fb0b18bdd10235fd1",
         "timed_out": false
       },
@@ -480,10 +455,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k4_n16_ext/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k4_n16_ext",
-        "elapsed_seconds": 5.674810148077086,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -492,7 +463,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ad3ac41d7fe25f0fabc82f9a3616ed6e3a505c5223c24088bd42b8839b5e6c25",
         "timed_out": false
       },
@@ -537,10 +507,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k5_n4_ext/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k5_n4_ext",
-        "elapsed_seconds": 5.008724662940949,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -549,7 +515,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "bf2f34ac4f99c250a9481671692c8c34cf87055ed3c469b3d7712be23f3768d2",
         "timed_out": false
       },
@@ -594,10 +559,6 @@
           "+SETUP=/opt/grader/cases/accumulate_k6_n2_ext/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/accumulate_k6_n2_ext",
-        "elapsed_seconds": 4.839719916926697,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -606,7 +567,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "112714bcb3df41a32de0bc9e271c161e62246abd9522ef275ea76fec68d260d0",
         "timed_out": false
       },
@@ -651,10 +611,6 @@
           "+SETUP=/opt/grader/cases/address_0_ub4090_acc0/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_0_ub4090_acc0",
-        "elapsed_seconds": 4.68701225402765,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -663,7 +619,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2ebe85cf1d859d99348a1c97b6f7656e11180dcecdef62464eb9103be9a9d9ac",
         "timed_out": false
       },
@@ -708,10 +663,6 @@
           "+SETUP=/opt/grader/cases/address_1_ub0_acc65530/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_1_ub0_acc65530",
-        "elapsed_seconds": 4.38084655511193,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -720,7 +671,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2ebe85cf1d859d99348a1c97b6f7656e11180dcecdef62464eb9103be9a9d9ac",
         "timed_out": false
       },
@@ -765,10 +715,6 @@
           "+SETUP=/opt/grader/cases/address_2_ub0_acc0/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_2_ub0_acc0",
-        "elapsed_seconds": 4.287612889893353,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -777,7 +723,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "846994283ff7e5dd3653edc604f845597313b000153be5d30a250fb3d9da55f3",
         "timed_out": false
       },
@@ -822,10 +767,6 @@
           "+SETUP=/opt/grader/cases/address_3_ub2048_acc32768/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_3_ub2048_acc32768",
-        "elapsed_seconds": 4.683214036980644,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -834,7 +775,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -879,10 +819,6 @@
           "+SETUP=/opt/grader/cases/address_4_ub4095_acc65535/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_4_ub4095_acc65535",
-        "elapsed_seconds": 4.207419538171962,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -891,7 +827,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a04b2160874750e8365b3aa648b1e967099e8e36af9ced97f28ebfae3e3c9271",
         "timed_out": false
       },
@@ -936,10 +871,6 @@
           "+SETUP=/opt/grader/cases/address_5_ub100_acc200/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_5_ub100_acc200",
-        "elapsed_seconds": 4.343486551893875,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -948,7 +879,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f68e67d03084f86e93aaed9855ccfefa6d4e6cd63976a93607bee8af328214df",
         "timed_out": false
       },
@@ -993,10 +923,6 @@
           "+SETUP=/opt/grader/cases/address_6_ub50_acc60/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_6_ub50_acc60",
-        "elapsed_seconds": 4.184558709850535,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1005,7 +931,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "53489b7286a99890ca51988af40da6f2a17f4b32b5cf622b663c462472bbe751",
         "timed_out": false
       },
@@ -1050,10 +975,6 @@
           "+SETUP=/opt/grader/cases/address_7_ub4000_acc1000/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/address_7_ub4000_acc1000",
-        "elapsed_seconds": 8.125549284974113,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1062,7 +983,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8f8df3f1ed50f60c0db25e395a032f8f78e1e57193d0f4c5e1474ac3b449e3a8",
         "timed_out": false
       },
@@ -1107,10 +1027,6 @@
           "+SETUP=/opt/grader/cases/data_all_max_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_all_max_none",
-        "elapsed_seconds": 4.343661656137556,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1119,7 +1035,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1164,10 +1079,6 @@
           "+SETUP=/opt/grader/cases/data_all_max_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_all_max_relu",
-        "elapsed_seconds": 4.1454666601493955,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1176,7 +1087,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1221,10 +1131,6 @@
           "+SETUP=/opt/grader/cases/data_all_min_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_all_min_none",
-        "elapsed_seconds": 4.280848360154778,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1233,7 +1139,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1278,10 +1183,6 @@
           "+SETUP=/opt/grader/cases/data_all_min_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_all_min_relu",
-        "elapsed_seconds": 4.19208395993337,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1290,7 +1191,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1335,10 +1235,6 @@
           "+SETUP=/opt/grader/cases/data_alternating_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_alternating_none",
-        "elapsed_seconds": 4.139109596144408,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1347,7 +1243,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1392,10 +1287,6 @@
           "+SETUP=/opt/grader/cases/data_alternating_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_alternating_relu",
-        "elapsed_seconds": 4.334463262930512,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1404,7 +1295,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1449,10 +1339,6 @@
           "+SETUP=/opt/grader/cases/data_identity_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_identity_none",
-        "elapsed_seconds": 4.640084529994056,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1461,7 +1347,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1506,10 +1391,6 @@
           "+SETUP=/opt/grader/cases/data_identity_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_identity_relu",
-        "elapsed_seconds": 4.4485788298770785,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1518,7 +1399,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1563,10 +1443,6 @@
           "+SETUP=/opt/grader/cases/data_min_times_max_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_min_times_max_none",
-        "elapsed_seconds": 4.240622249897569,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1575,7 +1451,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1620,10 +1495,6 @@
           "+SETUP=/opt/grader/cases/data_min_times_max_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_min_times_max_relu",
-        "elapsed_seconds": 4.197399539873004,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1632,7 +1503,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1677,10 +1547,6 @@
           "+SETUP=/opt/grader/cases/data_neg_one_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_neg_one_none",
-        "elapsed_seconds": 4.5850457469932735,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1689,7 +1555,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1734,10 +1599,6 @@
           "+SETUP=/opt/grader/cases/data_neg_one_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_neg_one_relu",
-        "elapsed_seconds": 4.1396855029743165,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1746,7 +1607,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1791,10 +1651,6 @@
           "+SETUP=/opt/grader/cases/data_ramp_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_ramp_none",
-        "elapsed_seconds": 4.442021765979007,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1803,7 +1659,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1848,10 +1703,6 @@
           "+SETUP=/opt/grader/cases/data_ramp_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_ramp_relu",
-        "elapsed_seconds": 4.743153237970546,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1860,7 +1711,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1905,10 +1755,6 @@
           "+SETUP=/opt/grader/cases/data_single_one_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_single_one_none",
-        "elapsed_seconds": 4.340850217966363,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1917,7 +1763,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -1962,10 +1807,6 @@
           "+SETUP=/opt/grader/cases/data_single_one_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_single_one_relu",
-        "elapsed_seconds": 4.238748976029456,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -1974,7 +1815,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2019,10 +1859,6 @@
           "+SETUP=/opt/grader/cases/data_sparse_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_sparse_none",
-        "elapsed_seconds": 4.245685209985822,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2031,7 +1867,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2076,10 +1911,6 @@
           "+SETUP=/opt/grader/cases/data_sparse_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_sparse_relu",
-        "elapsed_seconds": 4.388345670886338,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2088,7 +1919,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2133,10 +1963,6 @@
           "+SETUP=/opt/grader/cases/data_zeros_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_zeros_none",
-        "elapsed_seconds": 4.094289929838851,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2145,7 +1971,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2190,10 +2015,6 @@
           "+SETUP=/opt/grader/cases/data_zeros_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/data_zeros_relu",
-        "elapsed_seconds": 4.130764808971435,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2202,7 +2023,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2247,10 +2067,6 @@
           "+SETUP=/opt/grader/cases/halt_first/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/halt_first",
-        "elapsed_seconds": 4.075697490945458,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2259,7 +2075,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d4d7d8636506c4f2aea9818c04b270796d8186a1441aeccb529f17c6900ca07d",
         "timed_out": false
       },
@@ -2304,10 +2119,6 @@
           "+SETUP=/opt/grader/cases/hazard_act_back_to_back/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_act_back_to_back",
-        "elapsed_seconds": 4.691929050954059,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2316,7 +2127,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "147c7fb51596b5db1aa16d5e78c4747748b8d166c1a9a65d6414507221d34476",
         "timed_out": false
       },
@@ -2361,10 +2171,6 @@
           "+SETUP=/opt/grader/cases/hazard_act_during_mmc/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_act_during_mmc",
-        "elapsed_seconds": 4.634841689839959,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2373,7 +2179,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "eaeaaa62d9ed568d784da607e898eddb6483b30586c379e41a16150788cf8d43",
         "timed_out": false
       },
@@ -2418,10 +2223,6 @@
           "+SETUP=/opt/grader/cases/hazard_mmc_after_rhm/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_mmc_after_rhm",
-        "elapsed_seconds": 4.690337687032297,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2430,7 +2231,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "eaeaaa62d9ed568d784da607e898eddb6483b30586c379e41a16150788cf8d43",
         "timed_out": false
       },
@@ -2475,10 +2275,6 @@
           "+SETUP=/opt/grader/cases/hazard_mmc_back_to_back/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_mmc_back_to_back",
-        "elapsed_seconds": 4.187183347996324,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2487,7 +2283,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3235ca55d4efa8c3d5bc18c2de4f282d78a5dc196803a139a49c0280af69ef76",
         "timed_out": false
       },
@@ -2532,10 +2327,6 @@
           "+SETUP=/opt/grader/cases/hazard_rhm_while_whm/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_rhm_while_whm",
-        "elapsed_seconds": 4.137006826931611,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2544,7 +2335,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4d9f23592c8f5f4739d9f1c28e7a129b72cb85a3e909d00abe88f5ffc7f73156",
         "timed_out": false
       },
@@ -2589,10 +2379,6 @@
           "+SETUP=/opt/grader/cases/hazard_rw_during_mmc/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_rw_during_mmc",
-        "elapsed_seconds": 5.196506127016619,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2601,7 +2387,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6a46ffcdcba65e79673c134c826a53f0e6140006045b18cc7a9a020b3c5659d7",
         "timed_out": false
       },
@@ -2646,10 +2431,6 @@
           "+SETUP=/opt/grader/cases/hazard_switch_empty_fifo/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_switch_empty_fifo",
-        "elapsed_seconds": 4.085299944039434,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2658,7 +2439,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "846994283ff7e5dd3653edc604f845597313b000153be5d30a250fb3d9da55f3",
         "timed_out": false
       },
@@ -2703,10 +2483,6 @@
           "+SETUP=/opt/grader/cases/hazard_whm_during_act/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/hazard_whm_during_act",
-        "elapsed_seconds": 4.584791144123301,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2715,7 +2491,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ecef147a82806eecc7cd2a2aca24a779f1c71f0e8a27f55936347186f4c57f3a",
         "timed_out": false
       },
@@ -2760,10 +2535,6 @@
           "+SETUP=/opt/grader/cases/layer_n15_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n15_none",
-        "elapsed_seconds": 4.75041588395834,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2772,7 +2543,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3f8220c73933cbccfa91cd38655b1a3fc88389b479e9ce4ca90e960452468c31",
         "timed_out": false
       },
@@ -2817,10 +2587,6 @@
           "+SETUP=/opt/grader/cases/layer_n15_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n15_relu",
-        "elapsed_seconds": 4.567951376084238,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2829,7 +2595,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3f8220c73933cbccfa91cd38655b1a3fc88389b479e9ce4ca90e960452468c31",
         "timed_out": false
       },
@@ -2874,10 +2639,6 @@
           "+SETUP=/opt/grader/cases/layer_n15_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n15_sigmoid",
-        "elapsed_seconds": 4.837667607003823,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2886,7 +2647,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3f8220c73933cbccfa91cd38655b1a3fc88389b479e9ce4ca90e960452468c31",
         "timed_out": false
       },
@@ -2931,10 +2691,6 @@
           "+SETUP=/opt/grader/cases/layer_n16_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n16_none",
-        "elapsed_seconds": 4.532531169010326,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -2943,7 +2699,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -2988,10 +2743,6 @@
           "+SETUP=/opt/grader/cases/layer_n16_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n16_relu",
-        "elapsed_seconds": 4.648312923964113,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3000,7 +2751,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -3045,10 +2795,6 @@
           "+SETUP=/opt/grader/cases/layer_n16_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n16_sigmoid",
-        "elapsed_seconds": 4.595844901865348,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3057,7 +2803,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -3102,10 +2847,6 @@
           "+SETUP=/opt/grader/cases/layer_n17_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n17_none",
-        "elapsed_seconds": 4.598968777107075,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3114,7 +2855,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a1d3edbcc879976cdeefc52af0e90b3aa4af3c01cdf9a23a15243e0af49d794b",
         "timed_out": false
       },
@@ -3159,10 +2899,6 @@
           "+SETUP=/opt/grader/cases/layer_n17_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n17_relu",
-        "elapsed_seconds": 4.939077144954354,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3171,7 +2907,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a1d3edbcc879976cdeefc52af0e90b3aa4af3c01cdf9a23a15243e0af49d794b",
         "timed_out": false
       },
@@ -3216,10 +2951,6 @@
           "+SETUP=/opt/grader/cases/layer_n17_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n17_sigmoid",
-        "elapsed_seconds": 4.591648121131584,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3228,7 +2959,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a1d3edbcc879976cdeefc52af0e90b3aa4af3c01cdf9a23a15243e0af49d794b",
         "timed_out": false
       },
@@ -3273,10 +3003,6 @@
           "+SETUP=/opt/grader/cases/layer_n1_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n1_none",
-        "elapsed_seconds": 4.602649114094675,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3285,7 +3011,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9a65bac3a53c37124a0aafcdec938872c6e94d247dbc16dbb1c358a5a6eee7f3",
         "timed_out": false
       },
@@ -3330,10 +3055,6 @@
           "+SETUP=/opt/grader/cases/layer_n1_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n1_relu",
-        "elapsed_seconds": 4.278477363055572,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3342,7 +3063,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9a65bac3a53c37124a0aafcdec938872c6e94d247dbc16dbb1c358a5a6eee7f3",
         "timed_out": false
       },
@@ -3387,10 +3107,6 @@
           "+SETUP=/opt/grader/cases/layer_n1_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n1_sigmoid",
-        "elapsed_seconds": 4.137621561065316,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3399,7 +3115,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9a65bac3a53c37124a0aafcdec938872c6e94d247dbc16dbb1c358a5a6eee7f3",
         "timed_out": false
       },
@@ -3444,10 +3159,6 @@
           "+SETUP=/opt/grader/cases/layer_n255_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n255_none",
-        "elapsed_seconds": 12.680966745130718,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3456,7 +3167,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7116af0ff4bd982a47c150f22954ec9c21655003bdac70dd74af713fdd72c8c3",
         "timed_out": false
       },
@@ -3501,10 +3211,6 @@
           "+SETUP=/opt/grader/cases/layer_n255_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n255_relu",
-        "elapsed_seconds": 12.640425242949277,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3513,7 +3219,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7116af0ff4bd982a47c150f22954ec9c21655003bdac70dd74af713fdd72c8c3",
         "timed_out": false
       },
@@ -3558,10 +3263,6 @@
           "+SETUP=/opt/grader/cases/layer_n255_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n255_sigmoid",
-        "elapsed_seconds": 13.582269489066675,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3570,7 +3271,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7116af0ff4bd982a47c150f22954ec9c21655003bdac70dd74af713fdd72c8c3",
         "timed_out": false
       },
@@ -3615,10 +3315,6 @@
           "+SETUP=/opt/grader/cases/layer_n2_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n2_none",
-        "elapsed_seconds": 4.042135437950492,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3627,7 +3323,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "781bef044c9307169375baffe7f4c3481be421ae4d3a3ba229dc3518b36b68db",
         "timed_out": false
       },
@@ -3672,10 +3367,6 @@
           "+SETUP=/opt/grader/cases/layer_n2_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n2_relu",
-        "elapsed_seconds": 4.087615135125816,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3684,7 +3375,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "781bef044c9307169375baffe7f4c3481be421ae4d3a3ba229dc3518b36b68db",
         "timed_out": false
       },
@@ -3729,10 +3419,6 @@
           "+SETUP=/opt/grader/cases/layer_n2_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n2_sigmoid",
-        "elapsed_seconds": 4.283671525074169,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3741,7 +3427,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "781bef044c9307169375baffe7f4c3481be421ae4d3a3ba229dc3518b36b68db",
         "timed_out": false
       },
@@ -3786,10 +3471,6 @@
           "+SETUP=/opt/grader/cases/layer_n64_none/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n64_none",
-        "elapsed_seconds": 6.404278635047376,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3798,7 +3479,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "58bd5d4ac8aaf6cc5302c6c510c099cc67fb92232db0d15d5d9e68c8c03de21e",
         "timed_out": false
       },
@@ -3843,10 +3523,6 @@
           "+SETUP=/opt/grader/cases/layer_n64_relu/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n64_relu",
-        "elapsed_seconds": 7.111971056088805,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3855,7 +3531,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "58bd5d4ac8aaf6cc5302c6c510c099cc67fb92232db0d15d5d9e68c8c03de21e",
         "timed_out": false
       },
@@ -3900,10 +3575,6 @@
           "+SETUP=/opt/grader/cases/layer_n64_sigmoid/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/layer_n64_sigmoid",
-        "elapsed_seconds": 6.311385201988742,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3912,7 +3583,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "58bd5d4ac8aaf6cc5302c6c510c099cc67fb92232db0d15d5d9e68c8c03de21e",
         "timed_out": false
       },
@@ -3957,10 +3627,6 @@
           "+SETUP=/opt/grader/cases/long_mixed_0/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/long_mixed_0",
-        "elapsed_seconds": 9.145864746998996,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -3969,7 +3635,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "994e2ce59ca997744bc88645ea5840edb49faae2f740d2cacc1e1ce4e048f579",
         "timed_out": false
       },
@@ -4014,10 +3679,6 @@
           "+SETUP=/opt/grader/cases/long_mixed_1/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/long_mixed_1",
-        "elapsed_seconds": 9.454245097003877,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4026,7 +3687,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "994e2ce59ca997744bc88645ea5840edb49faae2f740d2cacc1e1ce4e048f579",
         "timed_out": false
       },
@@ -4071,10 +3731,6 @@
           "+SETUP=/opt/grader/cases/mlp_d2_n100_5/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d2_n100_5",
-        "elapsed_seconds": 10.210327320033684,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4083,7 +3739,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "5054cf4d4f9a51a6bbf30724a2d35387acfd96c77211792c6758108054e36f49",
         "timed_out": false
       },
@@ -4128,10 +3783,6 @@
           "+SETUP=/opt/grader/cases/mlp_d2_n10_0/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d2_n10_0",
-        "elapsed_seconds": 4.729936173884198,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4140,7 +3791,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "956e5f9a49847aec9c9f4423ac8878d0639b81246d29128b2d505c1603883b7e",
         "timed_out": false
       },
@@ -4185,10 +3835,6 @@
           "+SETUP=/opt/grader/cases/mlp_d2_n1_7/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d2_n1_7",
-        "elapsed_seconds": 4.293123648967594,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4197,7 +3843,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "594bebebd5d6bc285efd52a9749919c3f3ee346f4466af5d79fc6764e5391a41",
         "timed_out": false
       },
@@ -4242,10 +3887,6 @@
           "+SETUP=/opt/grader/cases/mlp_d2_n32_2/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d2_n32_2",
-        "elapsed_seconds": 6.731194665888324,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4254,7 +3895,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3847ae0b73d6d04fbf34ba93c66dfacc5819cd6bc94cd248a2096b9cae0840af",
         "timed_out": false
       },
@@ -4299,10 +3939,6 @@
           "+SETUP=/opt/grader/cases/mlp_d3_n10_1/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d3_n10_1",
-        "elapsed_seconds": 5.242069739149883,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4311,7 +3947,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "75ac63c3ec65d013dec3440784ddbf791eff537a0b032fb0cd94b18dfb706ab9",
         "timed_out": false
       },
@@ -4356,10 +3991,6 @@
           "+SETUP=/opt/grader/cases/mlp_d3_n200_9/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d3_n200_9",
-        "elapsed_seconds": 21.4080138229765,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4368,7 +3999,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "780f14bb6fcdf1c68ba2f10ae868fee4558974b0e2b5b970e471071223fea74f",
         "timed_out": false
       },
@@ -4413,10 +4043,6 @@
           "+SETUP=/opt/grader/cases/mlp_d3_n48_6/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d3_n48_6",
-        "elapsed_seconds": 8.886959713883698,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4425,7 +4051,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2189f76b48e29ddd212b0ba4adfcad68ded41faa4ef6885cbc67e15baeca7e2a",
         "timed_out": false
       },
@@ -4470,10 +4095,6 @@
           "+SETUP=/opt/grader/cases/mlp_d3_n8_3/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d3_n8_3",
-        "elapsed_seconds": 5.2164004559163,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4482,7 +4103,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b0cf7e5a8fdc59fe6b2018d975988e599a866adc4693588119cc82643e5d635e",
         "timed_out": false
       },
@@ -4527,10 +4147,6 @@
           "+SETUP=/opt/grader/cases/mlp_d4_n20_8/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d4_n20_8",
-        "elapsed_seconds": 5.366116450866684,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4539,7 +4155,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "15cd620bf22d9d48de8e4b3e874f9a2487250589ed967fc8d97e13c514cc31c6",
         "timed_out": false
       },
@@ -4584,10 +4199,6 @@
           "+SETUP=/opt/grader/cases/mlp_d4_n5_4/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/mlp_d4_n5_4",
-        "elapsed_seconds": 4.937539956066757,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4596,7 +4207,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "fb0094587533a5a792338322494b043ba223aa0010432a7e2871622d4876e29c",
         "timed_out": false
       },
@@ -4641,10 +4251,6 @@
           "+SETUP=/opt/grader/cases/no_halt/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/no_halt",
-        "elapsed_seconds": 4.254752925829962,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4653,7 +4259,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f17bd736556e50e70eab8572617c39f6bd5a84f8d1a8b81be3c49a7de2e98fe4",
         "timed_out": false
       },
@@ -4698,10 +4303,6 @@
           "+SETUP=/opt/grader/cases/nops_then_halt/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/nops_then_halt",
-        "elapsed_seconds": 4.345100570004433,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4710,7 +4311,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d11af5f0c22d4ecf0c7f56ce82f8ca80f685505b6f8e34e41f7e7037e5fbc9f3",
         "timed_out": false
       },
@@ -4755,10 +4355,6 @@
           "+SETUP=/opt/grader/cases/sigmoid_range_1/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sigmoid_range_1",
-        "elapsed_seconds": 4.181860279059038,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4767,7 +4363,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -4812,10 +4407,6 @@
           "+SETUP=/opt/grader/cases/sigmoid_range_10/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sigmoid_range_10",
-        "elapsed_seconds": 4.430044264066964,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4824,7 +4415,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -4869,10 +4459,6 @@
           "+SETUP=/opt/grader/cases/sigmoid_range_127/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sigmoid_range_127",
-        "elapsed_seconds": 4.142868983093649,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4881,7 +4467,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -4926,10 +4511,6 @@
           "+SETUP=/opt/grader/cases/sigmoid_range_3/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sigmoid_range_3",
-        "elapsed_seconds": 4.140349266817793,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4938,7 +4519,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -4983,10 +4563,6 @@
           "+SETUP=/opt/grader/cases/sigmoid_range_40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sigmoid_range_40",
-        "elapsed_seconds": 4.33905292279087,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -4995,7 +4571,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d768ec757ae5de84ad575dc6a82272eac8040154ff46e17e3b59efb306f3dc95",
         "timed_out": false
       },
@@ -5040,10 +4615,6 @@
           "+SETUP=/opt/grader/cases/sync_then_halt/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/sync_then_halt",
-        "elapsed_seconds": 4.082334553124383,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5052,7 +4623,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "fc405c839f76ee81f9fb3e79d4082af1e119dcf168b75fde66413389ffadd92e",
         "timed_out": false
       },
@@ -5097,10 +4667,6 @@
           "+SETUP=/opt/grader/cases/transfer_0/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_0",
-        "elapsed_seconds": 3.9816832821816206,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5109,7 +4675,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "65acc373a2d445908fbbcd5eba0b0a71606a39c3bb653c9bd9098c5cc8fc47e0",
         "timed_out": false
       },
@@ -5154,10 +4719,6 @@
           "+SETUP=/opt/grader/cases/transfer_1/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_1",
-        "elapsed_seconds": 4.224167664069682,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5166,7 +4727,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dc450ffdaceef508382d2176dfe313323e90f0319f76ee3fde1319b4fe578f2e",
         "timed_out": false
       },
@@ -5211,10 +4771,6 @@
           "+SETUP=/opt/grader/cases/transfer_2/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_2",
-        "elapsed_seconds": 4.028447524877265,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5223,7 +4779,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f52afa134812f1332c62247377452eed7362a830991788aa207825ece3a2de8a",
         "timed_out": false
       },
@@ -5268,10 +4823,6 @@
           "+SETUP=/opt/grader/cases/transfer_3/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_3",
-        "elapsed_seconds": 4.3406916570384055,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5280,7 +4831,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a166b09011689761a4cb8211aef8daba2a35c07443dccd36109ab201360f4256",
         "timed_out": false
       },
@@ -5325,10 +4875,6 @@
           "+SETUP=/opt/grader/cases/transfer_4/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_4",
-        "elapsed_seconds": 4.275594811886549,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5337,7 +4883,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4c69e8a80c37afa63196abb81b874c77f0ec1f4b28ea18afb6df038538bfbd3f",
         "timed_out": false
       },
@@ -5382,10 +4927,6 @@
           "+SETUP=/opt/grader/cases/transfer_5/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_5",
-        "elapsed_seconds": 3.9855276909656823,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5394,7 +4935,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "df8a6237b21d8b0edb4963e9e891ed792fdc3dc25535f3ecc5874fea327736bf",
         "timed_out": false
       },
@@ -5439,10 +4979,6 @@
           "+SETUP=/opt/grader/cases/transfer_6/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_6",
-        "elapsed_seconds": 4.031132176052779,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5451,7 +4987,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "80183af159df59743f8e505f323735f3592bdb3d1350ce7936c2dcb6ae4bc92c",
         "timed_out": false
       },
@@ -5496,10 +5031,6 @@
           "+SETUP=/opt/grader/cases/transfer_7/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/transfer_7",
-        "elapsed_seconds": 4.189975279150531,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5508,7 +5039,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2653bc7702a7ca57f84abed1fd3f701125781d2a2b2884846791df93d0b90ade",
         "timed_out": false
       },
@@ -5553,10 +5083,6 @@
           "+SETUP=/opt/grader/cases/undefined_opcode_08/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/undefined_opcode_08",
-        "elapsed_seconds": 4.483692761044949,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5565,7 +5091,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9d96c39aacd533f705cd1577c2fab587d1e9e9746e1a8c3121c594cd13ede465",
         "timed_out": false
       },
@@ -5610,10 +5135,6 @@
           "+SETUP=/opt/grader/cases/undefined_opcode_0f/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/undefined_opcode_0f",
-        "elapsed_seconds": 4.280816903105006,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5622,7 +5143,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9d96c39aacd533f705cd1577c2fab587d1e9e9746e1a8c3121c594cd13ede465",
         "timed_out": false
       },
@@ -5667,10 +5187,6 @@
           "+SETUP=/opt/grader/cases/undefined_opcode_80/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/undefined_opcode_80",
-        "elapsed_seconds": 4.086320128059015,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5679,7 +5195,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9d96c39aacd533f705cd1577c2fab587d1e9e9746e1a8c3121c594cd13ede465",
         "timed_out": false
       },
@@ -5724,10 +5239,6 @@
           "+SETUP=/opt/grader/cases/undefined_opcode_ff/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/undefined_opcode_ff",
-        "elapsed_seconds": 3.8760338169522583,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5736,7 +5247,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9d96c39aacd533f705cd1577c2fab587d1e9e9746e1a8c3121c594cd13ede465",
         "timed_out": false
       },
@@ -5781,10 +5291,6 @@
           "+SETUP=/opt/grader/cases/upstream_boston/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/upstream_boston",
-        "elapsed_seconds": 4.50180820398964,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5793,7 +5299,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "956e5f9a49847aec9c9f4423ac8878d0639b81246d29128b2d505c1603883b7e",
         "timed_out": false
       },
@@ -5838,10 +5343,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_1t_Sr/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_1t_Sr",
-        "elapsed_seconds": 4.448365027084947,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5850,7 +5351,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dd4db12760d3d9a5ec1ba56cc7c511ef8080cf55045fd13dce042b029be70972",
         "timed_out": false
       },
@@ -5895,10 +5395,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_1t_rr/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_1t_rr",
-        "elapsed_seconds": 4.344992138911039,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5907,7 +5403,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dd4db12760d3d9a5ec1ba56cc7c511ef8080cf55045fd13dce042b029be70972",
         "timed_out": false
       },
@@ -5952,10 +5447,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_2t_SS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_2t_SS",
-        "elapsed_seconds": 4.83826379198581,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -5964,7 +5455,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "03b4791b0c302f8cc168509e0bec9aac4eb5711a9baa2be06aa8092b4db6c685",
         "timed_out": false
       },
@@ -6009,10 +5499,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_2t_SrrS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_2t_SrrS",
-        "elapsed_seconds": 4.969143856083974,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6021,7 +5507,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d0ed5e425d397d085a39451c0265ed3a178eb1ec801464456c4530fa6050ccc4",
         "timed_out": false
       },
@@ -6066,10 +5551,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_3t_SSS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_3t_SSS",
-        "elapsed_seconds": 5.041548496810719,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6078,7 +5559,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a23e43eef62e39f5613c9901ee62e13b7e228013ba591f0dd11c76bc40cb8da4",
         "timed_out": false
       },
@@ -6123,10 +5603,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_3t_SrSrS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_3t_SrSrS",
-        "elapsed_seconds": 6.041659147012979,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6135,7 +5611,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "fa1baeac7834714843f62239b51b9c6df4e01571647e79c9c8ec02bdbfe17e1f",
         "timed_out": false
       },
@@ -6180,10 +5655,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_4t_SSSS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_4t_SSSS",
-        "elapsed_seconds": 5.320495323045179,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6192,7 +5663,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0d11a0d1fc544e3ba410f1441ac97b6a3d9d0aa516f9e051b77a61df04eb7c50",
         "timed_out": false
       },
@@ -6237,10 +5707,6 @@
           "+SETUP=/opt/grader/cases/weightfifo_5t_SSSSS/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/weightfifo_5t_SSSSS",
-        "elapsed_seconds": 5.703126538079232,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6249,7 +5715,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2d98b68fa296e5d0c419fb452916fd5d7cd91f885239c911193c64b9cca7d0ca",
         "timed_out": false
       },
@@ -6294,10 +5759,6 @@
           "+SETUP=/opt/grader/cases/zero_length_act/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/zero_length_act",
-        "elapsed_seconds": 4.277676574187353,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6306,7 +5767,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "16d7370f0325347e32e022e0881cfc82c98c954d1bd341554bf4c342b716d0a5",
         "timed_out": false
       },
@@ -6351,10 +5811,6 @@
           "+SETUP=/opt/grader/cases/zero_length_mmc/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/zero_length_mmc",
-        "elapsed_seconds": 4.6853606519289315,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6363,7 +5819,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "16d7370f0325347e32e022e0881cfc82c98c954d1bd341554bf4c342b716d0a5",
         "timed_out": false
       },
@@ -6408,10 +5863,6 @@
           "+SETUP=/opt/grader/cases/zero_length_rhm/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/zero_length_rhm",
-        "elapsed_seconds": 4.022811281029135,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6420,7 +5871,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "16d7370f0325347e32e022e0881cfc82c98c954d1bd341554bf4c342b716d0a5",
         "timed_out": false
       },
@@ -6465,10 +5915,6 @@
           "+SETUP=/opt/grader/cases/zero_length_whm/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/zero_length_whm",
-        "elapsed_seconds": 3.9778153689112514,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6477,7 +5923,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "16d7370f0325347e32e022e0881cfc82c98c954d1bd341554bf4c342b716d0a5",
         "timed_out": false
       },
@@ -6522,10 +5967,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b00",
-        "elapsed_seconds": 4.03238993184641,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6534,7 +5975,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "883257aa3b36b29c1877b075d1c47ee4409b497d29c17f6d693f7b768c0fabe7",
         "timed_out": false
       },
@@ -6579,10 +6019,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b02/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b02",
-        "elapsed_seconds": 4.130490355892107,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6591,7 +6027,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b68a32e80e2aa9d8eaf51c5670d2f19cbde9840f9d66489233046c0f84558f16",
         "timed_out": false
       },
@@ -6636,10 +6071,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b04/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b04",
-        "elapsed_seconds": 4.3316060728393495,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6648,7 +6079,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "356e8c8f7f7967777475a117605efb05eef9ab9d01782f911b89cb66f4d0b7b5",
         "timed_out": false
       },
@@ -6693,10 +6123,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b06/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b06",
-        "elapsed_seconds": 4.029558586189523,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6705,7 +6131,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "790e8ee8c9d2fe9bf7fa24958c7b1d960bb05705d4f94f8bdcb6ca6a6fcb946f",
         "timed_out": false
       },
@@ -6750,10 +6175,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b24/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b24",
-        "elapsed_seconds": 4.080227634869516,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6762,7 +6183,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "4d279f666b270b2de9fbb90b49481a1a170901b4f6b07a9965e76c37694c643d",
         "timed_out": false
       },
@@ -6807,10 +6227,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b26/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b26",
-        "elapsed_seconds": 4.078317455947399,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6819,7 +6235,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "72bc0887f592e6f2530d72ef2e3eaec9a8517408fcec66d95e434cc2a233f623",
         "timed_out": false
       },
@@ -6864,10 +6279,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b28/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b28",
-        "elapsed_seconds": 4.195078792981803,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6876,7 +6287,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "be51a727c15f75a28e36d5edcb78b4b46da19d5a9fee953c36aa0c7ff3bf270d",
         "timed_out": false
       },
@@ -6921,10 +6331,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b32/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b32",
-        "elapsed_seconds": 4.185481863096356,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6933,7 +6339,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ce76b65ab6c2aa4e2a60642bcd2bb2d617051073b83ab6b17f93bf84fc798f4d",
         "timed_out": false
       },
@@ -6978,10 +6383,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b40",
-        "elapsed_seconds": 4.1821590380277485,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -6990,7 +6391,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8ee22d7e4bae58c15dfeb1edaf71ff718afaea7d1f6ee509b7da6e2def6665cf",
         "timed_out": false
       },
@@ -7035,10 +6435,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b48/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b48",
-        "elapsed_seconds": 4.184141447069123,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7047,7 +6443,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "481a8d96fb3c38d472a5941adfe930c0bb291056eaa5c0bb84a8e2c78a694cae",
         "timed_out": false
       },
@@ -7092,10 +6487,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rw_b64/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rw_b64",
-        "elapsed_seconds": 5.44553396012634,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7104,7 +6495,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "863964e788cf9129b35bc43228b02d1726af9856bbfaa655d20763371c3658ca",
         "timed_out": false
       },
@@ -7149,10 +6539,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b00",
-        "elapsed_seconds": 4.283072256948799,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7161,7 +6547,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "592227df9003d54397022f64a512f6388e7ee75b651143be02a38d458f4d8278",
         "timed_out": false
       },
@@ -7206,10 +6591,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b02/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b02",
-        "elapsed_seconds": 4.03448951500468,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7218,7 +6599,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "1fb5d6aa974264efac03c9993324b93dda060773cc90f0dc4d4ee0fe4a23eb7c",
         "timed_out": false
       },
@@ -7263,10 +6643,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b04/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b04",
-        "elapsed_seconds": 4.246890818933025,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7275,7 +6651,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "33b384cf21e947096d8fcb8efa9defe2bb6fc5c2b9fdba9d51dd0819eee24abb",
         "timed_out": false
       },
@@ -7320,10 +6695,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b24/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b24",
-        "elapsed_seconds": 4.083950222004205,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7332,7 +6703,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "deb1b5783245a26085c8523cbce6a801e68ed928c4fcf4dc060a07701f05c59f",
         "timed_out": false
       },
@@ -7377,10 +6747,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b26/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b26",
-        "elapsed_seconds": 4.240377533016726,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7389,7 +6755,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "66105168b5402322e8f4a7774e4b7c03a4e64184f91c07a5944885553beaa327",
         "timed_out": false
       },
@@ -7434,10 +6799,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b28/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b28",
-        "elapsed_seconds": 4.4347496731206775,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7446,7 +6807,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8ee22d7e4bae58c15dfeb1edaf71ff718afaea7d1f6ee509b7da6e2def6665cf",
         "timed_out": false
       },
@@ -7491,10 +6851,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b32/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b32",
-        "elapsed_seconds": 4.232120541157201,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7503,7 +6859,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "996c5918adfea4a8fdd76907e563f52598ee1cfe681d1ea1008f564d851ae3b3",
         "timed_out": false
       },
@@ -7548,10 +6903,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b40",
-        "elapsed_seconds": 4.184959301957861,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7560,7 +6911,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "279c53cbbb04cefa25db040195f2cc0e355bd34bc22cadc2c5f6daf8a367000e",
         "timed_out": false
       },
@@ -7605,10 +6955,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b48/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b48",
-        "elapsed_seconds": 4.084489709930494,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7617,7 +6963,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "e7b443d01892ca099d67c83ea21cfdab6ce82527a52e007b1fca45f46e6f1bfd",
         "timed_out": false
       },
@@ -7662,10 +7007,6 @@
           "+SETUP=/opt/grader/cases/dense_first_rhm_b64/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_first_rhm_b64",
-        "elapsed_seconds": 4.399238313082606,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7674,7 +7015,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "bf4c1a01231de06c4701dcd8d8577947b7de1e91d39daa6554e156743e50997a",
         "timed_out": false
       },
@@ -7719,10 +7059,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s00",
-        "elapsed_seconds": 4.1872566300444305,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7731,7 +7067,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0f5233cec9aadf0cf8830410dee775f6b580bfd7bf635d08625a381767f4ed36",
         "timed_out": false
       },
@@ -7776,10 +7111,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s36/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s36",
-        "elapsed_seconds": 4.193756093038246,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7788,7 +7119,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7895103d08d59c38f153f7590740cb11c4e2019521f90a3e503d4ef06fafe4b9",
         "timed_out": false
       },
@@ -7833,10 +7163,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s40",
-        "elapsed_seconds": 4.141217895084992,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7845,7 +7171,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ed1658287d7aa94db8efea4c8321503b39d3eb4bf4d9d1c3a95c2938a2abc932",
         "timed_out": false
       },
@@ -7890,10 +7215,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s44/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s44",
-        "elapsed_seconds": 4.230906686047092,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7902,7 +7223,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a4321a425745671b5e1e0a2063031a5908386110940f4d7d27321da0549c8db6",
         "timed_out": false
       },
@@ -7947,10 +7267,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s52/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s52",
-        "elapsed_seconds": 4.300243162084371,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -7959,7 +7275,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "22788a47f6691a55dc56e49357f9193bd670ea919bdd497ecbaba47efb2267a0",
         "timed_out": false
       },
@@ -8004,10 +7319,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s64/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s64",
-        "elapsed_seconds": 4.1978523740544915,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8016,7 +7327,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "77d2fbf7d1abaaf20d526b44aaddae4675ebf0cfd64203c6902d297ad505b374",
         "timed_out": false
       },
@@ -8061,10 +7371,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n1_s80/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n1_s80",
-        "elapsed_seconds": 4.303187617100775,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8073,7 +7379,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "17b942d9f96e9bbeab9946e0e68afd10de3e3704e8ecc1c8063264d5bc309bbc",
         "timed_out": false
       },
@@ -8118,10 +7423,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s00",
-        "elapsed_seconds": 4.387576828012243,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8130,7 +7431,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "28d70940e29dd95d15b0e4ea817b4646e724b6ac7feea20b9f90e653e1a309f0",
         "timed_out": false
       },
@@ -8175,10 +7475,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s36/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s36",
-        "elapsed_seconds": 4.493022332899272,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8187,7 +7483,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "1798970bedef5b5da89b10ca509975214d64c43cc04a3fc34b23bb5841a0559a",
         "timed_out": false
       },
@@ -8232,10 +7527,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s40",
-        "elapsed_seconds": 4.339194846106693,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8244,7 +7535,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2169a6372e6f67c55ffaafaaabc409aeb708f650c0dc9a803654b1f497e8498c",
         "timed_out": false
       },
@@ -8289,10 +7579,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s44/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s44",
-        "elapsed_seconds": 4.291103885974735,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8301,7 +7587,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "42c4c1e58898a540e968c4ecd04953491471e84c154e68b84768c234dcb0a9f4",
         "timed_out": false
       },
@@ -8346,10 +7631,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s52/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s52",
-        "elapsed_seconds": 4.642100489931181,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8358,7 +7639,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "63c8cbc05bccd0677f421df71d175c44b09e68bd234bf633caf74dea94090f7e",
         "timed_out": false
       },
@@ -8403,10 +7683,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s64/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s64",
-        "elapsed_seconds": 4.493508212966844,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8415,7 +7691,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "460cda1ea3749138352706d17d3ff394835e8b8a89d597d6b04130523f8c5120",
         "timed_out": false
       },
@@ -8460,10 +7735,6 @@
           "+SETUP=/opt/grader/cases/dense_pair_n4_s80/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_pair_n4_s80",
-        "elapsed_seconds": 4.393650533864275,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8472,7 +7743,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "957b016ca9fc38f4fae3d1d988a9accae35ff73e2e4c05de2a721dbbb79783b4",
         "timed_out": false
       },
@@ -8517,10 +7787,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s00",
-        "elapsed_seconds": 4.420662260847166,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8529,7 +7795,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "bbb9a7d3eb8ba19446bc3c298824b801ee8e29f95ce7544cba326f907f4a9863",
         "timed_out": false
       },
@@ -8574,10 +7839,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s05/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s05",
-        "elapsed_seconds": 4.443415356101468,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8586,7 +7847,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "55991a824ebb2e9b8f02ae33c264c6a09cc68222b9f7c72cd3369477507085c9",
         "timed_out": false
       },
@@ -8631,10 +7891,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s35/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s35",
-        "elapsed_seconds": 4.875604278873652,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8643,7 +7899,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "c7692db8263bb038a8ad4d4ec77d02d3e87ccdb8a638597a56d69d2d62691085",
         "timed_out": false
       },
@@ -8688,10 +7943,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s40",
-        "elapsed_seconds": 5.0363798681646585,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8700,7 +7951,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2e3ff8d52699fa0bfd2ce701f15673905ad5590eeedb88b868b8bec0cec2b946",
         "timed_out": false
       },
@@ -8745,10 +7995,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s45/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s45",
-        "elapsed_seconds": 4.607625378994271,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8757,7 +8003,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ac185065d172c53d52996977dcecad422312b6f3e68db15db75a648b1afa7958",
         "timed_out": false
       },
@@ -8802,10 +8047,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s55/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s55",
-        "elapsed_seconds": 4.562736071879044,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8814,7 +8055,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "330e070124d0cc5970e3dded81ba4d674c7f145217269cdbcf75cdeff8cb6de2",
         "timed_out": false
       },
@@ -8859,10 +8099,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s70/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s70",
-        "elapsed_seconds": 4.5410277540795505,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8871,7 +8107,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "da3bf1b1084aef7f6e8f264afd14e042e1877da92834f575ef7a9ec97da2efc0",
         "timed_out": false
       },
@@ -8916,10 +8151,6 @@
           "+SETUP=/opt/grader/cases/dense_chain_s80/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_chain_s80",
-        "elapsed_seconds": 4.656359009910375,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8928,7 +8159,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "fb23c4f1092a7e43e0ecc8d2fae358e488074736a538a5bbf608132480614cb5",
         "timed_out": false
       },
@@ -8973,10 +8203,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_01/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_01",
-        "elapsed_seconds": 4.738880143966526,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -8985,7 +8211,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "b61c7b0c64dfbb027518b7ed3c4ac6a6b3148bffe3dc6ac2cc978c95e3009649",
         "timed_out": false
       },
@@ -9030,10 +8255,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_02/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_02",
-        "elapsed_seconds": 4.828481697011739,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9042,7 +8263,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "551cde63d072d5cbcf47beb08547fe798d640c9b7e425297e48f60012b1405ea",
         "timed_out": false
       },
@@ -9087,10 +8307,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_03/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_03",
-        "elapsed_seconds": 5.52757842396386,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9099,7 +8315,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "f15988249f2669b2f5607f31f8acf9efb9b1ce98db85c691a87727d0ca42ec65",
         "timed_out": false
       },
@@ -9144,10 +8359,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_06/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_06",
-        "elapsed_seconds": 4.76861587096937,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9156,7 +8367,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "86b24992b710eee93f81042f19fdf0e86ed84dd544c5cb494e999ae5a471fc1e",
         "timed_out": false
       },
@@ -9201,10 +8411,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_07/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_07",
-        "elapsed_seconds": 5.550752568989992,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9213,7 +8419,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7ec6b437c3b547a050516a188a67aada86d1e1a791ef9f46c91768b1f7dd6048",
         "timed_out": false
       },
@@ -9258,10 +8463,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_10/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_10",
-        "elapsed_seconds": 4.637785350903869,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9270,7 +8471,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a6bc5ad280193e67730425d6c5b68aedfa8bc3e9ccac58e18638a211c4b0ec08",
         "timed_out": false
       },
@@ -9315,10 +8515,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_14/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_14",
-        "elapsed_seconds": 4.754815773805603,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9327,7 +8523,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "aa5714308ecf4d9efaccb0fae0a35b36eb0b7d2680a9e8738447b044fdb1bc45",
         "timed_out": false
       },
@@ -9372,10 +8567,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_17/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_17",
-        "elapsed_seconds": 6.0720291959587485,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9384,7 +8575,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d66c04bc0f734456e5cf21dc172df178d9eae56eb919bb3f6d41c86e38bcaf09",
         "timed_out": false
       },
@@ -9429,10 +8619,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_21/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_21",
-        "elapsed_seconds": 4.379406437976286,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9441,7 +8627,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "26c8a58b62492227b43a96a973ead048d995467c23810ce9f4bdbd7f0119ba6e",
         "timed_out": false
       },
@@ -9486,10 +8671,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_22/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_22",
-        "elapsed_seconds": 4.992340304190293,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9498,7 +8679,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "02be26874160223eba996bece02f8da09d66c7e3fbe9a6d6092a2d0436068554",
         "timed_out": false
       },
@@ -9543,10 +8723,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_24/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_24",
-        "elapsed_seconds": 5.50640073698014,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9555,7 +8731,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "db435740abdc161446b9ad91caff49c1d70ad1c2603f703f48734763fe89a2af",
         "timed_out": false
       },
@@ -9600,10 +8775,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_25/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_25",
-        "elapsed_seconds": 4.1657233741134405,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9612,7 +8783,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "3334389c285d22c2c2d6eb8a1c183e75c5e3e5a90fc2d7530c299732724fb83e",
         "timed_out": false
       },
@@ -9657,10 +8827,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_28/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_28",
-        "elapsed_seconds": 4.53871993906796,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9669,7 +8835,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "83b0d9c4883e1b2e8d8f8d3c424bc59ec1996952b39bce6f26fee6487f49fd2a",
         "timed_out": false
       },
@@ -9714,10 +8879,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_32/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_32",
-        "elapsed_seconds": 4.7796718049794436,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9726,7 +8887,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "802ecb9d6b0fa3bc6649c8982adb243dd2af261e6a33ab9380f0e7a3b9377950",
         "timed_out": false
       },
@@ -9771,10 +8931,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_35/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_35",
-        "elapsed_seconds": 4.319944615941495,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9783,7 +8939,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "ce858598d812ccb20c94c4a7073339c1d234fe9957a8d2b611457e619850cb0a",
         "timed_out": false
       },
@@ -9828,10 +8983,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_45/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_45",
-        "elapsed_seconds": 4.5507197310216725,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9840,7 +8991,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "d06d99ecc28e9e000a9fc87a2161308edd2a8636d9692eb90815149d9d7f1af4",
         "timed_out": false
       },
@@ -9885,10 +9035,6 @@
           "+SETUP=/opt/grader/cases/dense_rand_46/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_rand_46",
-        "elapsed_seconds": 4.879819896072149,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9897,7 +9043,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2a83a57fe1d458db1e75a391e4660b06b0c41c18bf1348a756450f6baa5e50ab",
         "timed_out": false
       },
@@ -9942,10 +9087,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c00/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c00",
-        "elapsed_seconds": 4.987713407957926,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -9954,7 +9095,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a1b80fe99744395df4f8ccd6cc8bc362c84481d01d988963cefec6659b342193",
         "timed_out": false
       },
@@ -9999,10 +9139,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c04/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c04",
-        "elapsed_seconds": 4.611028063809499,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10011,7 +9147,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "8d34f7abd136d1bf431a048ccdaed992323ce98b9b26a57d6e13db567438075e",
         "timed_out": false
       },
@@ -10056,10 +9191,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c08/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c08",
-        "elapsed_seconds": 4.950354374945164,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10068,7 +9199,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "0e332385229afc8ad881e270e5b731aebf9806efda2e1d03a1912bd9677cfde7",
         "timed_out": false
       },
@@ -10113,10 +9243,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c28/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c28",
-        "elapsed_seconds": 4.642613695934415,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10125,7 +9251,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "62ff6a1a2db00f8d01089990a6c7755f1bcda975947b780424f5c84546ba3287",
         "timed_out": false
       },
@@ -10170,10 +9295,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c32/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c32",
-        "elapsed_seconds": 4.644993966910988,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10182,7 +9303,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "7d1056ce10dff325173f280789eb8818a729006a46819720c1c87561b49ee8b7",
         "timed_out": false
       },
@@ -10227,10 +9347,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c36/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c36",
-        "elapsed_seconds": 4.703334094956517,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10239,7 +9355,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "6a46ffcdcba65e79673c134c826a53f0e6140006045b18cc7a9a020b3c5659d7",
         "timed_out": false
       },
@@ -10284,10 +9399,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c40/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c40",
-        "elapsed_seconds": 4.896886862814426,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10296,7 +9407,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9a96d6e103a1fb211fa43f6165393e273f7f6188d3bf7541344a15871d69a82c",
         "timed_out": false
       },
@@ -10341,10 +9451,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c44/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c44",
-        "elapsed_seconds": 5.108884419081733,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10353,7 +9459,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "2403029c9f1a33f840c91fd8138e39a6bcdb2115d906615dda81d9a3d8e243f8",
         "timed_out": false
       },
@@ -10398,10 +9503,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c48/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c48",
-        "elapsed_seconds": 4.8485336429439485,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10410,7 +9511,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "a03251b2f72b07eae80c5f4982841c94d2fca60f416f6c500ae7f33506fc5da9",
         "timed_out": false
       },
@@ -10455,10 +9555,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c52/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c52",
-        "elapsed_seconds": 4.589965264080092,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10467,7 +9563,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "dd4db12760d3d9a5ec1ba56cc7c511ef8080cf55045fd13dce042b029be70972",
         "timed_out": false
       },
@@ -10512,10 +9607,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c56/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c56",
-        "elapsed_seconds": 4.901586912106723,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10524,7 +9615,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "cb1dbd7fb56ff658910f3bb722b4b98e8ea5cb7607e44cd2152cae47798cf92d",
         "timed_out": false
       },
@@ -10569,10 +9659,6 @@
           "+SETUP=/opt/grader/cases/dense_reload_c60/setup.bits"
         ],
         "cleanup_errors": [],
-        "cleanup_scope": "isolated per-call supervisor/subreaper and exact owned PID/start/pidfd subtree; outer cgroup required if supervisor SIGKILL",
-        "compiler_uid": 1002,
-        "cwd": "/logs/verifier/cases/dense_reload_c60",
-        "elapsed_seconds": 4.663549357093871,
         "exit_code": 0,
         "owned_process_tree_reaped": true,
         "runtime_receipt": {
@@ -10581,7 +9667,6 @@
         },
         "runtime_source_sha256": "bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd",
         "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "stdin_policy": "DEVNULL",
         "stdout_sha256": "9cff3b1bef5cad5fbffb4341d3385d2b8597e21b07988b783921f868baa0ea95",
         "timed_out": false
       },
@@ -10620,7 +9705,7 @@
   "format": "chip-verified-oracle-netlist-gold-attachment-v1",
   "historical_registry": {
     "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-    "sha256": "02a4c8dbab35d089eb773eeb34e08343abef5f7cc2729025e096964782bb0289"
+    "sha256": "b705ffe98ca3ab5324b22f9912d91dd3b82c68deeec5d3163eb24f51c211d621"
   },
   "producer": "verified_oracle_netlist",
   "producer_binding": {

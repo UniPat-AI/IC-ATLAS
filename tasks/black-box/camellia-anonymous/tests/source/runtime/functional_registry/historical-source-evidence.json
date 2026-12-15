@@ -1777,36 +1777,22 @@
     "default"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "mapped_qualification_receipt": {
-    "path": "external-evidence/b44fe597807aa75c0d8970b0",
-    "sha256": "64ea0c8e162b7b8ce505ad6a03dc8b3f1fa515bddd54b8bff845a48003bea39a"
-  },
   "oracle_comparator_sha256": "1e63b70d2d507015a33d018aa536b27b140732767797229f4456793b294678c7",
   "oracle_origin": "composite_existing_source_and_current_verified_oracle",
   "oracle_rtl_sha256": "f89ec3d95162a1657f9b0995b41179ed5b836bfb1b8601ca7efbc6a9c6c50086",
   "output_qualification": {
-    "cases_affected": 122,
-    "cases_total": 122,
-    "compared_bits_after": 458962,
-    "compared_bits_before": 1122386,
-    "compared_bits_removed": 663424,
     "engine": {
       "path": "/opt/chip/output_qualify/output_qualify.py",
       "sha256": "bffb2ac6779be63460408bc5842b07cab515d59accd0662e9a8c55f66d217750"
     },
     "format": "clx-output-qualification-registry-v1",
-    "legacy_122_metadata_preserved": true,
     "retained_actual_output": "cases/<case>/oracle-output.bits.gz (gzip of the unmodified actual oracle-netlist output)",
-    "rule": "SKILL v44 line 95 with DECISIONS-20261105 G1-G11: qualified data bits are compared only at samples where their public qualifier is 1 (0, x or z: not compared); qualifiers are compared every sample.",
+    "rule": "qualified data bits are compared only at samples where their public qualifier is 1 (0, x or z: not compared); qualifiers are compared every sample.",
     "spec": {
       "path": "/opt/chip/output_qualify/spec.json",
       "sha256": "d1a4fe60c743739251ccf0b5246711940a89b6b9af4ec5db35c00ce24ff3fd2b"
     },
     "unmasked_registry_sha256": "aad2ce5b8115a996c38faa5ed13ff9c738eef19b57a9ad2df6455532d3134f75"
   },
-  "retired_case_ids": [],
-  "source_qualification_receipt": {
-    "path": "external-evidence/67326bdf3996f2aebfd032f9",
-    "sha256": "496254a647321a8a9d273294f2089b8504babbcd2dd71f2e0314867739a4b5a6"
-  }
+  "retired_case_ids": []
 }

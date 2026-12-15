@@ -9,11 +9,11 @@
   },
   "canonical_descriptor": {
     "path": "/opt/chip/ppa_private/boundary-contract/configuration.private.json",
-    "sha256": "a73c1f7eb3eafd7acb3fd41fc9e33e93f0fa6a91c584dc42d4e272f3fa4347b3"
+    "sha256": "b930d05e814fb6eb8bb023a2f76efc362703ff411447f59aff8ddc71f22a446c"
   },
   "current_gold_config": {
     "path": "/opt/chip/netlist_private/current_gold/config.json",
-    "sha256": "72d637c2d63775e9291487a706ab7f6be0925a2f52425d2ed0c1c68d48ea8685"
+    "sha256": "d7eab31c507f5e109e400c0a8cb32cabc29282f50c810e1707599d1cea6076b6"
   },
   "current_gold_guard": {
     "path": "/opt/chip/netlist_private/current_gold/runtime_guard.py",
@@ -443,7 +443,7 @@
     "compiler_uid": 1002,
     "corpus": {
       "path": "/opt/circuit_cases/corpus.json",
-      "sha256": "4ad7b8137bf30786ac95d97fc12c5b5ea94f1502bfbe51ed24c7b24ef7882e6f"
+      "sha256": "5bc6756359f9a5575e5efb24e0e76c43e11d15f9fd59407ab16a28bc4e4e2ec5"
     },
     "cycle_runtime": {
       "path": "/opt/chip/netlist_private/event_runtime/cycle_replay.py",
@@ -869,7 +869,7 @@
       "/opt/chip/netlist_private/process_runtime/classify.py": "4e4832d3038ea6729dda03e477be11a85300793051cd6ba0498c3e64b42b452c",
       "/opt/chip/netlist_private/process_runtime/event_manager.py": "9d95402ad921a6f8f28308ec925c0389c1b187c62e5de4fd6b62b13dd5e338ec",
       "/opt/chip/netlist_private/runtime/named_settle.vpi": "85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff",
-      "/opt/circuit_cases/corpus.json": "4ad7b8137bf30786ac95d97fc12c5b5ea94f1502bfbe51ed24c7b24ef7882e6f",
+      "/opt/circuit_cases/corpus.json": "5bc6756359f9a5575e5efb24e0e76c43e11d15f9fd59407ab16a28bc4e4e2ec5",
       "/opt/circuit_cases/traces/arithmetic_store_00.events.gz": "a268bf190a6e9d83b970914d021e44d12063d1cfaaab29e2820ac3ae240cc571",
       "/opt/circuit_cases/traces/arithmetic_store_01.events.gz": "0ef46e5467167ff0aa99530674ddf013e3b56788a0de9daba30ee2f29930259a",
       "/opt/circuit_cases/traces/arithmetic_store_02.events.gz": "c02a1f943c44795fac41c01b65e50d132b6e71e28cda690ed973f463bd14f45c",
@@ -1307,7 +1307,7 @@
   },
   "functional_registry": {
     "path": "/opt/chip/netlist_private/current_gold/registry.json",
-    "sha256": "a8ffc9b266e6adc64a470696c3eb8a89b31033aad95ed86dec6ed30ea142be23"
+    "sha256": "ed898669b36874d181e319e5221bba369eb819609f66023139f75319e966d88e"
   },
   "functional_runner": {
     "path": "/opt/chip/netlist_runtime/full_functional.py",
@@ -1315,7 +1315,7 @@
   },
   "gold_release": {
     "path": "/opt/chip/netlist_private/current_gold/release.json",
-    "sha256": "42af1d12ce20bb9fba15ba0afa7ad6b94003fd8e2ca3d31a6a72011c5817522b"
+    "sha256": "9d946b09f68018a1859837ff9bd63f87374f3b70273e44becfe01aefea849239"
   },
   "intake_config": {
     "path": "/opt/chip/netlist_private/intake-config.json",
@@ -1328,26 +1328,26 @@
   "job_path": "/logs/verifier/event-ppa-job.json",
   "port_bijection": {
     "path": "/opt/chip/netlist_private/port-bijection.json",
-    "sha256": "ed0e73aa5dd68b7eb491a738eb83ce3ce0e6f3531aff6aaf7cae06c4c4946eed"
+    "sha256": "718f364440879aa71b487e6159868fd9cd46c7fdadda7238f0df3cb5a5f1a5ed"
   },
   "power_case_templates": {
     "continuous_workloads_00": {
       "path": "/opt/chip/netlist_private/case-records/continuous_workloads_00.json",
-      "sha256": "4df41dc9855c4369092800c080e2b3b0f94cc615daaab84d6b2f8e1ccd566ab3"
+      "sha256": "5606e2b494e0b4433c10eb6b148bed2dcf4e1a2e736bee81692c0e0db03d6f87"
     },
     "div_rem_04": {
       "path": "/opt/chip/netlist_private/case-records/div_rem_04.json",
-      "sha256": "8f3e1af67f418c211f7079afd20f1c8933d81f2a567b696ff2c911290b1236ce"
+      "sha256": "68a24f1ff207a0ea4bc12f79c28ff08bb8adab029dd8c18b5b631724866ee698"
     },
     "extension_fp_dynamic_frm_dependency": {
       "path": "/opt/chip/netlist_private/case-records/extension_fp_dynamic_frm_dependency.json",
-      "sha256": "fe1446a9b3169da35782028cc0475c8ee230ee11ecef18b025bc606782cbaafd"
+      "sha256": "2abc10110d3bbc267ab372fc17b1b59f02012fb963c2a235d2067fb0174d3ccf"
     }
   },
   "production_job": {
     "ad_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "98bcf916cb13cd8e5f3507dff631d5f899eb74286ae3336a4dbb4f6d5216bf44"
+      "sha256": "87395fde2fed302c81b3c3d202992a51ddda8ed378ec2bf99c8db1184ec1581e"
     },
     "ad_engine": {
       "path": "/opt/chip/netlist_private/engine/direct_ad.py",
@@ -1363,7 +1363,7 @@
     },
     "functional_workload_evidence": {
       "path": "/opt/chip/netlist_private/current_gold/registry.json",
-      "sha256": "a8ffc9b266e6adc64a470696c3eb8a89b31033aad95ed86dec6ed30ea142be23"
+      "sha256": "ed898669b36874d181e319e5221bba369eb819609f66023139f75319e966d88e"
     },
     "input_validator": {
       "path": "/opt/chip/netlist_private/event_power/event_input_binding.py",
@@ -1379,7 +1379,7 @@
     },
     "power_config": {
       "path": "/opt/chip/netlist_private/power-config.json",
-      "sha256": "98bcf916cb13cd8e5f3507dff631d5f899eb74286ae3336a4dbb4f6d5216bf44"
+      "sha256": "87395fde2fed302c81b3c3d202992a51ddda8ed378ec2bf99c8db1184ec1581e"
     },
     "power_core": {
       "path": "/opt/chip/netlist_private/core/power_core.py",
@@ -1391,7 +1391,7 @@
     },
     "power_plan": {
       "path": "/opt/chip/netlist_private/direct-power-plan.json",
-      "sha256": "19ef4f4f4096874ec6e16185760aa328388484817d7fbb9cd51d67a286b8cdb8"
+      "sha256": "ba04bd7a87150c4f04736714d4c436e39fd86340b2ae3e8c16cef0beceebcd52"
     },
     "scorer": {
       "path": "/opt/chip/netlist_private/ppa_scoring.py",
@@ -1399,7 +1399,7 @@
     },
     "source_power_plan": {
       "path": "/opt/chip/netlist_private/source-power-plan.json",
-      "sha256": "cc1d9e2cc2b01921f68548accf12fec1ce983726b6307c1e2283fd6abbf674e9"
+      "sha256": "cb0968fb7661c1ba3d6b5d42c38fd0417dc815d93bb8817465d598876c1403df"
     },
     "startup_policy": {
       "path": "/opt/chip/netlist_private/power-startup-policy.json",

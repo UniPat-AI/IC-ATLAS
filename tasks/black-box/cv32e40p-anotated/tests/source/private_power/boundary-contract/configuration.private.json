@@ -1,49 +1,46 @@
 {
-  "format": "chip-ram-boundary-input-configuration-v1",
-  "task_kind": "cv32e40p",
-  "configuration_id": "default",
   "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
+  "configuration_context_sha256": "f49bf7827321bbb4503029f05770303482cc78dab0cfd10618d9e5395bf8835c",
+  "configuration_id": "default",
   "context": {
-    "task_kind": "cv32e40p",
     "configuration_id": "default",
-    "parameters": [
-      [
-        "COREV_PULP",
-        "1"
-      ],
-      [
-        "COREV_CLUSTER",
-        "0"
-      ],
-      [
-        "FPU",
-        "1"
-      ],
-      [
-        "ZFINX",
-        "0"
-      ],
-      [
-        "FPU_ADDMUL_LAT",
-        "0"
-      ],
-      [
-        "FPU_OTHERS_LAT",
-        "0"
-      ],
-      [
-        "NUM_MHPMCOUNTERS",
-        "29"
-      ]
-    ],
+    "defined_reference_symbols": "01",
     "defines": [
       "SYNTHESIS"
     ],
+    "end_policy": "No added hold, drive, edge, sample or eval at EOF; close current process after last recorded operation",
+    "first_drive_at_zero": true,
     "include_dirs": [
       ".",
       "rtl/vendor/pulp_platform_common_cells/include"
     ],
-    "transport": "absolute-pin-events-v1",
+    "initial_events": [
+      {
+        "first_vector_policy": "install first complete D as source-native constructor input vector; original recorded first D remains and executes independently",
+        "op": "fresh-native-reference-constructor",
+        "state_lifecycle": {
+          "canonical_context_required": [
+            "ordered input and output schema",
+            "fixed core parameters/defines/includes",
+            "reference core identity",
+            "absolute time unit and bounds",
+            "constructor first-vector install + original first-row replay",
+            "every D atomic full vector and every R sample position/repetition",
+            "independent process per case and EOF without appended events",
+            "reference initial/storage policy",
+            "complete external bus response input identity",
+            "source policy and actual event-driver provenance"
+          ],
+          "constructor": "new independent reference event simulation per case; explicit full first18 D at t0, then original recorded first D after its absolute advance",
+          "eof": "No synthetic final hold duration, drive, reset, edge, read or time advance; input values held until close terminates owned process. final()/stdin termination is not a sampled extra event.",
+          "initial_input_vectors": "First complete D is part of each case; no sidecar input defaults",
+          "per_record": "advance to the absolute timestamp, including zero; D assigns all18 inputs in one statement then settles (read-write synch); R samples every output after settling. No intermediate settle between input assignments.",
+          "same_timestamp": "execute list order, retain repeated drives/reads and each extra recorded response D",
+          "startup": "The gate-level reference uses the Nangate cell model, -g2012 -gno-specify -DTETRAMAX, and the named-settle event testbench. Sequential state is unknown until driven; every case resets at t0."
+        },
+        "time_fs": 0
+      }
+    ],
     "input_format": "cv32e40p-absolute-native-events-v2",
     "inputs": [
       [
@@ -119,6 +116,7 @@
         1
       ]
     ],
+    "maximum_record_bytes": 65536,
     "outputs": [
       [
         "instr_req_o",
@@ -173,57 +171,43 @@
         1
       ]
     ],
-    "initial_events": [
+    "parameters": [
+      [
+        "COREV_PULP",
+        "1"
+      ],
+      [
+        "COREV_CLUSTER",
+        "0"
+      ],
+      [
+        "FPU",
+        "1"
+      ],
+      [
+        "ZFINX",
+        "0"
+      ],
+      [
+        "FPU_ADDMUL_LAT",
+        "0"
+      ],
+      [
+        "FPU_OTHERS_LAT",
+        "0"
+      ],
+      [
+        "NUM_MHPMCOUNTERS",
+        "29"
+      ]
+    ],
+    "protocol_files": [
       {
-        "op": "fresh-native-reference-constructor",
-        "time_fs": 0,
-        "first_vector_policy": "install first complete D as source-native constructor input vector; original recorded first D remains and executes independently",
-        "state_lifecycle": {
-          "constructor": "new independent reference event simulation per case; explicit full first18 D at t0, then original recorded first D after its absolute advance",
-          "per_record": "advance to the absolute timestamp, including zero; D assigns all18 inputs in one statement then settles (read-write synch); R samples every output after settling. No intermediate settle between input assignments.",
-          "same_timestamp": "execute list order, retain repeated drives/reads and each extra recorded response D",
-          "eof": "No synthetic final hold duration, drive, reset, edge, read or time advance; input values held until close terminates owned process. final()/stdin termination is not a sampled extra event.",
-          "startup": "Gate-level v2 reference core (the 2x32 payload array inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0).",
-          "initial_input_vectors": "First complete D is part of each case; no sidecar input defaults",
-          "canonical_context_required": [
-            "ordered input and output schema",
-            "fixed core parameters/defines/includes",
-            "actual v2 reference core identity",
-            "absolute time unit and bounds",
-            "constructor first-vector install + original first-row replay",
-            "every D atomic full vector and every R sample position/repetition",
-            "independent process per case and EOF without appended events",
-            "reference initial/storage policy",
-            "complete external bus response input identity",
-            "source policy and actual event-driver provenance"
-          ]
-        }
+        "path": "environment/reference/model-source/tb_gen.v",
+        "sha256": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23"
       }
     ],
-    "end_policy": "No added hold, drive, edge, sample or eval at EOF; close current process after last recorded operation",
-    "state_lifecycle": {
-      "constructor": "new independent reference event simulation per case; explicit full first18 D at t0, then original recorded first D after its absolute advance",
-      "per_record": "advance to the absolute timestamp, including zero; D assigns all18 inputs in one statement then settles (read-write synch); R samples every output after settling. No intermediate settle between input assignments.",
-      "same_timestamp": "execute list order, retain repeated drives/reads and each extra recorded response D",
-      "eof": "No synthetic final hold duration, drive, reset, edge, read or time advance; input values held until close terminates owned process. final()/stdin termination is not a sampled extra event.",
-      "startup": "Gate-level v2 reference core (the 2x32 payload array inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0).",
-      "initial_input_vectors": "First complete D is part of each case; no sidecar input defaults",
-      "canonical_context_required": [
-        "ordered input and output schema",
-        "fixed core parameters/defines/includes",
-        "actual v2 reference core identity",
-        "absolute time unit and bounds",
-        "constructor first-vector install + original first-row replay",
-        "every D atomic full vector and every R sample position/repetition",
-        "independent process per case and EOF without appended events",
-        "reference initial/storage policy",
-        "complete external bus response input identity",
-        "source policy and actual event-driver provenance"
-      ]
-    },
     "record_alphabet": "01",
-    "first_drive_at_zero": true,
-    "maximum_record_bytes": 65536,
     "reference_files": [
       {
         "path": "solution/hardware/oracle.v",
@@ -234,13 +218,29 @@
         "sha256": "136c56d4dfec9c1d3d4ac5ba4f850dd01ba891fefe3fdff73b17495ae9da6370"
       }
     ],
-    "protocol_files": [
-      {
-        "path": "environment/reference/model-source/tb_gen.v",
-        "sha256": "6a593facbac1c43a9afd5f75076d09c3fe7a50a59f12b1f968dd24d57dc23b23"
-      }
-    ],
-    "defined_reference_symbols": "01"
+    "state_lifecycle": {
+      "canonical_context_required": [
+        "ordered input and output schema",
+        "fixed core parameters/defines/includes",
+        "reference core identity",
+        "absolute time unit and bounds",
+        "constructor first-vector install + original first-row replay",
+        "every D atomic full vector and every R sample position/repetition",
+        "independent process per case and EOF without appended events",
+        "reference initial/storage policy",
+        "complete external bus response input identity",
+        "source policy and actual event-driver provenance"
+      ],
+      "constructor": "new independent reference event simulation per case; explicit full first18 D at t0, then original recorded first D after its absolute advance",
+      "eof": "No synthetic final hold duration, drive, reset, edge, read or time advance; input values held until close terminates owned process. final()/stdin termination is not a sampled extra event.",
+      "initial_input_vectors": "First complete D is part of each case; no sidecar input defaults",
+      "per_record": "advance to the absolute timestamp, including zero; D assigns all18 inputs in one statement then settles (read-write synch); R samples every output after settling. No intermediate settle between input assignments.",
+      "same_timestamp": "execute list order, retain repeated drives/reads and each extra recorded response D",
+      "startup": "The gate-level reference uses the Nangate cell model, -g2012 -gno-specify -DTETRAMAX, and the named-settle event testbench. Sequential state is unknown until driven; every case resets at t0."
+    },
+    "task_kind": "cv32e40p",
+    "transport": "absolute-pin-events-v1"
   },
-  "configuration_context_sha256": "7b14ed4fa0aa2233c8bbb8447dd7e0cea2c414a5e7d029156c4e3c70a65cace3"
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "cv32e40p"
 }

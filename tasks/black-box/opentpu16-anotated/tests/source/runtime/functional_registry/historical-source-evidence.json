@@ -4767,18 +4767,10 @@
     "default"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "mapped_qualification_receipt": {
-    "path": "external-evidence/0f70836d1a3c4e6992bde3ef",
-    "sha256": "ce1dfd43cb2f94a4a952740b58f5d76c866c236b443da9e91d6d1ada68c20faa"
-  },
   "oracle_comparator_sha256": "e998ec671bb285dc17d4c0e1d0eecd171ed142a51e9141dbe3629aae8762eebf",
   "oracle_origin": "reference_rtl",
   "oracle_rtl_sha256": "7054250c500db309a3b6c99fe717047c9aaf57fb2d7db651cbc5ae04ffc7f646",
   "output_qualification": {
-    "cases_total": 183,
-    "compared_bits_after": 98738902,
-    "compared_bits_before": 274492092,
-    "compared_bits_removed": 175753190,
     "engine": {
       "path": "/opt/chip/output_qualify/output_qualify.py",
       "sha256": "1f9d0ee9a3acf7f3f9b3f8593a4a5ddc56398d38e43ddddc165a2a641da7309b"
@@ -4791,9 +4783,5 @@
       "sha256": "7e417dc28009790c6d66ce563e16ba9d982fdc53dfbf299504373ba8726e68c2"
     }
   },
-  "retired_case_ids": [],
-  "source_qualification_receipt": {
-    "path": "external-evidence/a850b74c3a2f7077d2dcf390",
-    "sha256": "4ae9da66995b7add0488390164f9d307230649ab047cdc4fe49b4794bc5fdb7c"
-  }
+  "retired_case_ids": []
 }
