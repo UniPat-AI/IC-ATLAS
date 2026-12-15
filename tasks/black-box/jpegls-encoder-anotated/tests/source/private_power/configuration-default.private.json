@@ -7,7 +7,7 @@
     "task_kind": "jpegls_encoder",
     "configuration_id": "default",
     "parameters": {},
-    "boundary": "v2: core without its two SRAMs; every SRAM read-data input is replayed explicitly 1 ns after the edge; no implicit memory in scored replay",
+    "boundary": "The core exposes its two SRAM interfaces; every SRAM read-data input is replayed explicitly 1 ns after the edge; no implicit memory in scored replay",
     "input_format": "jls-v2-sram-mixed8-v1",
     "inputs": [
       [
@@ -486,5 +486,5 @@
     "stored_state_startup": "unspecified until established by actual public pin transactions; no INIT parameters or private state assignments"
   },
   "source_revision": "v2-sram-transport-r1",
-  "configuration_context_sha256": "2d24816c411fb6c631b7a5d0f12dddd5ef27b9a07c1510dc535a0cf171abefc8"
+  "configuration_context_sha256": "605f35a4e03d9f44c0c0c82b20fa726eb1f3b666cff45ed7e412ca680a265753"
 }

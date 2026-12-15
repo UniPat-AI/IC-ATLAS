@@ -1,11 +1,11 @@
-"""Authenticate the sealed final scoring data; authoring proof is retained outside Task."""
+"""Authenticate the sealed final scoring data."""
 import hashlib
 import importlib.util
 import json
 from pathlib import Path, PurePosixPath
 import re
 
-RELEASE_SHA = 'fbe97f16876553240ca2bfd6e7b3012c9db89b2d71a823cd4907402d5ab36c10'
+RELEASE_SHA = 'e4132198e350481d4b39be91382b15730e23715148ac00cb696cd114aa9868af'
 
 def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -118,7 +118,7 @@ def check(root, output=None):
     report = {'format': 'chip-native-scoring-release-check-v1', 'passed': True,
               'case_count': len(results), 'samples': release['samples'], 'defined_bits': release['known_bits'],
               'release_sha256': RELEASE_SHA, 'cases': results,
-              'scope': 'Final input/gold/interface/rule/transport/descriptor integrity; raw oracle conversion was verified and sealed at authoring, identically for every candidate.'}
+              'scope': 'Final input/gold/interface/rule/transport/descriptor integrity.'}
     if output is not None:
         Path(output).write_text(json.dumps(report, indent=2, sort_keys=True) + '\n')
     return report

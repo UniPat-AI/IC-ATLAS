@@ -1,5 +1,5 @@
 {
-  "black_box": "v2 chip: optimized HDL core (module renamed chip_core) + unchanged 2 x sram_1r1w; outputs = functional outputs and every SRAM pin",
+  "black_box": "The reference combines chip_core with two sram_1r1w instances and exposes the functional outputs and SRAM pins.",
   "compiler_flags": [
     "-g2012",
     "-gno-specify",

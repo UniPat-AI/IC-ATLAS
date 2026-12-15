@@ -159,18 +159,18 @@
     },
     "typed_input_validator": {
       "path": "/opt/chip/netlist_runtime/typed_input_binding.py",
-      "sha256": "1235e8da043ac28b453e38b82d83dca2598070e44d29adc293bd3f30dfd87fae"
+      "sha256": "ba367b23ef606bd9cb7f275f56a6f0e90f96885dcad6b7008c973a936774aa4e"
     },
     "typed_transport_profile": {
       "path": "/opt/chip/private_inputs/transport-profile.json",
-      "sha256": "e6ac17c1c465b4303629635cf65d176abf71cb7b60f1e1f1b5f8796b9fcc7032"
+      "sha256": "595b4c359ec0189b33add08e2cbd6d0ce623e944040a27ac0a44d8856b547446"
     }
   },
   "external_memory_scope": {
     "environment_in_PPA": false,
     "mutable_arrays_in_dut": 2,
     "storage_bits_outside_dut": 135830,
-    "v2_boundary": "two SRAMs (16384x8, 366x13) outside the DUT and outside PPA; three small context arrays inside the DUT"
+    "boundary": "two SRAMs (16384x8, 366x13) outside the DUT and outside PPA; three small context arrays inside the DUT"
   },
   "format": "chip-ppa-config-v2",
   "functional_model": {
@@ -7107,7 +7107,7 @@
     },
     {
       "path": "/opt/chip/netlist_runtime/direct_scoring.py",
-      "sha256": "511c625562b83e42a7e9500bfa3f3a7fe7e99dacad9537a6e4836f9845ffcc2c"
+      "sha256": "e7819b741437d189c564c78e542c8ab42ae403db13ecb208492c6ed118cf9834"
     },
     {
       "path": "/opt/chip/netlist_runtime/job_assembler.py",
@@ -7115,7 +7115,7 @@
     },
     {
       "path": "/opt/chip/netlist_runtime/official_direct.py",
-      "sha256": "ce6df8fd789245077534a1efba75730e939006283bd0601bea22c986d0e039ef"
+      "sha256": "a81ae4bf504043c05a6e21e51a19a97f9074d6a27068cfcc10934b5709210d3e"
     },
     {
       "path": "/opt/chip/netlist_runtime/bounded_runtime.py",
@@ -7123,7 +7123,7 @@
     },
     {
       "path": "/opt/chip/netlist_runtime/profile_locations.py",
-      "sha256": "d5c67efcd090f17eba44ff1bb8c5f3ffdddbdc2d6c974331d99df150152979df"
+      "sha256": "c1cee358a1d2ba6c86d11eb260de24f9b722c36cbeac14f0468175c9ee1049a7"
     },
     {
       "path": "/opt/chip/netlist_runtime/direct_plan.py",
@@ -7131,7 +7131,7 @@
     },
     {
       "path": "/opt/chip/netlist_runtime/typed_input_binding.py",
-      "sha256": "1235e8da043ac28b453e38b82d83dca2598070e44d29adc293bd3f30dfd87fae"
+      "sha256": "ba367b23ef606bd9cb7f275f56a6f0e90f96885dcad6b7008c973a936774aa4e"
     },
     {
       "path": "/opt/chip/netlist_runtime/direct_power.py",
@@ -7155,7 +7155,7 @@
     },
     {
       "path": "/opt/chip/private_inputs/transport-profile.json",
-      "sha256": "e6ac17c1c465b4303629635cf65d176abf71cb7b60f1e1f1b5f8796b9fcc7032"
+      "sha256": "595b4c359ec0189b33add08e2cbd6d0ce623e944040a27ac0a44d8856b547446"
     },
     {
       "path": "/opt/chip/netlist_runtime/power_init.py",
@@ -7175,7 +7175,7 @@
     },
     {
       "path": "/opt/chip/private_inputs/runtime-release.json",
-      "sha256": "fbe97f16876553240ca2bfd6e7b3012c9db89b2d71a823cd4907402d5ab36c10"
+      "sha256": "e4132198e350481d4b39be91382b15730e23715148ac00cb696cd114aa9868af"
     },
     {
       "path": "/opt/chip/cell-models/simulation.json",

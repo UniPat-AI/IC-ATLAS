@@ -1,7 +1,7 @@
 {
   "format": "chip-private-native-port-bijection-v1",
   "seed": "226e3a22262dc6a5b34d71aad8f11d64168ef19912f55bdadf4aa111a41ee686",
-  "algorithm": "v2: functional ports keep their v1 public names renumbered densely by the rank of the v1 number; SRAM pins keep sram<k>_<role>",
+  "algorithm": "Functional ports have dense numeric labels. SRAM pins use sram<k>_<role>.",
   "mapping": {
     "clk": "clk",
     "rstn": "rst",

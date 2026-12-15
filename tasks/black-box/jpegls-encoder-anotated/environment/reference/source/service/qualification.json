@@ -255,5 +255,5 @@
       ]
     }
   ],
-  "rule": "Rules apply within one sample: unsuffixed fields are the 4 ns sample, fields ending in @9 the 9 ns sample, and pins the current instant of a session. mask_when_zero (the v1 functional rule) prints the data fields as x when the qualifier is exactly 0; mask_unless_one prints them as x unless the qualifier is exactly 1. Read data is never masked."
+  "rule": "Rules apply within one sample: unsuffixed fields are the 4 ns sample, fields ending in @9 the 9 ns sample, and pins the current instant of a session. mask_when_zero prints the data fields as x when the qualifier is exactly 0; mask_unless_one prints them as x unless the qualifier is exactly 1. Read data is never masked."
 }

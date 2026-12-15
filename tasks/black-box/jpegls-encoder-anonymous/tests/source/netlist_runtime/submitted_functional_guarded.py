@@ -4,7 +4,7 @@ import importlib.util
 from pathlib import Path
 import runpy
 
-QUALIFIED_GUARD_SHA = '64d6dfd86cb09e1140cdd5a3ecc6bff9c4a1292686b55396e1407d476ff2565c'
+QUALIFIED_GUARD_SHA = '4a824a5bb59de41db1447e377a9e752459b6c4b20e81ccdeabd80ccf52e65559'
 
 def check(root, output):
     path = Path(root) / 'netlist_runtime/qualified_gold_guard.py'

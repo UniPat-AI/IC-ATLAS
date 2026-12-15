@@ -1,4 +1,4 @@
-"""Validate a released mechanical transport without retaining authoring source files."""
+"""Validate a released mechanical transport."""
 import hashlib
 import importlib.util
 import json
@@ -30,5 +30,4 @@ def verify_profile_projection(receipt_ref):
             or profile['input_format_order'] != [n for n in interface['inputs'] if n != profile['clock_port']]):
         raise ValueError('released transport order/schema differs')
     return {'qualified': True, 'profile_semantics_changed': False,
-            'compiled_protocol_sha256': release['compiled_protocol_sha256'],
-            'authoring_proof_sha256': release['authoring_seal_sha256']}
+            'compiled_protocol_sha256': release['compiled_protocol_sha256']}

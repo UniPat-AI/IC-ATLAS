@@ -71,7 +71,7 @@ def verify_typed_input(execution_ref,binding_ref,interface_ref,original_stimulus
         raise ValueError('trusted typed original clock/input/order protocol differs')
     formats={pin:profile['input_formats'][pin]for pin in pins}
     cycle.format_schema(interface,clock,formats)
-    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'fbe97f16876553240ca2bfd6e7b3012c9db89b2d71a823cd4907402d5ab36c10'}
+    release_ref={'path':str(checked(transport_profile_ref).parent/'runtime-release.json'),'sha256':'e4132198e350481d4b39be91382b15730e23715148ac00cb696cd114aa9868af'}
     release=document(release_ref)
     if release.get('format')!='chip-official-nangate-scoring-release-v1' or release['transport_profile']['sha256']!=transport_profile_ref['sha256']:
         raise ValueError('released transport identity differs')

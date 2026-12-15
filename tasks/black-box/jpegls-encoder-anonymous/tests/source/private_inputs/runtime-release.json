@@ -1,10 +1,9 @@
 {
-  "authoring_seal_sha256": "e915bf938c5e12e99593e40bc38889d0c7c10c7ca8db8f8a0af2052627d895db",
   "canonical_configuration": {
     "path": "private_power/configuration-default.private.json",
-    "sha256": "ede7367d7136fff1082b10d19b44d89d1135c6afd1e9c8fc278f641b6de29ce1"
+    "sha256": "f808f3a4236d649cbb0af0a433af9471053c0018c104770fe080b1817385471f"
   },
-  "canonical_context_sha256": "2d24816c411fb6c631b7a5d0f12dddd5ef27b9a07c1510dc535a0cf171abefc8",
+  "canonical_context_sha256": "605f35a4e03d9f44c0c0c82b20fa726eb1f3b666cff45ed7e412ca680a265753",
   "case_ids": [
     "constant_00",
     "constant_01",
@@ -159,7 +158,7 @@
   ],
   "case_index": {
     "path": "hidden/cases.json",
-    "sha256": "c59fba245d0df96a64387b316b35a777db54fa81bcfa8ad291fdc26bc645b324"
+    "sha256": "65ea945b594865017a5385dd88e4a5ff574e9916bbd41537568a48e69e5ec712"
   },
   "cases": [
     {
@@ -2117,7 +2116,7 @@
   "format": "chip-official-nangate-scoring-release-v1",
   "functional_registry": {
     "path": "private_power/registry-qualified-v1/functional-workload-evidence.json",
-    "sha256": "5411497731c349c69a182394ee371a5fa87d7b73e3c277ce27396c5b7ce54b90"
+    "sha256": "f36a9b0e983a92f83db7963f79d0e5965b73c39fd367417c9ab1c45a2d97d658"
   },
   "interface": {
     "path": "interface.json",
@@ -2143,7 +2142,7 @@
   },
   "qualification_spec": {
     "path": "netlist_runtime/qualification.json",
-    "sha256": "8a77a5f7f9dc99e5e8d621ec12a44f9b3af8c168dffc7aad6d161e71198b6da8"
+    "sha256": "3c76790b520ec15fe2c75f5bd324ba2f978e49a9fa77bddb24684a76c5984a25"
   },
   "samples": 621349,
   "simulation_profile": {
@@ -2161,6 +2160,6 @@
   },
   "transport_profile": {
     "path": "private_inputs/transport-profile.json",
-    "sha256": "e6ac17c1c465b4303629635cf65d176abf71cb7b60f1e1f1b5f8796b9fcc7032"
+    "sha256": "595b4c359ec0189b33add08e2cbd6d0ce623e944040a27ac0a44d8856b547446"
   }
 }

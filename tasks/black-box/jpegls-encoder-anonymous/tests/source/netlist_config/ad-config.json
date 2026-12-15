@@ -108,7 +108,7 @@
     "environment_in_PPA": false,
     "mutable_arrays_in_dut": 2,
     "storage_bits_outside_dut": 135830,
-    "v2_boundary": "two SRAMs (16384x8, 366x13) outside the DUT and outside PPA; three small context arrays inside the DUT"
+    "boundary": "two SRAMs (16384x8, 366x13) outside the DUT and outside PPA; three small context arrays inside the DUT"
   },
   "format": "chip-ppa-config-v2",
   "functional_model": {
