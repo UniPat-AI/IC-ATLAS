@@ -205,7 +205,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
         raise ValueError('waveform was not made by the actual observer-compiled model')
     if checked(execution['compile_receipt']) != checked(power_binding['compiler_receipt']):
         raise ValueError('waveform refers to another actual observer compilation')
-    if support['native_case_validator']['sha256'] != '420e7a8f37c8dbabd40f9582c003c22f28691514871b4d025d9236b11f255ff1':
+    if support['native_case_validator']['sha256'] != '8da8d0d5f263db7501dca6593023198ab7864029f005b160a0899d68f2fc2dfa':
         raise ValueError('native original-case source profile is not independently admitted')
     input_checker = load(support['native_case_validator'], '_chip_native_original_case_checker')
     input_proof = input_checker.verify_native_case(case['execution'], case['input_provenance'])

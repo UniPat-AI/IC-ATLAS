@@ -3364,7 +3364,6 @@
     "default"
   ],
   "format": "chip-ppa-functional-workload-evidence-v1",
-  "metadata_qualification": "v2 upstream-SRAM corpus: the 111 v1 case ids, order and row counts; functional input fields identical to v1; SRAM read data and gold recorded from the black box; masks: output0 x when output2 = 0 (v1 rule, round 2); waddr/wdata x unless we=1, raddr x unless re=1 (same sample)",
   "oracle_comparator_locator": "judge",
   "oracle_comparator_sha256": "255ff196091cf1e564d55ec1e7dc6948bab7bf0aa98f38565451f41c514d7645",
   "oracle_origin": "reference_rtl",
