@@ -55,7 +55,7 @@ COPY --from=nangate --chown=0:0 --chmod=0644 /dl/LICENSE /opt/library/LICENSE
 COPY --from=nangate --chown=0:0 --chmod=0644 /dl/NangateOpenCellLibrary.v /opt/library/NangateOpenCellLibrary.v
 COPY --from=nangate --chown=0:0 --chmod=0644 /dl/cells.lib /opt/library/cells.lib
 COPY --chown=1001:1001 --chmod=0600 source/runtime/build_reference.py source/runtime/chip_replay.v source/runtime/chipprobe.py source/runtime/native_model.py source/runtime/native_service.py source/runtime/output-qualify.json source/runtime/output_qualify.py source/runtime/ports.json source/runtime/ports.py source/runtime/probe.py /opt/chip/private/probe/
-COPY --chown=1001:1001 --chmod=0644 source/runtime/compile-receipt.json source/runtime/compile.log source/runtime/service-config.json /opt/chip/private/probe/
+COPY --chown=1001:1001 --chmod=0644 source/runtime/compile-receipt.json source/runtime/service-config.json /opt/chip/private/probe/
 COPY --chown=1001:1001 --chmod=0600 source/runtime/icarus_target/icarus_target_profile.py source/runtime/icarus_target/profile.json source/runtime/icarus_target/vvp.conf /opt/chip/private/probe/icarus_target/
 COPY --chown=0:0 --chmod=0644 source/rebuild/files/opt/library/simulation.json /opt/library/
 COPY --chown=1001:1001 --chmod=0600 source/hardware/chip.v source/hardware/oracle.v source/hardware/sram_sp.v /opt/oracle/
