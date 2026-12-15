@@ -23,26 +23,7 @@
   "compiles": [
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--network",
-        "none",
-        "--name",
-        "cpb-v2opt-vortex-compile-pin-replay",
-        "--user",
-        "0:0",
-        "--cpus",
-        "2",
-        "--memory",
-        "8g",
-        "--entrypoint",
         "/opt/ppa-cad/bin/iverilog",
-        "-v",
-        "environment/reference:/input:ro",
-        "-v",
-        "environment/reference/runtime:/output",
-        "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
         "-B",
         "/opt/ppa-cad/lib/ivl",
         "-g2012",
@@ -71,9 +52,8 @@
         "/input/hardware/chip_model.v",
         "/input/hardware/NangateOpenCellLibrary.v"
       ],
-      "compiler_image": "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+      "compiler_image": "sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
       "exit_code": 0,
-      "seconds": 41.136183850001544,
       "inputs": {
         "environment/reference/runtime/chip_replay.v": "1d722e873f89388b766ee8a4ac1dc1608c969c30b44635bef966a762407ce202",
         "environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
@@ -84,26 +64,7 @@
     },
     {
       "argv": [
-        "docker",
-        "run",
-        "--rm",
-        "--network",
-        "none",
-        "--name",
-        "cpb-v2opt-vortex-compile-pin-session",
-        "--user",
-        "0:0",
-        "--cpus",
-        "2",
-        "--memory",
-        "8g",
-        "--entrypoint",
         "/opt/ppa-cad/bin/iverilog",
-        "-v",
-        "environment/reference:/input:ro",
-        "-v",
-        "environment/reference/runtime:/output",
-        "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
         "-B",
         "/opt/ppa-cad/lib/ivl",
         "-g2012",
@@ -132,9 +93,8 @@
         "/input/hardware/chip_model.v",
         "/input/hardware/NangateOpenCellLibrary.v"
       ],
-      "compiler_image": "127.0.0.1:5000/black-box/qualified-role@sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
+      "compiler_image": "sha256:d172fdb2dd51c5d082da08c5a4eb2fac37f38b3bc95223b1f32f966c32ad512e",
       "exit_code": 0,
-      "seconds": 37.270498079946265,
       "inputs": {
         "environment/reference/runtime/chip_session.v": "f63a5e3411848494d5e328233619ae50f9b0c475b4af8fb18dd73bfc1acd3ff5",
         "environment/reference/hardware/chip_model.v": "2a4480d6e06d787f3a938489f2fda9f71adc3935b5e75f4a43e86e14a91e105a",
@@ -143,13 +103,5 @@
       "inputs_unchanged": true,
       "model_sha256": "2cadd0ddd49145ac2421bdd42c92239203ba16c7537d81bac74c9e4a77bc11b8"
     }
-  ],
-  "changed_service_keys": [
-    "model_sha256",
-    "netlist_sha256",
-    "session_model_sha256"
-  ],
-  "drivers_changed": false,
-  "library_changed": false,
-  "sram_boundary_changed": false
+  ]
 }
