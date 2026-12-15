@@ -8,7 +8,7 @@ import signal
 import sys
 
 HERE = Path(__file__).resolve().parent
-PRODUCTION_SHA = 'f84415bc8a4ff0a639d2d6aea6e83cd0e1d2c0379f1b12a990507f274984a7ee'
+PRODUCTION_SHA = '49dda8fc9e38cd6cef7e68bc81f4954ea0cc8bc6361adc7221e28f074e3675c2'
 RUNTIME_SHA = 'bb70676ec3bf1870a36372154ca07d4fb5b2783c044d2f7d0fab3d1167ae1ecd'
 
 

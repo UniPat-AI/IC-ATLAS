@@ -1,9 +1,4 @@
 {
-  "author_proof_sha256": {
-    "v2_production_result": "8a3ee64d8ee46df1582d45022c0466b0320e39e5628837436aeb541b01f3c43e",
-    "v2_source_bridge": "f91cd09188ed9659df373f408c4318e2e76dedecb8d9f53a1ef38002cd8a602c",
-    "v2_stage_a_check": "54cc1433f60125caa867d0db365839a78ec412cc3a8eb261a0f342e328e92921"
-  },
   "case_count": 142,
   "case_ids": [
     "bht_alternating_pattern",
@@ -2442,6 +2437,11 @@
     "interface_sha256": "3aaf2857b3b2cc509ded36ee82f915fdcdb5a4961489697e9b8f5f6368a908d7",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "source_qualification_sha256": "f91cd09188ed9659df373f408c4318e2e76dedecb8d9f53a1ef38002cd8a602c"
+  },
+  "reference_evidence_sha256": {
+    "output_validation": "8a3ee64d8ee46df1582d45022c0466b0320e39e5628837436aeb541b01f3c43e",
+    "reference_check": "54cc1433f60125caa867d0db365839a78ec412cc3a8eb261a0f342e328e92921",
+    "source_binding": "f91cd09188ed9659df373f408c4318e2e76dedecb8d9f53a1ef38002cd8a602c"
   },
   "sample_policy": {
     "initial_inputs": "0",

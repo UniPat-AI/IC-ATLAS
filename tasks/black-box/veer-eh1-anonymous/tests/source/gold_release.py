@@ -1,7 +1,7 @@
-"""Private published gold guard; author raw captures remain outside the task."""
+"""Verify the reference corpus and its complete runtime inputs and outputs."""
 from pathlib import Path
 import hashlib,json,stat
-EXPECTED_RELEASE_SHA256 = 'f94b0f4c0ef8d010e62a69d080d77e620d94860d2bfec75f3d134d63f67a3427'
+EXPECTED_RELEASE_SHA256 = '1cf501f845b28b7c79413aba10143c21b1da6d67402275906b66d347f05b9655'
 FORMAT='chip-current-verified-netlist-gold-check-v1'
 def require(test,reason):
  if not test:raise RuntimeError(reason)
@@ -38,7 +38,7 @@ def validate(*,producer_path,gold_root,historical_registry_path,expected_case_id
   require(known==c['defined_bits']==fact['oracle_defined_bits'] and gold['sha256']==fact['oracle_gold_sha256'] and inp['sha256']==fact['raw_stimulus_sha256']==fact['canonical_stimulus_sha256']==c['canonical_stimulus_sha256'],'released input/gold knownness or qualification binding differs')
   rows.append({'case_id':name,'samples':n,'defined_bits':known,'gold':gold,'payload_sha256':gold['sha256'],'input':inp,'canonical_stimulus_sha256':inp['sha256'],'gained_known_bits':0,'changed_known_values':0,'lost_known_bits':0,'x_bits':x,'z_bits':z})
  require(sha(producer_path)==EXPECTED_RELEASE_SHA256 and sha(registry_path)==registry_sha,'published source changed during complete guard')
- r={'format':FORMAT,'passed':True,'producer':'verified_oracle_netlist','producer_manifest':ref(producer_path),'historical_registry':ref(registry_path),'producer_binding':d['producer_binding'],'case_ids':ids,'case_count':len(ids),'cases':rows,'all_complete_gate_payloads_checked':True,'current_defined_bits':sum(c['defined_bits'] for c in rows),'gained_known_bits':0,'historical_registry_preserved':True,'core_origin_and_numerical_formula_unchanged':True,'validation_scope':'Trusted published release plus every complete runtime input/gold row and defined-bit count. Actual author source/gate captures and port bridge are retained outside Task, identified by release hashes; this guard does not rerun hardware.'}
+ r={'format':FORMAT,'passed':True,'producer':'verified_oracle_netlist','producer_manifest':ref(producer_path),'historical_registry':ref(registry_path),'producer_binding':d['producer_binding'],'case_ids':ids,'case_count':len(ids),'cases':rows,'all_complete_gate_payloads_checked':True,'current_defined_bits':sum(c['defined_bits'] for c in rows),'gained_known_bits':0,'historical_registry_preserved':True,'core_origin_and_numerical_formula_unchanged':True,'validation_scope':'Verify the reference manifest, all input and output rows, and the defined-bit counts.'}
  if output is not None:
   with Path(output).open('x') as f:json.dump(r,f,indent=2,sort_keys=True);f.write('\n')
  return r
