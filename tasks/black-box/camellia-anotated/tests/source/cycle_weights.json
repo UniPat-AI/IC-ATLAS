@@ -1631,16 +1631,10 @@
   "normalization": "sum(cycles_i * passed_i)/sum(cycles_i)",
   "optimization_requires": "every_case_passed",
   "optimization_weight": 0.5,
-  "predecessor": {
-    "bytes": 69379,
-    "path": "external-evidence/0653e9e1e6795d768a667a08",
-    "sha256": "af9e49b1e019e865550e2c385ef3ea3f2fa3651240142b0ca4a7921792eaf3d0"
-  },
-  "scope": "125 fixed complete cases. Original122 cycle weights unchanged; three ROOT-reviewed cold-start cases appended.",
   "source_entry_sha256": "db927532aa93c2a88a1758c0fba07b4a4a7994ecf740f47285d387fb1a368464",
   "source_registry": {
     "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-    "sha256": "9ab9d25f45886c93be70566d288a314bd3588880d6b4de9cd019d73368b45c94"
+    "sha256": "6ae40dafb484c44f3140eb2c278ccf00593d9fbf516851d1b20189c1b3493565"
   },
   "task": "camellia",
   "total_cycles": 8799,

@@ -69,7 +69,7 @@
     "format": "chip-v2-sram-closed-loop-target-binding-v1",
     "functional_registry": {
       "path": "/opt/chip/functional_registry/functional-workload-evidence.json",
-      "sha256": "f23610f22cd89a00a278e227f975ea6d40011661ecdff960d424e82de2d4f835"
+      "sha256": "87ba490496c3dddd6481b67959e46a12ec8204fbe6249cb765f95bf066089ede"
     },
     "gold_origin": "closed-loop black box (reference core plus 17 SRAM models), published qualification masks"
   },
@@ -80,7 +80,7 @@
     "mlp_d3_n200_9"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
+  "functional_workload_sha256": "e4077c2001ac56694d28e0bfcb20c420592e1040aefd065bac0968037e3e1832",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "power_context_id": "8aeef44375ceb66f189066a508b5f00597a8a1f7b111ea1911cc79af19d2b3b6",
   "source_context": {
@@ -149,7 +149,7 @@
     "constraints_sha256": "8ed42a29cf95c342631452f87e2711855d653bfcfe03fcb40b64afa4661f3585",
     "driver_sha256": "8d8089f9b5ad56d4cd09188a51917954177ed4a773848bff377fbe764b1b14a0",
     "format": "chip-native-whole-pin-delay25-source-plan-context-v1",
-    "functional_workload_sha256": "03ff6ac3983d835cd4282647d911b061944a6fe062da95186f7606bb8a866446",
+    "functional_workload_sha256": "e4077c2001ac56694d28e0bfcb20c420592e1040aefd065bac0968037e3e1832",
     "interface_sha256": "ce5c0e141ba2ada033bee5f3a8f1d6a1d05cb5620c7d793b26254886a48c6443",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
   },
@@ -162,7 +162,7 @@
     "prefix_rows": 4676,
     "window_plan": {
       "path": "/opt/chip/power-warmup-original-plan.json",
-      "sha256": "4c853427ece71df11a0c568888c76beba790f650d0310962648fcc2bf18d5756"
+      "sha256": "f56acad385b905083130076c63237e354dfb844129e8ae15ad7abf3871c51a0c"
     }
   }
 }

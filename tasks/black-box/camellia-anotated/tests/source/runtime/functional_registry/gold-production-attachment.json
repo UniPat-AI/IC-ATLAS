@@ -6542,7 +6542,7 @@
   "format": "chip-verified-oracle-netlist-gold-attachment-v1",
   "historical_registry": {
     "path": "/opt/chip/functional_registry/historical-source-evidence.json",
-    "sha256": "4775d454537b37fd31143d46f0e65194bcc624fcf85569ac55b9e9fba22ec576"
+    "sha256": "42a551e72cc67cae750f29793de7ab5c2601570c5256cd6667358419ba62fcee"
   },
   "producer": "verified_oracle_netlist",
   "producer_binding": {
@@ -6555,6 +6555,5 @@
     "initial_state_sha256": "14451424e34a0888f320ecbe19b5eb38dea8f872384e11ff029d4e715d537181",
     "interface_sha256": "24f2c2c390464e70edf80a219667f21de3dedd77796cc28f4818e5b86bb17ad8",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
-  },
-  "qualification_scope": "Source/gate correctness is independently retained. Current targets are actual complete gate outputs."
+  }
 }

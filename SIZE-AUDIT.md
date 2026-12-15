@@ -8,7 +8,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 
 | Circuit | Anonymous task | Annotated task | Reference | Verifier |
 | --- | ---: | ---: | ---: | ---: |
-| camellia | 28.60 | 28.60 | 3.62 | 17.69 |
+| camellia | 28.60 | 28.60 | 3.62 | 17.68 |
 | cv32e40p | 29.12 | 29.12 | 5.30 | 14.56 |
 | ddr3-axi | 19.48 | 19.48 | 0.85 | 14.49 |
 | ethernet | 103.51 | 103.52 | 1.52 | 97.54 |
