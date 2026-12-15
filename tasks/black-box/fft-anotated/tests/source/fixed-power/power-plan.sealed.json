@@ -1,7 +1,7 @@
 {
   "cases": [
     {
-      "canonical_stimulus_sha256": "1a66df8063f689f482d690ba12a28b79a70fd5e459e09273c577632987dc471e",
+      "canonical_stimulus_sha256": "505555b1e4fa35a8d999b4b71408b0daf967cc82be21eab2dce66d7ff02e01e1",
       "functional_case_id": "long_natural_n1024",
       "id": "long_natural_n1024",
       "oracle_gold_sha256": "3528143de164ece9b419b92788e071da78069f190ab96c844f7f9ce128f705c5",
@@ -13,7 +13,7 @@
       }
     },
     {
-      "canonical_stimulus_sha256": "9def5c932a647244bb998549bef572b8f993ed1255ce1c295c845ef32f248837",
+      "canonical_stimulus_sha256": "ec54247d5fdf2b398efe2fb0ab2bbbd3eb748d80c1af9cf685531c3894785c59",
       "functional_case_id": "max_inverse_numeric",
       "id": "max_inverse_numeric",
       "oracle_gold_sha256": "5334342d3ec89c449c95c0e0cf0ebba0c2a233659833695eca7f2af997e4421f",
@@ -25,7 +25,7 @@
       }
     },
     {
-      "canonical_stimulus_sha256": "8dbe2bb04fc5ebcbe96926fadea69f9a2a70762acefb2c1ecbe093a5204043bf",
+      "canonical_stimulus_sha256": "7d99c12f67b6828b4b38cb77bae5d65cc1681c0a8e0c21faea38ac87842e6ef7",
       "functional_case_id": "max_reset_receive_half",
       "id": "max_reset_receive_half",
       "oracle_gold_sha256": "2f7b9efefb27db47f4a4140951e39bc38126d7c9d12846fe2421f01f078aa811",
@@ -47,7 +47,7 @@
       "direct_ad": "87180ba32e60133861ca20fc9b822db3630a7828e93ab351d5880ec1dd69ac16",
       "external_storage_policy": "0bd19949c504ffa2822f1c316265e6ef4b9e2bd7132a0feb5323e6470d2a98e3",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
-      "native_case_validator": "291fad669dc320488c0dfb158b24b50208884801ff12168e041b34e518cefb3e",
+      "native_case_validator": "5e55ab8e904ca3fc25ca3e7216ad3338f6d87ee2ef4b5f4ea0864da808bbecb9",
       "native_power_initialization": "31e551db39594cc96bd469f41f39a50b52c6164e917db6b9253bb6c882f2daf6",
       "native_power_preparation": "793d9e5c7eff556d0977987a6a27d10c0501eb31a02c2b9a04202a28cd58029b",
       "observer_projection": "887f2514bbc94dc9d41a73b9327cf3cca5a6923a40ce70fb4c687a51319d36cd",
@@ -58,14 +58,14 @@
       "power_initialization_rule": "0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8",
       "power_startup_policy": "c1afb33826dee73240a04bb10a5e86a1a8b9ff63d70c4358b0c93f02d7480317",
       "power_startup_transform": "bb7380f92157091d202dcc0d05c8cd973333ffc2792badf08aa3e56e997013e7",
-      "scorer": "68168fb4e6b99c043c4f5df509a59b2b618884eeb0e2cb18b5b9e3deccfc6a61"
+      "scorer": "52c90e122ca88a131c753443d8f0176b7965ccb8ec0052ea8340c6929de3c9dc"
     },
     "fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "d442d94cbee019e51bed4b2924379c6de4b22ca0a82bf128425a4b1d6245c5f9",
-    "scorer_sha256": "68168fb4e6b99c043c4f5df509a59b2b618884eeb0e2cb18b5b9e3deccfc6a61",
+    "power_config_sha256": "30212977c1b4b018bfd3b3e35c3d7e24893a77639f7eda8ee1781dedd22627ad",
+    "scorer_sha256": "52c90e122ca88a131c753443d8f0176b7965ccb8ec0052ea8340c6929de3c9dc",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
   "expected_case_ids": [
@@ -74,11 +74,11 @@
     "max_reset_receive_half"
   ],
   "format": "chip-ppa-power-plan-v1",
-  "functional_workload_sha256": "8604350082fbdc2f37112930305b124710fb1c5e5f6b5e07f3ca62d06e38ba02",
+  "functional_workload_sha256": "c04eb8f856cba284d02e3aa7b01e35ab682a8a9bfd445cdbecda030c232d2d62",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "1022999e3f985caa2f3fd5ebcfb7b19f1be13fb3f3dd0b23b14e3538315786cb",
+  "power_context_id": "b1c933749708e11a3f1594d5f9cd0118e261d836ecb39478cadd839e7739c1db",
   "source_plan": {
     "path": "/p3/source-power-plan.json",
-    "sha256": "4aff3ee187b696c1155bc5f3c007713f551b8d81290a130a1180cd7cca7531aa"
+    "sha256": "b358459c4546ec9e27d90908e3dddf789378c93ea47aa52267d29a24aea9e23f"
   }
 }

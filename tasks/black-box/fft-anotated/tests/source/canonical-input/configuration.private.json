@@ -1,6 +1,6 @@
 {
   "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
-  "configuration_context_sha256": "b79461cb27c973694add847e9a81ea849bf377e0501499f9a9ad7397f22889dc",
+  "configuration_context_sha256": "596b1a6f955300006103790e8e8cb22234c684aa58b5b4c9225d882f98b60a56",
   "configuration_id": "n1024_b0_d16_c18_h64",
   "context": {
     "columns": [
@@ -359,7 +359,7 @@
       }
     ],
     "gold_format": "fft-sram-port-observation-v1",
-    "gold_unknown_policy": "Verilog four-state trace of the reference core; x bits are not compared; output1, output3 and output4 are x when output0=0 (v1 valid rule); waddr/wdata are x unless we=1 and raddr is x unless re=1 in the same sample (rule chip-sram-request-enable-and-v1-valid-qualified-fields-v1)",
+    "gold_unknown_policy": "Verilog four-state trace of the reference core; x bits are not compared; output1, output3 and output4 are x when output0=0; waddr/wdata are x unless we=1 and raddr is x unless re=1 in the same sample (rule chip-sram-request-enable-and-v1-valid-qualified-fields-v1)",
     "hash_config_header": {
       "BITREV": 0,
       "COEFW": 18,

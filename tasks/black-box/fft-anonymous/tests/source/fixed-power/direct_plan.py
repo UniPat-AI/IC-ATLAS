@@ -4,7 +4,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-SCORER_SHA = '68168fb4e6b99c043c4f5df509a59b2b618884eeb0e2cb18b5b9e3deccfc6a61'
+SCORER_SHA = '52c90e122ca88a131c753443d8f0176b7965ccb8ec0052ea8340c6929de3c9dc'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 
 

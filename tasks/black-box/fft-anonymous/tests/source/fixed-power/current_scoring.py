@@ -2,7 +2,7 @@
 from pathlib import Path
 import hashlib as _hashlib
 _HERE = Path(__file__).resolve().parent
-if _hashlib.sha256((_HERE / 'gold_production.py').read_bytes()).hexdigest() != 'aa4efb9064b60b4b70f9c64ae24032f2d021f91dd5759997c6e347b3d4e9a89e':
+if _hashlib.sha256((_HERE / 'gold_production.py').read_bytes()).hexdigest() != '0bb16874806e26587c633cb23410881c54bc87dea7045e8bba01bde74f4ef435':
     raise RuntimeError('frozen current-gold API dependency changed')
 if _hashlib.sha256((_HERE / 'baseline_rebind.py').read_bytes()).hexdigest() != 'b387d95919ca0c6308043f116afa1a016fad1176282cd4b8b97e8908fb565b58':
     raise RuntimeError('frozen current-gold API dependency changed')

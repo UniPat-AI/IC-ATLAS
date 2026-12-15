@@ -153,7 +153,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
         raise ValueError('native P is unavailable unless every original functional case passed')
     plan = json.loads(Path(power_plan_path).read_text())
     scoring = load(support['scorer'], '_chip_direct_power_fixed_scorer')
-    if support['scorer']['sha256'] not in {'1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529', '68168fb4e6b99c043c4f5df509a59b2b618884eeb0e2cb18b5b9e3deccfc6a61'}:
+    if support['scorer']['sha256'] not in {'1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529', '52c90e122ca88a131c753443d8f0176b7965ccb8ec0052ea8340c6929de3c9dc'}:
         raise ValueError('power measurement requires the pinned scorer')
     planned_cases, plan_sha = scoring.validate_power_plan(plan)
     if plan['library_sha256'] != cfg['liberty']['sha256'] or plan['constraints_sha256'] != scoring.canonical_sha256(cfg['constraints']):
@@ -216,7 +216,7 @@ def measure_case(config_path, intake_path, binding_path, case_record_path,
             'bfa5ecbbe62f6a4a7bb0c2089a66660af5d3b61609d4b89dc6b70ea9b4477986',
             '785582377ad7fb9613ba8882d12b440191914d8b0b3ab0db5189a49773530148',
             '33cb717aa8669eec1078b30f0e2dcf5f9a10ae0d919d02ce5370378341d08cd8',
-            '291fad669dc320488c0dfb158b24b50208884801ff12168e041b34e518cefb3e'}:
+            '5e55ab8e904ca3fc25ca3e7216ad3338f6d87ee2ef4b5f4ea0864da808bbecb9'}:
         raise ValueError('native original-case source profile is not independently admitted')
     input_checker = load(support['native_case_validator'], '_chip_native_original_case_checker')
     input_proof = input_checker.verify_native_case(source_case['execution'], source_case['input_provenance'])

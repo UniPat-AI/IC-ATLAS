@@ -14,7 +14,7 @@ SHA = re.compile(r'[0-9a-f]{64}\Z')
 GUARD_FORMAT = 'chip-current-verified-netlist-gold-check-v1'
 RELEASE_FORMAT = 'chip-trusted-complete-gold-release-v1'
 QUALIFICATION_RULE = 'chip-sram-request-enable-and-v1-valid-qualified-fields-v1'
-QUALIFICATION_SHA256 = '7e97ebf45b68a7aac21f7d45c3ff8eebc0ddff62a3c18d75e8ad1beaf40ed7db'
+QUALIFICATION_SHA256 = 'fe22012d7ac9de5e3f58b4e5f730f6f11ae6ee683e91cf2efdf509535bca021e'
 
 def require(value, message):
     if not value:
@@ -190,8 +190,7 @@ def validate_current(*, release_path, release_sha256, gold_root,
         case_ids=expected, case_count=len(expected), cases=results,
         current_defined_bits=release['current_defined_bits'],
         validation_stage='runtime_sealed_release_integrity',
-        all_current_release_artifacts_checked=True,
-        authoring_production_proof=release['authoring_production_proof'])
+        all_current_release_artifacts_checked=True)
     if output is not None:
         _new(Path(output).absolute(), result)
     return result
