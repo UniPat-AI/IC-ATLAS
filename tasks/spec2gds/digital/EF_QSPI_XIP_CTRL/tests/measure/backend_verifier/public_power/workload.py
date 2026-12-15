@@ -23,12 +23,14 @@ def run(dut, **kwargs):
         nibbles=[v for b in data for v in (b>>4,b&15)]
         dut.step(rd=1,addr=address,din=0)
         periods=0
-        done=False
-        for tick in range(98):
+        done=0
+        for tick in range(97):  # R081 includes the edge where done falls.
             if dut.read("done"):
-                done=True
+                done+=1
+                check(done<=2,"long QSPI done pulse")
             elif done:
                 break
+            check(tick<96,"QSPI done did not fall by edge 96")
             if dut.read("sck"):
                 periods+=1
             value=nibbles[periods-13] if 13<=periods<=44 else 0

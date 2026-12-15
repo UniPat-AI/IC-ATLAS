@@ -1,6 +1,12 @@
 {
   "top": "axis_arb_mux",
+  "window_rule": "All 120 output beats under backpressure",
+  "min_window_cycles": 2,
+  "max_window_cycles": null,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 2.0,
-  "id": "axis_arb_mux_opt_power_v2"
+  "id": "axis_arb_mux_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }

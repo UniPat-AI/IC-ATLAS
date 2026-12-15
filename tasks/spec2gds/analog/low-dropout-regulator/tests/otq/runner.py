@@ -143,9 +143,14 @@ def evaluate(config, frozen):
     for point in [*history, final]:
         if not point.get('frozen_path'):
             continue
-        native = run_native(point, native_root / str(point['iter']), config['native_timeout_sec'])
-        point['native'] = native
-        point['checks'] = point_report(point, native, policy_sha, fixed)
+        try:
+            native = run_native(point, native_root / str(point['iter']), config['native_timeout_sec'])
+            point['checks'] = point_report(point, native, policy_sha, fixed)
+            point['native'] = native
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            if point is final:
+                raise
+            point['measurement_error'] = f'{type(error).__name__}: {error}'
         write_json(OUTPUT / 'history_inventory.json', frozen)
     result = aggregate(config, policy, history, final, frozen['interval'], len(admitted), len(admitted) - len(history))
     result['history_inventory'] = frozen
@@ -179,11 +184,14 @@ def main():
             result = evaluate(config, frozen)
             write_json(OUTPUT / 'grade_result.json', result)
             write_json(OUTPUT / 'history_coverage.json', result)
-            if not result['score_available'] or result['final_score'] is None:
-                raise ValueError('incomplete grading evidence: ' + repr(result['grading_errors']))
-            # Harbor supports named rewards; a reward.txt would hide this pair.
-            write_json(OUTPUT / 'reward.json', dict(otq_score=result['otq_score'], final_score=result['final_score']))
-            print('OTQ:', result['otq_score'], 'native final:', result['final_score'])
+            if not result['final_score_available']:
+                raise ValueError('incomplete final grading evidence: ' + repr(result['grading_errors']))
+            rewards = dict(final_score=result['final_score'])
+            if result['otq_score_available']:
+                rewards['otq_score'] = result['otq_score']
+            write_json(OUTPUT / 'reward.json', rewards)
+            (OUTPUT / 'grading_error.json').unlink(missing_ok=True)
+            print('Native final:', result['final_score'], 'OTQ:', result['otq_score'])
         except Exception as error:
             (OUTPUT / 'reward.json').unlink(missing_ok=True)
             write_json(OUTPUT / 'grading_error.json', dict(type=type(error).__name__, message=str(error)))

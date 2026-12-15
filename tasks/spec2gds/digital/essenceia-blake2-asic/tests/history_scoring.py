@@ -268,6 +268,18 @@ def _empty_groups(registry, reason):
                      for key in ids] for family, ids in registry.items()}
 
 
+def history_boundary_error(error):
+    """Only these shell failures are confined to the history clock or archive."""
+    return error in {
+        "sealed_agent_clock_unavailable", "trusted_root_ledger_not_regular",
+        "trusted_root_ledger_copy_failed", "trusted_root_empty_ledger_write_failed",
+        "freeze:archive_mktemp_failed", "freeze:dropped:checkpoint_inputs:move_failed",
+        "freeze:dropped:checkpoint_inputs:mkdir_failed", "freeze:dropped:checkpoints.jsonl:copy_failed",
+        "freeze:chown_failed:checkpoint_inputs", "freeze:chmod_failed:checkpoint_inputs",
+        "freeze:chown_failed:checkpoints.jsonl", "freeze:chmod_failed:checkpoints.jsonl",
+    } or re.fullmatch(r"freeze:dropped:iter_[0-9]+:copy_failed", error) is not None
+
+
 def _point(point, registry, policy_sha, exponents, reference):
     """Validate a caller-authenticated report without inventing missing passes."""
     if not isinstance(point, dict):
@@ -283,7 +295,9 @@ def _point(point, registry, policy_sha, exponents, reference):
             errors.append("report_unavailable")
         return result, errors
     if not isinstance(report, dict):
-        raise ValueError("checkpoint report must be an object")
+        result.update(_empty_groups(registry, "invalid_checkpoint_report"))
+        result.update(qualified=False, g=None, metrics={}, verified=False)
+        return result, ["report_not_an_object"]
     if type(report.get("schema_version")) is not int or report["schema_version"] != 1:
         errors.append("report_schema_mismatch")
     if report.get("check_policy_version") != CHECK_POLICY_VERSION:
@@ -300,8 +314,8 @@ def _point(point, registry, policy_sha, exponents, reference):
             or inputs.get("check_policy_sha256") != policy_sha):
         errors.append("report_input_binding_mismatch")
     status = report.get("grading_status")
-    if status != "complete":
-        errors.append("report_" + str(status))
+    if status not in ("complete", "infrastructure_error", "requires_functional_recheck", "evidence_error"):
+        errors.append("report_status_invalid")
     if type(report.get("qualified")) is not bool:
         errors.append("report_qualification_not_boolean")
     if reason:
@@ -312,20 +326,27 @@ def _point(point, registry, policy_sha, exponents, reference):
                   for entry in entries] if isinstance(entries, list) else []
         if (len(actual) != len(ids) or any(not isinstance(key, str) for key in actual)
                 or set(actual) != set(ids)
-                or any(not isinstance(entry, dict) or entry.get("state") not in STATES
+                or any(not isinstance(entry, dict) or not isinstance(entry.get("state"), str)
+                       or entry["state"] not in STATES
                        for entry in entries)):
             errors.append(family + "_groups_mismatch")
         else:
             by_id = {entry["id"]: entry for entry in entries}
             result[family] = [by_id[key] for key in ids]
-            if any(entry["state"] == "ERROR" for entry in entries):
-                errors.append(family + "_infrastructure_error")
     if errors:
         result.update(_empty_groups(registry, "invalid_or_incomplete_evidence"))
         result.update(qualified=False, g=None, metrics={}, verified=False)
         return result, errors
     all_pass = all(entry["state"] == "PASS" for family in registry
                    for entry in result[family])
+    if status != "complete":
+        errors.append("report_" + status)
+    for family in registry:
+        if any(entry["state"] == "ERROR" for entry in result[family]):
+            errors.append(family + "_infrastructure_error")
+    if errors:
+        result.update(qualified=False, g=None, metrics={}, verified=False, grading_status=status)
+        return result, errors
     if report["qualified"] and not all_pass:
         errors.append("qualified_report_has_failed_required_group")
     metrics = report.get("metrics", {})
@@ -532,13 +553,16 @@ def aggregate_history(otq_cfg, check_policy, history, final, **kwargs):
         point["work_cpu_ns"] = clocks[point["evaluation_id"]]
         point["bucket"] = None
     result["final_checks"].update(work_cpu_ns=total, bucket=None)
-    segments, auc = ([], 0.0) if errors else cpu_envelope(result["checkpoint_checks"], total)
+    otq_available = all(error.startswith("final:") for error in errors)
+    final_available = result["final_checks"]["verified"] and not any(
+        error.startswith("final:") for error in errors)
+    segments, auc = cpu_envelope(result["checkpoint_checks"], total) if otq_available else ([], None)
     complete = not errors
     count = result["unique_history_count"]
-    qualified_count = sum(point["qualified"] for point in result["checkpoint_checks"]) if complete else None
-    ratio = (qualified_count / count if count else 0.0) if complete else None
-    raw = auc * ratio if complete else None
-    score = round(raw, 4) if complete else 0.0
+    qualified_count = sum(point["qualified"] for point in result["checkpoint_checks"]) if otq_available else None
+    ratio = (qualified_count / count if count else 0.0) if otq_available else None
+    raw = auc * ratio if otq_available else None
+    score = round(raw, 4) if otq_available else 0.0
     qualified = result["final_qualified"]
     quality = result["final_checks"]["g"] if qualified else 0.0
     result.pop("failure_alpha")
@@ -556,8 +580,9 @@ def aggregate_history(otq_cfg, check_policy, history, final, **kwargs):
         final_excluded_reason=None if qualified and complete else
             "final_not_qualified" if complete else "agent_interval_or_evidence_invalid",
         final_point_interval_cpu_ns=0,
-        final_quality_score=quality if complete else None,
-        total_score_raw=raw, total_score=score, otq_score=score if complete else None,
+        final_quality_available=final_available, otq_available=otq_available,
+        final_quality_score=quality if final_available else None,
+        total_score_raw=raw, total_score=score, otq_score=score if otq_available else None,
         grading_status="complete" if complete else "grading_error", score_available=complete,
         task_passed=complete and qualified and score >= result["task_passed_threshold"],
     )

@@ -48,7 +48,14 @@ def wrapper(top, clock, inputs, outputs):
 
 
 class Device:
-    def __init__(self, proc, inputs, outputs):
+    def __init__(self, proc, inputs, outputs, profile):
+        self.top = profile["top"]
+        self.reset_signal = profile["reset_signal"]
+        self.reset_inactive = profile["reset_inactive"]
+        self.reset_cycles = 0
+        self.lower = profile["min_window_cycles"]
+        self.upper = profile["max_window_cycles"]
+        self.measuring = False
         self.proc, self.widths = proc, inputs
         self.outputs = outputs
         self.drive = dict.fromkeys(inputs, 0)
@@ -59,11 +66,21 @@ class Device:
         check(not hasattr(self, 'start'), 'duplicate measurement')
         self.start = self.cycles
         self.step(-2)
-        self.cycles = self.start
+        self.measuring = True
+
+    def finish(self):
+        check(self.measuring, "no active measurement")
+        elapsed = self.cycles - self.start
+        check(elapsed >= self.lower, "truncated power window")
+        self.measuring = False
+        self.step()  # Flush the VCD boundary outside the measurement.
+        return elapsed
 
     def step(self, count=1, **inputs):
-        if count < -2 or count > 1000000 or self.cycles + count > 1000000:
-            raise Mismatch("public workload cycle budget exceeded")
+        if type(count) is not int or (count < 0 and count != -2):
+            raise ValueError("invalid simulation step")
+        if self.measuring and self.upper is not None and self.cycles - self.start + count > self.upper:
+            raise Mismatch(f"{self.top}: measured window exceeds {self.upper} clocks")
         if inputs.keys() - self.drive.keys():
             raise ValueError(f"unknown input: {inputs.keys() - self.drive.keys()}")
         for k, v in inputs.items():
@@ -79,7 +96,9 @@ class Device:
                 if len(fields) != len(self.outputs):
                     raise RuntimeError("invalid simulation response")
                 self.values = dict(zip(self.outputs, fields))
-                self.cycles += count
+                if count > 0 and not hasattr(self, "start") and self.drive[self.reset_signal] != self.reset_inactive:
+                    self.reset_cycles += count
+                self.cycles += max(count, 0)  # -2 starts dumping without a clock
                 return
         raise Mismatch("candidate simulation ended before the workload completed")
 
@@ -91,12 +110,12 @@ class Device:
                 raise Mismatch(f"{name} contains X/Z in observed bits at cycle {self.cycles}")
         return int(bits.lower().replace("x", "0").replace("z", "0"), 2) & mask
 
-    def wait(self, name, value, limit=10000, mask=None):
-        for _ in range(limit + 1):
-            if self.read(name, mask) == value:
-                return
+    def wait(self, name, value, limit=None, mask=None):
+        start = self.cycles
+        while self.read(name, mask) != value:
+            if limit is not None and self.cycles - start >= limit:
+                raise Mismatch(f"timeout waiting for {name}={value} at cycle {self.cycles}")
             self.step()
-        raise Mismatch(f"timeout waiting for {name}={value} at cycle {self.cycles}")
 
 
 @contextlib.contextmanager
@@ -128,7 +147,7 @@ def simulate(profile, module, *, period_ps=10000):
         with subprocess.Popen(["vvp","-n",str(exe),f"+period={period_ps}", ], stdin=subprocess.PIPE,
                               stdout=subprocess.PIPE, text=True, bufsize=1) as proc:
             try:
-                dut = Device(proc, ins, outs)
+                dut = Device(proc, ins, outs, profile)
                 dut.step(0)
                 yield dut
             finally:

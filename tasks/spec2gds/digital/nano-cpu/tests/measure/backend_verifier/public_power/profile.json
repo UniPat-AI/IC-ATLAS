@@ -1,6 +1,12 @@
 {
   "top": "Nano_cpu",
+  "window_rule": "38 instructions including STOP",
+  "min_window_cycles": 2,
+  "max_window_cycles": 39168,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 30.0,
-  "id": "nano_cpu_opt_power_v2"
+  "id": "nano_cpu_opt_power_v2",
+  "reset_signal": "reset",
+  "reset_inactive": 0
 }

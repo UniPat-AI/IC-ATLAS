@@ -1,6 +1,12 @@
 {
   "top": "jpeg_encoder",
+  "window_rule": "Interface 9: 12 blocks, last strobe to last symbol",
+  "min_window_cycles": 2,
+  "max_window_cycles": 998,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 7.0,
-  "id": "orfs_jpeg_opt_power_v2"
+  "id": "orfs_jpeg_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 1
 }

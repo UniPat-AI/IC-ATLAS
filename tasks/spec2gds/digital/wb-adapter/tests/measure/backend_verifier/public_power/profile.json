@@ -1,6 +1,12 @@
 {
   "top": "wb_adapter",
+  "window_rule": "48 transfers with 0/1/2 response stalls",
+  "min_window_cycles": 240,
+  "max_window_cycles": 240,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 1.6,
-  "id": "wb_adapter_opt_power_v2"
+  "id": "wb_adapter_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }

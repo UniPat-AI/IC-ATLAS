@@ -1,6 +1,12 @@
 {
   "top": "tt_um_rejunity_1_58bit",
+  "window_rule": "30 triples, pipeline and 45 outputs",
+  "min_window_cycles": 139,
+  "max_window_cycles": 139,
+  "resource_timeout_seconds": 300,
   "clock": "clk",
   "period_ns": 20.0,
-  "id": "rejunity_tiny_asic_1_58bit_matrix_mul_opt_power_v2"
+  "id": "rejunity_tiny_asic_1_58bit_matrix_mul_opt_power_v2",
+  "reset_signal": "rst_n",
+  "reset_inactive": 1
 }

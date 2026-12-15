@@ -24,4 +24,4 @@ def run(dut, **kwargs):
     for byte in hashlib.blake2s(message,digest_size=length).digest():
         dut.step()
         check(dut.read("uio_out",128) and dut.read("uo_out")==byte, "incorrect BLAKE2s digest stream")
-    return dict(work_unit="message", total_op_cycles=dut.cycles-start+1, op_count=1)
+    return dict(work_unit="message", total_op_cycles=dut.cycles-start, op_count=1)

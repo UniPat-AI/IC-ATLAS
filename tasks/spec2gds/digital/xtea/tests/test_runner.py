@@ -29,7 +29,7 @@ except ImportError:
     print("ERROR: pyyaml required", file=sys.stderr)
     sys.exit(2)
 
-from history_scoring import SCORING_POLICY_VERSION, TASK_SCORING_CONFIG
+from history_scoring import SCORING_POLICY_VERSION, TASK_SCORING_CONFIG, history_boundary_error
 from history_runtime import prepare_inputs, evaluate_history, read_json as read_check_json
 from history_runtime import write_json as write_history_json
 from history_runtime import parse_json as parse_check_json
@@ -1216,7 +1216,7 @@ def main() -> None:
     rubric = yaml.safe_load(args.rubric.read_text())
     otq_cfg = TASK_SCORING_CONFIG
 
-    if args.grading_error:
+    if any(not history_boundary_error(error) for error in args.grading_error):
         write_history_json(args.output, {
             "task_id": rubric.get("task_id"),
             "scoring_policy_version": SCORING_POLICY_VERSION,
@@ -1302,7 +1302,7 @@ def main() -> None:
         **grade, "task_id": rubric["task_id"],
         "schema_version": "ic_atlas-rubric-result/1.0",
         "S_func": round(s_func, 4),
-        "OTQ_AUC": round(grade["trajectory_score_with_final"], 4),
+        "OTQ_AUC": round(grade["trajectory_score_with_final"], 4) if grade["otq_available"] else None,
         "metrics": {key: value if is_num(value) and math.isfinite(value) else None
                     for key, value in metrics.items()},
         "columns": {"objective": objective, "best_g": best_g,
@@ -1333,8 +1333,7 @@ def main() -> None:
     print(f"H_hist={result['history_qualified_score']} "
           f"H_all={result['trajectory_score_with_final']} "
           f"final_qualified={result['final_qualified']}")
-    sys.exit(2 if result["grading_status"] != "complete" else
-             0 if result["task_passed"] else 1)
+    sys.exit(0 if result["task_passed"] else 1)
 
 
 if __name__ == "__main__":

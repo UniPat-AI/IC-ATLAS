@@ -1,6 +1,12 @@
 {
   "top": "sine_dds",
+  "window_rule": "Three tones with 128 sample slots",
+  "min_window_cycles": 387,
+  "max_window_cycles": 387,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 4.5,
-  "id": "dds_opt_power_v2"
+  "id": "dds_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }

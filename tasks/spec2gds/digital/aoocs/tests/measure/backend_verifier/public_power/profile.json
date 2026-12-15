@@ -1,6 +1,12 @@
 {
   "top": "ocs_audio",
+  "window_rule": "DMA trace after 192 warmup clocks",
+  "min_window_cycles": 1536,
+  "max_window_cycles": 1536,
+  "resource_timeout_seconds": 3600,
   "clock": "CLK_I",
   "period_ns": 9.0,
-  "id": "aoocs_opt_power_v2"
+  "id": "aoocs_opt_power_v2",
+  "reset_signal": "reset_n",
+  "reset_inactive": 1
 }

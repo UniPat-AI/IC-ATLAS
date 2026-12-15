@@ -1,6 +1,12 @@
 {
   "top": "gcd",
+  "window_rule": "R025: 24 request/response pairs",
+  "min_window_cycles": 2,
+  "max_window_cycles": 3145752,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 1.1,
-  "id": "orfs_gcd_opt_power_v2"
+  "id": "orfs_gcd_opt_power_v2",
+  "reset_signal": "reset",
+  "reset_inactive": 0
 }

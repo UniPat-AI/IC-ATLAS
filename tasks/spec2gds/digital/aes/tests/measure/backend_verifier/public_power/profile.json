@@ -1,6 +1,12 @@
 {
   "top": "aes",
+  "window_rule": "R051: eight operations plus bus transfers",
+  "min_window_cycles": 2,
+  "max_window_cycles": 8250,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 8.0,
-  "id": "secworks_aes_opt_power_v2"
+  "id": "secworks_aes_opt_power_v2",
+  "reset_signal": "reset_n",
+  "reset_inactive": 1
 }

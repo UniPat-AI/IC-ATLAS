@@ -169,7 +169,16 @@ def power_stimulus_execution(reader, profile, *, require_complete=True):
     return stage, execution, log
 
 
-def power_window_receipt(reader, profile, log):
+POWER_TIMEOUT_ERROR = "power simulation wall time exhausted; measurement incomplete"
+
+
+def power_wall_timeout(execution, log):
+    return execution["timed_out"] or (
+        execution["returncode"] == 1
+        and log.rstrip().rpartition("\n")[2] == "TimeoutError: " + POWER_TIMEOUT_ERROR)
+
+
+def power_window_receipt(reader, profile, log, *, evidence=None):
     window = activity_workloads.parse_window_markers(log, profile)
     receipt = json.loads(log.strip().splitlines()[-1])
     if (receipt["workload"] != profile["id"] or type(receipt["cycles"]) is not int
@@ -177,6 +186,17 @@ def power_window_receipt(reader, profile, log):
             or window["begin_ns"] != 0 or type(receipt["warmup_cycles"]) is not int
             or receipt["warmup_cycles"] < 0):
         raise ValueError("power stimulus receipt differs from registered window")
+    if "window_rule" in profile:
+        phases = receipt.get("phase_cycles")
+        if (type(phases) is not dict or set(phases) != {"reset", "warmup", "measurement", "flush"}
+                or any(type(value) is not int or value < 0 for value in phases.values())
+                or phases["reset"] + phases["warmup"] != receipt["warmup_cycles"]
+                or phases["measurement"] != window["cycles"] or phases["flush"] != 1
+                or type(receipt.get("total_cycles")) is not int
+                or receipt["total_cycles"] != sum(phases.values())):
+            raise ValueError("invalid power simulation phase accounting")
+        if evidence is not None:
+            evidence.update(phase_cycles=phases, total_cycles=receipt["total_cycles"])
     _same(receipt["period_ns"], profile["expected_period_ns"], "stimulus period")
     _same(receipt["duration_ns"], window["duration_ns"], "stimulus duration")
     corner = reader.report["effective_profile"]["corners"][0]["name"]
@@ -205,7 +225,7 @@ def benchmark_energy(reader, snapshots, corner, measured, *, registered_profile=
         _, power_run, power_text = power_stimulus_execution(reader, profile)
         if power_run["returncode"] != 0:
             raise ValueError("power workload did not complete")
-        window = power_window_receipt(reader, profile, power_text)
+        window = power_window_receipt(reader, profile, power_text, evidence=log_evidence)
         log_evidence["power_log_sha256"] = power_run["log_sha256"]
     activity = reader.json("activity_result.json")
     if activity != report.get("stages", {}).get("activity"):

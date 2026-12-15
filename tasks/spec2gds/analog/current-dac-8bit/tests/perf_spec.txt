@@ -1,7 +1,7 @@
 # Exact live-oracle ratios; no score band or ratio/total cap.
 # metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
 # Physical or functional failure0; both passproduct(ratio**exponent, area included); exponents in continuous_score.AXIS_EXPONENTS.
-# higher=c/o; lower=o/c; target=min(c/o,o/c). Period remains a target.
+# higher=c/o; lower=o/c; target=min(c/o,o/c).
 bench_gds reference_layout.gds
 
 gate   tb_code_sweep.mono_bad      abs    0        0.5

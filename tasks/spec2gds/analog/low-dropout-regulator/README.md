@@ -18,7 +18,7 @@ Design a sky130 low-dropout regulator with the four ports `ldo_out`, `VDD`, `GND
 
 ## Scoring
 
-Physical or functional failure: 0. Passing physical qualification and all 49 functional gates (17 nominal, including three device voltage-rating gates, and 32 at the ss/ff/sf/fs process corners): `product(axis ratios)` over the four axes below, using exact, uncapped ratios against the live oracle measurement.
+Physical or functional failure: 0. Passing physical qualification and all 50 functional gates (18 nominal, including three device voltage-rating gates, and 32 at the ss/ff/sf/fs process corners): `product(axis ratios)` over the four axes below, using exact, uncapped ratios against the live oracle measurement.
 
 | Axis | Metric | Ratio |
 | --- | --- | --- |

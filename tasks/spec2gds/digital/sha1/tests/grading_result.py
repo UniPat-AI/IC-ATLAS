@@ -7,13 +7,17 @@ import math
 from pathlib import Path
 
 from history_runtime import read_json, write_json
-from history_scoring import SCORING_POLICY_VERSION
+from history_scoring import SCORING_POLICY_VERSION, history_boundary_error
+
+
+def valid_score(value):
+    return type(value) in (int, float) and math.isfinite(value) and value >= 0
 
 
 def finalize(output_dir, *, runner_rc, grading_errors=()):
     output_dir = Path(output_dir)
     result_path = output_dir / "rubric_result.json"
-    errors = list(grading_errors)
+    errors = []
     invalid_result = False
     try:
         result = read_json(result_path)
@@ -32,40 +36,56 @@ def finalize(output_dir, *, runner_rc, grading_errors=()):
         errors.append("rubric_result_policy_mismatch")
     if runner_rc not in (0, 1):
         errors.append(f"runner_exit:{runner_rc}")
-    if result.get("grading_status") == "complete":
-        for name in ("total_score", "total_score_raw", "final_quality_score"):
-            value = result.get(name)
-            if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
-                errors.append("invalid_" + name)
-        if result.get("score_available") is not True:
-            errors.append("complete_score_unavailable")
-        if type(result.get("task_passed")) is not bool:
-            errors.append("invalid_task_passed")
-        if type(result.get("final_qualified")) is not bool:
-            errors.append("invalid_final_qualified")
-        if result.get("task_passed") is True and result.get("final_qualified") is not True:
-            errors.append("failed_final_marked_passed")
-    else:
-        errors.append("grading_incomplete")
     previous = result.get("grading_errors", [])
     if not isinstance(previous, list) or any(not isinstance(item, str) for item in previous):
         errors.append("invalid_grading_errors")
         previous = []
-    errors = list(dict.fromkeys(previous + errors))
-    if errors:
-        result.update(
-            schema_version="ic_atlas-rubric-result/1.0",
-            scoring_policy_version=SCORING_POLICY_VERSION,
-            grading_status="grading_error", score_available=False,
-            grading_errors=errors, total_score_raw=None, total_score=0.0, otq_score=None,
-            final_quality_score=None, task_passed=False,
-        )
-        result.setdefault("final_qualified", False)
+    complete = result.get("grading_status") == "complete"
+    final_ok = result.get("final_quality_available", complete)
+    otq_ok = result.get("otq_available", complete)
+    if (type(final_ok) is not bool or type(otq_ok) is not bool
+            or result.get("score_available") is not (final_ok and otq_ok)
+            or complete != (final_ok and otq_ok)
+            or (complete and previous)
+            or (not complete and (result.get("grading_status") != "grading_error" or not previous))):
+        errors.append("invalid_score_availability")
+    if type(result.get("task_passed")) is not bool or type(result.get("final_qualified")) is not bool:
+        errors.append("invalid_qualification")
+    if result.get("task_passed") and (not complete or not result.get("final_qualified")):
+        errors.append("invalid_task_passed")
+    if final_ok:
+        checks = result.get("final_checks")
+        value = result.get("final_quality_score")
+        if (not isinstance(checks, dict) or checks.get("verified") is not True
+                or checks.get("qualified") is not result.get("final_qualified")
+                or not valid_score(value)
+                or value != (checks.get("g") if result.get("final_qualified") else 0.0)
+                or (result.get("final_qualified") and value <= 0)):
+            errors.append("invalid_final_quality_score")
+    if otq_ok:
+        if (any(not valid_score(result.get(k)) for k in ("total_score", "total_score_raw", "otq_score"))
+                or result["otq_score"] != result["total_score"]):
+            errors.append("invalid_otq_score")
+    if errors or any(not history_boundary_error(error) for error in grading_errors):
+        final_ok = otq_ok = False
+    elif grading_errors:
+        otq_ok = False
+    if not final_ok:
+        result.update(final_quality_score=None, final_qualified=False)
+    if not otq_ok:
+        result.update(total_score_raw=None, total_score=0.0, otq_score=None)
+    if not (final_ok and otq_ok):
+        result.update(schema_version="ic_atlas-rubric-result/1.0",
+                      scoring_policy_version=SCORING_POLICY_VERSION,
+                      grading_status="grading_error", task_passed=False)
+    result.update(final_quality_available=final_ok, otq_available=otq_ok,
+                  score_available=final_ok and otq_ok,
+                  grading_errors=list(dict.fromkeys(previous + list(grading_errors) + errors)))
     if invalid_result and result_path.is_file() and not result_path.is_symlink():
         original = output_dir / "rubric_result.invalid.json"
         if not original.exists():
             result_path.replace(original)
-    reward = result["final_quality_score"] if not errors and result["final_qualified"] else 0.0
+    reward = result["final_quality_score"] if final_ok else 0.0
     result.update(reward_metric="final_quality_score", reward_score=reward)
     write_json(result_path, result)
     (output_dir / "reward.txt").write_text(f"{reward:.4f}\n")

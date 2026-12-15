@@ -1,6 +1,12 @@
 {
   "top": "EF_QSPI_XIP_CTRL",
+  "window_rule": "R081: 16 subsequent fetches",
+  "min_window_cycles": 2,
+  "max_window_cycles": 1583,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 2.8,
-  "id": "EF_QSPI_XIP_CTRL_opt_power_v2"
+  "id": "EF_QSPI_XIP_CTRL_opt_power_v2",
+  "reset_signal": "rst_n",
+  "reset_inactive": 1
 }

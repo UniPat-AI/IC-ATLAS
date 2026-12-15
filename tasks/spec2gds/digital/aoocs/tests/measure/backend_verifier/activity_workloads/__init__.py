@@ -19,6 +19,10 @@ def load_profile(path: str | Path) -> dict:
     if value.get("schema_version") != 1:
         raise WorkloadError("unsupported activity workload schema")
     if value.get("instrumenter") == "public_gate_replay_v2":
+        lo, hi = value.get("min_window_cycles"), value.get("max_window_cycles")
+        if (type(lo) is not int or lo < 2 or "max_window_cycles" not in value
+                or (hi is not None and (type(hi) is not int or hi < lo))):
+            raise WorkloadError("invalid gate cycle contract")
         original = value["functional_profile"]
         shared = ("design_top", "source_tb_sha256", "expected_period_ns", "clock_signal",
                   "reset_signal", "reset_inactive")
@@ -52,7 +56,10 @@ def parse_window_markers(text: str, profile: dict) -> dict:
     cycles = end["cycle"] - start["cycle"]
     duration = end["time_ns"] - start["time_ns"]
     if profile.get("instrumenter") == "public_gate_replay_v2":
-        if not (profile["min_window_cycles"] <= cycles <= profile["max_window_cycles"] and
+        if not ((profile["min_window_cycles"] <= cycles and (
+                (profile.get("instrumenter") == "public_gate_replay_v2"
+                 and profile["max_window_cycles"] is None)
+                or cycles <= profile["max_window_cycles"])) and
                 math.isclose(duration, cycles * profile["expected_period_ns"], rel_tol=0, abs_tol=1e-6)):
             raise WorkloadError("invalid gate replay duration")
         return {"begin_ns": start["time_ns"], "end_ns": end["time_ns"],

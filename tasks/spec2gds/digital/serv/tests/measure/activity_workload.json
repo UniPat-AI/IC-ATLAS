@@ -16,7 +16,7 @@
   "time_normalization": "source_to_grading",
   "window_policy": "operation",
   "min_window_cycles": 2,
-  "max_window_cycles": 1000000,
+  "max_window_cycles": 300000,
   "waveform_file": "shared_activity.vcd",
   "functional_profile": {
     "schema_version": 1,
@@ -64,9 +64,10 @@
   },
   "measurement_description": "Fixed gate-level power workload from the first measured transaction through completion.",
   "driver_sha256": {
-    "profile.json": "8deb7d5f7b91adfc57b08af1c0039178e919c4dae7e334a96db30f542b87c4fe",
-    "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
-    "workload.py": "ffd9c93a47c413703481300ef86e60f199d1a708daa33625a0f7d40c70fd2679"
-  }
+    "profile.json": "a42bedba217a86d959ea5a9643fb33d6bf55b714ff750758517bb654c8c61f8d",
+    "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
+    "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
+    "workload.py": "c821e18d0a1f2f79b39bb1a9688533dd526a2313c0d57a1d75673105d79ec658"
+  },
+  "window_rule": "R085: reset release to store ACK"
 }

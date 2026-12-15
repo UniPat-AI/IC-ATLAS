@@ -1,6 +1,12 @@
 {
   "top": "cam",
+  "window_rule": "W-5: 128 searches and 16 updates",
+  "min_window_cycles": 2,
+  "max_window_cycles": 1184,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 5.0,
-  "id": "cam_opt_power_v2"
+  "id": "cam_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }

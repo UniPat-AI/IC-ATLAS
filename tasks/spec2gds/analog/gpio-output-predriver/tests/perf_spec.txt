@@ -1,7 +1,7 @@
 # Exact live-oracle ratios; no score band or ratio/total cap.
 # metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
 # Physical or functional failure0; both passproduct(all ratios including area).
-# higher=c/o; lower=o/c; target=min(c/o,o/c). Period remains a target.
+# higher=c/o; lower=o/c; target=min(c/o,o/c).
 bench_gds reference_layout.gds
 
 gate   predrive_dynamics.vpu3_on_max   range  -0.5  0.5

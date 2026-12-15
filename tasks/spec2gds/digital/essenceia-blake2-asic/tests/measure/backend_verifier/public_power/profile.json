@@ -1,6 +1,12 @@
 {
   "top": "tt_um_essen",
+  "window_rule": "100-byte message and 32-byte digest",
+  "min_window_cycles": 2,
+  "max_window_cycles": 140288,
+  "resource_timeout_seconds": 300,
   "clock": "clk",
   "period_ns": 15.0,
-  "id": "essenceia_blake2_asic_opt_power_v2"
+  "id": "essenceia_blake2_asic_opt_power_v2",
+  "reset_signal": "rst_n",
+  "reset_inactive": 1
 }

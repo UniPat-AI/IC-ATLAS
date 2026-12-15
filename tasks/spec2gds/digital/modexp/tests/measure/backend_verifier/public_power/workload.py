@@ -16,12 +16,14 @@ def run(dut, **kwargs):
         cases.append((n,a,b,m,a*b*pow(1<<(32*n),-1,m)%m))
     dut.begin()
     for length,a,b,m,expected in cases:
-        dut.wait("ready",1)
+        check(dut.read("ready"), "not ready for next product")
         # MSW at index zero. A sampled address supplies data in the following cycle.
         dut.step(0, length=length, calculate=1)
-        writes, busy = {}, False
+        writes = {}
         start = dut.cycles+1
-        for i in range(20000):
+        # i=0 drives the accepting edge. i=1 is the unconstrained
+        # first falling edge. Observe through R046's last legal edge.
+        for i in range(1_800_000 + 2):
             data = {}
             for port, operand in (("opa",a),("opb",b),("opm",m)):
                 raw = dut.values[port+"_addr"].lower()
@@ -32,12 +34,12 @@ def run(dut, **kwargs):
                 addr = dut.read("result_addr")
                 check(addr<length, "out-of-range product write")
                 writes[addr] = dut.read("result_data")
-            if busy and dut.read("ready"):
+            if i >= 2 and dut.read("ready"):
                 break
-            busy |= not dut.read("ready")
+            check(i < 1_800_001, "Montgomery product exceeded R046")
             dut.step()
             dut.step(0, calculate=0, **data)
-        check(busy and dut.read("ready") and len(writes)==length, "missing Montgomery product")
+        check(dut.read("ready") and len(writes)==length, "missing Montgomery product")
         result = sum(writes[i] << (32*(length-1-i)) for i in range(length))
         check(result==expected, f"incorrect {length}-word Montgomery product")
         elapsed += dut.cycles-start

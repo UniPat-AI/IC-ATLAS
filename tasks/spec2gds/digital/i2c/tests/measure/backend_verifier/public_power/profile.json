@@ -1,6 +1,12 @@
 {
   "top": "i2c_master_axil",
+  "window_rule": "Two STOPs, including bus acquisition",
+  "min_window_cycles": 2,
+  "max_window_cycles": null,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 10.0,
-  "id": "i2c_opt_power_v2"
+  "id": "i2c_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }

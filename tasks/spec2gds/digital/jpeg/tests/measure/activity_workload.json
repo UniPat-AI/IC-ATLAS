@@ -16,7 +16,7 @@
   "time_normalization": "source_to_grading",
   "window_policy": "operation",
   "min_window_cycles": 2,
-  "max_window_cycles": 1000000,
+  "max_window_cycles": 998,
   "waveform_file": "shared_activity.vcd",
   "functional_profile": {
     "schema_version": 1,
@@ -69,9 +69,10 @@
   "measurement_description": "Fixed gate-level power workload from the first measured transaction through completion.",
   "driver_sha256": {
     "blocks.json": "d98a7fd9ee9a1b3cf5c149450dc6c89295f63cb3cf1715794e9d607818600f71",
-    "profile.json": "cd47cd0c1729abd6b9df3fa469992a15608e4778c61be8d700774f78ec551cc8",
-    "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
-    "workload.py": "6ef8407967be6c7694f0152097b60a4f9db4226f348011c31bd2ebc319765fcb"
-  }
+    "profile.json": "5a61dfb8bd4c57a065dc0b6baa0ebada81e2c8fea7c4a3a38cecde4a8290ab3c",
+    "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
+    "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
+    "workload.py": "b757ac1608ef3650fa98e9bf9dcbe63fba5dce1c4ef5eae85dc7f747347a17aa"
+  },
+  "window_rule": "Interface 9: 12 blocks, last strobe to last symbol"
 }

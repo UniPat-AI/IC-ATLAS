@@ -49,6 +49,8 @@ def install(outer, policy_path='/tests/cycle_weights.json'):
         if abs(unweighted-audit['unweighted_fraction'])>1e-6:
             raise ValueError('backend and case verdicts disagree')
         audit['policy_sha256']=hashlib.sha256(raw).hexdigest()
+        summary = dict(functional_score=audit['score'], passed=audit['passed_cases'], total=audit['total_cases'])
+        Path('/logs/verifier/functional-summary.json').write_text(json.dumps(summary, allow_nan=False))
         latest.clear();latest.update(audit)
         return audit['score']
     def save(path,record,*args,**kwargs):

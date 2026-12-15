@@ -21,7 +21,7 @@ def run(dut, **kwargs):
     dut.begin()
     start = dut.cycles
     fetches = ack_i = ack_d = word = rdata = 0
-    for _ in range(6000):
+    for _ in range(dut.upper):  # R085 includes the acknowledging edge
         dut.step(0, i_rst=0, i_ibus_ack=ack_i, i_ibus_rdt=word, i_dbus_ack=ack_d, i_rdata=rdata)
         fetch, store = dut.read("o_ibus_cyc"), dut.read("o_dbus_cyc")
         if ack_i:

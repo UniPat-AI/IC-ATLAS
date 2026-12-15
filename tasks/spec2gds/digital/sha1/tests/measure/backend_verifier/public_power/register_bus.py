@@ -32,7 +32,14 @@ class Bus:
         self.write(8, value)
         start = self.dut.cycles
         self.dut.step(quiet, cs=1, we=0, **{self.addr: 9})
-        self.dut.wait("read_data", done, mask=done)
+        # Count from the command edge, including the quiet interval. SHA-1
+        # and SipHash specify a status handshake without a fixed cycle limit.
+        bound = {"prince": 32, "aes": 1024, "chacha": 64, "sha256": 80,
+                 "xtea": 66, "sha1": None, "siphash": None}[self.dut.top]
+        self.dut.wait("read_data", done, mask=done,
+                      limit=None if bound is None else bound - quiet)
+        if self.dut.top == "xtea":
+            check(self.dut.cycles - start == 66, "XTEA must complete on edge 66")
         self.cycles += self.dut.cycles - start
         self.ops += 1
 

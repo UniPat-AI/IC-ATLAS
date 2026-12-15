@@ -1,6 +1,12 @@
 {
   "top": "montprod",
+  "window_rule": "R046: five products",
+  "min_window_cycles": 2,
+  "max_window_cycles": 9000005,
+  "resource_timeout_seconds": 5400,
   "clock": "clk",
   "period_ns": 4.0,
-  "id": "secworks_modexp_opt_power_v2"
+  "id": "secworks_modexp_opt_power_v2",
+  "reset_signal": "reset_n",
+  "reset_inactive": 1
 }

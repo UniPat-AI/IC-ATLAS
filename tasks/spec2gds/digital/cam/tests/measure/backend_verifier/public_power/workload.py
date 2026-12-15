@@ -7,11 +7,12 @@ OUTPUTS = "write_busy match_many:32 match_single:32 match_addr:5 match"
 def run(dut, **kwargs):
     dut.step(4,rst=1)
     dut.step(rst=0)
+    dut.wait("write_busy",0,limit=1024)  # R-4
     def write(i,key,delete=0):
-        dut.wait("write_busy",0)
         dut.step(write_addr=i,write_data=key,write_enable=1,write_delete=delete)
-        dut.step(write_enable=0,write_delete=0)
-        dut.wait("write_busy",0)
+        dut.step(0,write_enable=0)
+        dut.wait("write_busy",0,limit=64)  # W-5: discover the completion cycle m.
+        dut.step()  # W-8: hold address, data and delete through edge m+1.
     table={i: ((i+1)*0x987ac3117650f20b)%2**64 for i in range(32)}
     for i,k in table.items():
         write(i,k)

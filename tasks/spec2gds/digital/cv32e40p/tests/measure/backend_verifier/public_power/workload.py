@@ -21,14 +21,13 @@ def run(dut, **kwargs):
     dut.begin()
     start = dut.cycles
     dut.step(0, fetch_enable_i=1)
-    for _ in range(6000):
+    while True:  # The first fetch has no prescribed latency.
         fetch, data = dut.read("instr_req_o"), dut.read("data_req_o")
         word = dut.read("instr_addr_o")//4 if fetch else 0
         if data:
-            check(dut.read("data_we_o") and dut.read("data_addr_o")==256 and dut.read("data_be_o")==15
+            check(dut.read("data_we_o") and dut.read("data_addr_o", 0xfffffffc)==256 and dut.read("data_be_o")==15
                   and dut.read("data_wdata_o")==signature, "incorrect RV32 signature store")
         dut.step(instr_gnt_i=fetch, data_gnt_i=data)
         if data:
             return dict(work_unit="retired_instruction", total_op_cycles=dut.cycles-start, op_count=len(program))
         dut.step(0,instr_rvalid_i=fetch, instr_rdata_i=program[word] if word<len(program) else 0x00000013)
-    check(False, "RV32 program failed to deliver its signature")

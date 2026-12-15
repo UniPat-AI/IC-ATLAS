@@ -23,6 +23,5 @@ def run(dut, **kwargs):
     while dut.read("state") != 0:
         pc = dut.read("code_add")
         dut.step(code=program[pc] if pc<len(program) else 0xff)
-        check(dut.cycles-start<4352, "program watchdog")
     check(dut.read("r_out")==expected, "incorrect result after STOP")
     return dict(work_unit="program", total_op_cycles=dut.cycles-start, op_count=1)

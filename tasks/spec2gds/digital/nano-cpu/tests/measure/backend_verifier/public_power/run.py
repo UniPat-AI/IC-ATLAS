@@ -1,5 +1,6 @@
 """Public, deterministic gate workload. Run with a trusted exported gate netlist."""
 import argparse
+import signal
 import hashlib
 import json
 import os
@@ -30,10 +31,7 @@ def capture(netlist, library, destination):
             os.chdir(work)
             with public_sim.simulate(config, workload, period_ps=period) as dut:
                 workload.run(dut, period_ps=period)
-                if not hasattr(dut, 'start') or dut.cycles - dut.start < 2:
-                    raise ValueError("incomplete work window")
-                cycles = dut.cycles - dut.start
-                dut.step()  # force the final boundary into Icarus' VCD
+                cycles = dut.finish()
             start = dut.start * period
             finish = start + cycles * period
             stamp = None
@@ -52,7 +50,9 @@ def capture(netlist, library, destination):
         finally:
             os.chdir(old)
     return dict(workload=config['id'], cycles=cycles, period_ns=period/1000,
-                warmup_cycles=dut.start, duration_ns=cycles*period/1000,
+                phase_cycles=dict(reset=dut.reset_cycles, warmup=dut.start-dut.reset_cycles,
+                                 measurement=cycles, flush=dut.cycles-dut.start-cycles),
+                total_cycles=dut.cycles, warmup_cycles=dut.start, duration_ns=cycles*period/1000,
                 netlist_sha256=hashlib.sha256(netlist.read_bytes()).hexdigest())
 
 
@@ -62,7 +62,15 @@ if __name__ == '__main__':
     parser.add_argument('--library', type=Path, default=Path('/opt/pdk/sky130hd/verilog/sky130_fd_sc_hd_glsim.v'))
     parser.add_argument('--out', type=Path, default=Path('activity.vcd'))
     args = parser.parse_args()
-    result = capture(args.netlist, args.library, args.out)
+    # CLI resource protection, independent of the candidate's clock count.
+    def timed_out(signum, frame):
+        raise TimeoutError("power simulation wall time exhausted; measurement incomplete")
+    signal.signal(signal.SIGALRM, timed_out)
+    signal.alarm(json.loads((HERE / 'profile.json').read_text())['resource_timeout_seconds'])
+    try:
+        result = capture(args.netlist, args.library, args.out)
+    finally:
+        signal.alarm(0)
     for event, cycle in [('begin',0),('end',result['cycles'])]:
         print('POWER_WINDOW='+json.dumps(dict(event=event,cycle=cycle,time_ns=0 if not cycle else result['duration_ns'])))
     print(json.dumps(result, sort_keys=True))

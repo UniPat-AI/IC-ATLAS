@@ -16,7 +16,7 @@
   "time_normalization": "source_to_grading",
   "window_policy": "operation",
   "min_window_cycles": 2,
-  "max_window_cycles": 1000000,
+  "max_window_cycles": 39168,
   "waveform_file": "shared_activity.vcd",
   "functional_profile": {
     "schema_version": 1,
@@ -61,9 +61,10 @@
   },
   "measurement_description": "Fixed gate-level power workload from the first measured transaction through completion.",
   "driver_sha256": {
-    "profile.json": "43b8d8c1e8ca5f6c372b9119ab9f619718524da77a2b00aa9e34b409006e9b45",
-    "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
-    "workload.py": "029ad15f3b091082969d30f87a1d13efa59501feb25972d56236da39f9d6892b"
-  }
+    "profile.json": "7d906fbb86f93daf36f813db7b5bf21476ecb988134b42a4ecf30205479d6db8",
+    "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
+    "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
+    "workload.py": "a913b2f9b415e8da7db61457d04c134c364da3f7d7d925a42e4e4bfc81f70cc9"
+  },
+  "window_rule": "38 instructions including STOP"
 }

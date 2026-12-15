@@ -21,10 +21,11 @@ def run(dut, **kwargs):
         dut.step()
         start = dut.cycles
         while not dut.read("resp_val"):
-            check(not dut.read("req_rdy") and dut.cycles - start < 131072, "invalid busy interval")
+            check(not dut.read("req_rdy") and dut.cycles - start + 1 < 131072, "invalid busy interval")
             dut.step()
         check(not dut.read("req_rdy") and dut.read("resp_msg") == math.gcd(a,b), "incorrect response")
         dut.step()
-        total += dut.cycles - start
+        if j:
+            total += dut.cycles - start
     check(dut.read("req_rdy") == 1 and dut.read("resp_val") == 0, "last response not retired")
     return dict(work_unit="gcd_transaction", op_count=len(pairs)-1, total_op_cycles=total)

@@ -1,7 +1,7 @@
-"""wlm_stage.py: post-grading stage for the 2026-11-25 PPA rule (wire load + hold gate). Runs inside the verifier
+"""Wire-load PPA measurement and hold checks. Runs inside the verifier
 container after the original grader has written /logs/verifier, using the grader's own artifacts and OpenSTA.
 
-Rule (owner, 2026-11-25): timing and power use the Liberty wire-load model (set_wire_load_model) on top of the original
+Timing and power use the Liberty wire-load model (set_wire_load_model) on top of the original
 constraints; the hold check uses ideal clocks with the same wire load and constraints; any endpoint with negative hold
 slack sets the PPA score to 0, so a fully functional design gets 0.5. Otherwise reward = 0.5 + 0.5 / prod(c/r) over
 power, area and delay, against the wire-load metrics of the (hold-clean) oracle in /tests/wlm-stage.json.

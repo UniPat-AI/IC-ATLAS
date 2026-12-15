@@ -119,8 +119,9 @@ The final delivery has its own quality score and adds no extra historical count
 or endpoint interval. Harbor's `reward.txt` reports `final_quality_score` for
 the exact qualified final design. The reference scores 1; a better qualified
 design can score above 1. An unqualified or missing final scores 0, even when
-earlier checkpoints qualified. Grading errors produce a zero reward and an
-explicit unavailable/error status. OTQ remains a separate efficiency metric.
+earlier checkpoints qualified. A history-only grading error leaves the verified
+final reward intact and marks OTQ unavailable. If the final cannot be verified,
+the report marks its quality unavailable and Harbor writes a zero reward.
 The auxiliary `task_passed` target additionally requires a qualified final and
 OTQ >= 1.01; it does not gate the final-design reward.
 

@@ -16,7 +16,7 @@
   "time_normalization": "source_to_grading",
   "window_policy": "operation",
   "min_window_cycles": 2,
-  "max_window_cycles": 1000000,
+  "max_window_cycles": null,
   "waveform_file": "shared_activity.vcd",
   "functional_profile": {
     "schema_version": 1,
@@ -62,9 +62,10 @@
   },
   "measurement_description": "Fixed gate-level power workload from the first measured transaction through completion.",
   "driver_sha256": {
-    "profile.json": "3ce2714604f5b1f9041e305b1d156492663bf43a860ef643ec292e134405de31",
-    "public_sim.py": "4576189eecb2aa41d9113b5f37fbb349f3ca3063a298c2eea28242f7f3fe6abe",
-    "run.py": "ff60c1aa9b5769597f529108f7669ab24d38f38a1d52235641c72269b33b37d6",
-    "workload.py": "c5ddb110b60094284730cbca3ec7906fd5b269418f182b928b40a579541e472b"
-  }
+    "profile.json": "c5b3560a51c3a4a18854d8ac5f5edaaeebabaf5b1f13d3989f4615d34c0d6cf4",
+    "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
+    "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
+    "workload.py": "f8161f821add6fd505f1c53d6388d0ecff4329af6acab6ea405d20bdb8ab8106"
+  },
+  "window_rule": "All 120 output beats under backpressure"
 }

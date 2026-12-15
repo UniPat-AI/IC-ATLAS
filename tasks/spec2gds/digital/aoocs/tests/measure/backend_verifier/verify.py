@@ -22,8 +22,9 @@ import time
 import zlib
 
 if __package__:
-    from . import checkpoint_checks, private_regression, static_ir
+    from . import activity_evidence, checkpoint_checks, private_regression, static_ir
 else:
+    import activity_evidence
     import checkpoint_checks
     import private_regression
     import static_ir
@@ -634,6 +635,10 @@ def verify(args):
                     first_env, limits["functional"],
                     lambda text, r: {"passed": r["returncode"] == 0, "complete": r["returncode"] == 0})
                 if not power_run["passed"]:
+                    receipt = power_run.get("execution")
+                    if receipt and not receipt.get("output_error") and activity_evidence.power_wall_timeout(
+                            receipt, (output / "power_stimulus.log").read_text(errors="replace")):
+                        raise VerificationError(activity_evidence.POWER_TIMEOUT_ERROR)
                     raise VerificationError("shared power simulation failed, see power_stimulus.log")
                 power_text = (output / "power_stimulus.log").read_text()
                 window = activity_workloads.parse_window_markers(power_text, activity_profile)

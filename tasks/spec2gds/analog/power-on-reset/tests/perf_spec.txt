@@ -2,7 +2,7 @@
 # metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
 # band <axis> 0 0: compatibility records; exact ratios have no scoring margin.
 # Unbounded weighted product: reward=prod(ratio**exponent, area included); exponents in continuous_score.AXIS_EXPONENTS.
-# Physical and functional checks form one gate: either fails 0; both pass give a 0.5 base.
+# A failed required physical or functional check gives a score of zero.
 # Lower-is-better ratios are oracle/candidate, higher-is-better candidate/oracle; no cap or 1% scoring bonus.
 bench_gds reference_layout.gds
 

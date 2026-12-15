@@ -77,4 +77,8 @@ Omit `--run` to preview the command. For Codex, use `--agent codex` and point `-
 
 Open `$OUT/<trial-name>/result.json` for the trial outcome and `verifier/` in the trial directory for individual checks. A completed trial has `exception_info: null`. A Spec-to-GDS oracle reports final quality under `reward` (digital) or `final_score` (analog). The reference scores 1. A better qualified design can score higher.
 
+For digital tasks, `verifier/rubric_result.json` records `final_quality_available` and `otq_available`. A history-clock failure leaves the verified final reward intact. If the final measurement fails, Harbor writes a zero reward and the report records `final_quality_score: null`. For analog tasks, `verifier/grade_result.json` records `final_score_available` and `otq_score_available`; a history-only failure leaves the verified final in `verifier/reward.json` and omits OTQ.
+
+For black-box tasks, `verifier/wlm-stage.json` records functional progress and the PPA stage status. If PPA measurement fails after functional testing completes, the report retains the functional score and the passed and total case counts.
+
 Optimization Trajectory Quality (OTQ) averages the best verified checkpoint quality over the agent's actual CPU time, then multiplies it by the fraction of admitted unique checkpoints that qualified. The adapters seal the single-step agent interval before grading. Keep the task's resource limits and mounts when using these adapters.

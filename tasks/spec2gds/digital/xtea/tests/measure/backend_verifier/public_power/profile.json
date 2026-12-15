@@ -1,6 +1,12 @@
 {
   "top": "xtea",
+  "window_rule": "R011: eight fixed 66-cycle operations",
+  "min_window_cycles": 580,
+  "max_window_cycles": 580,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 25.9,
-  "id": "xtea_opt_power_v2"
+  "id": "xtea_opt_power_v2",
+  "reset_signal": "reset_n",
+  "reset_inactive": 1
 }

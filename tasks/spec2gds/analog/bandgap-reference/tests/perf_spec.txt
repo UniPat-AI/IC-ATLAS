@@ -2,8 +2,8 @@
 # metric <axis> <key> <lower|higher|target> <identity|magnitude|db20> <positive|nonnegative>
 # band <axis> <relative margin> <absolute margin>, in the transformed measurement units.
 # Exact oracle/candidate or candidate/oracle ratios; no scoring margin or cap.
-# Physical and functional checks form one gate: either fails 0; both pass give a 0.5 base.
-# The remaining 0.5 is combined as the product of all uncapped electrical and area ratios, each raised to its exponent in continuous_score.AXIS_EXPONENTS.
+# A failed required physical or functional check gives a score of zero.
+# Qualified designs score the product of the electrical and area ratios raised to their respective exponents.
 bench_gds reference_layout.gds
 
 # Common BG science gates; axes/formula below remain branch-specific.

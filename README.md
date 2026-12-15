@@ -57,6 +57,8 @@ harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
 
 Each model ran twice on each design. The table reports means over 48 digital runs and 18 analog runs per model. Final quality compares the delivered design to its reference (1.0). Optimization Trajectory Quality (OTQ) measures how early the agent found improvements that passed verification.
 
+The digital results below use the original CAM power workload. To compare an archived CAM design with the current reference, remeasure its routed OpenDB database with the current task.
+
 | Model | Digital final quality | Digital OTQ | Analog final quality | Analog OTQ |
 | --- | ---: | ---: | ---: | ---: |
 | Claude Opus 5.5 | **0.4554** | **0.2110** | **0.6343** | **0.3700** |

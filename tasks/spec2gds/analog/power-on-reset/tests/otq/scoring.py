@@ -1,4 +1,5 @@
 """GDS admission and CPU-end OTQ discounted by historical qualification."""
+import math
 import re
 
 from history_core import aggregate_history, digest_json, evaluation_identity
@@ -72,7 +73,7 @@ def aggregate(config, policy, history, final, interval, admitted_count, duplicat
     qualified = sum(point['qualified'] for point in result['checkpoint_checks']) if complete else None
     ratio = (qualified / count if count else 0.0) if complete else None
     raw = result['history_qualified_score'] * ratio if complete else None
-    score = round(raw, 4) if complete else 0.0
+    score = round(raw, 4) if complete else None
     result.pop('failure_alpha', None)
     result.pop('failure_multiplier', None)
     result.update(scoring_policy_version=SCORING_POLICY_VERSION,
@@ -82,7 +83,22 @@ def aggregate(config, policy, history, final, interval, admitted_count, duplicat
     result['agent_timing'] = interval
     result['otq_score'] = score if complete else None
     native = final.get('native')
-    result['final_score'] = (native['final_score'] if native and native['grading_status'] == 'complete'
-                             else 0.0 if final.get('archive_error') else None)
+    final_score = None
+    if result['final_checks']['verified']:
+        if final.get('archive_error'):
+            final_score = 0.0
+        elif native and native['grading_status'] == 'complete':
+            value = native.get('final_score')
+            if (type(value) in (int, float) and math.isfinite(value) and value >= 0
+                    and (result['final_qualified'] or value == 0)):
+                final_score = value
+    if final_score is None:
+        if not any(reason.startswith('final:') for reason in result['grading_errors']):
+            result['grading_errors'].append('final:native_score_unavailable')
+        result.update(grading_status='grading_error', score_available=False, final_qualified=False, task_passed=False)
+    result['final_score'] = final_score
+    result['final_quality_score'] = final_score
+    result['final_score_available'] = final_score is not None
+    result['otq_score_available'] = complete
     result['final_scoring_policy'] = 'direct-ratio-product-qualification-v3'
     return result

@@ -675,7 +675,12 @@ def shared_workload_rejected(reader, snapshots):
     if activity != stages.get("activity") or activity.get("passed") is not False:
         raise EvidenceError("activity rejection receipt mismatch")
     stage, run, log = activity_evidence.power_stimulus_execution(reader, profile, require_complete=False)
-    if run["timed_out"] or run.get("output_error"):
+    if not run.get("output_error") and activity_evidence.power_wall_timeout(run, log):
+        if (stage.get("passed") is not False or stage.get("complete") is not False
+                or activity.get("complete") is not False or activity.get("error") != activity_evidence.POWER_TIMEOUT_ERROR):
+            raise EvidenceError("power simulation timeout evidence disagrees")
+        raise EvidenceError(activity_evidence.POWER_TIMEOUT_ERROR)
+    if run.get("output_error"):
         return False
     if run["returncode"] == 1:
         last = log.rstrip().rpartition("\n")[2]

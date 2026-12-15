@@ -1,6 +1,12 @@
 {
   "top": "lfsr_crc",
+  "window_rule": "512 bytes and seven gaps",
+  "min_window_cycles": 533,
+  "max_window_cycles": 533,
+  "resource_timeout_seconds": 3600,
   "clock": "clk",
   "period_ns": 4.0,
-  "id": "lfsr_crc_opt_power_v2"
+  "id": "lfsr_crc_opt_power_v2",
+  "reset_signal": "rst",
+  "reset_inactive": 0
 }
