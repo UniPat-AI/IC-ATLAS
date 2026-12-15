@@ -1,15 +1,33 @@
 {
-  "format": "chip-ram-boundary-input-configuration-v1",
-  "task_kind": "redmule",
-  "configuration_id": "default",
   "canonical_stimulus_policy_sha256": "5901c8028da31c301f39add481ee6dca7be25c9056481fa30241b624b5f1d679",
+  "configuration_context_sha256": "392ca66596495f65d779409a10901e4a8013de0c3307cc2be8024f776066715a",
+  "configuration_id": "default",
   "context": {
-    "task_kind": "redmule",
     "configuration_id": "default",
-    "parameters": {},
+    "defined_reference_symbols": "01",
     "defines": [],
+    "end_policy": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+    "first_drive_at_zero": true,
     "include_dirs": [],
-    "transport": "absolute-pin-events-v1",
+    "initial_events": [
+      {
+        "first_vector_policy": "first fullD vector installed and eval at0, then first recorded D independently repeated",
+        "lifecycle": {
+          "DUT_initialization_flags": [],
+          "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+          "constructor_first_vector_drive": true,
+          "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
+          "consume_first_record_for_constructor": false,
+          "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
+          "process": "Fresh independent reference simulation and work directory per complete case.",
+          "reference": "Gate-level reference core with the Nangate cell model, -g2012 -gno-specify -DTETRAMAX and the named-settle event testbench. Sequential state is unknown until driven; every case resets at t0.",
+          "replay_first_D_again": true,
+          "time_zero": 0
+        },
+        "op": "fresh-source-native-constructor",
+        "time_fs": 0
+      }
+    ],
     "input_format": "redmule-v2-core-absolute-native-events-v1",
     "inputs": [
       [
@@ -121,6 +139,7 @@
         1
       ]
     ],
+    "maximum_record_bytes": 65536,
     "outputs": [
       [
         "output20",
@@ -227,42 +246,14 @@
         32
       ]
     ],
-    "initial_events": [
+    "parameters": {},
+    "protocol_files": [
       {
-        "op": "fresh-source-native-constructor",
-        "time_fs": 0,
-        "first_vector_policy": "first fullD vector installed and eval at0, then first recorded D independently repeated",
-        "lifecycle": {
-          "process": "Fresh independent reference simulation and work directory per complete case.",
-          "time_zero": 0,
-          "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
-          "constructor_first_vector_drive": true,
-          "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
-          "consume_first_record_for_constructor": false,
-          "replay_first_D_again": true,
-          "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
-          "DUT_initialization_flags": [],
-          "reference": "Gate-level v2 reference core (former external FIFO payload arrays inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0)."
-        }
+        "path": "environment/reference/model-source/tb_gen.sv",
+        "sha256": "00c93327f2731d267816d0de6534341ad4c5b1bc19775dc531ae05f28c77fb41"
       }
     ],
-    "end_policy": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
-    "state_lifecycle": {
-      "process": "Fresh independent reference simulation and work directory per complete case.",
-      "time_zero": 0,
-      "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
-      "constructor_first_vector_drive": true,
-      "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
-      "consume_first_record_for_constructor": false,
-      "replay_first_D_again": true,
-      "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
-      "DUT_initialization_flags": [],
-      "reference": "Gate-level v2 reference core (former external FIFO payload arrays inside) with the official Nangate model, -g2012 -gno-specify -DTETRAMAX, named-settle event testbench; sequential state unknown until real pin activity (every case resets at t0)."
-    },
     "record_alphabet": "01x",
-    "first_drive_at_zero": true,
-    "maximum_record_bytes": 65536,
-    "defined_reference_symbols": "01",
     "reference_files": [
       {
         "path": "solution/hardware/oracle.v",
@@ -273,12 +264,21 @@
         "sha256": "2ce971732eb1d4dbe8011db1611cc7c66e27858e15f39beceeca6184441daad1"
       }
     ],
-    "protocol_files": [
-      {
-        "path": "environment/reference/model-source/tb_gen.sv",
-        "sha256": "00c93327f2731d267816d0de6534341ad4c5b1bc19775dc531ae05f28c77fb41"
-      }
-    ]
+    "state_lifecycle": {
+      "DUT_initialization_flags": [],
+      "EOF": "Stop after the final recorded operation at its exact timestamp; no extra drive/read/advance or drain interval.",
+      "constructor_first_vector_drive": true,
+      "constructor_operation": "The first complete D vector is installed at t=0 before the original records (first_original_D_installed_at_model_time_zero_then_original_events_unchanged).",
+      "consume_first_record_for_constructor": false,
+      "initial_inputs": "The first complete D0 vector of the case (every functional input). No inferred defaults.",
+      "process": "Fresh independent reference simulation and work directory per complete case.",
+      "reference": "Gate-level reference core with the Nangate cell model, -g2012 -gno-specify -DTETRAMAX and the named-settle event testbench. Sequential state is unknown until driven; every case resets at t0.",
+      "replay_first_D_again": true,
+      "time_zero": 0
+    },
+    "task_kind": "redmule",
+    "transport": "absolute-pin-events-v1"
   },
-  "configuration_context_sha256": "3ba35fc5f83eb7ccd54885196da41f562edb8d0086b8067b52c7c5794156ca61"
+  "format": "chip-ram-boundary-input-configuration-v1",
+  "task_kind": "redmule"
 }

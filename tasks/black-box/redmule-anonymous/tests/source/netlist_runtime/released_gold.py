@@ -1,4 +1,4 @@
-"""Authenticate the exact released native D/R targets; authoring proof stays private."""
+"""Authenticate the native drive and sample targets for each reference case."""
 from copy import deepcopy
 from pathlib import Path
 import gzip
@@ -175,7 +175,7 @@ def validate_current(*, producer_path, gold_root, historical_registry_path,
         case_ids=expected, case_count=len(checked_rows), cases=checked_rows,
         current_defined_bits=sum(r['defined_bits'] for r in checked_rows),
         output_qualification=release['qualification'], release_integrity_checked=True,
-        source_derivation_proof_sha256=release['authoring_proof_sha256'],
+        source_derivation_proof_sha256=release['reference_proof_sha256'],
         qualified_bits_are_explicit_scoring_change=True, original_events_and_samples_preserved=True)
     if output is not None:
         with Path(output).open('x') as stream:
@@ -218,5 +218,5 @@ def validate_report_targets(report, check):
     result = deepcopy(report)
     result['current_gold_production'] = deepcopy(check)
     result['current_gold_origin'] = 'verified_oracle_netlist'
-    result['historical_registry_role'] = 'Exact immutable qualified current targets; authoring source proof retained outside runtime.'
+    result['historical_registry_role'] = 'Identifies the verified reference outputs for each functional case.'
     return result
