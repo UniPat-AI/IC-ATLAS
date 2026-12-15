@@ -62,8 +62,8 @@ def release_context(grader, config):
             and release.get('producer') == 'verified_oracle_netlist_then_output_qualification'
             and release.get('qualification_semantics') == 'mask_only_definite_zero_scalar_or_conjunction',
             'explicit verified native gold release required')
-    require(re.fullmatch('[0-9a-f]{64}', release.get('authoring_proof_sha256', '')) is not None,
-            'sealed external authoring proof identity required')
+    require(re.fullmatch('[0-9a-f]{64}', release.get('reference_proof_sha256', '')) is not None,
+            'sealed reference proof identity required')
     require(release['producer_binding'] == config['producer_binding'], 'released producer binding differs')
     producer = release['producer_binding']
     intake_config = document(grader['intake_config'])
@@ -197,7 +197,7 @@ def check(grader, config, output):
         producer_binding=config['producer_binding'], case_ids=ids, case_count=len(ids), cases=checked_rows,
         current_defined_bits=release['totals']['defined_bits'], output_qualification=release['qualification'],
         port_bijection=release['port_bijection'], runtime_checks_final_targets_only=True,
-        authoring_proof_sha256=release['authoring_proof_sha256'], original_events_and_samples_preserved=True,
+        reference_proof_sha256=release['reference_proof_sha256'], original_events_and_samples_preserved=True,
         qualified_bits_are_explicit_scoring_change=True)
     with Path(output).open('x') as stream:
         json.dump(result, stream, sort_keys=True, indent=2, allow_nan=False)
