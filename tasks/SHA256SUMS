@@ -510,10 +510,6 @@ ee47db0ba34422c1ccc82fb5d75a2d3115dffea41333a47b45ec481c10ac0448  black-box/came
 972b49bbb84a1c432a928e4e1a43bc01c0c978318300c33a4c0b45e6b5587e52  black-box/camellia-anonymous/tests/source/hidden/producer-observed/walking_key_word7_256.bits
 30e2ca9812e95d307eb05c1377b7fdb4a7d606a382aea8bd6b8db3a43f124552  black-box/camellia-anonymous/tests/source/ppa-policy-v5.json
 1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529  black-box/camellia-anonymous/tests/source/ppa_scoring.py
-3f105568b4996f3680f0d505a9ae3f0778ac65227200c55fe358e7b8c6caafc6  black-box/camellia-anonymous/tests/source/private_power/provenance-source/ad-metrics.json
-8cfe0101a8a3532b6462851d7c90b410e21d482b9ab4fdb017badc5964f7d67d  black-box/camellia-anonymous/tests/source/private_power/provenance-source/power-plan.json
-691f6c933da1ca120417fa1dee42e23a52168b292939dfa1b0141f69899c46cd  black-box/camellia-anonymous/tests/source/private_power/provenance-source/reference-metrics.json
-2d02367855b21964be41a3a26b9161cf2040ea17589f8c6a52fef8caf1518de2  black-box/camellia-anonymous/tests/source/private_power/reference-ad-context.json
 1ecfc64908e8333ccfc3867a1c93e4a354bf545d8aa498903ee271549e2ce127  black-box/camellia-anonymous/tests/source/private_power/reference-functional-binding.json
 40da3391a0089af63161adcb3945b87c2c1833d6598f04892c60b8faf7bbe8fa  black-box/camellia-anonymous/tests/source/private_power/reference-metrics.json
 6e2aa89d42b9e1eba5a30ee6d0a61da09d46309ca423e7c772c617930d6ad3e9  black-box/camellia-anonymous/tests/source/private_power/workload-plan-native.json
@@ -569,7 +565,7 @@ a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614  black-box/came
 08d8673a88367cc970835d9646b72710306be071c87887dd1ae6de74bbd16160  black-box/camellia-anonymous/tests/source/runtime/whole_pin_delay25/whole_pin_scoring.py
 0b57b87b5cdc61db6d8aab08d04ae8b707b10331256dfa189d64f4b913795ac0  black-box/camellia-anonymous/tests/source/runtime_support.py
 519a835022d047403a5265a5f709a4ada6051e4b625b0e41bed743fd6ddf6c36  black-box/camellia-anonymous/tests/source/test.sh
-a6be9e8726d15ff694351334e98910bebdc66a3793c1f6c54012526c5589fcef  black-box/camellia-anonymous/tests/source/verifier-build/plan.tsv
+91df2e7a0cedeb952109d4ff92c6bb70021a508fc3bb098abb5d2ef9b843f1c3  black-box/camellia-anonymous/tests/source/verifier-build/plan.tsv
 ff4b99c12ce32658b36f3ad18afa87b8a6489133ee9d1e3f0e4bcff1a903e1a0  black-box/camellia-anonymous/tests/source/verifier-common/assemble.py
 f4dff2d267786fcf8a61363f2606bde3516b30d84a2518169ccda54c431557e2  black-box/camellia-anonymous/tests/source/verifier-common/cad-0928-members.txt
 245b6d7929eda1baecce69cf195cb52d4e62d78598c211b89446f1368a79066c  black-box/camellia-anonymous/tests/source/verifier-common/cpb-apt.sh
@@ -1104,10 +1100,6 @@ ee47db0ba34422c1ccc82fb5d75a2d3115dffea41333a47b45ec481c10ac0448  black-box/came
 972b49bbb84a1c432a928e4e1a43bc01c0c978318300c33a4c0b45e6b5587e52  black-box/camellia-anotated/tests/source/hidden/producer-observed/walking_key_word7_256.bits
 30e2ca9812e95d307eb05c1377b7fdb4a7d606a382aea8bd6b8db3a43f124552  black-box/camellia-anotated/tests/source/ppa-policy-v5.json
 1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529  black-box/camellia-anotated/tests/source/ppa_scoring.py
-3f105568b4996f3680f0d505a9ae3f0778ac65227200c55fe358e7b8c6caafc6  black-box/camellia-anotated/tests/source/private_power/provenance-source/ad-metrics.json
-8cfe0101a8a3532b6462851d7c90b410e21d482b9ab4fdb017badc5964f7d67d  black-box/camellia-anotated/tests/source/private_power/provenance-source/power-plan.json
-691f6c933da1ca120417fa1dee42e23a52168b292939dfa1b0141f69899c46cd  black-box/camellia-anotated/tests/source/private_power/provenance-source/reference-metrics.json
-2d02367855b21964be41a3a26b9161cf2040ea17589f8c6a52fef8caf1518de2  black-box/camellia-anotated/tests/source/private_power/reference-ad-context.json
 1ecfc64908e8333ccfc3867a1c93e4a354bf545d8aa498903ee271549e2ce127  black-box/camellia-anotated/tests/source/private_power/reference-functional-binding.json
 40da3391a0089af63161adcb3945b87c2c1833d6598f04892c60b8faf7bbe8fa  black-box/camellia-anotated/tests/source/private_power/reference-metrics.json
 6e2aa89d42b9e1eba5a30ee6d0a61da09d46309ca423e7c772c617930d6ad3e9  black-box/camellia-anotated/tests/source/private_power/workload-plan-native.json
@@ -1163,7 +1155,7 @@ a33c4b5dcbfba0f2d4f645eada306d8e2c5c5fb5ccc1606f1068162493db7614  black-box/came
 08d8673a88367cc970835d9646b72710306be071c87887dd1ae6de74bbd16160  black-box/camellia-anotated/tests/source/runtime/whole_pin_delay25/whole_pin_scoring.py
 0b57b87b5cdc61db6d8aab08d04ae8b707b10331256dfa189d64f4b913795ac0  black-box/camellia-anotated/tests/source/runtime_support.py
 519a835022d047403a5265a5f709a4ada6051e4b625b0e41bed743fd6ddf6c36  black-box/camellia-anotated/tests/source/test.sh
-a6be9e8726d15ff694351334e98910bebdc66a3793c1f6c54012526c5589fcef  black-box/camellia-anotated/tests/source/verifier-build/plan.tsv
+91df2e7a0cedeb952109d4ff92c6bb70021a508fc3bb098abb5d2ef9b843f1c3  black-box/camellia-anotated/tests/source/verifier-build/plan.tsv
 ff4b99c12ce32658b36f3ad18afa87b8a6489133ee9d1e3f0e4bcff1a903e1a0  black-box/camellia-anotated/tests/source/verifier-common/assemble.py
 f4dff2d267786fcf8a61363f2606bde3516b30d84a2518169ccda54c431557e2  black-box/camellia-anotated/tests/source/verifier-common/cad-0928-members.txt
 245b6d7929eda1baecce69cf195cb52d4e62d78598c211b89446f1368a79066c  black-box/camellia-anotated/tests/source/verifier-common/cpb-apt.sh
@@ -16149,14 +16141,8 @@ afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b  black-box/veri
 b31b3d39c5932ced64e5182ef88068721ae443154f512b958b55c923d454f7e0  black-box/verigpu-anonymous/tests/source/private/ad-cache/source-structural_verilog.py
 41c6be0e05c532864694c30b7943b5dcee7e949b78e26659e4e5d44936d1c305  black-box/verigpu-anonymous/tests/source/private/baseline/functional-binding-v2.json
 33778dc452a86375790b1976bdd53d5b76383375b2b2f6187805869859e887d1  black-box/verigpu-anonymous/tests/source/private/baseline/metrics.json
-b6cbc4b20da664fd6be9fef829784c7e66e3267a93aa8b8dea7f2d4490792517  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/full-primary/binding.json
-832e4603db4dbcb3115ee254ea4b283495edfc6f911920fbb36c489fc937ff14  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/full-primary/result.json
 68fb2ed0fe3f155ac459eda081a911a178e0ee3e4e6119f72a3abf25b8bd9ee1  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/old-functional-registry.json
-11fbc34dd972f3112019137d61ad4b07004e95fa503a6eaa33ed5bed5fb3146d  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/old-power-plan.json
 d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/power-primary/ad-metrics.json
-3daeb2987a5937e67a50623976396fb3de0e69588a10f6ea3d2b032d35a8a479  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/power-primary/composition.json
-2e285a4bb1a557cafcd360e82f2951a165a2b01c634202125c9d7f4bdda1c1b9  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/power-primary/sensitivity/sensitivity.json
-35f2bfff2cbe377b2d41f35dac8468fa188b1c3732b7b7f722f306fdcc8a6302  black-box/verigpu-anonymous/tests/source/private/baseline/source-c086/ppa-metrics.json
 a49bdefdc17cd0ca178150739d855132a9efafe46fdddda3c8669450fcafd35f  black-box/verigpu-anonymous/tests/source/private/canonical/canonical-policy.json
 acc5af883f9a048a922dfd8cf0a142f56effdb3564a5e093b0a866bedfa993f8  black-box/verigpu-anonymous/tests/source/private/canonical/canonical_input.py
 e08f47d1ccfe3129d505f0ca9e1bebc81d97d25970e4a94bf1324c5665b6eee3  black-box/verigpu-anonymous/tests/source/private/canonical/configuration.json
@@ -16341,7 +16327,7 @@ d58aa10bfbde117dbbf0aa858ccda775999eb34e14807ba7805770ab207c6fa0  black-box/veri
 6ffeaeab58c24e5dd3b67d5d846f151cd4d93fda70c9aa0a94d05963131b0bc8  black-box/verigpu-anonymous/tests/source/test.sh
 cf9143fdfce145f9234e589317912e7c9fad341276064294f22da3946d23758e  black-box/verigpu-anonymous/tests/source/verifier-build/files/tests/.dockerignore
 4eacb18d8d5ee3c2fdb23c9dfcaac4290615cb27898d586484c71bf136ee21d1  black-box/verigpu-anonymous/tests/source/verifier-build/files/tests/Dockerfile
-b182a7d15bd3482e65b671b30c8bf2f35361cc1674175546f0038e2f14a913dd  black-box/verigpu-anonymous/tests/source/verifier-build/plan.tsv
+b7af49979ae0232cca981a9eb420efa3efd65ef201827cee7cac49cc07f37689  black-box/verigpu-anonymous/tests/source/verifier-build/plan.tsv
 ff4b99c12ce32658b36f3ad18afa87b8a6489133ee9d1e3f0e4bcff1a903e1a0  black-box/verigpu-anonymous/tests/source/verifier-common/assemble.py
 f4dff2d267786fcf8a61363f2606bde3516b30d84a2518169ccda54c431557e2  black-box/verigpu-anonymous/tests/source/verifier-common/cad-0928-members.txt
 245b6d7929eda1baecce69cf195cb52d4e62d78598c211b89446f1368a79066c  black-box/verigpu-anonymous/tests/source/verifier-common/cpb-apt.sh
@@ -16801,14 +16787,8 @@ afb3979d58f66bd7af18205be3dc0cd91b66d3dff70b43dec548d4b2eb32aa6b  black-box/veri
 b31b3d39c5932ced64e5182ef88068721ae443154f512b958b55c923d454f7e0  black-box/verigpu-anotated/tests/source/private/ad-cache/source-structural_verilog.py
 41c6be0e05c532864694c30b7943b5dcee7e949b78e26659e4e5d44936d1c305  black-box/verigpu-anotated/tests/source/private/baseline/functional-binding-v2.json
 33778dc452a86375790b1976bdd53d5b76383375b2b2f6187805869859e887d1  black-box/verigpu-anotated/tests/source/private/baseline/metrics.json
-b6cbc4b20da664fd6be9fef829784c7e66e3267a93aa8b8dea7f2d4490792517  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/full-primary/binding.json
-832e4603db4dbcb3115ee254ea4b283495edfc6f911920fbb36c489fc937ff14  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/full-primary/result.json
 68fb2ed0fe3f155ac459eda081a911a178e0ee3e4e6119f72a3abf25b8bd9ee1  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/old-functional-registry.json
-11fbc34dd972f3112019137d61ad4b07004e95fa503a6eaa33ed5bed5fb3146d  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/old-power-plan.json
 d53f1b2863c107731eaa24c78abf3cddad3026326388f1395fe2b3871518d14f  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/power-primary/ad-metrics.json
-3daeb2987a5937e67a50623976396fb3de0e69588a10f6ea3d2b032d35a8a479  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/power-primary/composition.json
-2e285a4bb1a557cafcd360e82f2951a165a2b01c634202125c9d7f4bdda1c1b9  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/power-primary/sensitivity/sensitivity.json
-35f2bfff2cbe377b2d41f35dac8468fa188b1c3732b7b7f722f306fdcc8a6302  black-box/verigpu-anotated/tests/source/private/baseline/source-c086/ppa-metrics.json
 a49bdefdc17cd0ca178150739d855132a9efafe46fdddda3c8669450fcafd35f  black-box/verigpu-anotated/tests/source/private/canonical/canonical-policy.json
 acc5af883f9a048a922dfd8cf0a142f56effdb3564a5e093b0a866bedfa993f8  black-box/verigpu-anotated/tests/source/private/canonical/canonical_input.py
 e08f47d1ccfe3129d505f0ca9e1bebc81d97d25970e4a94bf1324c5665b6eee3  black-box/verigpu-anotated/tests/source/private/canonical/configuration.json
@@ -16993,7 +16973,7 @@ d58aa10bfbde117dbbf0aa858ccda775999eb34e14807ba7805770ab207c6fa0  black-box/veri
 6ffeaeab58c24e5dd3b67d5d846f151cd4d93fda70c9aa0a94d05963131b0bc8  black-box/verigpu-anotated/tests/source/test.sh
 cf9143fdfce145f9234e589317912e7c9fad341276064294f22da3946d23758e  black-box/verigpu-anotated/tests/source/verifier-build/files/tests/.dockerignore
 4eacb18d8d5ee3c2fdb23c9dfcaac4290615cb27898d586484c71bf136ee21d1  black-box/verigpu-anotated/tests/source/verifier-build/files/tests/Dockerfile
-b182a7d15bd3482e65b671b30c8bf2f35361cc1674175546f0038e2f14a913dd  black-box/verigpu-anotated/tests/source/verifier-build/plan.tsv
+b7af49979ae0232cca981a9eb420efa3efd65ef201827cee7cac49cc07f37689  black-box/verigpu-anotated/tests/source/verifier-build/plan.tsv
 ff4b99c12ce32658b36f3ad18afa87b8a6489133ee9d1e3f0e4bcff1a903e1a0  black-box/verigpu-anotated/tests/source/verifier-common/assemble.py
 f4dff2d267786fcf8a61363f2606bde3516b30d84a2518169ccda54c431557e2  black-box/verigpu-anotated/tests/source/verifier-common/cad-0928-members.txt
 245b6d7929eda1baecce69cf195cb52d4e62d78598c211b89446f1368a79066c  black-box/verigpu-anotated/tests/source/verifier-common/cpb-apt.sh
