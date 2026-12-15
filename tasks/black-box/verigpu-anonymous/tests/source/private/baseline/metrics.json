@@ -4,8 +4,8 @@
   "ad_context_id": "81064194d55d5a1a96c406bdb4038f8490ff2bb3995047d4c96d2d31a732ad3d",
   "ad_engine_sha256": "36d50f5590e07e7908e56f23f610440d245619a2e2fea88b280c11397e8bcdbf",
   "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "ad_measurement_id": "90eb1ea4a934190bfc09444e5d1cb3658c7017b76a751ce47ebb286d2bb29f65",
-  "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+  "ad_measurement_id": "2544edaeebcdb247c91afe5ab2e5240df14faf7422b3718bc7f54caf8585fe15",
+  "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
   "area": 10501.414,
   "area_unit": "um^2",
   "constraints_sha256": "7c3c600d8cb059554d744b144bc122c518b2665ff05e87b292620901e1157730",
@@ -14,20 +14,20 @@
   "delay_unit": "ns",
   "design_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
   "format": "chip-ppa-metrics-v2",
-  "functional_compile_receipt_sha256": "5a29b308b52705d9eba8c79ba4c5244454e88987f636b4263ecaa7632b4fe3b8",
-  "functional_model_sha256": "007319d0b8f45d520312425bd882a96fa7b1f766cc13fd5124e6c221b9d34f4a",
+  "functional_compile_receipt_sha256": "a9ebbab971018dfc3e6bd7f05eae9155fe81352f4b11cc71f0767504575d3b68",
+  "functional_model_sha256": "5d63481eb9b82fa5fd695f7896caa06a979cdece644e7f978b7d081d7ef073b3",
   "functional_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
   "functional_sim_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
   "hardware_graph_format": "json",
   "hardware_graph_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
-  "hardware_sim_binding_sha256": "7dbe97b0f4fc68f2b202835fb08dd379f43fc92727b7a2f36b303007a3215399",
+  "hardware_sim_binding_sha256": "99ef81034c80c60ab5475cbc89d79a02b9fe4f4bdeb42db0b2ce39755cca0ba6",
   "initial_state_sha256": "264890fd0ea493d7ca63c8e2bc175b776bbfdaade294874af256a5c177c781be",
-  "intake_id": "f516cfd486bc96260acfdacda4a3e97cc2a4c002da03daa4bce5623091759d78",
-  "intake_result_sha256": "cf279fe2c3cef302a27d5384bdd91814986827df69bc038f940edc8bcf2a026e",
+  "intake_id": "8116db0c2cbbd89601e8f16e54183fa91b265d606ae108e6a49c77a23b51f62e",
+  "intake_result_sha256": "c1e459835a38eed5211d29ad0a710746c57f7f250c06c2ecfd1d5055c534044c",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "mapped_json_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
   "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-  "measurement_id": "d31aa0402060c1f569337bdbeced943a7d5850233a41a745eac8f29226b3231a",
+  "measurement_id": "7dd25690190579d1f1942a75d45b18b144ba612daa19e3204fe0fdc445748ec7",
   "power": 0.00029101534633569346,
   "power_case_count": 7,
   "power_context_id": "bd48a6fba26282971d76ceb601c3c64224c7bda24623c0c2c7f999e3f9287455",
@@ -39,8 +39,8 @@
     "ad_context_id": "81064194d55d5a1a96c406bdb4038f8490ff2bb3995047d4c96d2d31a732ad3d",
     "ad_engine_sha256": "36d50f5590e07e7908e56f23f610440d245619a2e2fea88b280c11397e8bcdbf",
     "ad_library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-    "ad_measurement_id": "90eb1ea4a934190bfc09444e5d1cb3658c7017b76a751ce47ebb286d2bb29f65",
-    "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+    "ad_measurement_id": "2544edaeebcdb247c91afe5ab2e5240df14faf7422b3718bc7f54caf8585fe15",
+    "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
     "cases": [
       {
         "actual_complete_input_proof": {
@@ -70,7 +70,7 @@
             "path": "/opt/circuit_cases/traces/alu-add-carry-chain.samples",
             "sha256": "5f812b4f5cc028258d4120f4bf26ab05bb9f8d4284936148364aa2e8cddc1eeb"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/alu-add-carry-chain.cycles",
             "sha256": "6c37c28d380ee75caec82d1eb0d5cb79708448bd8b65be9b665880174a9b93b0"
@@ -80,19 +80,19 @@
           "same_tick_order_checked": true,
           "samples": 4680
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 1.5100000000000002e-06,
         "energy_j": 4.3321034521801305e-10,
         "id": "alu-add-carry-chain",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "d7fe6cd73a43ec194f27c45c6a3405881b654aa76022b609584549e34862956f",
-        "native_metric_sha256": "aba648ef87db9f8ab790eaaabff536591799a31b09f38442edc231f19baef7e1",
+        "measurement_id": "b3200b5b004153f09642a00f07af7bb473d975b9aaebb1bc79f972254e1fd2b5",
+        "native_metric_sha256": "ec19d868f4359eb3b5e519befd68198c613739dafc06c2d8089a327aedb82543",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "f537ee8d397934511926e1582555d8c98f7344db82626c4a025b851b62095304",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "584e2f8b5af89d26ce9a25c5ab5864b401d0ebd7d13144fc081c3ba254362223",
+          "driver_request_sha256": "12d0d5415fadd81fdad2620b5736aa9cee4306d48673fc492255bd39637e87f6",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "alu-add-carry-chain",
@@ -102,12 +102,12 @@
           "output_trace_sha256": "7363e47c62f89b44deb032e40e1306bec61f3530e0aebc791cf991f00b4c1821",
           "passed": true,
           "reference_sha256": "5f812b4f5cc028258d4120f4bf26ab05bb9f8d4284936148364aa2e8cddc1eeb",
-          "replay_sha256": "be1076f9858b8b326c69862c047f2ec370af8aeaf5d5f689486c88ea2ae28810",
+          "replay_sha256": "89f6bab351fe51dce6140cc206edda921cc586bf848fc08403dcd93155107c08",
           "samples": 4680,
-          "vcd_sha256": "b707e6bd8f4be5867fbb36f977963d33adfb344bd5c973e132fbd34ee970bd7b"
+          "vcd_sha256": "42e8cc4f2a0987a9d13747148d1293f4e5272a958e2578c86b0dfb0045577c26"
         },
         "stimulus_sha256": "6c37c28d380ee75caec82d1eb0d5cb79708448bd8b65be9b665880174a9b93b0",
-        "vcd_sha256": "b707e6bd8f4be5867fbb36f977963d33adfb344bd5c973e132fbd34ee970bd7b",
+        "vcd_sha256": "42e8cc4f2a0987a9d13747148d1293f4e5272a958e2578c86b0dfb0045577c26",
         "window_sha256": "9f737a65b4c44c406bf2d8b5c7aa3ce99e3216e3c2aa6c1cdc108b461694210e"
       },
       {
@@ -138,7 +138,7 @@
             "path": "/opt/circuit_cases/traces/mul-dependent-reissue.samples",
             "sha256": "d5a64462cd1333df7a8e08c688dce37617df5ee30285c974e189a5afc5c081b3"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/mul-dependent-reissue.cycles",
             "sha256": "180bf822f6a08fd74bf86c788ad8ca62c71a0ef88f839dd6a76ec345053c7bd9"
@@ -148,19 +148,19 @@
           "same_tick_order_checked": true,
           "samples": 4682
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 1.94e-06,
         "energy_j": 5.774859362281481e-10,
         "id": "mul-dependent-reissue",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "5e4d74d4aab940d7915e506306e11483b503e704adad753dbcf5d56d08683ac2",
-        "native_metric_sha256": "bb37a618301a3415ecdd95603fbf41e8b92350803b56767d2dbbac7e83f5b6a6",
+        "measurement_id": "78136699767ee4a687c74ffddec0486cf20065d9d29dd2c13a4af95fc3cefbd9",
+        "native_metric_sha256": "7e649dafc1af85c927e4946ead2196215ed3907292415bdf737ee83547274a95",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "36069f8634363da5bebb31477ec5f90188ae8b623a3ac3b946917d8af7bc5f8b",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "7e11410e01cebb6c2c3d0e249b2fe21fdb2b9b16ceea8ec1a0a82792ccb16ac0",
+          "driver_request_sha256": "266638fa8dce6e7395d308cfaa3db4e15b8233b00bfc22312e4bfb0b31aaa875",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "mul-dependent-reissue",
@@ -170,12 +170,12 @@
           "output_trace_sha256": "ac5b669d59b06ea523fa1ae006edb1522eb070e75532303b5ff08eadddde65f7",
           "passed": true,
           "reference_sha256": "d5a64462cd1333df7a8e08c688dce37617df5ee30285c974e189a5afc5c081b3",
-          "replay_sha256": "be8d10868f578255179e88a8dad51673a9034f4db3881753f2191cda03784a25",
+          "replay_sha256": "d76d090374fb5d6d7ceca5e041faacd7463c19af2bd1d6251e3feaea99351de7",
           "samples": 4682,
-          "vcd_sha256": "92824752574a3bc83cae6573592cf0a0d8cc8b19ad9d8fe56ff3a81d1db9ca9a"
+          "vcd_sha256": "f57d7b75f9c4edd2411896ad6e5ce582d47c7482d85e093aa6ea781cae827572"
         },
         "stimulus_sha256": "180bf822f6a08fd74bf86c788ad8ca62c71a0ef88f839dd6a76ec345053c7bd9",
-        "vcd_sha256": "92824752574a3bc83cae6573592cf0a0d8cc8b19ad9d8fe56ff3a81d1db9ca9a",
+        "vcd_sha256": "f57d7b75f9c4edd2411896ad6e5ce582d47c7482d85e093aa6ea781cae827572",
         "window_sha256": "512737d94d4ba71f36f9fe8a2ee8a9df12538a8eacc539196553ed17f53943a1"
       },
       {
@@ -206,7 +206,7 @@
             "path": "/opt/circuit_cases/traces/divu-remu-dependent.samples",
             "sha256": "32a56a271ac05de062d36464f8b1f3e49a50cf36aaf1567be21d6296cac6e850"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/divu-remu-dependent.cycles",
             "sha256": "634dad196c95e9f5929a550011faac5f941da252a0a804d55dde78b1a2863d56"
@@ -216,19 +216,19 @@
           "same_tick_order_checked": true,
           "samples": 4956
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 3.0300000000000002e-06,
         "energy_j": 8.863684340029381e-10,
         "id": "divu-remu-dependent",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "bc8efe5fed0cb6969cfbd7feb5361b9047c51769037e14ddd5d9b74adc545288",
-        "native_metric_sha256": "27b17ee7b11d7921b625b1efb3a8101ff0527e98e92ddf0489573e2a6e9d54a5",
+        "measurement_id": "309ede2a9ab7eda28cacf9e994a2249ec01b27a987e22bf8160d43bf0b6186a2",
+        "native_metric_sha256": "6fd523e50168e3cd2865d00a1df31e0d855dee9db3766b4cd60dbdc626f48573",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "7eaab85c329b1eee9dddf66039613b2a268fbb3af5c888f5c46290651adee990",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "b889eeec08d8c1fc8ab363a8b1382b554f436fa559a944ed35a4679ab054dda5",
+          "driver_request_sha256": "42f6500fb311ebbc5e578c6fb9fe8798b3bdfad68859ed0c1dbfbd04af03a17e",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "divu-remu-dependent",
@@ -238,12 +238,12 @@
           "output_trace_sha256": "469b01eef488b0e772149f0ffd9735e5565e608e844b947ddc050013a5b1a771",
           "passed": true,
           "reference_sha256": "32a56a271ac05de062d36464f8b1f3e49a50cf36aaf1567be21d6296cac6e850",
-          "replay_sha256": "d0025d0f28fcd64d247fdf609fbd1c9845ec89b76dbe8b1fcbb0c0563c7190f3",
+          "replay_sha256": "997994cd0dbbf19fa0bf36a71b6bf52c504bbe07fe47625335e3c098f3a12151",
           "samples": 4956,
-          "vcd_sha256": "f4291d827606a792f45aa4b334c6d6b098d3410f82aeb445583bceebd2527ec3"
+          "vcd_sha256": "75e9f2d787d86ea1f132b5b12480f86ffdbf478ff4e6ac8d4c172d944e25eefd"
         },
         "stimulus_sha256": "634dad196c95e9f5929a550011faac5f941da252a0a804d55dde78b1a2863d56",
-        "vcd_sha256": "f4291d827606a792f45aa4b334c6d6b098d3410f82aeb445583bceebd2527ec3",
+        "vcd_sha256": "75e9f2d787d86ea1f132b5b12480f86ffdbf478ff4e6ac8d4c172d944e25eefd",
         "window_sha256": "882f5251d7492c73a095549e73bab859acf68a6e5b8772cf6811e1b5b2f9d77d"
       },
       {
@@ -274,7 +274,7 @@
             "path": "/opt/circuit_cases/traces/float-add-mul-dependency.samples",
             "sha256": "5488a8fc5c59434512f985e6cf9513afb956befe227eb563506d044c84c0a67e"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/float-add-mul-dependency.cycles",
             "sha256": "f6799b05260f36c7e0113e8da5a7648acc3ba943546507297c7459d278358961"
@@ -284,19 +284,19 @@
           "same_tick_order_checked": true,
           "samples": 4682
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 1.9e-06,
         "energy_j": 5.473585566505301e-10,
         "id": "float-add-mul-dependency",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "0f8e50e7c2d0c5d853045eb8932da937a25b6f6e3a21a83e6435df5e8a901b8d",
-        "native_metric_sha256": "f5988332f1f4ba73eca84200626647473853ed509036b88da21cdbe9027de56c",
+        "measurement_id": "bfde35c67f71a896abbc7d4c5cc445b531c6fdd348dee033867e173ad8817499",
+        "native_metric_sha256": "cbdaec8e44b33fc25a7f45e9e736ffbb23034059b149249452e1cb9a32123d4d",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "ba3f3fb7f7d57dd02b11c1c40879e00193d634a8605e8d045ebee75327745cb5",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "15542db0ba2127ed3dd4a52ed2b9618a3baabc98d3fdfc08cc555454aae4188c",
+          "driver_request_sha256": "563bff6e6a6dc47249d28daf8ec44261242eec83dd5109dffe16f3fb5c8efc92",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "float-add-mul-dependency",
@@ -306,12 +306,12 @@
           "output_trace_sha256": "785947fb5854cc1c1f39529217ca94da67eef851030800b58a32c68a7eb021d0",
           "passed": true,
           "reference_sha256": "5488a8fc5c59434512f985e6cf9513afb956befe227eb563506d044c84c0a67e",
-          "replay_sha256": "ae95cd7d425f8f703206903571b3ea1f1a0d52e0440d055ad7d06b3244951106",
+          "replay_sha256": "44c1a3becce6473a32cf1dba9c20814246164d0ea2f75224d12cb257a216e467",
           "samples": 4682,
-          "vcd_sha256": "93bf07c9c69365e11920ef27352a7f7de4e3bca7e987685c08014aea149c6716"
+          "vcd_sha256": "6946b6f98155d2c476a5e0e0dbe3fab6b698e9406b66a522c4b79d04af8c1829"
         },
         "stimulus_sha256": "f6799b05260f36c7e0113e8da5a7648acc3ba943546507297c7459d278358961",
-        "vcd_sha256": "93bf07c9c69365e11920ef27352a7f7de4e3bca7e987685c08014aea149c6716",
+        "vcd_sha256": "6946b6f98155d2c476a5e0e0dbe3fab6b698e9406b66a522c4b79d04af8c1829",
         "window_sha256": "5a12aeec28ea77b3b1c7ba96eb71f4034c824e107ae50d144d13b59576457b1f"
       },
       {
@@ -342,7 +342,7 @@
             "path": "/opt/circuit_cases/traces/memory-highest-word.samples",
             "sha256": "8c6915ef183332a775f276abe8619fd40fe15b0bcfc7fe99bcca5cd91b292a45"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/memory-highest-word.cycles",
             "sha256": "5485f93146d7f441653bb71b3a4034cbc95d7a124e052402b5d734c5af8a2b94"
@@ -352,19 +352,19 @@
           "same_tick_order_checked": true,
           "samples": 4688
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 1.4900000000000001e-06,
         "energy_j": 4.4491179374746404e-10,
         "id": "memory-highest-word",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "978213536ac2c9a526fc4704df07578fc37b96cba027274a58635b32bbf3316f",
-        "native_metric_sha256": "0178e35d69d7d1ecaf38391baad2826e4be2799252fa28a386747774cd2285c0",
+        "measurement_id": "bc78c54eb75df0e046c1f45b06faacfd10d1d61e4c5e1ad0c0361579e3ee28c9",
+        "native_metric_sha256": "acd20f265be0394b520de15caa57afafeafc0eb6b4f75a55390735646572f981",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "099798906305c23469b6363df7931a128986ec468023c63759c6d19721c69da9",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "541398ad600d69c35753a9c435b05821e39d3167162a6bd2813ebd31af2542c5",
+          "driver_request_sha256": "5539f557395fafaec27b8fa77708675ca3d6d4b67dc63e5e2bf5e4ecbe47ec81",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "memory-highest-word",
@@ -374,12 +374,12 @@
           "output_trace_sha256": "306f7291c826c821654fe5f3bcfb08acbde49158da843dab2a1831902b970559",
           "passed": true,
           "reference_sha256": "8c6915ef183332a775f276abe8619fd40fe15b0bcfc7fe99bcca5cd91b292a45",
-          "replay_sha256": "70c0a3bdaee6bac62c4e6caf811793443f4c6b27fb4a951d837bb17fbc11664e",
+          "replay_sha256": "d358a4232da663d30adb24057b56a03e1dce741ebc251012663f154a88680493",
           "samples": 4688,
-          "vcd_sha256": "4f8894f53f0c5db149cae70841d3d11895571360ddf54a36d3a5863d0d6e06ee"
+          "vcd_sha256": "a63a87d9590a6868f9d6628c4dea0e63e4f41200876612da708a61d239ced40c"
         },
         "stimulus_sha256": "5485f93146d7f441653bb71b3a4034cbc95d7a124e052402b5d734c5af8a2b94",
-        "vcd_sha256": "4f8894f53f0c5db149cae70841d3d11895571360ddf54a36d3a5863d0d6e06ee",
+        "vcd_sha256": "a63a87d9590a6868f9d6628c4dea0e63e4f41200876612da708a61d239ced40c",
         "window_sha256": "f74d540b2fd83f4bfef3a63c1c301e760d2b79b8d626342bfa2532bda65647f3"
       },
       {
@@ -410,7 +410,7 @@
             "path": "/opt/circuit_cases/traces/host-copy-last-word.samples",
             "sha256": "4b6314e64cab72f1927f4c5642133e60258bd7f10dd039394bf9c65342cba525"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/host-copy-last-word.cycles",
             "sha256": "cbe8cfa14bd8985c2cec8bfdf45b612b62d0f2ef2dac480a186930074f88b9cf"
@@ -420,19 +420,19 @@
           "same_tick_order_checked": true,
           "samples": 534
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 2.2e-07,
         "energy_j": 7.4777340050776e-11,
         "id": "host-copy-last-word",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "fed0a88481f5857c0ada2740ce46815291fd83caf244307c3f5b76fadf9cabc1",
-        "native_metric_sha256": "4e6a2f00cc67df9b0b74012712d9f9dd87031c68905edcab266042c75452e936",
+        "measurement_id": "7bcce0971cd4e9cd3711ae0e4a7555cdfbba4ee0c22fb0d5b577b660c1fc7907",
+        "native_metric_sha256": "d622369409795627ced9c4f8b302ed8c0468d49a22bd1944b6dd195dd8fb8ee7",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "f50c72b3f53a9dcb09f5d06bd37fa9edd687f20c9f409d780ae403f0262f56e3",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "99dc5513fb09e0ee9b017cc2460029685d654e499070e6a124a6b771535b1956",
+          "driver_request_sha256": "c98efdec881b9601a52e1a2185ce075860658b8be9808178c4c7b84fd767b7ab",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "host-copy-last-word",
@@ -442,12 +442,12 @@
           "output_trace_sha256": "ec6b9537e8cd174efd26333e1d68618afd4c13f24e9b8c9afb51872c2439bfb0",
           "passed": true,
           "reference_sha256": "4b6314e64cab72f1927f4c5642133e60258bd7f10dd039394bf9c65342cba525",
-          "replay_sha256": "5e8fdf4fa724aec7e16e20e401f3c29e73c98a7e02b0591966d8ed886fbeae7e",
+          "replay_sha256": "a5c6896139e6195f10bbe872ee43047f09aa9fb495320a1565480167bd38f343",
           "samples": 534,
-          "vcd_sha256": "710bebc7d8c4be29876f9b1b583b35c5e5f99ffff7b4b6669303e5be222cfe5a"
+          "vcd_sha256": "df83daf4aba7cc87dbca36019d85f60b716f8b96c6aeb22df325d36ca4ecebf4"
         },
         "stimulus_sha256": "cbe8cfa14bd8985c2cec8bfdf45b612b62d0f2ef2dac480a186930074f88b9cf",
-        "vcd_sha256": "710bebc7d8c4be29876f9b1b583b35c5e5f99ffff7b4b6669303e5be222cfe5a",
+        "vcd_sha256": "df83daf4aba7cc87dbca36019d85f60b716f8b96c6aeb22df325d36ca4ecebf4",
         "window_sha256": "49a1c1bccdd11f940ab69655b7089118809a5d24f209fd40d519b479b3f24f53"
       },
       {
@@ -478,7 +478,7 @@
             "path": "/opt/circuit_cases/traces/launch-reset-abort-restart.samples",
             "sha256": "45025b68e71441e9700fa9e4e01363d43a4582bb5998ecdb7bfc9c4d8e9bf01a"
           },
-          "original_registry_sha256": "bcc7ba6a5afb681c10c87dcf1658cdf91fda0affe83b8f090b7561a59a0904db",
+          "original_registry_sha256": "4bcdf2dade5a239ff91d750a5f14b3ebc50859d557517f87bc58c634a59b0084",
           "original_stimulus": {
             "path": "/opt/circuit_cases/traces/launch-reset-abort-restart.cycles",
             "sha256": "fd275d9737feb7044ebcafa489da32f445490399ddf7a8165a38f31af805fcab"
@@ -488,19 +488,19 @@
           "same_tick_order_checked": true,
           "samples": 5652
         },
-        "ad_metric_sha256": "331b096ba4ca999888cfa087cedb42b8ae4da0ea1820976d46c8938a90d9191d",
+        "ad_metric_sha256": "7624e33d9610cb342a2711f9889f46ef55badc21a06580b83672cbd4630dbc57",
         "duration_s": 5.670000000000001e-06,
         "energy_j": 1.6222894523526603e-09,
         "id": "launch-reset-abort-restart",
         "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
-        "measurement_id": "aa660896832ded6cd19ebe75ec42dcb212b4889eeefd4359b9a75dbee4c70f2d",
-        "native_metric_sha256": "aea7360acb8bff8f7a1adb57ccfa00931a1ce8923354e5fb38c2ef2c17f632b6",
+        "measurement_id": "8e51c564e4b3422b111a737b7edc06453d0712850a9a09a8a79428e74d91421c",
+        "native_metric_sha256": "8c41a9d2b6a684c8fddeb576acedfb7db6326f15e2ee1fcec3448505b0fbc0ed",
         "oracle_output_validation": {
           "canonical_stimulus_policy_sha256": "8b7a380e93019846e2dd2802e21762aeae4a449870b39c5bbfae06f5ae4a64f5",
           "canonical_stimulus_sha256": "29ae93dd1afe93074d6dfefc6589ea2680fad2441c7a5a018acea1be03c5330f",
           "comparator_sha256": "67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78",
           "cycle_exact": true,
-          "driver_request_sha256": "147ec66d80230e04950c7d8436e132599bcd663735200660d49d24978e3c533f",
+          "driver_request_sha256": "15c87075e0416f5ab7485049c337f925d7477ac22f95b7ba8ff6c8e35e32e64f",
           "format": "chip-ppa-power-oracle-validation-v1",
           "full_case_completed": true,
           "functional_case_id": "launch-reset-abort-restart",
@@ -510,35 +510,35 @@
           "output_trace_sha256": "ae2d7ddfffe5392119695da3a34d5205d84040f640cc41597c5c8cc5ccf2bbcf",
           "passed": true,
           "reference_sha256": "45025b68e71441e9700fa9e4e01363d43a4582bb5998ecdb7bfc9c4d8e9bf01a",
-          "replay_sha256": "f83954139cbda6481ffa22b1f87b73e3e5088532cd02c1b2f9052847d44b388e",
+          "replay_sha256": "30c1f08c52af1f7db1c2d6bc70700f72fd2bc8f27cca870e9d17849f3b605b9b",
           "samples": 5652,
-          "vcd_sha256": "6f81ffc84fb9990f4c20d781b56c19fc8007d423e9ece71f4a240d119421184f"
+          "vcd_sha256": "f4b994619d1cd7c01d1c75eaaa9f72674a766069ac60bf007880f10f2ffb3371"
         },
         "stimulus_sha256": "fd275d9737feb7044ebcafa489da32f445490399ddf7a8165a38f31af805fcab",
-        "vcd_sha256": "6f81ffc84fb9990f4c20d781b56c19fc8007d423e9ece71f4a240d119421184f",
+        "vcd_sha256": "f4b994619d1cd7c01d1c75eaaa9f72674a766069ac60bf007880f10f2ffb3371",
         "window_sha256": "c20da22957d8a621afa3e2ea3187e6741d6bf819ef7ad86a8c1595a1f03e42d2"
       }
     ],
     "default_activity_used": false,
     "design_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
     "format": "chip-ppa-power-evidence-v1",
-    "functional_compile_receipt_sha256": "5a29b308b52705d9eba8c79ba4c5244454e88987f636b4263ecaa7632b4fe3b8",
-    "functional_model_sha256": "007319d0b8f45d520312425bd882a96fa7b1f766cc13fd5124e6c221b9d34f4a",
+    "functional_compile_receipt_sha256": "a9ebbab971018dfc3e6bd7f05eae9155fe81352f4b11cc71f0767504575d3b68",
+    "functional_model_sha256": "5d63481eb9b82fa5fd695f7896caa06a979cdece644e7f978b7d081d7ef073b3",
     "functional_sim_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4",
     "hardware_graph_format": "json",
     "hardware_graph_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
-    "hardware_sim_binding_sha256": "7dbe97b0f4fc68f2b202835fb08dd379f43fc92727b7a2f36b303007a3215399",
+    "hardware_sim_binding_sha256": "99ef81034c80c60ab5475cbc89d79a02b9fe4f4bdeb42db0b2ce39755cca0ba6",
     "mapped_json_sha256": "c91add6cb928488fba1d27b54cf015bfd6c9532a2a2d107b5c305548a2acc7ee",
     "mapped_netlist_sha256": "fe8c920b30c6b4e7ef9fbe4198be398cd643ad2285c2d14f3a3bb754f215daa4"
   },
   "power_measurement_ids": [
-    "d7fe6cd73a43ec194f27c45c6a3405881b654aa76022b609584549e34862956f",
-    "5e4d74d4aab940d7915e506306e11483b503e704adad753dbcf5d56d08683ac2",
-    "bc8efe5fed0cb6969cfbd7feb5361b9047c51769037e14ddd5d9b74adc545288",
-    "0f8e50e7c2d0c5d853045eb8932da937a25b6f6e3a21a83e6435df5e8a901b8d",
-    "978213536ac2c9a526fc4704df07578fc37b96cba027274a58635b32bbf3316f",
-    "fed0a88481f5857c0ada2740ce46815291fd83caf244307c3f5b76fadf9cabc1",
-    "aa660896832ded6cd19ebe75ec42dcb212b4889eeefd4359b9a75dbee4c70f2d"
+    "b3200b5b004153f09642a00f07af7bb473d975b9aaebb1bc79f972254e1fd2b5",
+    "78136699767ee4a687c74ffddec0486cf20065d9d29dd2c13a4af95fc3cefbd9",
+    "309ede2a9ab7eda28cacf9e994a2249ec01b27a987e22bf8160d43bf0b6186a2",
+    "bfde35c67f71a896abbc7d4c5cc445b531c6fdd348dee033867e173ad8817499",
+    "bc78c54eb75df0e046c1f45b06faacfd10d1d61e4c5e1ad0c0361579e3ee28c9",
+    "7bcce0971cd4e9cd3711ae0e4a7555cdfbba4ee0c22fb0d5b577b660c1fc7907",
+    "8e51c564e4b3422b111a737b7edc06453d0712850a9a09a8a79428e74d91421c"
   ],
   "power_quality": "actual_mapped_gate_vcd",
   "power_status": "measured",
@@ -546,5 +546,5 @@
   "stage": "post_synthesis",
   "status": "measured",
   "submitted_netlist_sha256": "3aa00819815ba85b13e70cfc76a5d81b24698573ab4df9aa5f30965ae309bec0",
-  "workload_sha256": "3f88a7bbe3a483da96c708c6fdd75eb39a9b2431a23d6669ee5b2bee1f08ecdb"
+  "workload_sha256": "3c61cc5e6ed1907e0e8d2d68124069983c519b3aa281d4e1c9e4799b814a4682"
 }

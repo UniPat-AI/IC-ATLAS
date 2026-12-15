@@ -1,11 +1,4 @@
 {
-  "authoring": {
-    "capture_script_sha256": "2fd15a87ce72683d5a404e3837d9a731d7746a08f952da5e03f3dc1aa0f67ed8",
-    "kind": "verified_new_oracle_public_gate_replay",
-    "public147_receipt_sha256": "4228783568e085e04ea8c96c78fdd7fce77023cbece104826581cb3f8528c77c",
-    "reference_image": "127.0.0.1:5000/black-box/verigpu-reference-c086@sha256:3d5dde7b2b84eeb1394a9b8389b767ffffdb0c24e11e44bb3203b717fcbafd7d",
-    "reference_netlist_sha256": "d16cc1ea56ef969ceb52e5166f0f573383d79e06afa9ad289997669986df4cb5"
-  },
   "cases": [
     {
       "cycles": 2344,
@@ -2593,17 +2586,14 @@
   "memory_environment_bytes": 67108864,
   "memory_in_ppa_scope": false,
   "ordinary_memory_result_programs": 127,
-  "parent_corpus_sha256": "ceb273070d57bcdfc83ea5007cdee96c2f77de7e3b57570c0f42d876f6bb147b",
   "real_initialization": {
     "no_internal_state_writes": true,
     "prefix_bytes_unchanged": true,
     "prefix_cycles": 245,
     "prefix_sha256": "6ca20d2bfec57667f06d94530bfaf5f9f0d9238b5d67cff6ad815366a203d53b"
   },
-  "revision": "20261110-c086-opus-oracle-r1",
   "reward_policy": "case-fraction-v1",
-  "source_commit": "301c7cec9d5598d9c6854fac2314d7009f714760",
   "special_halt_cases": 1,
-  "task": "verigpu_full_primary_restore_r1362",
+  "task": "verigpu",
   "validity_mask": null
 }
