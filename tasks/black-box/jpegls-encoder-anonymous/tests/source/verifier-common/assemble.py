@@ -1,14 +1,7 @@
-"""Assemble the payload of a black-box verifier image from its inputs, by content hash, and verify it against its pinned build plan.
+"""Install verifier files from content-addressed inputs and verify the manifest.
 
-usage: python3 -I -B assemble.py PLAN.tsv DEST POOL [POOL ...]
-
-PLAN.tsv lists every payload entry of the original image (path, type d/f/l, mode, uid, gid, size, sha256 | link target).
-The payload is everything outside the Ubuntu system tree (plus a few task paths inside it, e.g. /run/pilot or files in /tmp);
-the plan's roots are its entries whose parent is not itself in the plan. Each regular file is copied from the first pool that
-holds identical bytes: the task's tests/ files, public downloads unpacked in earlier build stages, and our own small files.
-The build fails if any file has no source. Entries under a root that the plan does not list are removed. Finally every root
-is compared with the plan (paths, types, modes, owners, sizes, sha256, link targets) and DEST may hold no other top-level
-entry outside the system tree; any difference fails the build."""
+Usage: python3 -I -B assemble.py PLAN.tsv DEST POOL [POOL ...]
+"""
 import hashlib, os, shutil, stat, sys
 
 SYSTEM = {'usr', 'etc', 'var', 'bin', 'sbin', 'lib', 'lib32', 'lib64', 'libx32', 'boot', 'root', 'run', 'srv', 'mnt', 'media',
