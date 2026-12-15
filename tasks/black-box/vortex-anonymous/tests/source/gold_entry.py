@@ -1,8 +1,4 @@
-"""Unchanged outer entry and original numerical core, with two explicit guards.
-
-The ordinary163 report and current gold stay on the original API. A separate
-five-child P portfolio binds only power validation and numerical PPA inputs.
-"""
+"""Verify the reference outputs and grade the submitted netlist."""
 import argparse
 import hashlib
 import importlib.util
@@ -39,7 +35,7 @@ def run(settings_path,config_path,*,log_root=Path('/logs/verifier')):
     entry_ref,core_ref=settings['entry'],settings['scorer']
     entry_path=rebind._path(entry_ref);rebind._path(core_ref)
     gold.require(entry_ref['sha256']=='cd9878c76ab5148c4d4ec0be3e5e64d3e7e9a897fabaab124e887ea66ddbf893',
-                 'original unchanged163 outer entry required')
+                 'unexpected grading entry identity')
     kwargs=dict(settings['producer_guard']);kwargs.pop('output',None)
     check=gold.validate_current(**kwargs)
     bindings=settings['power_warm'];reader=Reader()

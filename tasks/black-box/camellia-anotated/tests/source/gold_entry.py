@@ -1,8 +1,4 @@
-"""Load an unchanged common entry with the guarded current-gold scoring API.
-
-Only private Python import wiring is adapted. Existing entry/core source files,
-functional verdicts, numerical functions and raw metrics remain unchanged.
-"""
+"""Verify the reference outputs and grade the submitted netlist."""
 import argparse
 import hashlib
 import importlib.util
@@ -26,8 +22,6 @@ def run(settings_path, config_path, *, log_root=Path('/logs/verifier')):
         '3704ac851c8e6ec2ca51264fe32ab8374c43f8da467e281b96ad6f2305a8ea91',
         'd32340acb11f4be39933344ce9f0bc7e87377e0e1068db0c966ecf4b502e4110',
     }
-    # Other frozen transport profiles can be supplied with an explicit exact
-    # expected pin; this does not change their source or score semantics.
     gold.require(entry_ref['sha256'] in allowed or
                  entry_ref['sha256'] == settings.get('expected_frozen_entry_sha256'),
                  'unsupported frozen outer entry')
