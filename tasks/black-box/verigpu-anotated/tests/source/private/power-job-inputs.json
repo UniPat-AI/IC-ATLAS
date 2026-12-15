@@ -2,31 +2,31 @@
   "case_provenance": {
     "alu-add-carry-chain": {
       "path": "/opt/circuit_private/power-provenance/alu-add-carry-chain.json",
-      "sha256": "069ccd59df6158ffd5d53dd8a559bfcc58b38cc16621bacc36368718bd54affe"
+      "sha256": "361da75cd5a97bca9aa1152055dd001657f7632f5dfff76fa8b41e54bdd9758a"
     },
     "divu-remu-dependent": {
       "path": "/opt/circuit_private/power-provenance/divu-remu-dependent.json",
-      "sha256": "764345acacf066839460e1de612cfba6ec112e2330787ce0ded13a43c846f351"
+      "sha256": "676eadbad24fcfc4ea2fe786e763497d81dfcc2314a96525a746cf6c799a72b2"
     },
     "float-add-mul-dependency": {
       "path": "/opt/circuit_private/power-provenance/float-add-mul-dependency.json",
-      "sha256": "c4c91ca6507acf4b4c6d695cd0d2a2e0bbe21800fa1418bb577de8f569a64904"
+      "sha256": "18ac3f4966d8445f09ccf49b6c7f06dc0257c59bde806994731bae063963402d"
     },
     "host-copy-last-word": {
       "path": "/opt/circuit_private/power-provenance/host-copy-last-word.json",
-      "sha256": "891322da44178a9133dff7d1adc9e36d36c064b24240bc87b87f5f92d8ce20ee"
+      "sha256": "7f74795b349a33c0cd234e8d9455304e55f12378336a1a5d6cd6e229433d6235"
     },
     "launch-reset-abort-restart": {
       "path": "/opt/circuit_private/power-provenance/launch-reset-abort-restart.json",
-      "sha256": "f30b9e41bba8837792a5c076f212c4e6cd2e34d194fba058d04add5f2844a57d"
+      "sha256": "4745c2a297d05b8fa67b24e6f70cd6453e1f31b7e053660183c643fdaad7a828"
     },
     "memory-highest-word": {
       "path": "/opt/circuit_private/power-provenance/memory-highest-word.json",
-      "sha256": "3e4db67e7cba5c6931f05ad5c0724992a7ae4f0479a9539a3755499420187b5a"
+      "sha256": "175423358b068b6eba5587dc92d08a82fbc7330f52ec3727856aa0218f97931b"
     },
     "mul-dependent-reissue": {
       "path": "/opt/circuit_private/power-provenance/mul-dependent-reissue.json",
-      "sha256": "7b6cc023f94a0c1ee5ce2f8a79138743a6bc794d427e8d2d08ebc80f9d2f679e"
+      "sha256": "cef4b4f462bbc621e8b93e100da1ebd05066c472c82683b716df716ce478a53e"
     }
   },
   "format": "chip-verigpu-private-power-job-inputs-v1",
@@ -57,23 +57,23 @@
     },
     "comparison_transport": {
       "path": "/opt/circuit_verifier/static_power_transport/comparison_transport.py",
-      "sha256": "a7171db9db27fecec75c84c068443a0252272f7cebf6331470b2828ba77e16e6"
+      "sha256": "71c17df0c6932016eb0f0b75adc803afea4a4bc64154420f2dc48a90329ca19a"
     },
     "composer": {
       "path": "/opt/circuit_verifier/static_power_transport/event_scoring.py",
-      "sha256": "d58aa10bfbde117dbbf0aa858ccda775999eb34e14807ba7805770ab207c6fa0"
+      "sha256": "faaf7e9e40e7b0d65354e45be16e58e00def0c596b5905bc686cb0580e5252e9"
     },
     "input_validator": {
       "path": "/opt/circuit_verifier/static_power/event_input_binding.py",
-      "sha256": "c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde"
+      "sha256": "f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31"
     },
     "power_adapter": {
       "path": "/opt/circuit_verifier/static_power_nohard/direct_power.py",
-      "sha256": "ce63ffe693310388b998587a026d08ec52eef2856cae9d3af0ee6e4cd54617ac"
+      "sha256": "c3cfc6a50c0af1559d95746d670b8aa4911ec6a4b6d6a6335b1d1347ac309ee5"
     },
     "power_config": {
       "path": "/opt/circuit_private/power-production.json",
-      "sha256": "e89a57df3cf9cfda40d89b6b61dc23e60924066b0df9570687d93f6acd381c43"
+      "sha256": "f03f6d578deee624fae5976c76f15c3068c29c3d7546447275c4f05e638c5443"
     },
     "power_core": {
       "path": "/opt/circuit_verifier/power_core/power_core.py",
@@ -99,11 +99,11 @@
     },
     "verifier_config": {
       "path": "/opt/circuit_private/verifier.json",
-      "sha256": "2068c99f9cfe157a0abde233b74bf774f464b6d466b7a4c3653635eff4c7292a"
+      "sha256": "0bdcc74f54b879173e358c9744e90f06b36c311853f6d4020e7b4ff941fc974b"
     }
   },
   "power_plan": {
     "path": "/opt/circuit_private/power-plan.sealed.json",
-    "sha256": "571eb6a5e19175fc2fb29897c626ddb478e0386ffb9d3c6c2c8de71a41a76733"
+    "sha256": "0478611a6674852e5e099fd03ed0a029d1eb4f5df4dfedc2ed18e1811af2a14c"
   }
 }

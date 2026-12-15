@@ -32,7 +32,7 @@ def lifecycle_ref():
     if _RUN_MANAGER is None:raise ValueError('install shared grade RunManager before compile/replay')
     return dict(path=str(Path(_RUN_MANAGER.run_process.__func__.__code__.co_filename).resolve()),sha256=BOUNDED_SHA)
 
-CYCLE_SHA = '904b314c07143b69afe4e4aae6d5ec733ae8190ec2b3ac78801a4be9c201ab98'
+CYCLE_SHA = '11b00e7bb85aad5eacf536c4ac653af16516845bae52b66e7af39e1e84cb61af'
 
 
 def runtime(ref):

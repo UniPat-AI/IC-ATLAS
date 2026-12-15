@@ -4,7 +4,7 @@ No HDL, runtime process, numerical measurement, or scoring implementation is
 defined here. The original receipt remains unchanged; callers retain this
 derived evidence separately.
 """
-INPUT_SHA = 'c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde'
+INPUT_SHA = 'f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31'
 COMPARATOR_SHA = '67a94a9f1c2a5a4c3cc6e693259be4afc22e4b175cdff798d8b294dc5e1c1f78'
 
 

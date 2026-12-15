@@ -8,7 +8,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-STATIC_SOURCE='6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074'
+STATIC_SOURCE='f1e193cc238f3a75f2c7b426dc74b2c64b4e9e522f285e8d19d1e1f748d94e2d'
 STATIC_POLICY='static_first_complete_original_D_before_initial_processes_no_synthetic_drive'
 BOUNDED_SOURCE='bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638'
 CODEC_SOURCE='3952dabcef597c90d1e14e9f4ba0b377a958eb8f454a636b2a7ebf07a4dcc542'
@@ -161,7 +161,7 @@ def verify_static_raw(execution_ref,binding_ref,provenance,*,functional_only=Fal
     for group in ('inputs','outputs'):require(len(interface[group])==len(profile['interface'][group]),'duplicate/missing compiled public port')
     require(checked(profile['model'])==checked(binding['compiled_model'])==checked(execution['compiled_model']) and checked(profile['compile_receipt'])==checked(binding['compiler_receipt'])==checked(execution['compile_receipt']),'actual fullF/owncase/profile compiler or model differs')
     for key in ('plugin','vvp'):checked(profile[key])
-    require(profile['cycle_runtime']['sha256']=='904b314c07143b69afe4e4aae6d5ec733ae8190ec2b3ac78801a4be9c201ab98' and sha(checked(profile['cycle_runtime']))==profile['cycle_runtime']['sha256'],'compiler runtime support differs')
+    require(profile['cycle_runtime']['sha256']=='11b00e7bb85aad5eacf536c4ac653af16516845bae52b66e7af39e1e84cb61af' and sha(checked(profile['cycle_runtime']))==profile['cycle_runtime']['sha256'],'compiler runtime support differs')
     require(profile['lifecycle_runtime']['sha256']==BOUNDED_SOURCE and execution['lifecycle_runtime']['sha256']==BOUNDED_SOURCE and sha(checked(profile['lifecycle_runtime']))==BOUNDED_SOURCE and checked(profile['lifecycle_runtime'])==checked(execution['lifecycle_runtime']),'qualified shared lifecycle differs')
     require(execution['output_fields']==profile['output_fields'],'actual output formatter differs')
     tb_sha=hashlib.sha256(event.testbench(interface,profile['output_fields']).encode()).hexdigest();compilation=Reader.doc(binding['compiler_receipt'])

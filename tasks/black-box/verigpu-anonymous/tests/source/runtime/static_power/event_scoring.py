@@ -16,7 +16,7 @@ BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = '1b407f0b0c9d3930bf88c59af2d62868e3e54b328f87f0b033111ac8b524f8f8'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
 INPUT_SHA = 'b4001de784500bf0dde7b153482869ca0a99e1adcc0ab484caeff914f754e05c'
-EVENT_POWER_SHA = '4f39bc465d2bd7500b7ae608a5c105228ef87ff846d4a269a1709adbbb9ebb2e'
+EVENT_POWER_SHA = 'a864813e57b7730adaa74c6ffe72f1048cfc78286541c0998e1397abe7cb4054'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
 
 
@@ -317,7 +317,7 @@ def _power_case(reader, item, planned, fcase, full_f, registry, binding, manifes
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -399,9 +399,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=measured_plan_ref,
-        context_only_migration=measured_plan_ref['sha256'] != manifest['power_plan']['sha256'],
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only original measurements; unchanged product-v5 reducer.')
+        mapping_executed=False, composition_scope='Verified gate-level measurements')
     result.pop('measurement_id', None)
     result['measurement_id'] = score.canonical_sha256(result)
     score.validate_metrics(result, fields, plan, reference=reference,

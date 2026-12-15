@@ -114,7 +114,7 @@
       "bounded_runtime": "bdef49c246af9bdd5e8b7a61b5b45210e46eae8296e087b5288ab14388db7638",
       "common": "846b77bd434c12778640c1a4a222dde15e698a9726c0953176622b7c12d154f4",
       "direct_ad": "36d50f5590e07e7908e56f23f610440d245619a2e2fea88b280c11397e8bcdbf",
-      "event_input_validator": "c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde",
+      "event_input_validator": "f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31",
       "functional_binding": "be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f",
       "headroom_runtime": "001f5b7af6ff0ca59029b18e6779c02aee159cc8f008026b03a39f8263b94416",
       "power_capture": "cef6bead92ae3a3949b98dab9b1326d92d7c1024c7e61f42ea519d9c853709ae",
@@ -127,7 +127,7 @@
     "format": "chip-direct-netlist-power-context-v1",
     "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
     "method": "native-direct-submitted-netlist-own-vcd-consumed-activity-v1",
-    "power_config_sha256": "e89a57df3cf9cfda40d89b6b61dc23e60924066b0df9570687d93f6acd381c43",
+    "power_config_sha256": "f03f6d578deee624fae5976c76f15c3068c29c3d7546447275c4f05e638c5443",
     "scorer_sha256": "1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529",
     "sta_payload_sha256": "3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24"
   },
@@ -143,7 +143,7 @@
   "format": "chip-ppa-power-plan-v1",
   "functional_workload_sha256": "13dd9c4c91f98b18e74403526970b12ca9f1c46e82bade562503eb7725d9b68f",
   "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
-  "power_context_id": "bd48a6fba26282971d76ceb601c3c64224c7bda24623c0c2c7f999e3f9287455",
+  "power_context_id": "81260b24acec4687e4b60f6fe4802cbe48411d9ad4b4e2e08a12cb1de1716006",
   "qualification_scope": "Seven existing activity domains, current normal-memory program stimuli; post-real-initialization active body through final visible operation plus20 cycles, bounded by case end. New P baseline required.",
   "source_plan": {
     "path": "/opt/circuit_private/power-plan.inputs.json",

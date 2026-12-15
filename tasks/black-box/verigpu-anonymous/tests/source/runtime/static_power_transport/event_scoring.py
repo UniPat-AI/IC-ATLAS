@@ -13,15 +13,15 @@ import json
 from pathlib import Path
 import tempfile
 
-COMPARISON_TRANSPORT_SHA = 'a7171db9db27fecec75c84c068443a0252272f7cebf6331470b2828ba77e16e6'
+COMPARISON_TRANSPORT_SHA = '71c17df0c6932016eb0f0b75adc803afea4a4bc64154420f2dc48a90329ca19a'
 SCORER_SHA = '1fc6d798d214c76b0b86e6539f6fe6401730d53b6dd741406f4af01234ffe529'
 # Numerical rules remain SCORER_SHA; this adapter also accepts verified netlist provenance.
 VALIDATOR_SHA = '89c1e1eb67bcf3ae8c5c73c0ec00ea45a567ba434688f16c0772c189e56e942f'
 BINDER_SHA = 'be2653654cdb09b6e62d0025c6b2b45804a18efc42176dbdd328428aba13d08f'
 CORE_SHA = 'f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54'
 PAYLOAD_SHA = '3d9c188fe57b87bfab88592fb51a1ffddad7db5d24cb8a73030c6ce01d6acd24'
-INPUT_SHA = 'c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde'
-EVENT_POWER_SHA = 'ce63ffe693310388b998587a026d08ec52eef2856cae9d3af0ee6e4cd54617ac'
+INPUT_SHA = 'f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31'
+EVENT_POWER_SHA = 'c3cfc6a50c0af1559d95746d670b8aa4911ec6a4b6d6a6335b1d1347ac309ee5'
 AD_REUSE_SHA = '0ab0076928ff855aa75f831a398f48c4b2dec11a0bc34397e81845dac2ec0156'
 SENSITIVITY_SHA = 'af2da2772a68274c22849b25ef0f909be4e301e1dfa61f3e283392f9595172a9'
 METHOD = 'native-direct-submitted-netlist-own-vcd-consumed-activity-v1'
@@ -358,7 +358,7 @@ def registered_cases_with_comparison(reader, manifest, registered, items, regist
 
 
 def compose(manifest_path, output_path, *, reference=False):
-    """Compose all fixed cases, then validate with the unchanged product-v5 scorer."""
+    """Compose and validate the measurements from every fixed case."""
     manifest_path, output = Path(manifest_path).resolve(strict=True), Path(output_path).absolute()
     require(not output.exists(), 'do not overwrite original measurements or prior compositions')
     reader = Reader()
@@ -452,9 +452,8 @@ def compose(manifest_path, output_path, *, reference=False):
         functional_workload_evidence_sha256=manifest['functional_workload_evidence']['sha256'],
         functional_workload_sha256=score.canonical_sha256(registry),
         actual_measurement_power_plan=measured_plan_ref,
-        context_only_migration=measured_plan_ref['sha256'] != manifest['power_plan']['sha256'],
         composition_manifest_sha256=sha(manifest_path), composition_code_sha256=sha(__file__),
-        mapping_executed=False, composition_scope='Read-only original measurements; unchanged product-v5 reducer.',
+        mapping_executed=False, composition_scope='Verified gate-level measurements',
         power_initial_state=power_state, power_binding=manifest['power_binding'],
         initial_state_sensitivity=manifest['initial_state_sensitivity'],
         initial_state_sensitivity_result=sensitivity_result,

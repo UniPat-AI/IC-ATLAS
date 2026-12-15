@@ -184,7 +184,7 @@
     },
     "event_input_validator": {
       "path": "/opt/circuit_verifier/static_power/event_input_binding.py",
-      "sha256": "c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde"
+      "sha256": "f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31"
     },
     "functional_binding": {
       "path": "/opt/circuit_verifier/functional_binding.py",
@@ -487,11 +487,11 @@
     },
     {
       "path": "/opt/circuit_verifier/event_driver/event_replay.py",
-      "sha256": "6be4b16840b68690cfd8005c939ad7bb44c86bc58d031e46e7c77519439f4074"
+      "sha256": "f1e193cc238f3a75f2c7b426dc74b2c64b4e9e522f285e8d19d1e1f748d94e2d"
     },
     {
       "path": "/opt/circuit_verifier/event_driver/cycle_replay.py",
-      "sha256": "904b314c07143b69afe4e4aae6d5ec733ae8190ec2b3ac78801a4be9c201ab98"
+      "sha256": "11b00e7bb85aad5eacf536c4ac653af16516845bae52b66e7af39e1e84cb61af"
     },
     {
       "path": "/opt/circuit_verifier/headroom/health_canary.py",
@@ -3195,24 +3195,24 @@
     },
     {
       "path": "/opt/circuit_verifier/static_power/event_input_binding.py",
-      "sha256": "c7e415a0ab89f273b71572ed032a26c241122afb352965afa968d30253ee7bde"
+      "sha256": "f78d2704141cb8109d5a44be639531312e05ca6b1c18535e2bb97bfae97fcc31"
     },
     {
       "path": "/opt/circuit_verifier/static_power/direct_power.py",
-      "sha256": "4f39bc465d2bd7500b7ae608a5c105228ef87ff846d4a269a1709adbbb9ebb2e"
+      "sha256": "a864813e57b7730adaa74c6ffe72f1048cfc78286541c0998e1397abe7cb4054"
     },
     {
       "path": "/opt/circuit_verifier/static_power/direct_plan.py",
-      "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
+      "sha256": "044c4777f2e72865d0c0cad8834f9e0e28dacaf613af3e8f4a89068953f689f6"
     },
     {
       "path": "/opt/circuit_verifier/static_power/event_scoring.py",
-      "sha256": "bc58be8a6c5d8b243a0b043bbce114a9e6420ec60225b65b290f3c56f62fadb8"
+      "sha256": "3d293ea5e93e029635f190b46db2182ca768181486ccd9b31f1378dc6c125cb7"
     }
   ],
   "plan_sealer": {
     "path": "/opt/circuit_verifier/static_power/direct_plan.py",
-    "sha256": "43715feecc2542a217e2d26fcd6e4721d7c638fa444aa4ef2cd1bdd89cc9c58f"
+    "sha256": "044c4777f2e72865d0c0cad8834f9e0e28dacaf613af3e8f4a89068953f689f6"
   },
   "ports": {
     "clk": {
@@ -3298,7 +3298,7 @@
   },
   "power_adapter": {
     "path": "/opt/circuit_verifier/static_power/direct_power.py",
-    "sha256": "4f39bc465d2bd7500b7ae608a5c105228ef87ff846d4a269a1709adbbb9ebb2e"
+    "sha256": "a864813e57b7730adaa74c6ffe72f1048cfc78286541c0998e1397abe7cb4054"
   },
   "power_header_policy": {
     "ad_qualification": false,
