@@ -17,7 +17,7 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | gzip-compressor | 426.93 | 426.93 | 5.98 | 412.59 |
 | ita | 193.79 | 193.80 | 33.53 | 152.08 |
 | jpeg-decoder | 268.87 | 268.87 | 5.49 | 253.08 |
-| jpegls-encoder | 142.01 | 142.01 | 3.90 | 132.79 |
+| jpegls-encoder | 142.00 | 142.01 | 3.90 | 132.79 |
 | nvdla | 97.15 | 97.15 | 5.93 | 85.56 |
 | opentpu16 | 325.15 | 325.16 | 9.16 | 308.12 |
 | redmule | 78.49 | 78.49 | 3.19 | 37.80 |
@@ -25,6 +25,6 @@ Sizes are in MiB. Reference and verifier columns count the contents of `environm
 | veer-eh1 | 430.80 | 430.81 | 20.02 | 389.36 |
 | verigpu | 380.71 | 380.71 | 1.08 | 375.55 |
 | vortex | 130.32 | 130.32 | 50.48 | 16.21 |
-| wb-dma | 37.25 | 37.25 | 4.69 | 23.96 |
+| wb-dma | 37.25 | 37.25 | 4.69 | 23.95 |
 
 For NVDLA, 109 distinct input files contain 264,156 stimulus rows and occupy 72.55 MiB. The two probe drivers compile separate models for batch replay and interactive experiments.

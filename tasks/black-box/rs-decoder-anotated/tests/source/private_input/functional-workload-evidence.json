@@ -3245,7 +3245,7 @@
       "samples": 6713
     }
   ],
-  "current_oracle_origin_scope": "v2 upstream-SRAM pilot. Reference core = solution/hardware/dut.v (core.v: the original-20 RTL synthesized with every DP_RAM as a black box, RAM instances turned into SRAM ports). Stimuli and gold recorded from the black box chip.v = core + sram_dp (WORDS 205/205/188/188, INIT_ZERO 1) with the v1 functional inputs; gold = qualify_trace(core-only replay), byte-identical. Round 2 (owner-approved): fields 0-2 restored to v1 gold fields 0-2 bit for bit (v1 rule: output0 x when output2 is a known 0); only change from round 1 = 4372120 defined bits -> x.",
+  "current_oracle_origin_scope": "The reference core exposes the four SRAM interfaces. Input and output traces are recorded with the zero-initialized SRAMs connected. Output 0 is masked when output 2 is a known zero.",
   "expected_case_ids": [
     "clean_0",
     "clean_1",

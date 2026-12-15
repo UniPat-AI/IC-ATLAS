@@ -30,72 +30,19 @@
     {
       "path": "functional-workload-evidence.json",
       "scope": "ppa_private",
-      "sha256": "9cb58620ace6d09615b88bd61e3324531067c09fe3e38a863bfc7ba82a876c15"
+      "sha256": "5de23d2015ec27f8f6ea261fa9252679b6f450f9b2c8a0c55cd860f7450d6ea1"
     }
   ],
   "format": "chip-pin-runtime-release-v1",
   "sample_count": 46053,
   "trace_format": "pin-four-state-v1",
   "verified_gold_producer": {
-    "F_initial_state": "unchanged actual public reset; no internal writes",
     "P_initialization_used": false,
-    "actual_public_replay": {
-      "bytes": 1385,
-      "path": "external-evidence/7553604126c0542ce3b6d92e",
-      "sha256": "49971ad6faae9e642ea4d3579dd8411d1a80ff63aa2d67636333b834e82d247f"
-    },
-    "added_case_count": 2,
-    "added_producer": {
-      "bytes": 3036,
-      "path": "external-evidence/5b9aef2c788d6bf8311c6f91",
-      "sha256": "8a1b0b8767c40bd3f877eabdc5917bcf24ea34c82609f2eb522df2d3cff086bc"
-    },
     "case_count": 158,
     "defined_bits": 3547157,
-    "format": "chip-qualified-existing-plus-boundary-gold-producer-v1",
+    "functional_initial_state": "Cell state follows the external reset and input waveforms.",
     "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
     "oracle_netlist_sha256": "cf46db33553414f6a8673458c155914aa3d337582717cb64016fd308799b64b5",
-    "original156_inputs_and_compressed_gold_unchanged": true,
-    "predecessor_gold_producer": {
-      "F_initial_state": "Unmodified official vendor state; actual external pins only",
-      "P_initialization_used": false,
-      "accepted_functional_view_sha256": "c550bf9331d4810b3662098754c377b7b49a54d0885494d207bd7a30fd56cd4b",
-      "actual_complete_gate_qualification_sha256": "6d5dc2661dc99bea78c9ccb6a68aae0cd701f45d86c8415b376217b09b495f24",
-      "all_previous_canonical_and_compressed_gold_bytes_unchanged": true,
-      "case_count": 156,
-      "defined_bits": 3536950,
-      "format": "chip-combinational-remap-qualified-official-fixed-cell-gold-v1",
-      "hardware_graph_sha256": "387ed2ce039a9695840fe4e9f7795bf0eb16776cd7269d9895f949c7a6b488e5",
-      "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-      "official_functional_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
-      "oracle_netlist_sha256": "cf46db33553414f6a8673458c155914aa3d337582717cb64016fd308799b64b5",
-      "predecessor_gold_producer": {
-        "P_initialization_used": false,
-        "accepted_functional_view_sha256": "9e7172d59afe286d3db45ee713dc6e1f26f70fa3392aa61bc0c3414b06f784b7",
-        "actual_official_gate_qualification_sha256": "1d60153a5b1f8dd473ed000878cc6280458dada960369644231c5b176bbf3f32",
-        "actual_source_gate_qualification_sha256": "56782b9a2af266838845371a8b0e414983522158ecb694bf7868fd0f38264570",
-        "all_previous_canonical_and_compressed_gold_bytes_unchanged": true,
-        "case_count": 156,
-        "defined_bits": 3536950,
-        "format": "chip-source-qualified-official-fixed-cell-gold-v1",
-        "initial_state_sha256": "c5f9abd6c4b98834b4582289d2515fb62a8867e93bc7858261368d7518c5032e",
-        "official_fixed_cell_model_sha256": "7b80af03f2ed72d40f014b836b13526aff3f64105415587c74f2260588b74363",
-        "official_functional_profile_sha256": "b3ea5cf3fab16c1dda0fe973d71a964fa1e02bbaf7404a77e96b51feff351a81",
-        "oracle_netlist_sha256": "d7c397d301048a5e328f139d6459c4984b4548bf63a7b447e91b55803f5b3506",
-        "previous_C4_gate_qualification_sha256": "bdf33808c8573e443914a74d4edfbf5ec4a2f42ef8c82e879a4292605bb91339",
-        "sample_count": 45867,
-        "source_origin_audit_sha256": "7f8958866c8deab8bf66f1c111e2b313e57c336a86ffeffe39671bc2e580596b"
-      },
-      "recorded_four_state_gold_bridge_sha256": "94a31b4c8af681c104d3ed266097053152a48568900fe8311bd50a2cb0457bab",
-      "sample_count": 45867,
-      "source_correctness_scope": "Finite transitive join: accepted clean-source/production156 evidence plus this exact remapped graph complete raw/four-state output identity. Not fresh clean-source resynthesis or arbitrary-input four-state proof.",
-      "source_scope_limits": [
-        "Early artificial initialization affected a four-bit logical constant-D mast_be optimization. The current retained merged physical DFF starts unknown and becomes one at its first real clock. This is not fresh clean-source resynthesis identity.",
-        "The historical premap bridge explicitly normalizes 9339 mux/pmux literal X inputs to zero and 96 reduction input orders. It is not arbitrary-input four-state equivalence.",
-        "No new setundef, initial values, retiming, clock/reset/test/mask/external memory changes are authorized by this search."
-      ]
-    },
-    "sample_count": 46053,
-    "source_qualification_scope": "Existing156 clean-source qualification retained. New2 real gate outputs, independently checked clean-source01 fault witnesses and public replay. See exact producer packet."
+    "sample_count": 46053
   }
 }

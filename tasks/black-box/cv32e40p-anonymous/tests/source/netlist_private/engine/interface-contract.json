@@ -25,7 +25,6 @@
       "1",
       "x"
     ],
-    "actual_model_asset": "model-assets/20261103-pilot-v1",
     "default": "x",
     "meaning": "Logical simulation startup state Q=INIT_Q, QN=~INIT_Q; not a physical guaranteed power-on property.",
     "oracle_agent_same": true,
@@ -48,9 +47,8 @@
   "intake_API": "intake(config_path, files:list[Path], work:NEWdir, result_path:Path, source_root=trusted_snapshot_root)->rc",
   "intake_CLI": "python3 -B netlist_intake.py --config TRUSTED_JSON --work NEW --result JSON --file SNAPSHOT1.v [--file SNAPSHOT2.v ...]",
   "known_scope_limits": [
-    "This first release flattens small first-pilot hierarchies. A preserve-hierarchy DAG revision is required before large hierarchical task production.",
-    "No new full task F/P/Harbor result is implied. Old generic F remains distinct.",
-    "INIT model source hash is different from the actual compiled model hash. Use ROOT functional_binding fields for actual model evidence."
+    "Hierarchical modules are flattened during structural intake.",
+    "The functional binding records the identity of the compiled simulation model."
   ],
   "model_source_fields": [
     "fixed_cell_model_sha256",

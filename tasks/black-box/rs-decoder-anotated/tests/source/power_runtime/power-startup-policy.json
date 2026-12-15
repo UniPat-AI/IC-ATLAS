@@ -1,15 +1,4 @@
 {
-  "authorization_policy_sha256": "e80fbff03c01e125362d72d923f9b3701fb4a4937294b4bbb67a1b7f73025bd8",
-  "authorized_rules": [
-    "In the P-specific testbench, establish primary clock driver registers at their already-defined initial binary level using declaration initialization, before procedural stimulus. Do not infer polarity from names and do not default every clock to zero if the old driver specifies otherwise.",
-    "Promote existing deterministic initial values of external input driver registers to declaration initialization in the P-specific copy, retaining every original procedural assignment and timestamp.",
-    "For designated external-storage read responses already subject to the P-only X-to-zero rule, establish zero from time zero before the first scheduled response; later explicit binary and Z values and all original event times remain unchanged.",
-    "No internal force/deposit, no event suppression, no added clock cycles, no new reset, no global two-state simulation, no runtime replacement of internal X. Derived clocks and transparent latches retain vendor semantics.",
-    "Use the existing quiescent interval before the first scheduled edge to settle. Never silently delay, discard or reorder a real time-zero or later stimulus event. If a task has no valid interval and requires a phase shift, report a separate proposal before implementation.",
-    "Functional compile must remain byte-identical. Derive P testbench deterministically from the original plus explicit per-task driver inventory, independently regenerate it in verification, and bind source/transform/policy hashes into the power context.",
-    "A driver that already meets these conditions can retain exact prior P evidence. Any changed P semantics requires real new oracle P, symmetric candidate measurement, new context and baseline, and stock controls. Old numerical references must not be relabeled.",
-    "Public text describes deterministic P-only external initialization without revealing hidden reset sequences or internal signals. Do not claim this guarantees binary internal activity for every candidate."
-  ],
   "declaration_changes": [
     {
       "after": "reg [7:0] sram0_rdata=8'b0;",
@@ -76,8 +65,15 @@
   ],
   "format": "chip-power-only-stable-external-startup-v1",
   "functional_testbench_sha256": "1131ba827cbcf81abd158f2c537614cf73fe63641c0fde18885eaf591e6ed6b8",
-  "initial_storage_rule": "already-authorized P-only external SRAM response X-to-zero; apply zero before first scheduled response",
+  "initial_storage_rule": "Initialize each designated external SRAM response to zero before its first scheduled response.",
   "limits": "No added cycles/reset, no phase shift, no internal force/deposit, no runtime internal X replacement.",
+  "rules": [
+    "Initialize primary clock and external input driver registers from the declared per-input binary inventory before stimulus starts.",
+    "Keep the original procedural assignments and their absolute timestamps, including the quiescent interval before the first scheduled edge.",
+    "Apply the fixed power-only external SRAM response transformation. Preserve the original handling of X and Z for all other inputs.",
+    "Preserve all internal events, resets, derived clocks, and state transitions. Use the original four-state functional driver and vendor model for functional validation.",
+    "Regenerate the power driver from the fixed functional driver and its input inventory and verify its byte identity."
+  ],
   "task": "rs_decoder",
   "timing_ns": {
     "first_clock_rising_edge": 5,

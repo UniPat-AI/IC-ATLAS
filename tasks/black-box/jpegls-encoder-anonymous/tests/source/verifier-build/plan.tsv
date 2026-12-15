@@ -317,8 +317,8 @@ opt/chip/native_power_core/common.py	f	0o600	0	0	2304	846b77bd434c12778640c1a4a2
 opt/chip/native_power_core/power_core.py	f	0o600	0	0	35588	f427d6df5f5288624469066c18111fad11ccb143cef6dbe9dc5c338f28983d54
 opt/chip/netlist_config	d	0o700	0	0	0	-
 opt/chip/netlist_config/ad-config.json	f	0o600	0	0	300803	e029d11e550f25e9844980aab3cc2b3f26fffba3fb55ff42c8bccb44d96adb82
-opt/chip/netlist_config/frontend.json	f	0o600	0	0	310495	58bbd9dfd386d613afde9649bb2634dce8f9def964bfc295f79b5872f5803b18
-opt/chip/netlist_config/power-config.json	f	0o600	0	0	306994	30243790a8ae1c948568cdc77521377931ffb34efb1f05c91c2f24fbbb3d8a8c
+opt/chip/netlist_config/frontend.json	f	0o600	0	0	310495	ddad4c8d4d3ea0471e3862947e8d181644605c89a7ab28f6cd93c23c3cdcbac5
+opt/chip/netlist_config/power-config.json	f	0o600	0	0	306994	db04eddbde01c1eb65590beb52e25a19d88eebb1b585c44f0b4cf7441a125190
 opt/chip/netlist_core	d	0o700	0	0	0	-
 opt/chip/netlist_core/dag_intake.py	f	0o600	0	0	25608	45557b488ca560731272ae65d87ee39ac10f427651aed89d96e0705ccc173516
 opt/chip/netlist_core/direct_ad.py	f	0o600	0	0	13666	94b29e2d0f95c2e590e3c41650cdcc2a2ae34e36f8588530ae3ce844ecc2eadd
@@ -338,8 +338,8 @@ opt/chip/netlist_runtime/job_assembler.py	f	0o600	0	0	2888	55d2f4e5767ba59cbeb59
 opt/chip/netlist_runtime/jpegls_power_stage.py	f	0o600	0	0	7675	f8b114335d516f85973929e77d087e0f673a2bacef165e944a40b97a00e8cd9f
 opt/chip/netlist_runtime/official_direct.py	f	0o600	0	0	18308	81331f614c95ddd2261d266f2082a6d006247c8731312f42e0c3cfa9a91b8d30
 opt/chip/netlist_runtime/output_qualification.py	f	0o600	0	0	3661	30235f14366bf4d89e3ff087e1a2ddbcef5f3d6cf058c3306e525fcb431bfe05
-opt/chip/netlist_runtime/power-startup-inventory.json	f	0o600	0	0	947	93223be2ba94d473d6ebb3574828030c8cc510e92b87a8deb7a5bc01291c91b5
-opt/chip/netlist_runtime/power-startup-policy.json	f	0o600	0	0	2386	e80fbff03c01e125362d72d923f9b3701fb4a4937294b4bbb67a1b7f73025bd8
+opt/chip/netlist_runtime/power-startup-inventory.json	f	0o600	0	0	947	02ab9df5b2026f15c6589f5cd501f50d4ff8da54350e01bf14126861b0d47dbe
+opt/chip/netlist_runtime/power-startup-policy.json	f	0o600	0	0	996	55dbec8fe7837bd29bf8e129dc31b46921d6f1ae10b679f704cfe84f4cd4b75a
 opt/chip/netlist_runtime/power_init.py	f	0o400	0	0	14318	0941a2a38ce7291ab1aea2225940ae279657210633ccacb474e59e743df3a8a8
 opt/chip/netlist_runtime/power_startup.py	f	0o600	0	0	4020	914682a55962016b6eddb77eb98b528b4e68467fd0c6c95ed90752448bd14699
 opt/chip/netlist_runtime/power_stimulus.py	f	0o600	0	0	3581	686e88150d95288707b51a39728b59cf3c5d91f8d3fa841aee62bb9c7068f58b
@@ -354,10 +354,10 @@ opt/chip/ppa_scoring.py	f	0o600	0	0	40926	1fc6d798d214c76b0b86e6539f6fe6401730d5
 opt/chip/private_inputs	d	0o700	0	0	0	-
 opt/chip/private_inputs/named_settle.vpi	f	0o700	0	0	21160	85cd7c38bd6b4bed76dedca3471f4642a6a9af47fdb46490b6ba4456e9fb88ff
 opt/chip/private_inputs/port-bijection.json	f	0o600	0	0	2985	e54c5e03a4ba0e4ed4588c46c8ffe12a65a787485def8193aaa177b296e29926
-opt/chip/private_inputs/power-plan.json	f	0o600	0	0	4347	7b60a9c76907ee85eeadd55bff8938ab724f9162b5a85eeac2bce687476cf0fe
-opt/chip/private_inputs/reference-functional-binding.json	f	0o600	0	0	666	81b189f90afe0ec4ef94f591e7234baa052afa45687eed11fb9a24ea31e527c2
-opt/chip/private_inputs/reference-metrics.json	f	0o600	0	0	31918	0a25e311ba920d182a50456e8edecf412ac798bda98cf9d009acdaad6fedbf33
-opt/chip/private_inputs/reference-provenance.json	f	0o600	0	0	513	994dfc0a5191c02eef1ce38de7686486b58e749fca8fd9552bac3a4a5afcbba9
+opt/chip/private_inputs/power-plan.json	f	0o600	0	0	4347	c683dd783c24b99a4ffc76b864a1799c0b7c2ab2b5381c6f345a272c8f2ce66c
+opt/chip/private_inputs/reference-functional-binding.json	f	0o600	0	0	666	a160b46c14ae0cbcbbaeacb60f5aefb5baf34320ae31ed459d3da379ce9c0b88
+opt/chip/private_inputs/reference-metrics.json	f	0o600	0	0	31918	c85e0d8dd4621e24e71daeedaf170720b2efe22947718cc2d1cea6d7b151bbc6
+opt/chip/private_inputs/reference-provenance.json	f	0o600	0	0	738	25b832968bbcfec14a46af1ab527d16968db5e992eba33ec8538cb0ccbe8f5d1
 opt/chip/private_inputs/runtime-release.json	f	0o600	0	0	69303	a5b83a706913eda60e40d4b4201b7b0173a880f4497da82f5ae3a3b6d1a17341
 opt/chip/private_inputs/source-power-plan.json	f	0o600	0	0	2027	eea353dd9145e0e29b8b32bcb35afe2878792f00c0b6f38ee3e25d2448717062
 opt/chip/private_inputs/transport-profile.json	f	0o600	0	0	1798	e6ac17c1c465b4303629635cf65d176abf71cb7b60f1e1f1b5f8796b9fcc7032

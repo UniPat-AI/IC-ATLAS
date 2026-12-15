@@ -1,6 +1,6 @@
 {
   "actual_gold_production": {
-    "generator": "v2pilot/rs_decoder/tb_gen.v on chip.v (core.v + sram_dp WORDS 205/205/188/188 INIT_ZERO 1), driven by the v1 functional input columns; gold = qualify(core-only replay of the v2 stimuli), byte-identical for 111/111; round 2: fields 0-2 = v1 gold fields 0-2 (v1 output2-known-0 mask on output0), 4372120 defined bits -> x, no value changed",
+    "generator": "The reference core uses four zero-initialized SRAMs of 205, 205, 188 and 188 words. The output trace is checked after applying the output validity masks.",
     "reference_core_sha256": "1b29425764e29b3e742cca8aebf9acfe59dbb150be0bfa38767abe6619922bbe",
     "stimulus_rows_equal_v1": true
   },
@@ -11,7 +11,7 @@
     },
     {
       "path": "/metadata/functional-workload-evidence.json",
-      "sha256": "a985c4774ac45725b55baed9d3a1664f0a8926c4069595c4aefee25b8f8b5ff6"
+      "sha256": "b69ff6fe8d11294857b1af386d25225bb87f6a1716eebd4730a0a74906b937a8"
     },
     {
       "path": "/metadata/canonical-configuration.json",
@@ -1185,10 +1185,6 @@
     1,
     1
   ],
-  "predecessor_release": {
-    "path": "tests/private/release-manifest.json",
-    "sha256": "7eac76b95cd38a56b807d5f07f1ae24bbe57fd860ea4684e37a957482a192c80"
-  },
   "rows": 879389,
   "sample_events": 1758778
 }
