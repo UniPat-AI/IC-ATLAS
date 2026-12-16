@@ -1,8 +1,17 @@
-# IC-ATLAS
+<div align="center">
 
-[![Spec-to-GDS paper on arXiv](https://img.shields.io/badge/arXiv-Spec--to--GDS-B31B1B)](https://arxiv.org/abs/2612.04375v1)
-[![Black-box paper on arXiv](https://img.shields.io/badge/arXiv-Black--box-B31B1B)](https://arxiv.org/abs/2611.31082v3)
-[![UniPat Blog](https://img.shields.io/badge/UniPat-Blog-0F766E)](https://unipat.ai/blog/ic-atlas)
+<img src="docs/media/chip-design-agent-cover.webp" alt="A robot examining a chip under a microscope beside transistor and logic diagrams" width="360">
+
+<h1>IC-ATLAS</h1>
+
+[![Spec-to-GDS paper on arXiv](https://img.shields.io/badge/arXiv-Spec--to--GDS-B91C1C?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.04375v1)
+[![Black-box paper on arXiv](https://img.shields.io/badge/arXiv-Black--box-B91C1C?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.31082v3)
+[![Read the IC-ATLAS blog post](https://img.shields.io/badge/Blog-Read_Post-B45309?style=for-the-badge&logo=substack&logoColor=white)](https://unipat.ai/blog/ic-atlas)
+[![Leaderboard results](https://img.shields.io/badge/Leaderboard-Results-2563EB?style=for-the-badge&logo=googleanalytics&logoColor=white)](#leaderboards)
+
+</div>
+
+## Overview
 
 IC-ATLAS evaluates how well AI agents can design digital and analog circuits from a specification or reconstruct a circuit by experimenting with its pins. In the 24 digital Spec-to-GDS tasks, agents choose a microarchitecture, write RTL, and refine the design through synthesis, placement, and routing. In the 9 analog tasks, they choose a topology, size the devices, and use post-layout simulation to check whether the layout meets its electrical targets. The 36 black-box tasks present 18 reference circuits, each with anonymous or annotated pins. Agents choose input sequences to infer what a circuit computes, what state it retains, and when its outputs change, then build a netlist that reproduces that behavior cycle for cycle.
 
@@ -14,7 +23,7 @@ https://github.com/user-attachments/assets/196f5a46-95a4-4c48-aac0-931abd74b1d5
 | [Analog Spec-to-GDS](tasks/spec2gds/analog) | 9 | Choose a topology and size the devices to meet the electrical specification. Submit a GDS layout for extraction and post-layout simulation. |
 | [Black-box reconstruction](tasks/black-box) | 36 | Probe one of 18 reference circuits through anonymous or annotated pins. Submit a Nangate45 netlist that reproduces its outputs bit for bit and cycle for cycle. |
 
-Spec-to-GDS scores the delivered layout against a reference and tracks how early the agent finds better verified checkpoints. Black-box tasks check hidden traces before scoring the netlist's power, delay and area. [Leaderboards](#leaderboards)
+Spec-to-GDS scores the delivered layout against a reference and tracks how early the agent finds better verified checkpoints. Black-box tasks check hidden traces before scoring the netlist's power, delay and area.
 
 ## Quickstart
 
