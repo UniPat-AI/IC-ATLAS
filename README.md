@@ -140,3 +140,11 @@ Each model ran twice on 18 circuits in each pin setting. Scores are mean overall
 | DeepSeek V4.1 Flash | 0.0375 | 2 | 0.0935 | 2 |
 | Qwen4-Max | 0.0336 | 1 | 0.0331 | 0 |
 | GLM-5.3 | 0.0081 | 0 | 0.0178 | 0 |
+
+## License
+
+IC-Atlas licenses its original benchmark software, including the Harbor adapters, task runners, test drivers and scoring code, under the [MIT License](LICENSE).
+
+Original IC-Atlas task descriptions, documentation and illustrations are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing them, credit the IC-Atlas contributors and any named creators, link to the license and indicate any changes. Third-party logos and trademarks belong to their respective owners. [Full license text](LICENSES/CC-BY-4.0.txt)
+
+Upstream RTL, netlists, layouts, process libraries, tools and other third-party material retain their respective terms. The [third-party notices](THIRD_PARTY_NOTICES.md) identify sources and the components each notice covers.
