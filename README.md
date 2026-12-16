@@ -117,29 +117,15 @@ harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
 
 ### Spec-to-GDS
 
-Each model ran twice on each design. The table reports means over 48 digital runs and 18 analog runs per model. Final quality compares the delivered design to its reference (1.0). Optimization Trajectory Quality (OTQ) measures how early the agent found improvements that passed verification.
+Each model ran twice on each design. Scores are averaged over 48 digital runs and 18 analog runs per model. Final quality compares the delivered design to its reference (1.0). Optimization Trajectory Quality (OTQ) measures how early the agent found improvements that passed verification.
 
-| Model | Digital final quality | Digital OTQ | Analog final quality | Analog OTQ |
-| --- | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | **0.4554** | **0.2110** | **0.6343** | **0.3700** |
-| GPT-6 Astra | 0.2600 | 0.1962 | 0.4929 | 0.2497 |
-| GLM-5.3 | 0.0293 | 0.0116 | 0.1130 | 0.0380 |
-| Kimi K3.1 Pro | 0.0268 | 0.0137 | 0.1133 | 0.0761 |
-| DeepSeek V4.1 Flash | 0.0249 | 0.0113 | 0.0676 | 0.0101 |
-| Qwen4-Max | 0.0000 | 0.0005 | 0.0518 | 0.0186 |
+[![Spec-to-GDS scores for six models. Claude Opus 5.5 leads on both final design quality and OTQ in digital and analog design.](docs/media/spec-to-gds-leaderboard.png)](docs/media/spec-to-gds-leaderboard.png?raw=1)
 
 ### Black-box reconstruction
 
 Each model ran twice on 18 circuits in each pin setting. Scores are mean overall rewards. A full pass means the submitted netlist passed every hidden functional test in that run.
 
-| Model | Anonymous score | Full passes / 36 | Annotated score | Full passes / 36 |
-| --- | ---: | ---: | ---: | ---: |
-| GPT-6 Astra | **0.4859** | 13 | 0.4800 | **17** |
-| Claude Opus 5.5 | 0.4540 | **14** | **0.4838** | 13 |
-| Kimi K3.1 Pro | 0.1129 | 5 | 0.0619 | 1 |
-| DeepSeek V4.1 Flash | 0.0375 | 2 | 0.0935 | 2 |
-| Qwen4-Max | 0.0336 | 1 | 0.0331 | 0 |
-| GLM-5.3 | 0.0081 | 0 | 0.0178 | 0 |
+[![Black-box scores and full functional passes for six models. GPT-6 Astra leads on mean score with anonymous pins, and Claude Opus 5.5 leads with annotated pins.](docs/media/black-box-leaderboard.png)](docs/media/black-box-leaderboard.png?raw=1)
 
 ## License
 
