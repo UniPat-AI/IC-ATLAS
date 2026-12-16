@@ -134,3 +134,33 @@ IC-Atlas licenses its original benchmark software, including the Harbor adapters
 Original IC-Atlas task descriptions, documentation and illustrations are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing them, credit the IC-Atlas contributors and any named creators, link to the license and indicate any changes. Third-party logos and trademarks belong to their respective owners. [Full license text](LICENSES/CC-BY-4.0.txt)
 
 Upstream RTL, netlists, layouts, process libraries, tools and other third-party material retain their respective terms. The [third-party notices](THIRD_PARTY_NOTICES.md) identify sources and the components each notice covers.
+
+## Citation
+
+**Spec-to-GDS** · [IC-Atlas](https://arxiv.org/abs/2612.04375v1)
+
+```bibtex
+@misc{yang2026icatlasbenchmarkingaiagents,
+  title         = {{IC-Atlas}: Benchmarking {AI} Agents for Chip Design from Specifications to Physical Layout},
+  author        = {Qingyao Yang and Tianrun Gou and Wendong Xu and Chenchen Ding and Liang Chen and Kuan Li and Ngai Wong},
+  year          = {2026},
+  eprint        = {2612.04375},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AR},
+  url           = {https://arxiv.org/abs/2612.04375}
+}
+```
+
+**Black-box reconstruction** · [ChiProgramBench](https://arxiv.org/abs/2611.31082v3)
+
+```bibtex
+@misc{gou2026chiprogrambenchllmagentsrebuild,
+  title         = {{ChiProgramBench}: Can {LLM} Agents Rebuild Black-Box Circuits from Pin-Level Experiments?},
+  author        = {Tianrun Gou and Qingyao Yang and Wendong Xu and Liang Chen and Kuan Li and Ngai Wong},
+  year          = {2026},
+  eprint        = {2611.31082},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.31082}
+}
+```
