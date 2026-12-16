@@ -1,6 +1,6 @@
 # IC-ATLAS
 
-IC-ATLAS is a benchmark for chip design agents. Agents turn circuit specifications into layouts or reconstruct a working chip by probing its pins. The collection has [69 Harbor tasks](tasks/INDEX.json).
+IC-ATLAS evaluates how well AI agents can design digital and analog circuits from a specification or reconstruct a circuit by experimenting with its pins. In the 24 digital Spec-to-GDS tasks, agents choose a microarchitecture, write RTL, and refine the design through synthesis, placement, and routing. In the 9 analog tasks, they choose a topology, size the devices, and use post-layout simulation to check whether the layout meets its electrical targets. The 36 black-box tasks present 18 reference circuits, each with anonymous or annotated pins. Agents choose input sequences to infer what a circuit computes, what state it retains, and when its outputs change, then build a netlist that reproduces that behavior cycle for cycle. [Browse all 69 Harbor tasks](tasks/INDEX.json).
 
 https://github.com/user-attachments/assets/196f5a46-95a4-4c48-aac0-931abd74b1d5
 
