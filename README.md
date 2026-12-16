@@ -56,7 +56,7 @@ These steps run a bundled reference design (the Harbor `oracle`) and score it wi
 
 ### 1. Check the prerequisites
 
-Use a Linux amd64 host with Git, Python 3.12 or later, and Docker with BuildKit and the Compose plugin. The examples use Python 3.12. Docker needs network access for the first image build.
+Run the examples on Linux amd64 with Python 3.12 or later and Docker with BuildKit and the Compose plugin. The examples use Python 3.12. Docker needs network access for the first image build.
 
 ```sh
 python3.12 --version
@@ -112,16 +112,6 @@ harbor trials start -p tasks/spec2gds/analog/bandgap-reference \
 harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
   --trials-dir ../ic-atlas-results --trial-name nvdla-oracle
 ```
-
-### 5. Inspect the score
-
-Open the trial's `result.json`. For the digital example, run the command below. For the other examples, replace `gcd-oracle` with `bandgap-oracle` or `nvdla-oracle`.
-
-```sh
-python -m json.tool ../ic-atlas-results/gcd-oracle/result.json
-```
-
-Look under `verifier_result.rewards` for `reward` (digital and black-box) or `final_score` (analog). The trial's `verifier/` directory contains the detailed scoring output.
 
 ## Leaderboards
 
