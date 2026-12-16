@@ -2,6 +2,7 @@
 
 [![Spec-to-GDS paper on arXiv](https://img.shields.io/badge/arXiv-Spec--to--GDS-B31B1B)](https://arxiv.org/abs/2612.04375v1)
 [![Black-box paper on arXiv](https://img.shields.io/badge/arXiv-Black--box-B31B1B)](https://arxiv.org/abs/2611.31082v3)
+[![Blog](https://img.shields.io/badge/Blog-2563EB)](https://unipat.ai/blog/ic-atlas)
 
 IC-ATLAS evaluates how well AI agents can design digital and analog circuits from a specification or reconstruct a circuit by experimenting with its pins. In the 24 digital Spec-to-GDS tasks, agents choose a microarchitecture, write RTL, and refine the design through synthesis, placement, and routing. In the 9 analog tasks, they choose a topology, size the devices, and use post-layout simulation to check whether the layout meets its electrical targets. The 36 black-box tasks present 18 reference circuits, each with anonymous or annotated pins. Agents choose input sequences to infer what a circuit computes, what state it retains, and when its outputs change, then build a netlist that reproduces that behavior cycle for cycle.
 
