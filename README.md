@@ -17,7 +17,9 @@
 
 IC-Atlas asks two questions about autonomous chip design. Can an agent turn a specification into a working digital or analog layout? Can it reconstruct a circuit by experimenting with its pins? Across 69 tasks, agents choose what to build, run experiments, and submit layouts or gate-level netlists for independent verification.
 
-https://github.com/user-attachments/assets/196f5a46-95a4-4c48-aac0-931abd74b1d5
+https://github.com/user-attachments/assets/cc07ad18-f7d4-49a3-8bbd-7ab7f95437d3
+
+[Download the overview video (MP4)](docs/media/IC%20Atlas%20Tasks%20and%20Evaluation.mp4?raw=1)
 
 ## Task distribution
 
@@ -28,8 +30,8 @@ https://github.com/user-attachments/assets/196f5a46-95a4-4c48-aac0-931abd74b1d5
 | [Black-box reconstruction](tasks/black-box) | 36 | Probe one of 18 reference circuits through anonymous or annotated pins. Submit a Nangate45 netlist that reproduces its outputs bit for bit and cycle for cycle. |
 
 <p align="center">
-  <img src="docs/media/spec-to-gds-domains.png" alt="Distribution of the 33 Spec-to-GDS designs across six digital and five analog domains" width="48%">
-  <img src="docs/media/black-box-domains.png" alt="Distribution of the 18 black-box reference circuits across six digital domains" width="48%">
+  <img src="docs/media/spec-to-gds-domains.webp" alt="Distribution of the 33 Spec-to-GDS designs across six digital and five analog domains" width="48%">
+  <img src="docs/media/black-box-domains.webp" alt="Distribution of the 18 black-box reference circuits across six digital domains" width="48%">
 </p>
 
 The charts count circuit designs. Each of the 18 black-box circuits appears in two tasks, one with anonymous pins and one with annotated pins.
@@ -40,13 +42,13 @@ The charts count circuit designs. Each of the 18 black-box circuits appears in t
 
 Digital agents choose a microarchitecture, write RTL, and carry it through synthesis, placement, and routing. Analog agents choose a circuit topology, size devices, and refine the layout using post-layout simulation. Both can submit checkpoints as they work. Final quality compares the delivered design with its reference. Optimization Trajectory Quality (OTQ) rewards finding better verified designs earlier.
 
-![Digital and analog design flows from the specification through the agent workspace to layout checkpoints and verification](docs/media/spec-to-gds-workflow.png)
+![Digital and analog design flows from the specification through the agent workspace to layout checkpoints and verification](docs/media/spec-to-gds-workflow.webp)
 
 ### From pin traces to a netlist
 
 An agent drives input pins and observes outputs over time. It chooses each experiment to infer what the circuit computes, what state it retains, and when its outputs change. It then submits a Nangate45 netlist. Hidden traces test whether the reconstruction reproduces the reference's behavior cycle for cycle. Power, delay, and area measure its implementation cost.
 
-![Black-box reconstruction from a pin interface and probe experiments to a mapped netlist, hidden tests, and hardware cost](docs/media/black-box-workflow.png)
+![Black-box reconstruction from a pin interface and probe experiments to a mapped netlist, hidden tests, and hardware cost](docs/media/black-box-workflow.webp)
 
 <a id="quickstart"></a>
 
@@ -119,13 +121,13 @@ harbor trials start -p tasks/black-box/nvdla-anonymous -a oracle \
 
 Each model ran twice on each design. Scores are averaged over 48 digital runs and 18 analog runs per model. Final quality compares the delivered design to its reference (1.0). Optimization Trajectory Quality (OTQ) measures how early the agent found improvements that passed verification.
 
-[![Spec-to-GDS scores for six models. Claude Opus 5.5 leads on both final design quality and OTQ in digital and analog design.](docs/media/spec-to-gds-leaderboard.png)](docs/media/spec-to-gds-leaderboard.png?raw=1)
+[![Spec-to-GDS scores for six models. Claude Opus 5.5 leads on both final design quality and OTQ in digital and analog design.](docs/media/spec-to-gds-leaderboard.webp)](docs/media/spec-to-gds-leaderboard.webp?raw=1)
 
 ### Black-box reconstruction
 
 Each model ran twice on 18 circuits in each pin setting. Scores are mean overall rewards. A full pass means the submitted netlist passed every hidden functional test in that run.
 
-[![Black-box scores and full functional passes for six models. GPT-6 Astra leads on mean score with anonymous pins, and Claude Opus 5.5 leads with annotated pins.](docs/media/black-box-leaderboard.png)](docs/media/black-box-leaderboard.png?raw=1)
+[![Black-box scores and full functional passes for six models. GPT-6 Astra leads on mean score with anonymous pins, and Claude Opus 5.5 leads with annotated pins.](docs/media/black-box-leaderboard.webp)](docs/media/black-box-leaderboard.webp?raw=1)
 
 ## License
 
