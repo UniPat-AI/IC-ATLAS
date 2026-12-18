@@ -19,8 +19,6 @@ IC-Atlas asks two questions about autonomous chip design. Can an agent turn a sp
 
 https://github.com/user-attachments/assets/cc07ad18-f7d4-49a3-8bbd-7ab7f95437d3
 
-[Download the overview video (MP4)](docs/media/IC%20Atlas%20Tasks%20and%20Evaluation.mp4?raw=1)
-
 ## Task distribution
 
 | Track | Tasks | Task format |
