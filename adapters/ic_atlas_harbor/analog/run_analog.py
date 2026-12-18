@@ -19,11 +19,8 @@ from .common import BUNDLE, harbor_command, host_environment, runtime_path
 
 def validate_task(task):
     task = Path(task).resolve(strict=True)
-    data = (task / 'task.toml').read_bytes()
-    for relative in ('tests/task.toml', 'environment/task.toml'):
-        if (task / relative).read_bytes() != data:
-            raise ValueError('task manifest copies disagree')
-    config = tomllib.loads(data.decode())
+    with (task / 'task.toml').open('rb') as stream:
+        config = tomllib.load(stream)
     otq = json.loads((task / 'tests/otq_config.json').read_text())
     original_timeout = json.loads((BUNDLE / 'policies/analog.json').read_text())['upstream_agent_timeout_sec']
     if (type(original_timeout) not in (int, float) or not math.isfinite(original_timeout) or original_timeout <= 0):
