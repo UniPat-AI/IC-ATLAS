@@ -17,7 +17,7 @@
 
 IC-Atlas asks two questions about autonomous chip design. Can an agent turn a specification into a working digital or analog layout? Can it reconstruct a circuit by experimenting with its pins? Across 69 tasks, agents choose what to build, run experiments, and submit layouts or gate-level netlists for independent verification.
 
-<video controls poster="docs/media/tasks-and-evaluation-preview.webp" src="https://github.com/user-attachments/assets/cc07ad18-f7d4-49a3-8bbd-7ab7f95437d3"></video>
+https://github.com/user-attachments/assets/cc07ad18-f7d4-49a3-8bbd-7ab7f95437d3
 
 ## Task distribution
 
