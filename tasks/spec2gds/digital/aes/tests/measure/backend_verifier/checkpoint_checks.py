@@ -743,6 +743,24 @@ def bounded_activity_dependency(reader, policy, snapshots):
     raise EvidenceError("activity rejection is not a fixed operation bound violation")
 
 
+def design_geometry_issue(item):
+    """Only explicit design defects reported by the authenticated ODB exporter.
+
+    The caller verifies identity, exit status and non-timeout. A rejected export
+    cannot satisfy any dependent connectivity or LVS check.
+    """
+    code = item.get("code")
+    if code in ("WRONG_SUPPLY_BINDING", "MASTER_TYPE_MISMATCH", "UNDECLARED_SUPPLY_NET"):
+        return True
+    if code == "MASTER_FOOTPRINT_MISMATCH":
+        return all(isinstance(item.get(k), str) and item[k] for k in ("instance", "master"))
+    if code == "UNCONNECTED_REQUIRED_SIGNAL_TERMINAL":
+        return (item.get("io_type") in ("INPUT", "INOUT")
+                and isinstance(item.get("endpoint"), str)
+                and item["endpoint"].startswith("iterm:") and "/" in item["endpoint"])
+    return False
+
+
 def supply_geometry_dependency(geometry, power_checks, config):
     """Well pins on wrongly bound supplies depend on the failed PG checks."""
     if (power_checks.get("pg_tool_ok") is not True
@@ -767,6 +785,29 @@ def supply_geometry_dependency(geometry, power_checks, config):
             item.get("code") == "UNSUPPORTED_NON_PG_WELL_GEOMETRY"
             and (item.get("net"), item.get("source")) in sources)
         for item in unsupported)
+
+
+def missing_ground_dependency(reader, ports, commands, native, cached, pg_state, top, odb, geometry_sha, grounds):
+    """A failed PG network and an authenticated absent port explain this one early exit."""
+    reason = "IC-Atlas top ports: trusted ground is absent from reference ports"
+    if (pg_state != "FAIL" or ports.get("error") != reason or not grounds
+            or ports.get("schema_version") != 1 or ports.get("top") != top
+            or ports.get("complete") is not False or ports.get("passed") is not False
+            or len(commands) != 1 or commands[0].get("returncode") != 1
+            or commands[0].get("timed_out", False) is not False
+            or native.get("checks") != {"device_lvs": False} or cached.get("checks") != native["checks"]
+            or reason not in reader.read("lvs/lvs.log").decode("utf-8")):
+        return False
+    # The error predates port binding in KLayout. Use the verified ODB contract,
+    # not a missing field in the incomplete port report, as independent evidence.
+    contract = reader.json("lvs/port_contract.json")
+    if (not contract.get("ports") or contract.get("top") != top
+            or contract.get("odb_sha256") != odb or contract.get("port_map_sha256") != geometry_sha
+            or ports.get("odb_sha256", odb) != odb or ports.get("port_map_sha256", geometry_sha) != geometry_sha):
+        return False
+    names = [p["name"].upper() for p in contract["ports"]]
+    return bool(all(names) and len(set(names)) == len(names)
+                and not set(names).intersection(g.upper() for g in grounds))
 
 
 def lvs_port_design_rejection(ports):
@@ -1091,12 +1132,11 @@ def build_checkpoint_checks(report_path, policy_path, *, expected_result_sha256,
                 or geometry.get("top") != report["top"] or geometry.get("odb_sha256") != expected_odb_sha256):
             raise EvidenceError("geometry belongs to another design")
         unsupported = geometry.get("unsupported", [])
-        design_codes = {"WRONG_SUPPLY_BINDING", "MASTER_TYPE_MISMATCH", "UNDECLARED_SUPPLY_NET"}
         if (execution["returncode"] == 1 and not execution["timed_out"]
                 and text.splitlines().count("IC_ATLAS_CONNECTIVITY_EXPORT_COMPLETE=0") == 1
                 and geometry.get("complete") is False and type(unsupported) is list and unsupported
                 and all(type(item) is dict for item in unsupported)
-                and (all(item.get("code") in design_codes for item in unsupported)
+                and (all(design_geometry_issue(item) for item in unsupported)
                      or supply_geometry_dependency(geometry, power(), config))):
             raise DesignDependency("geometry export rejected the design: " +
                                    ", ".join(sorted({item["code"] for item in unsupported})), ["geometry.json"])
@@ -1140,6 +1180,11 @@ def build_checkpoint_checks(report_path, policy_path, *, expected_result_sha256,
                 ports = parse_json(reader.hashed(port_artifact["path"], port_artifact["sha256"]))
                 reason = ports.get("error")
                 commands = native.get("commands", [])
+                if missing_ground_dependency(reader, ports, commands, native, cached,
+                        rows["P11_pg_network"]["state"], report["top"], expected_odb_sha256,
+                        geometry_sha, config["ground_nets"]):
+                    raise DesignDependency("supply network check failed and ground port is missing",
+                        ["power.log", "geometry.json", "lvs/port_contract.json", "lvs/lvs.log"])
                 if (ports.get("schema_version") == 1 and ports.get("top") == report["top"]
                         and ports.get("odb_sha256") == expected_odb_sha256
                         and ports.get("port_map_sha256") == geometry_sha
@@ -1246,7 +1291,12 @@ def build_checkpoint_checks(report_path, policy_path, *, expected_result_sha256,
     result["functional"] = functional["groups"]
     result["functional_suite_complete"] = functional["complete"]
     result["requires_functional_recheck"] = functional["requires_functional_recheck"]
-    result["metrics"].update(functional.get("metrics", {}))
+    # Only the signed primary workload supplies operation counts. Physical
+    # metrics and latencies belong to the measurement and its derived values.
+    counters = {"pass_count", "total_count", "errors", "total_cycles", "total_op_cycles",
+                "op_count", "avg_op_cycles", "performance_metrics_valid"}
+    counters.update(aes_performance.COUNTERS)
+    result["metrics"].update({k: v for k, v in functional.get("metrics", {}).items() if k in counters})
     if policy.get("task") == "secworks-aes-opt":
         try:
             result["metrics"].update(aes_performance.command_metrics(result["metrics"], require_period=True))

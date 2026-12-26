@@ -347,6 +347,64 @@ module ICAtlasTopPorts
     contacts
   end
 
+  # A logical pin may consist of several overlapping BPin shapes. Only a
+  # trusted, electrically unique port can resolve multiple text hits. Never
+  # merge nets or synthesize geometry. Preserve the existing single-hit path.
+  def self.resolve_marker!(matches, label, point, markers, contract_ports, audit)
+    reject!("label has no pin marker", audit) if matches.empty?
+    return matches.first if matches.size == 1
+    key = label["key"]
+    proof = contract_ports[key]
+    reject!("overlapping markers require a trusted port", audit) unless proof
+    layer = label["layer"]
+    ids = matches.map { |m| m["net"]&.cluster_id }
+    reject!("overlapping markers have no unique physical cluster", audit) unless
+      ids.all? { |id| id && id > 0 } && ids.uniq.size == 1
+    cluster = ids.first
+    layers = proof["shapes"].group_by { |s| s["layer"] }
+    reject!("label lies outside trusted pin geometry", audit) unless
+      layers.fetch(layer, []).any? { |s| RBA::Box.new(*s["box"]).contains?(point) }
+
+    # Verify the entire port, including shapes with no label of their own.
+    layers.each do |level, shapes|
+      allowed = RBA::Region.new
+      shapes.each { |s| allowed.insert(RBA::Box.new(*s["box"])) }
+      foreign = RBA::Region.new
+      contract_ports.each do |other_key, other|
+        next if key == other_key
+        other["shapes"].each do |s|
+          next unless s["layer"] == level
+          box = RBA::Box.new(*s["box"])
+          reject!("label also belongs to another port", audit) if level == layer && box.contains?(point)
+          foreign.insert(box)
+        end
+      end
+      reject!("trusted pin overlaps another port", audit) unless (allowed & foreign).is_empty?
+      covered = RBA::Region.new
+      markers.each do |marker|
+        next unless marker["layer"] == level
+        polygon = RBA::Region.new(marker["polygon"])
+        next if (polygon & allowed).is_empty?
+        reject!("marker extends outside trusted port", audit) unless (polygon - allowed).is_empty?
+        reject!("port markers are not electrically unique", audit) unless
+          marker["net"] && marker["net"].cluster_id == cluster
+        covered.insert(marker["polygon"])
+      end
+      reject!("incomplete marker coverage for port", audit) unless (allowed - covered).is_empty?
+      if level == layer
+        matches.each do |hit|
+          reject!("label hits a foreign marker", audit) unless
+            (RBA::Region.new(hit["polygon"]) - allowed).is_empty?
+        end
+      end
+    end
+    (audit["resolved_marker_overlaps"] ||= []) << {
+      "port" => proof["name"], "layer" => layer, "point" => label["point"],
+      "marker_count" => matches.size, "cluster_id" => cluster
+    }
+    matches.first
+  end
+
   def self.bind!(layout, top_name, data, reference, ground_names, contract = nil)
     audit = {"schema_version" => 1, "top" => top_name, "metadata_applied" => false}
     gds_top = layout.cell(top_name)
@@ -472,8 +530,7 @@ module ICAtlasTopPorts
       matches = markers.select do |marker|
         marker["layer"] == label["layer"] && marker["polygon"].inside?(point)
       end
-      reject!("label does not select exactly one pin marker", audit) unless matches.size == 1
-      marker = matches.first
+      marker = resolve_marker!(matches, label, point, markers, contract_ports, audit)
       if contract
         proof = contract_ports[label["key"]]
         candidates = proof["shapes"].select do |shape|

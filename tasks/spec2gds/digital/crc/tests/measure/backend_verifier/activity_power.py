@@ -58,6 +58,13 @@ def parse_power_report(path, annotation_path, physical_pins=None):
     for key, value in total.items():
         if not math.isclose(sum(report[g][key] for g in expected - {"Total"}),
                             value, rel_tol=1e-4, abs_tol=1e-15):
+            if key == "leakage":
+                if __package__:
+                    from .activity_evidence import confirmed_leakage
+                else:
+                    from activity_evidence import confirmed_leakage
+                if confirmed_leakage(report, read_json(Path(path).with_name("instance_power.json"))):
+                    continue
             raise ValueError("power group totals disagree")
     text = Path(annotation_path).read_text()
     if text.splitlines().count("IC_ATLAS_ACTIVITY_ANNOTATION_DONE=1") != 1:

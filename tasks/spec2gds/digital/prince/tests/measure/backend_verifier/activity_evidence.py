@@ -82,7 +82,40 @@ def validate_streamed_artifact(reader, relative, expected):
     return raw_bytes
 
 
-def _power_components(report, annotation, physical_text):
+def confirmed_leakage(report, rows):
+    """Check both native summation orders. Never replace the measured power."""
+    import struct
+
+    def f32(x):
+        return struct.unpack("f", struct.pack("f", x))[0]
+
+    def close(x, y):
+        return math.isclose(x, y, rel_tol=1e-4, abs_tol=1e-15)
+
+    if type(rows) is not list or not rows:
+        return False
+    names = set()
+    serial = 0.0
+    for row in rows:
+        if type(row) is not dict or type(row.get("name")) is not str or not row["name"] or row["name"] in names:
+            return False
+        names.add(row["name"])
+        for key in ("internal", "switching", "leakage", "total"):
+            if type(row.get(key)) not in (int, float) or not math.isfinite(row[key]):
+                return False
+        if row["leakage"] < 0 or row["switching"] < 0:
+            return False
+        serial = f32(serial + f32(row["leakage"]))
+    for key in ("internal", "switching", "total"):
+        if not close(math.fsum(row[key] for row in rows), report["Total"][key]):
+            return False
+    grouped = math.fsum(group["leakage"] for name, group in report.items() if name != "Total")
+    precise = math.fsum(row["leakage"] for row in rows)
+    return (close(precise, grouped) and close(serial, grouped)
+            and close(serial, report["Total"]["leakage"]))
+
+
+def _power_components(report, annotation, physical_text, instances=None):
     groups = {"Sequential", "Combinational", "Clock", "Macro", "Pad", "Total"}
     if type(report) is not dict or set(report) != groups:
         raise ValueError("unexpected activity power groups")
@@ -100,6 +133,8 @@ def _power_components(report, annotation, physical_text):
         raise ValueError("invalid aggregate activity power")
     for key, value in total.items():
         if not math.isclose(sum(report[group][key] for group in groups - {"Total"}), value, rel_tol=1e-4, abs_tol=1e-15):
+            if key == "leakage" and instances is not None and confirmed_leakage(report, instances()):
+                continue
             raise ValueError("activity power group totals disagree")
     if annotation.splitlines().count("IC_ATLAS_ACTIVITY_ANNOTATION_DONE=1") != 1:
         raise ValueError("activity annotation did not finish")
@@ -269,7 +304,8 @@ def benchmark_energy(reader, snapshots, corner, measured, *, registered_profile=
     directory = "activity_power_" + corner
     total = _power_components(reader.json(directory + "/power.json"),
         reader.read(directory + "/activity_annotation.txt").decode("utf-8"),
-        reader.read(directory + "/activity_physical_pins.tsv").decode("utf-8"))
+        reader.read(directory + "/activity_physical_pins.tsv").decode("utf-8"),
+        lambda: reader.json(directory + "/instance_power.json"))
     power = _number(measured["power_mw"], "power_mw", positive=True)
     _same(power, total["total"] * 1000, "raw power")
     energy = power * duration / 1000

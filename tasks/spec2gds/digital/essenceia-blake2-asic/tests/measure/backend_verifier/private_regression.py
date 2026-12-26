@@ -45,6 +45,38 @@ def fixture(policy, directory):
     return path
 
 
+def completed_negative(text, config, counts, metrics):
+    """Recognize the exact final fatal of a signed, fully executed fixture."""
+    if config["sha256"] != "19017b8924e45de19925c69e863950b21c31b6b7b626bb065dc8a593f821b1ae" or not 0 <= counts[0] < counts[1] == 3:
+        return False
+    passed = int(counts[0])
+    cycles = metrics.get("total_op_cycles", 0)
+    if metrics.get("op_count") != 3 or not (cycles > 0):
+        return False
+    lines = text.strip().splitlines()
+    if len(lines) != 3 - passed + 6 or lines[-6:-2] != [
+        f"IC_ATLAS_METRIC=pass_count={passed}",
+        "IC_ATLAS_METRIC=total_count=3",
+        f"IC_ATLAS_METRIC=total_op_cycles={int(cycles)}",
+        "IC_ATLAS_METRIC=op_count=3",
+    ]:
+        return False
+    if (not re.fullmatch(r"FATAL: (?:[^:\n]*/)?smoke_tb\.v:80: BLAKE2s directed mismatch", lines[-2])
+            or not re.fullmatch(r"\s*Time: \d+\s+Scope: smoke_tb", lines[-1])):
+        return False
+    # Mismatches must occur in fixture order. A missing output is printed as got=-1.
+    expected = iter([(32, '508c5e8c327c14e2e1a72ba34eeb452f37458b209ed63a294d999b4c86675982'), (32, '8984fa8b82801281a6ca4c3aefea2f6d0efb87f63c51b3fd11445532530df520'), (16, '45359cfa893bde4446086f814dc1af8700000000000000000000000000000000')])
+    for line in lines[:-6]:
+        hit = re.fullmatch(r"mismatch nn=(16|32) got=(-?\d{1,2}) observed=([0-9a-fxz]{64}) expected=([0-9a-f]{64})", line)
+        if not hit or not -1 <= int(hit[2]) <= int(hit[1]):
+            return False
+        if hit[1] == hit[2] and hit[3] == hit[4]:
+            return False
+        if (int(hit[1]), hit[4]) not in expected:
+            return False
+    return True
+
+
 def parse(text, returncode, timed_out, policy):
     config = configuration(policy)
     if config is None:
@@ -109,6 +141,8 @@ def parse(text, returncode, timed_out, policy):
     if metrics.get("errors", 0) != 0:
         diagnostics.append("nonzero private regression errors metric")
     complete = bool(valid and returncode == 0 and not timed_out)
+    if valid and not timed_out and returncode == 1 and not invalid_performance:
+        complete = completed_negative(text, config, counts, metrics)
     passed = complete and counts[0] == counts[1] and not diagnostics
     return {"passed": passed, "complete": complete, "metrics": metrics, "diagnostics": diagnostics,
             "recognized_zero_failure_summary": summaries}

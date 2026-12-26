@@ -372,6 +372,31 @@ def power_balance(total, signed, negative, injected):
     }
 
 
+def check_physical_activity(missing, inventory):
+    """Only unambiguous OpenSTA spellings of physical diode pins are aliases."""
+    owners = {}
+    for name in inventory:
+        display = re.sub(r'\\\[([0-9]+)\\\]', r'[\1]', name)
+        owners.setdefault(display, []).append(name)
+    seen = set()
+    for pin in missing:
+        name, sep, terminal = pin.rpartition("/")
+        if not sep or not name or not terminal:
+            raise ValueError("invalid physical activity pin")
+        display = re.sub(r'\\\[([0-9]+)\\\]', r'[\1]', name)
+        matches = owners.get(display, [])
+        if len(matches) != 1:
+            raise ValueError("unknown or ambiguous activity instance")
+        raw = matches[0]
+        kind = inventory[raw]["type"]
+        if kind not in KINDS or (raw != name and
+                (name != display or kind != "CORE_ANTENNACELL" or terminal != "DIODE")):
+            raise ValueError("unannotated logic activity")
+        if (raw, terminal) in seen:
+            raise ValueError("duplicate physical activity pin")
+        seen.add((raw, terminal))
+
+
 def analyze_raw(read, policy, load_scale=1.0):
     policy_valid(policy)
     if number(load_scale)!=1.0: raise ValueError('production IR requires unit load scale')
@@ -430,8 +455,7 @@ def analyze_raw(read, policy, load_scale=1.0):
                  if r.strip() and r.strip()!='IC_ATLAS_ACTIVITY_ANNOTATION_DONE=1']
     if len(missing)!=int(counts['unannotated'][0] if counts['unannotated'] else '0'):
         raise ValueError('missing activity pin inventory')
-    if any(pin.rsplit('/',1)[0] not in inventory or inventory[pin.rsplit('/',1)[0]]['type'] not in KINDS for pin in missing):
-        raise ValueError('unannotated logic activity')
+    check_physical_activity(missing, inventory)
     shapes=table(read('pg_shapes.tsv'))
     die=table(read('die.tsv'))
     if len(die)!=1 or int(die[0]['dbu'])!=policy['dbu_per_um']: raise ValueError('IR DBU mismatch')

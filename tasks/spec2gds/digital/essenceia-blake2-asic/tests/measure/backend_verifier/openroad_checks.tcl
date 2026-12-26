@@ -380,6 +380,20 @@ proc edb_extra::run {} {
     set masters [env_or IC_ATLAS_CDL_MASTERS [list $p/cdl/sky130hd.cdl]]
     if {[llength $masters] == 0} { error empty_cdl_masters }
     foreach path $masters { regular_input $path }
+    # Only this transient CDL export sees the new internal symbol, after PG/IR.
+    foreach term [$block getBTerms] {
+      set other [$block findNet [$term getName]]
+      if {$other eq "NULL" || $other eq [$term getNet]} {continue}
+      if {[llength [$other getBTerms]] != 0 || [$other getSigType] ne "SIGNAL"} {continue}
+      set symbol "ICATLAS_CDL_INTERNAL_[$other getId]"
+      if {[$block findNet $symbol] ne "NULL" || [$block findBTerm $symbol] ne "NULL"} {
+        error "ambiguous CDL alias"
+      }
+      if {![$other rename $symbol] || [$block findNet $symbol] ne $other} {
+        error "failed to preserve internal CDL net"
+      }
+      puts "ICATLAS_CDL_ALIAS $symbol"
+    }
     write_cdl -masters $masters $work/reference.cdl.part
     regular_input $work/reference.cdl.part
     file rename $work/reference.cdl.part $out/reference.cdl

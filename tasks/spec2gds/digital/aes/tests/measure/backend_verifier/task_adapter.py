@@ -86,29 +86,19 @@ def interface_logs(report, output, process_returncode, checkpoint=None):
                     and float(pc).is_integer() and float(tc).is_integer() and 0 <= pc <= tc and tc > 0)
     gl_metrics = {"pass_count": pc, "total_count": tc} if counts_valid else {}
     execution = functional.get("execution", {})
-    performance_valid = True
+    performance_valid = False
     performance_names = checkpoint_checks.aes_performance.METRICS + ("total_cycles",)
     if counts_valid and execution.get("log"):
         log = Path(execution["log"])
         if log.resolve().parent != output.resolve() or verify.sha256(log) != execution.get("log_sha256"):
             raise verify.VerificationError("functional log differs from verifier result")
-        parsed = checkpoint_checks.functional_metrics(log.read_text(), command_breakdown=True)
+        parsed = (verified_metrics if checkpoint is not None else
+                  checkpoint_checks.functional_metrics(log.read_text(), command_breakdown=True))
         performance_valid = (parsed.get("performance_metrics_valid") is not False
-                             and parsed["pass_count"] == pc and parsed["total_count"] == tc)
-        gl_metrics.update({name: parsed[name] for name in performance_names if name in parsed})
-    else:
-        performance_valid = False
-    if performance_valid and ppa_valid:
-        try:
-            gl_metrics.update(checkpoint_checks.aes_performance.command_metrics(
-                dict(gl_metrics, effcp_ns=metrics["effcp_ns"]), require_period=True))
-        except ValueError:
-            performance_valid = False
-    if not performance_valid:
-        gl_metrics = {name: value for name, value in gl_metrics.items() if name not in performance_names}
+                             and parsed.get("pass_count") == pc and parsed.get("total_count") == tc)
+        if performance_valid:
+            gl_metrics.update({name: parsed[name] for name in performance_names if name in parsed})
     cycles, operations = gl_metrics.get("total_op_cycles"), gl_metrics.get("op_count")
-    if verify.finite(cycles) and verify.finite(operations) and operations > 0 and cycles > 0:
-        gl_metrics.setdefault("avg_op_cycles", cycles / operations)
     functional_ok = (counts_valid and performance_valid
                      and succeeded(stages.get("functional_compile", {})) and succeeded(functional))
     if "private_regression" in report.get("checks", {}):

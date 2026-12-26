@@ -28,9 +28,9 @@ def parse_json(text):
     return json.loads(text, object_pairs_hook=pairs, parse_constant=invalid)
 
 
-def read_json(path):
+def read_json(path, *, limit_bytes=16 << 20):
     path = Path(path)
-    if path.is_symlink() or not path.is_file() or path.stat().st_size > 16 << 20:
+    if path.is_symlink() or not path.is_file() or path.stat().st_size > limit_bytes:
         raise ValueError(f"not a bounded regular report: {path}")
     return parse_json(path.read_text())
 

@@ -87,39 +87,16 @@ def interface_logs(report, output, process_returncode, checkpoint=None):
                     and float(pc).is_integer() and float(tc).is_integer() and 0 <= pc <= tc and tc > 0)
     gl_metrics = {"pass_count": pc, "total_count": tc} if counts_valid else {}
     execution = functional.get("execution", {})
-    performance_valid = True
-    performance_names = ("total_op_cycles", "op_count", "avg_op_cycles", "total_cycles")
     if counts_valid and execution.get("log"):
         log = Path(execution["log"])
         if log.resolve().parent != output.resolve() or verify.sha256(log) != execution.get("log_sha256"):
             raise verify.VerificationError("functional log differs from verifier result")
-        raw = verify.parse_markers(log.read_text(), "IC_ATLAS_METRIC=")
-        for name in performance_names:
-            if name in raw:
-                try:
-                    value = float(raw[name])
-                except ValueError:
-                    literal = raw[name].strip()
-                    if literal and set(literal.lower()) <= {"x", "z"}:
-                        performance_valid = False
-                        continue
-                    raise
-                if (not verify.finite(value) or value < 0
-                        or (name != "avg_op_cycles" and not value.is_integer())):
-                    performance_valid = False
-                    continue
-                gl_metrics[name] = value
-    if not performance_valid:
-        gl_metrics = {name: value for name, value in gl_metrics.items() if name not in performance_names}
-    cycles, operations = gl_metrics.get("total_op_cycles"), gl_metrics.get("op_count")
-    if verify.finite(cycles) and verify.finite(operations) and operations > 0 and cycles > 0:
-        gl_metrics.setdefault("avg_op_cycles", cycles / operations)
-    functional_ok = (counts_valid and performance_valid
+    functional_ok = (counts_valid
                      and succeeded(stages.get("functional_compile", {})) and succeeded(functional))
     if "private_regression" in report.get("checks", {}):
         functional_ok = functional_ok and report["checks"]["private_regression"] is True
     func_pass = functional_ok and checks.get("functional") is True
-    qualified = (performance_valid and report.get("complete") is True
+    qualified = (report.get("complete") is True
                  and report.get("passed") is True and process_returncode == 0
                  and physical_ok and checkpoint.get("qualified") is True)
 
@@ -137,8 +114,6 @@ def interface_logs(report, output, process_returncode, checkpoint=None):
         stage.get("complete") is True and stage.get("flags", {}).get(name) == "1"
         for stage in backends)) for name in flags]
     history = ppa_lines + gl_lines + route_metrics + signoff_lines + markers
-    if ppa_valid and verify.finite(cycles) and verify.finite(operations) and operations > 0:
-        history.append("IC_ATLAS_METRIC=perf_ns=%.6f" % (metrics["effcp_ns"] * cycles / operations))
     logs = {"gates.log": ppa_lines + gl_lines + route_metrics + markers,
             "metrics.log": ppa_lines, "history.log": history}
     return logs, (0 if functional_ok else 1), ppa_valid

@@ -14,20 +14,25 @@ def valid_score(value):
     return type(value) in (int, float) and math.isfinite(value) and value >= 0
 
 
+# Only the verifier-owned aggregate duplicates all per-point diagnostics.
+# Keep individual reports and other JSON inputs at the original 16 MiB limit.
+AGGREGATE_LIMIT = 128 << 20
+
+
 def finalize(output_dir, *, runner_rc, grading_errors=()):
     output_dir = Path(output_dir)
     result_path = output_dir / "rubric_result.json"
     errors = []
     invalid_result = False
     try:
-        result = read_json(result_path)
+        result = read_json(result_path, limit_bytes=AGGREGATE_LIMIT)
         if not isinstance(result, dict):
             raise ValueError("rubric result must be an object")
     except (OSError, ValueError) as exc:
         invalid_result = True
         errors.append(f"rubric_result_unavailable:{type(exc).__name__}")
         try:
-            result = read_json(output_dir / "history_coverage.json")
+            result = read_json(output_dir / "history_coverage.json", limit_bytes=AGGREGATE_LIMIT)
             if not isinstance(result, dict):
                 result = {}
         except (OSError, ValueError):

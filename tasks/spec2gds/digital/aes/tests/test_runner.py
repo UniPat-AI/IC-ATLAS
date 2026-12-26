@@ -1104,19 +1104,29 @@ def evaluate_hard_gates(gates: list[dict], cwd: Path) -> tuple[list[HardGateResu
     return results, all_passed, accumulated
 
 
-def evaluate_soft_func(soft: dict, cwd: Path,
-                       carried_metrics: dict[str, float]) -> tuple[float, dict[str, float]]:
-    rc, stdout, stderr = run_cmd(soft["verifier_command"], cwd,
-                                 timeout=int(soft.get("timeout_sec", 600)))
-    metrics = parse_metrics(stdout + "\n" + stderr)
-    carried_metrics.update(metrics)
-    if rc != 0:
-        return 0.0, carried_metrics
-    pc = carried_metrics.get("pass_count")
-    tc = carried_metrics.get("total_count")
-    if pc is None or tc is None or tc <= 0:
-        return 0.0, carried_metrics
-    return max(0.0, min(1.0, pc / tc)), carried_metrics
+def evaluate_soft_func(soft: dict, cwd: Path) -> tuple[float, dict[str, float]]:
+    """Read only the correctness counts from this invocation of the private suite."""
+    rc, stdout, _ = run_cmd(soft["verifier_command"], cwd,
+                            timeout=int(soft.get("timeout_sec", 600)))
+    counts = {}
+    for line in stdout.splitlines():
+        marker, _, payload = line.strip().partition("=")
+        key, _, literal = payload.partition("=")
+        if marker != "IC_ATLAS_METRIC" or key not in ("pass_count", "total_count"):
+            continue
+        if key in counts or not METRIC_RE.fullmatch(line.strip()):
+            return 0.0, {}
+        try:
+            value = float(literal)
+        except ValueError:
+            return 0.0, {}
+        if not value.is_integer() or not 0 <= value < 2**53:
+            return 0.0, {}
+        counts[key] = value
+    pc, tc = counts.get("pass_count"), counts.get("total_count")
+    if pc is None or tc is None or tc <= 0 or pc > tc:
+        return 0.0, {}
+    return (pc / tc if rc == 0 else 0.0), counts
 
 
 @dataclass
@@ -1235,14 +1245,17 @@ def main() -> None:
 
     if gates_ok:
         soft_cfg = rubric["functional"]["soft_score"]
-        s_func, metrics = evaluate_soft_func(soft_cfg, cwd, metrics)
+        s_func, counts = evaluate_soft_func(soft_cfg, cwd)
+        metrics.update(counts)
     else:
         s_func = 0.0
 
 
     if gates_ok:
         rc, stdout, stderr = run_cmd(rubric["otq"]["final_metrics"]["verifier_command"], cwd)
-        metrics.update(parse_metrics(stdout + "\n" + stderr))
+        if rc == 0:
+            for name, value in parse_metrics(stdout).items():
+                metrics.setdefault(name, value)
 
     try:
         metrics.update(command_metrics(metrics, require_period=True))

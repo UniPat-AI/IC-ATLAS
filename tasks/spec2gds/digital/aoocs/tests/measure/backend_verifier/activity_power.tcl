@@ -24,6 +24,13 @@ proc edb_activity_power {vcd scope output_dir} {
     close $completion
     set exclusions [open $output_dir/activity_physical_pins.tsv w]
     set block [[[ord::get_db] getChip] getBlock]
+    # OpenSTA displays escaped bus indices without the OpenDB backslashes.
+    # Include logic cells when proving there is exactly one physical owner.
+    set sta_owners [dict create]
+    foreach obj [$block getInsts] {
+        set shown [regsub -all {\\\[([0-9]+)\\\]} [$obj getName] {[\1]}]
+        dict incr sta_owners $shown
+    }
     foreach inst [$block getInsts] {
         set master [$inst getMaster]
         set kind [$master getType]
@@ -31,6 +38,15 @@ proc edb_activity_power {vcd scope output_dir} {
         foreach iterm [$inst getITerms] {
             set pin "[$inst getName]/[[$iterm getMTerm] getName]"
             if {[regexp {[\t\r\n]} $pin]} { error "invalid physical pin name" }
+            if {$kind eq "CORE_ANTENNACELL" && [[$iterm getMTerm] getName] eq "DIODE"} {
+                set raw [$inst getName]
+                set shown [regsub -all {\\\[([0-9]+)\\\]} $raw {[\1]}]
+                if {[dict get $sta_owners $shown] != 1} {error "ambiguous antenna instance"}
+                if {$raw ne $shown} {
+                    puts "ICATLAS_PHYSICAL_PIN_ALIAS $raw -> $shown"
+                    set pin "$shown/DIODE"
+                }
+            }
             puts $exclusions "$pin\t$kind"
         }
     }

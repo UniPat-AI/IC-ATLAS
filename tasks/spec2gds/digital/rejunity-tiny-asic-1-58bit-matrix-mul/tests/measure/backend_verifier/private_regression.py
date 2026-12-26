@@ -45,6 +45,39 @@ def fixture(policy, directory):
     return path
 
 
+def completed_negative(text, config, counts, metrics):
+    """Recognize the exact final fatal of a signed, fully executed fixture."""
+    if config["sha256"] != "7c6ca5c1d87c05953dc9bf8b117227ace2a8738b5309a13b7696b42bb4c33ead" or not 0 <= counts[0] < counts[1] == 90:
+        return False
+    passed = int(counts[0])
+    cycles = metrics.get("total_op_cycles", 0)
+    if metrics.get("op_count") != 2 or not (cycles == 152):
+        return False
+    lines = text.strip().splitlines()
+    if len(lines) != 90 - passed + 6 or lines[-6:-2] != [
+        f"IC_ATLAS_METRIC=pass_count={passed}",
+        "IC_ATLAS_METRIC=total_count=90",
+        f"IC_ATLAS_METRIC=total_op_cycles={int(cycles)}",
+        "IC_ATLAS_METRIC=op_count=2",
+    ]:
+        return False
+    if (not re.fullmatch(r"FATAL: (?:[^:\n]*/)?smoke_tb\.v:42: matrix output mismatch", lines[-2])
+            or not re.fullmatch(r"\s*Time: \d+\s+Scope: smoke_tb", lines[-1])):
+        return False
+    # This testbench also checks output enables, so equal data may still fail.
+    expected = '03fc0200000000000000000000000000000003fc0200000000000000000000000000000003fc02000000000000000000000000000000000000fd0304000000000000000000fd030400000000000000000000000002fcfb000000'
+    previous = -1
+    for line in lines[:-6]:
+        hit = re.fullmatch(r"matrix mismatch op=([01]) byte=([0-9]{1,2}) got=[0-9a-fxz]{2} expected=([0-9a-f]{2})", line)
+        if not hit or int(hit[2]) >= 45:
+            return False
+        index = 45 * int(hit[1]) + int(hit[2])
+        if index <= previous or expected[2 * index:2 * index + 2] != hit[3]:
+            return False
+        previous = index
+    return True
+
+
 def parse(text, returncode, timed_out, policy):
     config = configuration(policy)
     if config is None:
@@ -109,6 +142,8 @@ def parse(text, returncode, timed_out, policy):
     if metrics.get("errors", 0) != 0:
         diagnostics.append("nonzero private regression errors metric")
     complete = bool(valid and returncode == 0 and not timed_out)
+    if valid and not timed_out and returncode == 1 and not invalid_performance:
+        complete = completed_negative(text, config, counts, metrics)
     passed = complete and counts[0] == counts[1] and not diagnostics
     return {"passed": passed, "complete": complete, "metrics": metrics, "diagnostics": diagnostics,
             "recognized_zero_failure_summary": summaries}
