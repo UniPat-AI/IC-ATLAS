@@ -77,6 +77,9 @@ benchmark workload. For a fully qualified design, quality is
     Q = (A_reference / A) * (R / R_reference) * (E_reference / E)
 
 A is `die_area_um2`, the entire routed floorplan die box including whitespace.
+The die must contain the entire core, every placement row, and all placed
+cells, including fillers. Cell footprints must match the supplied library
+and may touch the die boundary but must not overlap one another.
 R is `payload_throughput_bytes_per_ns`: four successfully transferred payload
 bytes divided by the time from the first START to the final STOP, including
 all waits and host activity between those boundaries. Address and ACK bits are

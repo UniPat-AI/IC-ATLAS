@@ -77,6 +77,9 @@ benchmark workload. For a fully qualified design, quality is
     Q = (A_reference / A) * (T_reference / T) * (E_reference / E)
 
 A is `die_area_um2`, the entire routed floorplan die box including whitespace.
+The die must contain the entire core, every placement row, and all placed
+cells, including fillers. Cell footprints must match the supplied library
+and may touch the die boundary but must not overlap one another.
 The performance term T is the workload-average time per retired instruction:
 `perf_ns = effcp_ns * total_op_cycles / op_count`. Here `total_op_cycles`
 is the summed program execution window, including startup, stalls and memory

@@ -76,6 +76,9 @@ benchmark workload. For a fully qualified design, quality is
     Q = (A_reference / A) * (T_reference / T) * (E_reference / E)
 
 A is `die_area_um2`, the entire routed floorplan die box including whitespace.
+The die must contain the entire core, every placement row, and all placed
+cells, including fillers. Cell footprints must match the supplied library
+and may touch the die boundary but must not overlap one another.
 The performance term T is the achieved post-route effective clock period
 `effcp_ns`. Protocol timing, transaction schedules and latency bounds in the
 specification remain mandatory; reported operation counts do not add another

@@ -78,6 +78,9 @@ benchmark workload. For a fully qualified design, quality is
     Q = (A_reference / A) * (T_reference / T) * (E_reference / E)
 
 A is `die_area_um2`, the entire routed floorplan die box including whitespace.
+The die must contain the entire core, every placement row, and all placed
+cells, including fillers. Cell footprints must match the supplied library
+and may touch the die boundary but must not overlap one another.
 The performance term T is average Montgomery product latency, from an accepted
 product request to `ready` returning high. It does not measure a complete
 modular exponentiation. For operand width `b = 32 * length`, the report gives
