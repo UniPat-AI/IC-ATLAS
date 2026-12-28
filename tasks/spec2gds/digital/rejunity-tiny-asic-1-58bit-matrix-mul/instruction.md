@@ -132,6 +132,14 @@ OTQ >= 1.01; it does not gate the final-design reward.
 
 ## 6. Workflow and limits
 
+Do not instantiate or map to `sky130_fd_sc_hd__a21oi_2`,
+`sky130_fd_sc_hd__a21boi_2` or `sky130_fd_sc_hd__a2111oi_2`. Source
+`/app/pdk/setup.tcl` and pass each entry in `DONT_USE_CELLS` to every Yosys
+ABC mapping call with `-dont_use`. In each OpenROAD process, read Liberty
+and link the design or load the ODB, then apply
+`set_dont_use $::env(DONT_USE_CELLS)` before optimization or CTS. Remap
+any existing excluded instances before delivery.
+
 Author and run your own synthesis and place-and-route scripts from the first
 attempt. Prepackaged ORFS orchestration and AutoTuner are unavailable;
 `ic_atlas_checkpoint --bootstrap` is disabled. Use the installed Yosys,

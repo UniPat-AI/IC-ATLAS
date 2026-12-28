@@ -223,7 +223,7 @@ module smoke_tb;
     reg     f_timed [0:NSL-1];
     integer f_port  [0:NSL-1];
     integer f_ocyc  [0:NSL-1];                                              
-    integer f_facc  [0:NSL-1];                                                
+    integer f_accepted [0:NSL-1];
     integer f_lacc  [0:NSL-1];
     reg     f_started [0:NSL-1];
     reg     window_order = 1'b0;
@@ -284,7 +284,7 @@ module smoke_tb;
             f_user [sl] = user;
             f_timed[sl] = timed;
             f_ocyc [sl] = 0;
-            f_facc [sl] = 0;
+            f_accepted[sl] = 0;
             f_lacc [sl] = -1;
             f_started[sl] = 1'b0;
         end
@@ -334,6 +334,9 @@ module smoke_tb;
             @(negedge clk);
 
                                                                               
+            // Only earlier edges can supply this output. Commit current inputs below.
+            if (!flushing && dpos > 0 && f_timed[eq[eqr % NSL]] && mx !== 1'b1)
+                chk(1'b0, "R-L3: bubble in a timed frame");
             if (mx === 1'b1 && !flushing) begin
                 if (quiet_only)
                     chk(1'b0, "output delivered a beat in a section that must stay quiet");
@@ -381,9 +384,10 @@ module smoke_tb;
                         chk(order_ok && md === pay(f_start[sl], 0),
                              "the next frame delivered must be the one the contract selects");
                         f_started[sl] = 1'b1;
-                        chk(xcyc >= f_facc[sl] + 1,
-                            "a beat cannot be delivered in the same cycle it is accepted");
+                        chk(f_accepted[sl] > 0, "R-L2: first beat must follow acceptance");
                     end else begin
+                        if ((dpos < f_accepted[sl]) !== 1'b1)
+                            chk(1'b0, "R-L2: payload beat must follow acceptance");
                         chk8(md, pay(f_start[sl], dpos), "delivered payload byte");
                     end
                     chk(ml === ((dpos == f_len[sl] - 1) ? 1'b1 : 1'b0),
@@ -439,8 +443,7 @@ module smoke_tb;
             for (pp = 0; pp < NP; pp = pp + 1) begin
                 if (d_busy[pp] && sx[pp] === 1'b1) begin
                     d_beat[pp] = d_beat[pp] + 1;
-                    if (d_beat[pp] == 1)
-                        f_facc[d_slot[pp]] = xcyc;
+                    f_accepted[d_slot[pp]] = d_beat[pp];
                     if (d_beat[pp] >= f_len[d_slot[pp]]) begin
                         f_lacc[d_slot[pp]] = xcyc;
                         d_busy[pp]    = 1'b0;

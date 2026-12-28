@@ -4,7 +4,7 @@
   "clock_signal": "clk",
   "reset_signal": "rst",
   "reset_inactive": 0,
-  "source_tb_sha256": "58a02fad2057d533c6c270fe73450ddd831ae488000058ff447dc2d86cc7e2b2",
+  "source_tb_sha256": "5e0529e8db03d3a3455ea965656585fcd62e2219b9d8df7d72fc9b2a1befb221",
   "task_id": "axis-arb-mux-opt",
   "expected_period_ns": 2.0,
   "marker_prefix": "POWER_WINDOW=",
@@ -24,7 +24,7 @@
     "instrumenter": "trusted_suite_segment_v1",
     "window_policy": "operation",
     "time_normalization": "source_to_grading",
-    "source_tb_sha256": "58a02fad2057d533c6c270fe73450ddd831ae488000058ff447dc2d86cc7e2b2",
+    "source_tb_sha256": "5e0529e8db03d3a3455ea965656585fcd62e2219b9d8df7d72fc9b2a1befb221",
     "design_top": "axis_arb_mux",
     "tb_top": "reference_tb",
     "dut_scope": "reference_tb.dut",
@@ -65,7 +65,7 @@
     "profile.json": "c5b3560a51c3a4a18854d8ac5f5edaaeebabaf5b1f13d3989f4615d34c0d6cf4",
     "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
     "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
-    "workload.py": "f8161f821add6fd505f1c53d6388d0ecff4329af6acab6ea405d20bdb8ab8106"
+    "workload.py": "cb2ffcf300b0e0e040eb27acdaee6d13961c148e57cce7b24b77b3404219111e"
   },
   "window_rule": "All 120 output beats under backpressure"
 }

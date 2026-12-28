@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 
 
-SOURCE_SHA256 = "cf88ced50ea51208b35c61ced356fa5aa4cf7ea5b05bcfba5ce4aaf4a85b1995"
+SOURCE_SHA256 = "d9ef43a974c94ff42c2266790634546bf70ac67034ec44ead2671082ad68f80a"
 POLICY = "i2c-fixed-payload-throughput-v1"
 EVENT_PREFIX = "IC_ATLAS_PERFORMANCE_EVENT="
 DONE_PREFIX = "IC_ATLAS_PERFORMANCE_DONE="
@@ -131,7 +131,7 @@ def instrument(source, effcp_ns):
         raise ValueError("performance testbench source identity differs")
     clock = timing(effcp_ns)
     text = source.decode("utf-8")
-    start, end = "    initial begin : main\n", "    initial begin : watchdog\n"
+    start, end = "    initial begin : main\n", "\nendmodule\n"
     if text.count(start) != 1 or text.count(end) != 1:
         raise ValueError("performance source anchors differ")
     begin_index, end_index = text.index(start), text.index(end)

@@ -26,5 +26,7 @@ def run(dut, **kwargs):
         hit=j%4!=0
         dut.step(compare_data=table[i] if hit else table[i]^0xf1220000)
         check(dut.read("match")==int(hit),"wrong CAM result")
+        check(dut.read("match_many") == (1 << i if hit else 0), "wrong CAM match mask")
         if hit:
-            check(dut.read("match_many")==1<<i,"wrong CAM match mask")
+            check(dut.read("match_single") == 1 << i, "wrong CAM single match")
+            check(dut.read("match_addr") == i, "wrong CAM address")

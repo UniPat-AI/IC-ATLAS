@@ -8,6 +8,7 @@
 module smoke_tb;
   reg clk=0, reset_n=0, cs=0, we=0;
   reg [7:0] address=0; reg [31:0] write_data=0;
+  reg status_ok = 1'b1;
   wire [31:0] read_data; wire error;
   integer pass_count=0,total_count=0,total_op_cycles=0,op_count=0;
   integer cycle_count=0,start_cycle,i; reg [159:0] got;
@@ -20,18 +21,28 @@ module smoke_tb;
     @(posedge clk);#1;@(negedge clk);cs=0;we=0;address=0;write_data=0;
   end endtask
   task test_block; input [511:0] b; input [159:0] expected; begin
+    status_ok = 1'b1;
     for(i=0;i<16;i=i+1) wr(8'h10+i,b[511-i*32 -: 32]);
     @(negedge clk);cs=1;we=1;address=8'h08;write_data=1;
     @(posedge clk);#1;start_cycle=cycle_count;op_count=op_count+1;
     @(negedge clk);cs=1;we=0;address=8'h09;write_data=0;#1;
-    while(read_data[1]!==1'b0) begin @(posedge clk);#1;end
-    while(read_data[1]!==1'b1) begin @(posedge clk);#1;end
+    // R010: the registered ready bit drops two edges after the command.
+    if (read_data[1:0] !== {(op_count > 1), 1'b1}) status_ok = 1'b0;
+    @(posedge clk); #1;
+    if (read_data[1:0] !== {(op_count > 1), 1'b1}) status_ok = 1'b0;
+    @(posedge clk); #1;
+    if (read_data[1:0] !== 2'b00) status_ok = 1'b0;
+    while (read_data[1] === 1'b0) begin
+      if (read_data[0] !== 1'b0) status_ok = 1'b0;
+      @(posedge clk); #1;
+    end
+    if (read_data[1:0] !== 2'b11) status_ok = 1'b0;
     total_op_cycles=total_op_cycles+(cycle_count-start_cycle);
     got=0;
     for(i=0;i<5;i=i+1) begin @(negedge clk);address=8'h20+i;#1;got[159-i*32 -: 32]=read_data;end
     cs=0;address=0;total_count=total_count+1;
-    if(got===expected) pass_count=pass_count+1;
-    else $display("digest mismatch got=%040x expected=%040x",got,expected);
+    if(status_ok && got===expected) pass_count=pass_count+1;
+    else $display("status or digest mismatch got=%040x expected=%040x",got,expected);
   end endtask
 
   task bus_contract;

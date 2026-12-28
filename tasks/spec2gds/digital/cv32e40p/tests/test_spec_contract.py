@@ -111,6 +111,25 @@ class SpecContractTests(unittest.TestCase):
                                 for record in records), json.dumps(records))
             self.assertEqual(next(group["state"] for group in parsed["groups"] if group["id"] == group_id), "FAIL")
 
+    def test_first_fetch_address_and_unbounded_startup(self):
+        # The test memory indexes only the low 16 bits. A wrong upper bit
+        # must still fail the boot address check even with correct results.
+        def wrong_address(tb):
+            tb = replace_exact(tb, "wire [31:0] instr_addr;",
+                               "wire [31:0] fetch_pc, instr_addr; assign instr_addr = fetch_pc ^ 32'h10000;")
+            return replace_exact(tb, ".instr_addr_o        (instr_addr)", ".instr_addr_o        (fetch_pc)")
+
+        for bench in EXPECTED:
+            passed, *_ = self.simulate(bench, "alias", bench_transform=wrong_address)
+            self.assertFalse(passed)
+
+        def late_start(tb):
+            return replace_exact(tb, ".fetch_enable_i      (fetch_enable)",
+                                 ".fetch_enable_i      (fetch_enable && (op_count != 0 || cyc >= 400010))")
+        passed, metrics, *_ = self.simulate("smoke_tb", "slow_boot", bench_transform=late_start)
+        self.assertTrue(passed)
+        self.assertGreater(metrics["total_op_cycles"], 400000)
+
     def test_baseline_and_preserved_performance(self):
         for bench, expected in EXPECTED.items():
             with self.subTest(bench=bench):

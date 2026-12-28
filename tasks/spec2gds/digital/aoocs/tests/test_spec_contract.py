@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -110,6 +111,27 @@ class SpecContractTests(unittest.TestCase):
             self.assertTrue(any(record == {"group_id": group_id, "check_id": check_id, "passed": False}
                                 for record in records), json.dumps(records))
             self.assertEqual(next(group["state"] for group in parsed["groups"] if group["id"] == group_id), "FAIL")
+
+    def test_power_rejects_dma_address(self):
+        root = Path(__file__).resolve().parents[1]
+        runner = root / "tests/measure/backend_verifier/public_power/run.py"
+        rtl = "\n".join(p.read_text() for p in sorted((root / "solution/reference_src").glob("*.v")))
+        mutant = rtl.replace("assign ADR_O = selected_address[31:2];",
+                             "assign ADR_O = selected_address[31:2] + 1;")
+        self.assertNotEqual(rtl, mutant)
+        with tempfile.TemporaryDirectory() as name:
+            work = Path(name)
+            (work / "empty.v").touch()
+            for tag, source in (("valid", rtl), ("invalid", mutant)):
+                (work / "net.v").write_text(source)
+                result = subprocess.run(
+                    [sys.executable, "-IB", str(runner), "net.v", "--library", "empty.v",
+                     "--out", tag + ".vcd"], cwd=work, capture_output=True, text=True, timeout=60)
+                if tag == "valid":
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                else:
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn("incorrect DMA address", result.stderr)
 
     def test_baseline_and_preserved_performance(self):
         for bench, expected in EXPECTED.items():

@@ -31,15 +31,17 @@ class Bus:
     def command(self, value, done=1, quiet=2):
         self.write(8, value)
         start = self.dut.cycles
-        self.dut.step(quiet, cs=1, we=0, **{self.addr: 9})
-        # Count from the command edge, including the quiet interval. SHA-1
-        # and SipHash specify a status handshake without a fixed cycle limit.
-        bound = {"prince": 32, "aes": 1024, "chacha": 64, "sha256": 80,
-                 "xtea": 66, "sha1": None, "siphash": None}[self.dut.top]
-        self.dut.wait("read_data", done, mask=done,
-                      limit=None if bound is None else bound - quiet)
-        if self.dut.top == "xtea":
-            check(self.dut.cycles - start == 66, "XTEA must complete on edge 66")
+        self.dut.step(0, cs=1, we=0, **{self.addr: 9})
+        idle = 3 if self.ops else 1
+        for edge in (0, 1):
+            check(self.dut.read("read_data", 3) == idle, f"incorrect idle status on edge {edge}")
+            self.dut.step()
+        check(self.dut.read("read_data", 3) == 0, "missing SHA-1 busy phase")
+        while self.dut.read("read_data", 3) == 0:
+            self.dut.step()
+        check(self.dut.read("read_data", 3) == done, "invalid SHA-1 completion")
+        if self.dut.cycles - start < quiet:
+            self.dut.step(quiet - (self.dut.cycles - start))
         self.cycles += self.dut.cycles - start
         self.ops += 1
 

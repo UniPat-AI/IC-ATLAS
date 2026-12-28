@@ -21,12 +21,21 @@ def run(dut, **kwargs):
     dut.begin()
     start = dut.cycles
     dut.step(0, fetch_enable_i=1)
+    fetched = False
     while True:  # The first fetch has no prescribed latency.
         fetch, data = dut.read("instr_req_o"), dut.read("data_req_o")
+        if dut.cycles == start:
+            check(not (fetch or data), "request before fetch release")
+        if fetch:
+            check(dut.read("instr_addr_o") % 4 == 0, "unaligned instruction fetch")
         word = dut.read("instr_addr_o")//4 if fetch else 0
         if data:
+            check(fetched, "signature before the first instruction fetch")
             check(dut.read("data_we_o") and dut.read("data_addr_o", 0xfffffffc)==256 and dut.read("data_be_o")==15
                   and dut.read("data_wdata_o")==signature, "incorrect RV32 signature store")
+        if fetch and not fetched:
+            check(dut.read("instr_addr_o") == 0, "wrong boot address")
+            fetched = True
         dut.step(instr_gnt_i=fetch, data_gnt_i=data)
         if data:
             return dict(work_unit="retired_instruction", total_op_cycles=dut.cycles-start, op_count=len(program))

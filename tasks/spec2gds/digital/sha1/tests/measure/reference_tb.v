@@ -14,6 +14,7 @@ module reference_tb;
   reg we = 0;
   reg [7:0] address = 0;
   reg [31:0] write_data = 0;
+  reg status_ok = 1'b1;
   wire [31:0] read_data;
   wire error;
   integer pass_count = 0, total_count = 0;
@@ -48,13 +49,23 @@ module reference_tb;
   task run_block;
     input [511:0] b; input first;
     begin
+      if (first) status_ok = 1'b1;
       load_block(b);
       @(negedge clk); cs=1; we=1; address=8'h08;
       write_data = first ? 32'h1 : 32'h2;
       @(posedge clk); #1; start_cycle = cycle_count; op_count = op_count + 1;
       @(negedge clk); cs=1; we=0; address=8'h09; write_data=0; #1;
-      while (read_data[1] !== 1'b0) begin @(posedge clk); #1; end
-      while (read_data[1] !== 1'b1) begin @(posedge clk); #1; end
+      // R010: the registered ready bit drops two edges after the command.
+      if (read_data[1:0] !== {(op_count > 1), 1'b1}) status_ok = 1'b0;
+      @(posedge clk); #1;
+      if (read_data[1:0] !== {(op_count > 1), 1'b1}) status_ok = 1'b0;
+      @(posedge clk); #1;
+      if (read_data[1:0] !== 2'b00) status_ok = 1'b0;
+      while (read_data[1] === 1'b0) begin
+        if (read_data[0] !== 1'b0) status_ok = 1'b0;
+        @(posedge clk); #1;
+      end
+      if (read_data[1:0] !== 2'b11) status_ok = 1'b0;
       total_op_cycles = total_op_cycles + (cycle_count - start_cycle);
       @(negedge clk); cs=0; address=0;
     end
@@ -86,9 +97,9 @@ module reference_tb;
         6: group_id = "F06_56byte_message";
         default: group_id = "UNKNOWN";
       endcase
-      $display("IC_ATLAS_FUNCTIONAL_CHECK={\"group_id\":\"%0s\",\"check_id\":\"completion_digest\",\"passed\":%0s}", group_id, (got_digest === expected) ? "true" : "false");
-      if (got_digest === expected) pass_count=pass_count+1;
-      else $display("digest mismatch got=%040x expected=%040x", got_digest, expected);
+      $display("IC_ATLAS_FUNCTIONAL_CHECK={\"group_id\":\"%0s\",\"check_id\":\"completion_digest\",\"passed\":%0s}", group_id, (status_ok && got_digest === expected) ? "true" : "false");
+      if (status_ok && got_digest === expected) pass_count=pass_count+1;
+      else $display("status or digest mismatch got=%040x expected=%040x", got_digest, expected);
     end
   endtask
 

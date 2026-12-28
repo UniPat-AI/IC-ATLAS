@@ -93,6 +93,7 @@ module tb;
     reg [8*32:1] group_id;
     reg [8*32:1] check_id;
     reg architecture_ok;
+    reg started;
     begin
       program_limit=256+1024*instruction_budget;
       io_seen = 1'b0;
@@ -112,6 +113,7 @@ module tb;
       while ((state == 8'h00) && (cycle_count < program_limit)) begin
         @(posedge clk); #1; cycle_count = cycle_count + 1;
       end
+      started = (^state !== 1'bx) && state != 8'h00;
       while ((state != 8'h00) && (cycle_count < program_limit)) begin
         @(posedge clk); #1; cycle_count = cycle_count + 1;
       end
@@ -131,9 +133,9 @@ module tb;
       check_id="reset_completion_io";
       if (!measure_operation) begin group_id=contract_group; check_id=contract_id; end
       $display("IC_ATLAS_FUNCTIONAL_CHECK={\"group_id\":\"%0s\",\"check_id\":\"%0s\",\"passed\":%0s}", group_id,check_id,
-               ((reset_ok && architecture_ok && cycle_count < program_limit && io_seen && observed_io_address == expected_address &&
+               ((reset_ok && architecture_ok && started && state === 8'h00 && cycle_count <= program_limit && io_seen && observed_io_address == expected_address &&
                  observed_io_data == expected_data) === 1'b1) ? "true" : "false");
-      if (reset_ok && architecture_ok && cycle_count < program_limit && io_seen && observed_io_address == expected_address &&
+      if (reset_ok && architecture_ok && started && state === 8'h00 && cycle_count <= program_limit && io_seen && observed_io_address == expected_address &&
           observed_io_data == expected_data) pass_count = pass_count + 1;
       else $display("program mismatch id=%0s addr=%02x data=%02x cycles=%0d R=%08h flags=%02h",check_id,observed_io_address,observed_io_data,cycle_count,r_out,flags);
     end

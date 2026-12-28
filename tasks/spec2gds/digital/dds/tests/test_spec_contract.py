@@ -117,6 +117,27 @@ class SpecContractTests(unittest.TestCase):
             self.assertTrue(receipt["parsed"]["complete"], receipt["parsed"])
             self.assertEqual(next(row["state"] for row in receipt["parsed"]["groups"] if row["id"] == group), "FAIL")
 
+    def test_power_rejects_changing_but_incorrect_tone(self):
+        root = Path(__file__).resolve().parents[1]
+        runner = root / "tests/measure/backend_verifier/public_power/run.py"
+        rtl = "\n".join(p.read_text() for p in sorted((root / "solution/reference_src").glob("*.v")))
+        mutant = rtl.replace("assign output_sample_i_tdata = sample_i_reg;",
+                             "assign output_sample_i_tdata = sample_i_reg ^ 16'h8000;")
+        self.assertNotEqual(rtl, mutant)
+        with tempfile.TemporaryDirectory() as name:
+            work = Path(name)
+            (work / "empty.v").touch()
+            for tag, source in (("valid", rtl), ("invalid", mutant)):
+                (work / "net.v").write_text(source)
+                result = subprocess.run(
+                    [sys.executable, "-IB", str(runner), "net.v", "--library", "empty.v",
+                     "--out", tag + ".vcd"], cwd=work, capture_output=True, text=True, timeout=60)
+                if tag == "valid":
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                else:
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn("DDS i sample mismatch", result.stderr)
+
     def test_baseline_and_unchanged_performance(self):
         for suite in ("reference", "smoke"):
             with self.subTest(suite=suite):

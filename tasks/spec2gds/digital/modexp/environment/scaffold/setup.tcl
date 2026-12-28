@@ -8,7 +8,8 @@
 #
 # Usage from an OpenROAD flow.tcl:   source /app/pdk/setup.tcl
 #   then call:  edb_read_lefs ; edb_read_libs ; read_verilog <netlist> ;
-#               link_design <top> ; read_sdc /app/constraint.sdc ;
+#               link_design <top> ; set_dont_use $::env(DONT_USE_CELLS) ;
+#               read_sdc /app/constraint.sdc ;
 #               source $::env(PLATFORM_DIR)/setRC.tcl ; ... (you author the rest)
 # The kept platform helper TCLs you may `source` at the right moment:
 #   $::env(PLATFORM_DIR)/setRC.tcl        layer/via RC + wire RC (needed before timing)
@@ -66,6 +67,11 @@ set ::env(DONT_USE_CELLS) [list \
   sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 \
   sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 \
   sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4]
+
+lappend ::env(DONT_USE_CELLS) \
+    sky130_fd_sc_hd__a21oi_2 \
+    sky130_fd_sc_hd__a21boi_2 \
+    sky130_fd_sc_hd__a2111oi_2
 
 # ---- Floorplan / place / route geometry ----
 set ::env(PLACE_SITE)           unithd

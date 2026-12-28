@@ -83,6 +83,34 @@ class SpecContractTests(unittest.TestCase):
             self.assertTrue(any(group["state"] == "FAIL" for group in groups), record)
 
 
+    def test_power_rejects_stuck_ready(self):
+        root = Path(__file__).resolve().parents[1]
+        runner = root / "tests/measure/backend_verifier/public_power/run.py"
+        rtl = "\n".join(p.read_text() for p in sorted((root / "solution/reference_src").glob("*.v")))
+        mutant = rtl.replace("{30'h0, digest_valid_reg, ready_reg}", "{30'h0, digest_valid_reg, 1'b1}")
+        self.assertNotEqual(rtl, mutant)
+        with tempfile.TemporaryDirectory() as name:
+            work = Path(name)
+            (work / "empty.v").touch()
+            for tag, source in (("valid", rtl), ("invalid", mutant)):
+                (work / "net.v").write_text(source)
+                result = subprocess.run(
+                    [sys.executable, "-IB", str(runner), "net.v", "--library", "empty.v",
+                     "--out", tag + ".vcd"], cwd=work, capture_output=True, text=True, timeout=60)
+                if tag == "valid":
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                else:
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn("missing SHA-1 busy phase", result.stderr)
+
+    def test_digest_without_ready_transition_is_rejected(self):
+        def stuck_ready(sources):
+            replace_once(sources, "sha1.v", "{30'h0, digest_valid_reg, ready_reg}",
+                         "{30'h0, digest_valid_reg, 1'b1}")
+        for suite in ("reference", "smoke"):
+            with self.subTest(suite=suite):
+                self.assert_rejected(suite, "ready_high", stuck_ready)
+
     def test_baseline_and_performance_population(self):
         expected = {"reference": (8, 664), "smoke": (2, 166)}
         for suite, (operations, cycles) in expected.items():

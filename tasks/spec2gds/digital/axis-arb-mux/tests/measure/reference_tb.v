@@ -281,7 +281,7 @@ module reference_tb;
     integer    q_len   [0:SLOTS-1];
     reg        q_timed [0:SLOTS-1];
     integer    q_ocyc  [0:SLOTS-1];                                         
-    integer    q_facc  [0:SLOTS-1];                                           
+    integer    q_accepted [0:SLOTS-1];
     integer    q_wr    [0:NP-1];                                      
     integer    q_rd    [0:NP-1];                                              
     integer    q_tx    [0:NP-1];                                            
@@ -339,6 +339,9 @@ module reference_tb;
             @(negedge clk);
 
                                                                               
+            // Only earlier edges can supply this output. Commit current inputs below.
+            if (!flushing && m_inf && q_timed[m_slot] && mx !== 1'b1)
+                chk(1'b0, "R-L3: bubble in a timed frame");
             if (mx === 1'b1 && !flushing) begin
                 deliv_beats = deliv_beats + 1;
                 if (quiet_only)
@@ -359,8 +362,7 @@ module reference_tb;
                         chk8(md, q_tag[m_slot],
                              "first beat must carry the tag of the oldest undelivered frame of its port");
                         m_len = q_len[m_slot];
-                        chk(xcyc >= q_facc[m_slot] + 1,
-                            "first beat must be delivered at least one cycle after it was accepted");
+                        chk(q_accepted[m_slot] > 0, "R-L2: first beat must follow acceptance");
                     end
                     chk(ml === (m_len == 1 ? 1'b1 : 1'b0),
                         "tlast must be high on the first beat of a single-beat frame and low otherwise");
@@ -369,6 +371,8 @@ module reference_tb;
                     m_inf = (m_len > 1);
                 end else begin
                     m_bi = m_bi + 1;
+                    if ((m_bi < q_accepted[m_slot]) !== 1'b1)
+                        chk(1'b0, "R-L2: payload beat must follow acceptance");
                     chk8(md, exp_data(m_tag, m_bi),
                          "beat payload must be the byte the source drove for that beat");
                     chk(mu === exp_user(m_tag, m_bi),
@@ -437,8 +441,7 @@ module reference_tb;
             for (pp = 0; pp < NP; pp = pp + 1) begin
                 if (d_act[pp] && sx[pp] === 1'b1) begin
                     accept_beats = accept_beats + 1;
-                    if (d_beat[pp] == 0)
-                        q_facc[d_slot[pp]] = xcyc;
+                    q_accepted[d_slot[pp]] = d_beat[pp] + 1;
                     d_beat[pp] = d_beat[pp] + 1;
                     if (d_beat[pp] >= d_len[pp]) begin
                         d_act[pp] = 1'b0;
@@ -523,7 +526,7 @@ module reference_tb;
             q_len[sl]   = len;
             q_timed[sl] = timed_now;
             q_ocyc[sl]  = 0;
-            q_facc[sl]  = 0;
+            q_accepted[sl] = 0;
             seq[port]   = seq[port] + 1;
             q_wr[port]  = q_wr[port] + 1;
         end

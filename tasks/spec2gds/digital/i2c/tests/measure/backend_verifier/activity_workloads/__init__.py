@@ -66,8 +66,7 @@ def parse_window_markers(text: str, profile: dict) -> dict:
         if cycles <= 0 or not math.isclose(duration, cycles * profile["source_period_ns"], rel_tol=0, abs_tol=1e-6):
             raise WorkloadError("activity window does not match the bounded operation workload")
         if not (profile["min_window_cycles"] <= cycles and (
-                (profile.get("instrumenter") == "public_gate_replay_v2"
-                 and profile["max_window_cycles"] is None)
+                profile["max_window_cycles"] is None
                 or cycles <= profile["max_window_cycles"])):
             raise WindowBoundsError("activity window does not match the bounded operation workload")
         return {"begin_ns": start["time_ns"], "end_ns": end["time_ns"],
@@ -217,7 +216,8 @@ def _validate_segment_profile(profile: dict) -> None:
         if type(value) not in (int, float) or not math.isfinite(value) or value <= 0.002:
             raise WorkloadError(f"invalid workload period: {key}")
     lower, upper = profile.get("min_window_cycles"), profile.get("max_window_cycles")
-    if type(lower) is not int or type(upper) is not int or not 2 <= lower <= upper:
+    if (type(lower) is not int or lower < 2 or "max_window_cycles" not in profile
+            or (upper is not None and (type(upper) is not int or upper < lower))):
         raise WorkloadError("invalid operation window cycle bounds")
     for label in ("begin", "end"):
         anchor = profile.get(label + "_anchor")

@@ -4,7 +4,7 @@
   "clock_signal": "clk",
   "reset_signal": "reset_n",
   "reset_inactive": 1,
-  "source_tb_sha256": "1cbbbd95d9c13dbd192843d28ad312ce7e24299a27079be69e2b6acc3572d4af",
+  "source_tb_sha256": "a74bfb3e2ae050ce6b9a821481d4cf99a1fe50837aa15ed121c2119df0e3aabe",
   "task_id": "secworks-sha1-opt",
   "expected_period_ns": 8.0,
   "marker_prefix": "POWER_WINDOW=",
@@ -24,7 +24,7 @@
     "instrumenter": "trusted_suite_segment_v1",
     "window_policy": "operation",
     "time_normalization": "source_to_grading",
-    "source_tb_sha256": "1cbbbd95d9c13dbd192843d28ad312ce7e24299a27079be69e2b6acc3572d4af",
+    "source_tb_sha256": "a74bfb3e2ae050ce6b9a821481d4cf99a1fe50837aa15ed121c2119df0e3aabe",
     "design_top": "sha1",
     "tb_top": "reference_tb",
     "dut_scope": "reference_tb.dut",
@@ -61,7 +61,7 @@
   "driver_sha256": {
     "profile.json": "8d5c5d66330937bcc43bfc24f68b48304d70be8d8c3bb633735f95b70444ec15",
     "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
-    "register_bus.py": "698541bc078b000558151685e2eeda1c8e26042e8f2d58c74e7efd3d847cc5f8",
+    "register_bus.py": "cd0075681ff69c01dfcd1d2320501c3e35a8c1bc660cfe0c549896e8c7ccdc4d",
     "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
     "workload.py": "c414a1c733e04b772ae310023b8ea104150a8cdf6d486ce522b44d5eb7d729ef"
   },

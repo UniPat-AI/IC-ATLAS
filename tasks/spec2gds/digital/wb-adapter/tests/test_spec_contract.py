@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -71,6 +72,27 @@ class SpecContractTests(unittest.TestCase):
         if group:
             groups = result["functional_groups"]["groups"]
             self.assertEqual(next(row["state"] for row in groups if row["id"] == group), "FAIL")
+
+    def test_power_rejects_wrong_write_payload(self):
+        root = Path(__file__).resolve().parents[1]
+        runner = root / "tests/measure/backend_verifier/public_power/run.py"
+        rtl = "\n".join(p.read_text() for p in sorted((root / "solution/reference_src").glob("*.v")))
+        mutant = rtl.replace("assign wbs_dat_o = data_reg;", "assign wbs_dat_o = 0;")
+        mutant = mutant.replace("assign wbs_dat_o = wbs_dat_o_reg;", "assign wbs_dat_o = 0;")
+        self.assertNotEqual(rtl, mutant)
+        with tempfile.TemporaryDirectory() as name:
+            work = Path(name)
+            (work / "empty.v").touch()
+            for tag, source in (("valid", rtl), ("invalid", mutant)):
+                (work / "net.v").write_text(source)
+                result = subprocess.run(
+                    [sys.executable, "-IB", str(runner), "net.v", "--library", "empty.v",
+                     "--out", tag + ".vcd"], cwd=work, capture_output=True, text=True, timeout=60)
+                if tag == "valid":
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                else:
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn("downstream transfer mismatch", result.stderr)
 
     def test_baseline_and_unchanged_performance(self):
         for bench, cycles, ops in (("reference_tb", 1308, 249), ("smoke_tb", 160, 34)):

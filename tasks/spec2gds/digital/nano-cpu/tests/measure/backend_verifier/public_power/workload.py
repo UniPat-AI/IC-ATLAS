@@ -19,7 +19,9 @@ def run(dut, **kwargs):
     dut.step(run=1, code=program[0])
     start = dut.cycles-1
     dut.step(0, run=0)
-    check(dut.read("state") != 0, "processor failed to start")
+    # Startup consumes the same R024 budget as instruction execution.
+    while dut.read("state") == 0:
+        dut.step(code=program[0])
     while dut.read("state") != 0:
         pc = dut.read("code_add")
         dut.step(code=program[pc] if pc<len(program) else 0xff)

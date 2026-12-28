@@ -557,9 +557,7 @@ module reference_tb;
     localparam [3:0] REG_PRESCALE = 4'hC;
 
     reg [31:0] rd;
-    reg        busy_seen;
     integer    i;
-    integer    guard;
     integer    idle_ok;
     integer    base;
     reg old_full;
@@ -570,34 +568,38 @@ module reference_tb;
     integer flags_bad;
     integer data_bad;
     integer probe;
-    integer poll_count;
 
                                                                             
                                                                            
                                                                          
                                                                                 
                                                                    
+    integer previous_stops;
+    reg busy_seen;
+
+    // R071/R080: before START, busy is unspecified. Poll at the same cadence
+    // throughout acquisition and require an actual STOP before accepting idle.
     task wait_busy;
       begin
-        guard = 0;
-        rd    = 32'd0;
-        while (guard < 4000 && rd[0] !== 1'b1) begin
+        previous_stops = sl_stop_cnt;
+        busy_seen = 1'b0;
+        while (!busy_seen && sl_stop_cnt == previous_stops) begin
             axil_read(REG_STATUS, rd);
-            guard = guard + 1;
+            if (sl_state != SL_IDLE && rd[0] === 1'b1) busy_seen = 1'b1;
         end
+        if (!busy_seen) host_bad = 1'b1;
       end
     endtask
 
     task wait_idle;
       begin
-        guard   = 0;
         idle_ok = 0;
-        while (guard < 40000 && idle_ok < 8) begin
+        while (idle_ok < 8) begin
             axil_read(REG_STATUS, rd);
-            if (rd[8] === 1'b1 && rd[0] === 1'b0 && rd[2] === 1'b0)
-                 idle_ok = idle_ok + 1;
+            if (sl_stop_cnt > previous_stops &&
+                rd[8] === 1'b1 && rd[0] === 1'b0 && rd[2] === 1'b0)
+                idle_ok = idle_ok + 1;
             else idle_ok = 0;
-            guard = guard + 1;
         end
       end
     endtask
@@ -700,13 +702,7 @@ module reference_tb;
         base = sl_rx_n;
         axil_write(REG_DATA,    4'h3, 32'h0000005A);
         axil_write(REG_COMMAND, 4'hF, 32'h00001450);                            
-        busy_seen = 1'b0;
-        guard = 0;
-        while (guard < 200 && !busy_seen) begin
-            axil_read(REG_STATUS, rd);
-            if (rd[0]) busy_seen = 1'b1;
-            guard = guard + 1;
-        end
+        wait_busy;
         chk("busy asserted", 18, {31'd0, busy_seen}, 32'h00000001);
         wait_idle;
         mon_en = 1'b0;
@@ -946,7 +942,13 @@ module reference_tb;
         axil_write(REG_PRESCALE, 4'h3, 32'd2);
         for (probe = 0; probe < 128; probe = probe + 1) sl_tx[probe] = probe ^ 8'hA5;
         axil_write(REG_COMMAND, 4'h3, 32'h00001450);
-        wait_busy;
+        // This capacity probe withholds the data byte while filling the
+        // queue. Begin enqueueing on the first busy status, even if START
+        // has yet to appear. The final check still requires every STOP.
+        previous_stops = sl_stop_cnt;
+        axil_read(REG_STATUS, rd);
+        while (rd[0] !== 1'b1 && sl_stop_cnt == previous_stops)
+            axil_read(REG_STATUS, rd);
         admitted = 0;
         capacity_bad = 0;
         flags_bad = 0;
@@ -963,15 +965,13 @@ module reference_tb;
         end
         axil_write(REG_DATA, 4'h3, 32'h000000BD);
         received = 0;
-        poll_count = 0;
-        while (received < admitted && poll_count < 30000) begin
+        while (received < admitted) begin
             axil_read(REG_DATA, rd);
             if (rd[8] === 1'b1) begin
                 if (rd[9] !== 1'b1 || rd[7:0] !== (received[7:0] ^ 8'hA5))
                     data_bad = data_bad + 1;
                 received = received + 1;
             end
-            poll_count = poll_count + 1;
         end
         wait_idle;
         axil_read(REG_DATA, rd);
@@ -995,18 +995,6 @@ module reference_tb;
         $display("IC_ATLAS_METRIC=op_count=%0d",        (op_count == 0) ? 1 : op_count);
         if (errors == 0) $display("Passed %0d/%0d", total, total);
         else             $display("Failed %0d/%0d", total - errors, total);
-        $finish;
-    end
-
-    initial begin : watchdog
-        #4000000;
-        $display("FAIL watchdog: simulation did not finish");
-        $display("IC_ATLAS_METRIC=pass_count=%0d",      total - errors);
-        $display("IC_ATLAS_METRIC=total_count=%0d",     total + 1);
-        $display("IC_ATLAS_METRIC=errors=%0d",          errors + 1);
-        $display("IC_ATLAS_METRIC=total_op_cycles=%0d", total_op_cycles);
-        $display("IC_ATLAS_METRIC=op_count=%0d",        (op_count == 0) ? 1 : op_count);
-        $display("Failed %0d/%0d", total - errors, total + 1);
         $finish;
     end
 

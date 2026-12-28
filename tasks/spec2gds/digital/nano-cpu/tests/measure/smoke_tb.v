@@ -30,6 +30,7 @@ module tb;
   integer cycle_count = 0;
   localparam integer PROGRAM_LIMIT=256+1024*6;
   reg io_seen = 0;
+  reg started;
   reg reset_ok = 1;
 
   Nano_cpu dut (
@@ -62,13 +63,14 @@ module tb;
     while ((state == 8'h00) && (cycle_count < PROGRAM_LIMIT)) begin
       @(posedge clk); #1; cycle_count = cycle_count + 1;
     end
+    started = (^state !== 1'bx) && state != 8'h00;
     while ((state != 8'h00) && (cycle_count < PROGRAM_LIMIT)) begin
       @(posedge clk); #1; cycle_count = cycle_count + 1;
     end
     total_count = 1;
     op_count = 1;
     total_op_cycles = cycle_count;
-    if (reset_ok && cycle_count < PROGRAM_LIMIT && io_seen && r_out == 32'h00001236) pass_count = 1;
+    if (reset_ok && started && state === 8'h00 && cycle_count <= PROGRAM_LIMIT && io_seen && r_out == 32'h00001236) pass_count = 1;
     $display("IC_ATLAS_METRIC=pass_count=%0d", pass_count);
     $display("IC_ATLAS_METRIC=total_count=%0d", total_count);
     $display("IC_ATLAS_METRIC=total_op_cycles=%0d", total_op_cycles);

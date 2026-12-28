@@ -10,6 +10,16 @@
 #
 # `source /app/pdk/setup.tcl` first — it sets PLATFORM_DIR and every platform
 # tool var, and gives you two read helpers: `edb_read_lefs` and `edb_read_libs`.
+# After reading Liberty AND linking the netlist (link_design) or loading an ODB
+# (read_db), apply the complete cell exclusion list:
+#
+#   set_dont_use $::env(DONT_USE_CELLS)
+#
+# Do this before resizing, timing repair, CTS or any other cell selection.
+# Reapply it in every new OpenROAD process that performs optimization or ECO.
+# Calling it before a network is linked is invalid. It does not remove existing
+# instances; replace or remap any excluded instances before delivery.
+#
 # The kept platform helper TCLs you may source at the right stage:
 #   $::env(PLATFORM_DIR)/setRC.tcl        RC (source before timing)
 #   $::env(PLATFORM_DIR)/make_tracks.tcl  routing tracks (after initialize_floorplan)

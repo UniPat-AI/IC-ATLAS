@@ -454,7 +454,6 @@ module smoke_tb;
 
     reg [31:0] rd;
     integer    i;
-    integer    guard;
     integer    idle_ok;
     integer    base;
 
@@ -463,27 +462,32 @@ module smoke_tb;
                                                                          
                                                                                 
                                                                    
+    integer previous_stops;
+    reg busy_seen;
+
+    // R071/R080: before START, busy is unspecified. Poll at the same cadence
+    // throughout acquisition and require an actual STOP before accepting idle.
     task wait_busy;
       begin
-        guard = 0;
-        rd    = 32'd0;
-        while (guard < 4000 && rd[0] !== 1'b1) begin
+        previous_stops = sl_stop_cnt;
+        busy_seen = 1'b0;
+        while (!busy_seen && sl_stop_cnt == previous_stops) begin
             axil_read(REG_STATUS, rd);
-            guard = guard + 1;
+            if (sl_state != SL_IDLE && rd[0] === 1'b1) busy_seen = 1'b1;
         end
+        if (!busy_seen) host_bad = 1'b1;
       end
     endtask
 
     task wait_idle;
       begin
-        guard   = 0;
         idle_ok = 0;
-        while (guard < 40000 && idle_ok < 8) begin
+        while (idle_ok < 8) begin
             axil_read(REG_STATUS, rd);
-            if (rd[8] === 1'b1 && rd[0] === 1'b0 && rd[2] === 1'b0)
-                 idle_ok = idle_ok + 1;
+            if (sl_stop_cnt > previous_stops &&
+                rd[8] === 1'b1 && rd[0] === 1'b0 && rd[2] === 1'b0)
+                idle_ok = idle_ok + 1;
             else idle_ok = 0;
-            guard = guard + 1;
         end
       end
     endtask
@@ -623,18 +627,6 @@ module smoke_tb;
         $display("IC_ATLAS_METRIC=op_count=%0d",        (op_count == 0) ? 1 : op_count);
         if (errors == 0) $display("Passed %0d/%0d", total, total);
         else             $display("Failed %0d/%0d", total - errors, total);
-        $finish;
-    end
-
-    initial begin : watchdog
-        #2000000;
-        $display("FAIL watchdog: simulation did not finish");
-        $display("IC_ATLAS_METRIC=pass_count=%0d",      total - errors);
-        $display("IC_ATLAS_METRIC=total_count=%0d",     total + 1);
-        $display("IC_ATLAS_METRIC=errors=%0d",          errors + 1);
-        $display("IC_ATLAS_METRIC=total_op_cycles=%0d", total_op_cycles);
-        $display("IC_ATLAS_METRIC=op_count=%0d",        (op_count == 0) ? 1 : op_count);
-        $display("Failed %0d/%0d", total - errors, total + 1);
         $finish;
     end
 

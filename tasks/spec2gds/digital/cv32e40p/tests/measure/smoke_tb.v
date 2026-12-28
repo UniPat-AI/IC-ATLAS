@@ -24,7 +24,7 @@ module smoke_tb;
   localparam [31:0]  MTVEC_ADDR     = 32'h0000_0100;
   localparam [31:0]  HART_ID        = 32'h0000_002a;
   localparam [31:0]  HALT_ADDR      = 32'h0000_1ffc;
-  localparam integer PROG_TIMEOUT   = 400000;                                     
+  reg released, first_fetch_seen;
   localparam integer GOLDEN_CHECKS  = 76;
   localparam integer GOLDEN_OPS     = 151;
 
@@ -105,6 +105,17 @@ module smoke_tb;
 
   always @(posedge clk) begin
     instr_rvalid <= instr_req & instr_gnt;
+    if (!rst_n) begin
+      released <= 1'b0;
+      first_fetch_seen <= 1'b0;
+    end else if (!released) begin
+      if (instr_req !== 1'b0 || data_req !== 1'b0) prog_fail <= 1;
+      released <= fetch_enable;
+    end else if (instr_req && instr_gnt) begin
+      if (instr_addr[1:0] !== 2'b00) prog_fail <= 1;
+      if (!first_fetch_seen && instr_addr !== BOOT_ADDR) prog_fail <= 1;
+      first_fetch_seen <= 1'b1;
+    end
     if (instr_req & instr_gnt) instr_rdata <= mem[instr_addr[15:2]];
   end
 
@@ -119,7 +130,10 @@ module smoke_tb;
         if (data_be[1]) mem[data_addr[15:2]][15: 8] <= data_wdata[15: 8];
         if (data_be[2]) mem[data_addr[15:2]][23:16] <= data_wdata[23:16];
         if (data_be[3]) mem[data_addr[15:2]][31:24] <= data_wdata[31:24];
-        if (data_addr[31:2] == HALT_ADDR[31:2]) halted <= 1'b1;
+        if (data_addr[31:2] == HALT_ADDR[31:2]) begin
+          if (!first_fetch_seen) prog_fail <= 1;
+          halted <= 1'b1;
+        end
       end
     end
   end
@@ -149,8 +163,9 @@ module smoke_tb;
       repeat (2) @(negedge clk);
       fetch_enable = 1'b1;
       counting     = 1'b1;
-      while (halted !== 1'b1 && cyc < PROG_TIMEOUT) @(negedge clk);
-      if (halted !== 1'b1) prog_fail = 1;
+      // R051 permits arbitrary start-up latency. The verifier bounds wall time.
+      while (halted !== 1'b1) @(negedge clk);
+      if (first_fetch_seen !== 1'b1) prog_fail = 1;
       @(negedge clk);
       counting        = 1'b0;
       fetch_enable    = 1'b0;

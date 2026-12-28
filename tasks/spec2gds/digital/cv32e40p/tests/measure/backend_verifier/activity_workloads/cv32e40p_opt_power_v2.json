@@ -4,7 +4,7 @@
   "clock_signal": "clk_i",
   "reset_signal": "rst_ni",
   "reset_inactive": 1,
-  "source_tb_sha256": "3d3f110c36a907ad3949ef818f0d29469de5dd0ee326a8ce30bceb8bd3e679c7",
+  "source_tb_sha256": "92767660ad7c331298149f6f1598df06dba33115f000f4904bf831e1da33f19e",
   "task_id": "cv32e40p-opt",
   "expected_period_ns": 12.0,
   "marker_prefix": "POWER_WINDOW=",
@@ -24,7 +24,7 @@
     "instrumenter": "trusted_suite_segment_v1",
     "window_policy": "operation",
     "time_normalization": "source_to_grading",
-    "source_tb_sha256": "3d3f110c36a907ad3949ef818f0d29469de5dd0ee326a8ce30bceb8bd3e679c7",
+    "source_tb_sha256": "92767660ad7c331298149f6f1598df06dba33115f000f4904bf831e1da33f19e",
     "design_top": "cv32e40p_top",
     "tb_top": "reference_tb",
     "dut_scope": "reference_tb.dut",
@@ -35,7 +35,7 @@
     "time_unit_ns": 1.0,
     "time_precision_ps": 1,
     "min_window_cycles": 2,
-    "max_window_cycles": 2000000,
+    "max_window_cycles": null,
     "waveform_file": "activity.vcd",
     "marker_prefix": "IC_ATLAS_POWER_WINDOW=",
     "functional_suite_prefix": "IC_ATLAS_FUNCTIONAL_SUITE_END=",
@@ -64,7 +64,7 @@
     "profile.json": "1c881ba9accb0b9379f856d717d34a31c0b9f901e543e8ee5fb1f41d2387a4ce",
     "public_sim.py": "36615789ff70d55131c3dc654664167f05eafe9f3a931c641b84fd714bfe4f89",
     "run.py": "ec2df6529c9f1d297e65359dd74ebc1cc7a68df33228d88f4971836d056a3b35",
-    "workload.py": "45ea4d930671bb5ef66d7372d8add351f9ee1a0a61b02e3a5a197a83a8a6ae78"
+    "workload.py": "84453b04afb4daa3c53cedf28ea872f7e79fb7a3aca2382b0e614f1efbd39c67"
   },
   "window_rule": "Signature store including fetch startup"
 }

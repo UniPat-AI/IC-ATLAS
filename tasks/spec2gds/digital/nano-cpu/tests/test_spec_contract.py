@@ -83,6 +83,29 @@ class SpecContractTests(unittest.TestCase):
             self.assertTrue(any(group["state"] == "FAIL" for group in groups), record)
 
 
+    def test_stop_at_and_after_deadline(self):
+        # Keep the real computation and hold the visible non-STOP state
+        # until the last legal edge, then for one extra cycle.
+        def delayed_stop(limit):
+            def mutate(sources):
+                replace_once(sources, "Nano_cpu4Mc_120.v", "assign state = state_reg;", """
+   integer age;
+   always @(posedge clk)
+     if (reset) age <= 0;
+     else if (run) age <= 1;
+     else if (age != 0) age <= age + 1;
+   assign state = (age > 0 && age < %d && state_reg == 0) ? 8'h01 : state_reg;
+""" % limit)
+            return mutate
+        result = self.simulate("smoke", "deadline", delayed_stop(6400))
+        self.assertTrue(result["parsed"]["passed"], result)
+        self.assertEqual(result["metrics"]["total_op_cycles"], 6400)
+        self.assert_rejected("smoke", "late", delayed_stop(6401))
+        for suite in ("reference", "smoke"):
+            def never_started(sources):
+                replace_once(sources, "Nano_cpu4Mc_120.v", "assign state = state_reg;", "assign state = 0;")
+            self.assert_rejected(suite, "never_started", never_started)
+
     def test_baseline_and_performance_population(self):
         for suite, operations, cycles in (("reference", 4, 78), ("smoke", 1, 17)):
             record = self.simulate(suite)

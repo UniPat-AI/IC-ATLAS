@@ -12,8 +12,17 @@
 #   LIB_FILES, ABC_DRIVER_CELL, ABC_LOAD_IN_FF, DONT_USE_CELLS,
 #   LATCH_MAP_FILE, CLKGATE_MAP_FILE, ADDER_MAP_FILE,
 #   TIEHI_CELL_AND_PORT, TIELO_CELL_AND_PORT, MIN_BUF_CELL_AND_PORTS.
-# `source /app/pdk/setup.tcl` from a yosys -c script via `yosys tcl`, or read the
-# vars directly — your choice of structure.
+# In a yosys -c script, pass every exclusion to each ABC mapping invocation:
+#
+#   source /app/pdk/setup.tcl
+#   set excluded {}
+#   foreach cell $::env(DONT_USE_CELLS) {
+#       lappend excluded -dont_use $cell
+#   }
+#   yosys abc -liberty [lindex $::env(LIB_FILES) 0] {*}$excluded
+#
+# Keep your existing -D, -constr and other ABC arguments on that command.
+# Explicit instantiation or later mapping must not introduce excluded cells.
 #
 # This stub is empty on purpose: an unmodified run writes no netlist and your
 # flow will have nothing to place, so nothing is scored until you author it.

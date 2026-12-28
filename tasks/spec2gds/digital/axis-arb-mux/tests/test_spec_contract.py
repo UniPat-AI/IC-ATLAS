@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -88,6 +89,19 @@ endmodule
 """
 
 
+BYPASS_WRAPPER = BUFFERED_WRAPPER.split("    wire [S_COUNT*DATA_WIDTH-1:0] queued_data;")[0] + """
+    assign s_axis_tready = {S_COUNT{m_axis_tready}};
+    assign m_axis_tdata = s_axis_tdata[7:0];
+    assign m_axis_tvalid = s_axis_tvalid[0];
+    assign m_axis_tlast = s_axis_tlast[0];
+    assign m_axis_tuser = s_axis_tuser[0];
+    assign m_axis_tkeep = 1;
+    assign m_axis_tid = 0;
+    assign m_axis_tdest = 0;
+endmodule
+"""
+
+
 class SpecContractTests(unittest.TestCase):
     def simulate(self, bench, changes=None, extra=None):
         if not shutil.which("iverilog") or not shutil.which("vvp"):
@@ -148,6 +162,36 @@ class SpecContractTests(unittest.TestCase):
             groups = result["functional_groups"]["groups"]
             self.assertEqual(next(row["state"] for row in groups if row["id"] == group), "FAIL")
 
+    def test_power_rejects_combinational_output(self):
+        root = Path(__file__).resolve().parents[1]
+        runner = root / "tests/measure/backend_verifier/public_power/run.py"
+        rtl = "\n".join(p.read_text() for p in sorted((root / "solution/reference_src").glob("*.v")))
+        mutant = BYPASS_WRAPPER
+        self.assertNotEqual(rtl, mutant)
+        with tempfile.TemporaryDirectory() as name:
+            work = Path(name)
+            (work / "empty.v").touch()
+            for tag, source in (("valid", rtl), ("invalid", mutant)):
+                (work / "net.v").write_text(source)
+                result = subprocess.run(
+                    [sys.executable, "-IB", str(runner), "net.v", "--library", "empty.v",
+                     "--out", tag + ".vcd"], cwd=work, capture_output=True, text=True, timeout=60)
+                if tag == "valid":
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                else:
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn("output beat precedes input acceptance", result.stderr)
+
+    def test_same_cycle_forwarding_breaks_rl2(self):
+        # A purely combinational lane has no previously accepted output beat.
+        changes = {"axis_arb_mux.v": [("module axis_arb_mux #", "module axis_buffered_core #")]}
+        for bench in ("reference_tb", "smoke_tb"):
+            with self.subTest(bench=bench):
+                result = self.simulate(bench, changes, {"axis_buffer_wrapper": BYPASS_WRAPPER})
+                self.require_failure(result)
+                self.assertIn("R-L2: first beat", result["output"])
+                self.assertIn("R-L2: payload beat", result["output"])
+
     def test_baseline_and_unchanged_performance(self):
         for bench, cycles, ops in (("reference_tb", 170, 25), ("smoke_tb", 90, 17)):
             with self.subTest(bench=bench):
@@ -165,6 +209,27 @@ class SpecContractTests(unittest.TestCase):
         for bench in ("reference_tb", "smoke_tb"):
             with self.subTest(bench=bench):
                 self.require_failure(self.simulate(bench, changes), "F07_priority" if bench == "reference_tb" else None)
+
+    def test_timed_frame_cannot_bubble(self):
+        # Withhold the next valid beat and backpressure the upstream core
+        # for exactly one edge. The payload sequence itself stays intact.
+        changes = {"axis_arb_mux.v": [
+            ("assign m_axis_tvalid = m_axis_tvalid_reg;", """
+reg bubble;
+always @(posedge clk)
+    if (rst) bubble <= 0;
+    else bubble <= m_axis_tvalid && m_axis_tready && !m_axis_tlast;
+wire accept_output = m_axis_tready && !bubble;
+assign m_axis_tvalid = m_axis_tvalid_reg && !bubble;"""),
+            ("= m_axis_tready ||", "= accept_output ||"),
+            ("temp_m_axis_tvalid_reg && m_axis_tready;", "temp_m_axis_tvalid_reg && accept_output;"),
+            ("m_axis_tvalid_reg && !m_axis_tready)", "m_axis_tvalid_reg && !accept_output)"),
+            ("temp_m_axis_tvalid_reg <= !m_axis_tready &&", "temp_m_axis_tvalid_reg <= !accept_output &&")]}
+        for bench in ("reference_tb", "smoke_tb"):
+            with self.subTest(bench=bench):
+                result = self.simulate(bench, changes)
+                self.require_failure(result)
+                self.assertIn("R-L3: bubble", result["output"])
 
     def test_buffered_inputs_obey_actual_handover_windows(self):
         changes = {"axis_arb_mux.v": [("module axis_arb_mux #", "module axis_buffered_core #")]}

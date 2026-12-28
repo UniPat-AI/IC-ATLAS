@@ -79,6 +79,23 @@ class SpecContractTests(unittest.TestCase):
                         (".DEPTH(WRITE_FIFO_DEPTH)", ".DEPTH(" + depth + ")")]
         return {"i2c_master_axil.v": changes}
 
+    def test_acquisition_delay_and_active_busy(self):
+        delay = {"i2c_master_axil.v": [
+            ("wire cmd_ready_int;", """wire cmd_ready_int, core_ready;
+reg [12:0] startup;
+always @(posedge clk)
+    if (rst) startup <= 4096;
+    else if (startup != 0 && cmd_valid_int) startup <= startup - 1;
+assign cmd_ready_int = core_ready && startup == 0;"""),
+            (".s_axis_cmd_valid(cmd_valid_int)", ".s_axis_cmd_valid(cmd_valid_int && startup == 0)"),
+            (".s_axis_cmd_ready(cmd_ready_int)", ".s_axis_cmd_ready(core_ready)")]}
+        missing_busy = {"i2c_master_axil.v": [
+            ("s_axil_rdata_next[0]  = busy_int;", "s_axil_rdata_next[0]  = 0;")]}
+        for bench in ("reference_tb", "smoke_tb"):
+            with self.subTest(bench=bench):
+                self.require_pass(self.simulate(bench, delay))
+        self.require_failure(self.simulate("smoke_tb", missing_busy))
+
     def test_baseline_contract_and_unchanged_performance(self):
         for bench, cycles, ops in (("reference_tb", 3560, 11), ("smoke_tb", 1764, 5)):
             with self.subTest(bench=bench):
